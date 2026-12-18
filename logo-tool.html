@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlayON M3U Logo Tool</title>
+<style>
+:root{color-scheme:dark;--bg:#080d18;--panel:#111a2b;--line:#263650;--muted:#9aabc4;--text:#f4f7ff;--accent:#35d0a0;--blue:#6ea8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#172744 0,#080d18 55%);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh;padding:28px 14px}
+main{max-width:780px;margin:auto}.brand{display:flex;align-items:center;gap:12px;margin-bottom:24px}.logo{width:46px;height:46px;border-radius:14px;object-fit:cover;border:1px solid #405575}.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:2px}.brand h1{font-size:23px;margin:0}.sub{color:var(--muted);margin:3px 0 0}
+.card{background:linear-gradient(145deg,#121e32,#0e1727);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 12px 35px #0004}
+h2{font-size:16px;margin:0 0 13px}.drop{border:1.5px dashed #49617f;border-radius:14px;padding:24px 14px;text-align:center;background:#0a1322}.drop strong{display:block;font-size:16px}.drop p,.hint{color:var(--muted);font-size:13px;margin:5px 0 12px}
+input[type=file]{max-width:100%;color:var(--muted)}.field{display:block;width:100%;padding:12px 13px;border-radius:10px;border:1px solid #334762;background:#091323;color:var(--text);font:inherit}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}button{border:0;border-radius:11px;padding:12px 17px;font-weight:750;font-size:14px;cursor:pointer}.primary{background:var(--accent);color:#062117}.secondary{background:#263953;color:#eef5ff}button:disabled{opacity:.4;cursor:not-allowed}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#0a1424;border:1px solid var(--line);border-radius:12px;padding:12px}.stat b{display:block;font-size:23px}.stat span{color:var(--muted);font-size:12px}
+.status{margin-top:12px;padding:12px;border-radius:10px;background:#0a1424;color:var(--muted);white-space:pre-wrap}.status.good{border:1px solid #267c61;color:#9bf0d0}.status.bad{border:1px solid #8a4a4a;color:#ffb8b8}
+footer{color:var(--muted);font-size:12px;text-align:center;margin:24px 0}code{color:#b8d3ff;overflow-wrap:anywhere}
+@media(max-width:520px){body{padding:20px 12px}.card{padding:16px}.stats{gap:7px}.stat{padding:9px}.stat b{font-size:20px}}
+</style></head>
+<body><main>
+<header class="brand"><img class="logo" src="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" alt="PlayON"><div><div class="eyebrow">PLAYON TOOLS</div><h1>M3U Logo & EXTINF Fixer</h1><p class="sub">Clean your playlist and apply your PlayON logo.</p></div></header>
+<section class="card"><h2>1. Upload your playlist</h2><div class="drop"><strong>Select an M3U / M3U8 / TXT file</strong><p>Your file stays on your device. Nothing is uploaded to a server.</p><input id="file" type="file" accept=".m3u,.m3u8,.txt,text/plain,audio/x-mpegurl"></div><div id="filename" class="hint">No file selected</div></section>
+<section class="card"><h2>2. Logo settings</h2><label for="logoUrl" class="hint">Logo URL applied to every channel</label><input id="logoUrl" class="field" value="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" spellcheck="false"><p class="hint">This replaces any existing tvg-logo and puts it in the correct EXTINF metadata position.</p><div class="actions"><button id="process" class="primary" disabled>Generate Fresh M3U</button><button id="reset" class="secondary">Reset</button></div><div id="status" class="status" aria-live="polite">Choose a playlist to begin.</div></section>
+<section class="card"><h2>3. Result</h2><div class="stats"><div class="stat"><b id="channels">0</b><span>Channels found</span></div><div class="stat"><b id="fixed">0</b><span>EXTINF updated</span></div><div class="stat"><b id="streams">0</b><span>Stream lines kept</span></div></div><div class="actions"><button id="download" class="primary" disabled>Download Fresh M3U</button></div><p class="hint">Channel names, stream URLs and other playlist tags are kept. Only EXTINF logo placement is changed.</p></section>
+<footer>PlayON M3U Tool · Runs locally in your browser</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);let sourceName="playlist.m3u",outputText="";
+$("file").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;sourceName=f.name;$("filename").textContent=f.name+" · "+(f.size/1024).toFixed(1)+" KB";$("process").disabled=false;$("status").className="status";$("status").textContent="File ready. Press Generate Fresh M3U.";});
+$("process").addEventListener("click",async()=>{const f=$("file").files[0],logo=$("logoUrl").value.trim();if(!f)return;if(!/^https?:\/\//i.test(logo)){show("Enter a valid http or https logo URL.",true);return;}if(!/\.(m3u8?|txt)$/i.test(f.name)){show("Please select an .m3u, .m3u8 or .txt file.",true);return;}
+try{const raw=await f.text();const lines=raw.replace(/^\uFEFF/,"").split(/\r?\n/);let channels=0,updated=0,streamLines=0;const safeLogo=logo.replace(/"/g,"%22");const out=lines.map(line=>{if(/^#EXTINF/i.test(line)){channels++;const comma=line.indexOf(",");if(comma<0)return line;let meta=line.slice(0,comma),name=line.slice(comma+1);
+const misplaced=[...name.matchAll(/\s+tvg-logo\s*=\s*(?:"[^"]*"|'[^']*'|[^\s,]+)/gi)];if(misplaced.length){name=name.replace(/\s+tvg-logo\s*=\s*(?:"[^"]*"|'[^']*'|[^\s,]+)/gi,"").replace(/\s{2,}/g," ").trim();}
+meta=meta.replace(/\s+tvg-logo\s*=\s*(?:"[^"]*"|'[^']*'|[^\s]+)/gi,"");meta=meta.replace(/\s+$/,"");updated++;return meta+' tvg-logo="'+safeLogo+'",'+name;}
+if(line.trim()&&!line.trim().startsWith("#"))streamLines++;return line;});
+if(!channels){show("No #EXTINF entries were found. Check that this is an M3U playlist.",true);return;}
+outputText=out.join("\n");$("channels").textContent=channels.toLocaleString();$("fixed").textContent=updated.toLocaleString();$("streams").textContent=streamLines.toLocaleString();$("download").disabled=false;show("Done! "+channels+" channel entries processed. Your original file has not been changed.");}catch(err){show("Could not read this file: "+err.message,true);}});
+$("download").addEventListener("click",()=>{if(!outputText)return;const blob=new Blob([outputText],{type:"audio/x-mpegurl;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=sourceName.replace(/\.(m3u8?|txt)$/i,"")+"_PlayON-fixed.m3u";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);});
+$("reset").addEventListener("click",()=>{ $("file").value="";$("filename").textContent="No file selected";$("process").disabled=true;$("download").disabled=true;$("channels").textContent="0";$("fixed").textContent="0";$("streams").textContent="0";outputText="";show("Choose a playlist to begin.");});
+function show(message,bad=false){$("status").textContent=message;$("status").className="status"+(bad?" bad":" good");}
+</script></body></html>
