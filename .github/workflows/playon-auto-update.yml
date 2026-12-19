@@ -1,0 +1,36 @@
+name: PlayON Auto Playlist Updater
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playon-playlist-updater
+  cancel-in-progress: false
+
+jobs:
+  update-playlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Check streams and build active playlist
+        run: python3 .github/scripts/update_playlist.py
+
+      - name: Commit updated playlist and report
+        run: |
+          if git diff --quiet -- Active-PlayON.m3u playlist-report.json; then
+            echo "No playlist changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Active-PlayON.m3u playlist-report.json
+          git commit -m "Auto-update active PlayON playlist"
+          git push
