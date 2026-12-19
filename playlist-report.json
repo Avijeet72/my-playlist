@@ -1,23 +1,23 @@
 {
-  "checked_at_utc": "2026-12-19T04:33:41.754052+00:00",
+  "checked_at_utc": "2026-12-19T11:27:32.514427+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/Daily-edit-PlayON.m3u",
   "total": 641,
-  "active": 617,
-  "unavailable": 24,
+  "active": 620,
+  "unavailable": 21,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Bharat Samachar",
+      "channel": "Sadhna Prime News",
       "reason": "http_404"
     },
     {
-      "channel": "Manoranjan TV",
+      "channel": "Goldmines",
       "reason": "http_404"
     },
     {
-      "channel": "CMAC TV",
-      "reason": "http_403"
+      "channel": "Taaza TV",
+      "reason": "http_404"
     },
     {
       "channel": "Zee tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Cinema APAC",
@@ -26,10 +26,6 @@
     {
       "channel": "AKD tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Calcutta News",
       "reason": "http_403"
-    },
-    {
-      "channel": "Bharat tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Express",
-      "reason": "http_404"
     },
     {
       "channel": "BIG tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" TV",
@@ -52,10 +48,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "IBC tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" 24",
-      "reason": "URLError"
-    },
-    {
       "channel": "INews tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\"",
       "reason": "http_404"
     },
@@ -64,7 +56,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Rozana tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Spokesman",
+      "channel": "R tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Plus Gold",
       "reason": "http_404"
     },
     {
@@ -98,10 +90,6 @@
     {
       "channel": "Zee tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Tamil HD",
       "reason": "http_404"
-    },
-    {
-      "channel": "CMAC tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" TV",
-      "reason": "http_403"
     }
   ]
 }
