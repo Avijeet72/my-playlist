@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""Build an active-only M3U from the configured PlayON source playlist."""
+import concurrent.futures
+import json
+import os
+import re
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime, timezone
+
+SOURCE_URL = "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/Daily-edit-PlayON.m3u"
+OUTPUT_FILE = "Active-PlayON.m3u"
+REPORT_FILE = "playlist-report.json"
+WORKERS = 20
+TIMEOUT = 12
+RETRIES = 2
+USER_AGENT = "PlayON-Playlist-Monitor/1.0"
+
+def fetch(url, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
+        return response.status, response.read(256 * 1024), response.headers.get("Content-Type", "")
+
+def parse_playlist(text):
+    lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    entries, pending, header = [], [], "#EXTM3U"
+    for line in lines:
+        s = line.strip()
+        if not s:
+            continue
+        if s.startswith("#EXTM3U"):
+            header = line
+        elif s.startswith("#EXTINF"):
+            if pending:
+                entries.append(pending)
+            pending = [line]
+        elif pending:
+            pending.append(line)
+        elif s.startswith("#"):
+            continue
+    if pending:
+        entries.append(pending)
+    return header, entries
+
+def stream_url(entry):
+    for line in reversed(entry):
+        s = line.strip()
+        if s and not s.startswith("#"):
+            return s
+    return None
+
+def check_one(item):
+    index, entry = item
+    url = stream_url(entry)
+    if not url or not re.match(r"^https?://", url, re.I):
+        return index, False, "missing_or_invalid_url"
+    last_error = "unknown"
+    for attempt in range(RETRIES):
+        try:
+            status, body, ctype = fetch(url, {"Range": "bytes=0-65535"})
+            if not 200 <= status < 300:
+                last_error = f"http_{status}"
+            elif not body:
+                last_error = "empty_response"
+            else:
+                sample = body.lstrip()
+                # HLS endpoints should return a playlist, or a media segment.
+                # A valid media segment is accepted when it is non-empty.
+                if sample.startswith(b"#EXTM3U") or len(body) > 0:
+                    return index, True, "ok"
+                last_error = "invalid_response"
+        except urllib.error.HTTPError as exc:
+            last_error = f"http_{exc.code}"
+        except Exception as exc:
+            last_error = type(exc).__name__
+        if attempt + 1 < RETRIES:
+            time.sleep(1.2)
+    return index, False, last_error
+
+def main():
+    status, raw, _ = fetch(SOURCE_URL)
+    if not 200 <= status < 300 or not raw:
+        raise RuntimeError(f"Could not download source playlist (HTTP {status})")
+    source = raw.decode("utf-8-sig", errors="replace")
+    header, entries = parse_playlist(source)
+    if not entries:
+        raise RuntimeError("Source playlist contains no EXTINF entries; refusing to overwrite output.")
+
+    indexed = list(enumerate(entries))
+    results = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = [pool.submit(check_one, item) for item in indexed]
+        for future in concurrent.futures.as_completed(futures):
+            idx, active, reason = future.result()
+            results[idx] = (active, reason)
+
+    active_entries = [entry for i, entry in enumerate(entries) if results[i][0]]
+    dead_entries = len(entries) - len(active_entries)
+    output = header.rstrip() + "\n"
+    for entry in active_entries:
+        output += "\n".join(entry).rstrip() + "\n"
+
+    # Guard against an unexpected upstream/network failure wiping the playlist.
+    if len(active_entries) == 0 or len(active_entries) < max(1, int(len(entries) * 0.05)):
+        raise RuntimeError(
+            f"Safety stop: only {len(active_entries)}/{len(entries)} streams passed. "
+            "Existing generated playlist was not replaced."
+        )
+
+    with open(OUTPUT_FILE, "w", encoding="utf-8", newline="\n") as f:
+        f.write(output)
+    report = {
+        "checked_at_utc": datetime.now(timezone.utc).isoformat(),
+        "source": SOURCE_URL,
+        "total": len(entries),
+        "active": len(active_entries),
+        "unavailable": dead_entries,
+        "workers": WORKERS,
+        "retry_attempts": RETRIES,
+        "unavailable_samples": [
+            {"channel": next((line.rsplit(",", 1)[-1] for line in entries[i] if line.startswith("#EXTINF")), "Unknown"),
+             "reason": results[i][1]}
+            for i in range(len(entries)) if not results[i][0]
+        ][:100],
+    }
+    with open(REPORT_FILE, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+    print(f"Checked {len(entries)} channels: {len(active_entries)} active, {dead_entries} unavailable.")
+
+if __name__ == "__main__":
+    main()
