@@ -7,6 +7,7 @@ import re
 import time
 import urllib.error
 import urllib.request
+import urllib.parse
 from datetime import datetime, timezone
 
 SOURCE_URL = "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/Daily-edit-PlayON.m3u"
@@ -14,7 +15,7 @@ OUTPUT_FILE = "Active-PlayON.m3u"
 REPORT_FILE = "playlist-report.json"
 WORKERS = 20
 TIMEOUT = 12
-RETRIES = 2
+RETRIES = 3
 USER_AGENT = "PlayON-Playlist-Monitor/1.0"
 
 def fetch(url, headers=None):
@@ -50,6 +51,29 @@ def stream_url(entry):
             return s
     return None
 
+def check_hls_child(playlist_url, body):
+    """Verify at least one referenced HLS child playlist or segment."""
+    text = body.decode("utf-8", errors="replace")
+    child = next((line.strip() for line in text.splitlines()
+                  if line.strip() and not line.lstrip().startswith("#")), None)
+    if not child:
+        return True, "hls_playlist_has_no_child"
+    child_url = urllib.parse.urljoin(playlist_url, child)
+    status, child_body, _ = fetch(child_url, {"Range": "bytes=0-65535"})
+    if not 200 <= status < 300 or not child_body:
+        return False, f"hls_child_http_{status}" if status else "hls_child_empty"
+    if child_body.lstrip().startswith(b"#EXTM3U"):
+        child_text = child_body.decode("utf-8", errors="replace")
+        segment = next((line.strip() for line in child_text.splitlines()
+                        if line.strip() and not line.lstrip().startswith("#")), None)
+        if segment:
+            segment_url = urllib.parse.urljoin(child_url, segment)
+            seg_status, seg_body, _ = fetch(segment_url, {"Range": "bytes=0-65535"})
+            if not 200 <= seg_status < 300 or not seg_body:
+                return False, f"hls_segment_http_{seg_status}" if seg_status else "hls_segment_empty"
+    return True, "ok"
+
+
 def check_one(item):
     index, entry = item
     url = stream_url(entry)
@@ -65,11 +89,15 @@ def check_one(item):
                 last_error = "empty_response"
             else:
                 sample = body.lstrip()
-                # HLS endpoints should return a playlist, or a media segment.
-                # A valid media segment is accepted when it is non-empty.
-                if sample.startswith(b"#EXTM3U") or len(body) > 0:
+                if sample.startswith(b"#EXTM3U"):
+                    ok, reason = check_hls_child(url, body)
+                    if ok:
+                        return index, True, "ok"
+                    last_error = reason
+                else:
+                    # Direct TS/other media streams: non-empty successful response
+                    # is a basic availability signal, not a guarantee of playback.
                     return index, True, "ok"
-                last_error = "invalid_response"
         except urllib.error.HTTPError as exc:
             last_error = f"http_{exc.code}"
         except Exception as exc:
