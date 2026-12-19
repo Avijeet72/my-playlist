@@ -1,6 +1,10 @@
 name: PlayON Auto Playlist Updater
 
 on:
+  push:
+    paths:
+      - ".github/workflows/playon-auto-update.yml"
+      - ".github/scripts/update_playlist.py"
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
