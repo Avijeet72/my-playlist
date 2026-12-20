@@ -15,6 +15,7 @@ permissions:
 
 concurrency:
   group: playon-playlist-updater
+  queue: max
   cancel-in-progress: false
 
 jobs:
