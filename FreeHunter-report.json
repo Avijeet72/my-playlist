@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-20T09:45:27.992559+00:00",
+  "checked_at_utc": "2026-12-20T11:10:24.737632+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 143,
-  "unavailable": 48,
+  "active": 140,
+  "unavailable": 51,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -17,12 +17,20 @@
       "reason": "http_404"
     },
     {
+      "channel": "Balapan International (1080p)",
+      "reason": "http_503"
+    },
+    {
       "channel": "Bolajon (576p)",
       "reason": "http_404"
     },
     {
       "channel": "Box Kids TV (720p)",
       "reason": "URLError"
+    },
+    {
+      "channel": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
+      "reason": "http_403"
     },
     {
       "channel": "Cartoon Network Asia Thailand",
@@ -62,19 +70,19 @@
     },
     {
       "channel": "God Stands Kids Club TV",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Arabic",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Chinese",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Urdu",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "Gulli Girl (720p)",
@@ -87,6 +95,10 @@
     {
       "channel": "IRIB Omid",
       "reason": "URLError"
+    },
+    {
+      "channel": "JimJam Europe (720p)",
+      "reason": "http_403"
     },
     {
       "channel": "Kapitan Fantastika (1080p)",
@@ -106,6 +118,10 @@
     },
     {
       "channel": "Nick Jr. (Russia) (576p)",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Nick Jr. (United States) (720p)",
       "reason": "http_403"
     },
     {
@@ -175,10 +191,6 @@
     {
       "channel": "ToonGoggles (720p)",
       "reason": "URLError"
-    },
-    {
-      "channel": "TRT Cocuk (1440p)",
-      "reason": "http_403"
     },
     {
       "channel": "TRT Diyanet Cocuk (720p)",

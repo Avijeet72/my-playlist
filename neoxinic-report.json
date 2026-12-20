@@ -1,19 +1,23 @@
 {
-  "checked_at_utc": "2026-12-20T09:44:28.936435+00:00",
+  "checked_at_utc": "2026-12-20T11:09:21.827150+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 501,
-  "unavailable": 13,
+  "active": 502,
+  "unavailable": 12,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "IBC 24",
-      "reason": "URLError"
+      "channel": "ANB News",
+      "reason": "http_404"
     },
     {
       "channel": "Bharat AtoZ",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Cnews Bharat",
       "reason": "http_404"
     },
     {
@@ -25,23 +29,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "Goldmines",
+      "channel": "DNN",
       "reason": "http_404"
     },
     {
-      "channel": "Gujarat First",
-      "reason": "http_404"
+      "channel": "Mei Alai TV",
+      "reason": "URLError"
     },
     {
-      "channel": "Metro TV",
+      "channel": "NKR TV Kannada",
       "reason": "http_404"
     },
     {
       "channel": "Raj Musix Telugu",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Santvani Channel",
       "reason": "http_404"
     },
     {
@@ -54,10 +54,6 @@
     },
     {
       "channel": "TV45",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Vande Bharat News",
       "reason": "http_404"
     }
   ]
