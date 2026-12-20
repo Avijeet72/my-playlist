@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build an active-only M3U from the configured PlayON source playlist."""
+"""Build active-only M3U playlists from the sources in playon-sources.json."""
 import concurrent.futures
 import json
 import os
@@ -10,18 +10,19 @@ import urllib.request
 import urllib.parse
 from datetime import datetime, timezone
 
-SOURCE_URL = "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u"
-OUTPUT_FILE = "Active-PlayON.m3u"
-REPORT_FILE = "playlist-report.json"
+CONFIG_FILE = "playon-sources.json"
+MANIFEST_FILE = ".playon-generated-files.txt"
 WORKERS = 20
 TIMEOUT = 12
 RETRIES = 3
-USER_AGENT = "PlayON-Playlist-Monitor/1.0"
+USER_AGENT = "PlayON-Playlist-Monitor/2.0"
+
 
 def fetch(url, headers=None):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
         return response.status, response.read(256 * 1024), response.headers.get("Content-Type", "")
+
 
 def parse_playlist(text):
     lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
@@ -44,12 +45,14 @@ def parse_playlist(text):
         entries.append(pending)
     return header, entries
 
+
 def stream_url(entry):
     for line in reversed(entry):
         s = line.strip()
         if s and not s.startswith("#"):
             return s
     return None
+
 
 def check_hls_child(playlist_url, body):
     """Verify at least one referenced HLS child playlist or segment."""
@@ -82,22 +85,18 @@ def check_one(item):
     last_error = "unknown"
     for attempt in range(RETRIES):
         try:
-            status, body, ctype = fetch(url, {"Range": "bytes=0-65535"})
+            status, body, _ = fetch(url, {"Range": "bytes=0-65535"})
             if not 200 <= status < 300:
                 last_error = f"http_{status}"
             elif not body:
                 last_error = "empty_response"
-            else:
-                sample = body.lstrip()
-                if sample.startswith(b"#EXTM3U"):
-                    ok, reason = check_hls_child(url, body)
-                    if ok:
-                        return index, True, "ok"
-                    last_error = reason
-                else:
-                    # Direct TS/other media streams: non-empty successful response
-                    # is a basic availability signal, not a guarantee of playback.
+            elif body.lstrip().startswith(b"#EXTM3U"):
+                ok, reason = check_hls_child(url, body)
+                if ok:
                     return index, True, "ok"
+                last_error = reason
+            else:
+                return index, True, "ok"
         except urllib.error.HTTPError as exc:
             last_error = f"http_{exc.code}"
         except Exception as exc:
@@ -106,28 +105,60 @@ def check_one(item):
             time.sleep(1.2)
     return index, False, last_error
 
-def process_source(source_url, output_file, report_file):
+
+def validate_config(config):
+    playlists = config.get("playlists")
+    if not isinstance(playlists, list) or not playlists:
+        raise ValueError("playon-sources.json must contain a non-empty 'playlists' array")
+
+    used_paths = set()
+    for index, item in enumerate(playlists, 1):
+        if not isinstance(item, dict):
+            raise ValueError(f"Playlist entry #{index} must be an object")
+        for key in ("source_url", "output_file", "report_file"):
+            if not isinstance(item.get(key), str) or not item[key].strip():
+                raise ValueError(f"Playlist entry #{index} is missing '{key}'")
+        if not re.match(r"^https?://", item["source_url"], re.I):
+            raise ValueError(f"Playlist entry #{index} has an invalid source_url")
+        for key in ("output_file", "report_file"):
+            path = item[key]
+            if os.path.basename(path) != path or path in (".", ".."):
+                raise ValueError(f"Use a filename only for '{key}' in entry #{index}")
+            if path in used_paths:
+                raise ValueError(f"Duplicate generated filename: {path}")
+            used_paths.add(path)
+    return playlists
+
+
+def process_source(item):
+    name = item.get("name") or item["output_file"]
+    source_url = item["source_url"]
+    output_file = item["output_file"]
+    report_file = item["report_file"]
+
     status, raw, _ = fetch(source_url)
     if not 200 <= status < 300 or not raw:
         raise RuntimeError(f"Could not download source playlist {source_url} (HTTP {status})")
+
     source = raw.decode("utf-8-sig", errors="replace")
     header, entries = parse_playlist(source)
     if not entries:
         raise RuntimeError(f"Source playlist contains no EXTINF entries: {source_url}")
 
-    indexed = list(enumerate(entries))
     results = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        futures = [pool.submit(check_one, item) for item in indexed]
+        futures = [pool.submit(check_one, pair) for pair in enumerate(entries)]
         for future in concurrent.futures.as_completed(futures):
             idx, active, reason = future.result()
             results[idx] = (active, reason)
 
     active_entries = [entry for i, entry in enumerate(entries) if results[i][0]]
-    dead_entries = len(entries) - len(active_entries)
+    unavailable = len(entries) - len(active_entries)
 
-    # Never replace a generated playlist after a suspiciously low pass rate.
-    if len(active_entries) == 0 or len(active_entries) < max(1, int(len(entries) * 0.05)):
+    # Safety stop: never overwrite a known-good output if a source suddenly
+    # returns an implausibly low number of working channels.
+    minimum_active = max(1, int(len(entries) * 0.05))
+    if len(active_entries) == 0 or len(active_entries) < minimum_active:
         raise RuntimeError(
             f"Safety stop for {output_file}: only {len(active_entries)}/{len(entries)} streams passed. "
             "Existing generated playlist was not replaced."
@@ -141,17 +172,19 @@ def process_source(source_url, output_file, report_file):
         f.write(output)
 
     report = {
+        "name": name,
         "checked_at_utc": datetime.now(timezone.utc).isoformat(),
         "source": source_url,
         "output": output_file,
         "total": len(entries),
         "active": len(active_entries),
-        "unavailable": dead_entries,
+        "unavailable": unavailable,
         "workers": WORKERS,
         "retry_attempts": RETRIES,
         "unavailable_samples": [
             {
-                "channel": next((line.rsplit(",", 1)[-1] for line in entries[i] if line.startswith("#EXTINF")), "Unknown"),
+                "channel": next((line.rsplit(",", 1)[-1] for line in entries[i]
+                                 if line.startswith("#EXTINF")), "Unknown"),
                 "reason": results[i][1]
             }
             for i in range(len(entries)) if not results[i][0]
@@ -159,54 +192,35 @@ def process_source(source_url, output_file, report_file):
     }
     with open(report_file, "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
-    print(f"{output_file}: checked {len(entries)} channels; {len(active_entries)} active, {dead_entries} unavailable.")
+
+    print(f"{name} -> {output_file}: checked {len(entries)}; "
+          f"{len(active_entries)} active, {unavailable} unavailable.")
+    return [output_file, report_file]
 
 
 def main():
-    playlists = [
-        (
-            "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
-            "Active-PlayON.m3u",
-            "playlist-report.json",
-        ),
-        (
-            "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
-            "Tvchit-active.m3u",
-            "Tvchit-report.json",
-        ),
-        (
-            "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
-            "Bypass-3-active.m3u",
-            "Bypass-3-report.json",
-        ),
-        (
-            "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
-            "neoxinic-active.m3u",
-            "neoxinic-report.json",
-        ),
-        (
-            "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
-            "FreeHunter-active.m3u",
-            "FreeHunter-report.json",
-        ),
-        (
-            "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
-            "Rokonip-active.m3u",
-            "Rokonip-report.json",
-        ),
-    ]
+    with open(CONFIG_FILE, "r", encoding="utf-8") as f:
+        config = json.load(f)
+    playlists = validate_config(config)
 
+    generated_files = []
     failures = []
-    for source_url, output_file, report_file in playlists:
+    for item in playlists:
         try:
-            process_source(source_url, output_file, report_file)
+            generated_files.extend(process_source(item))
         except Exception as exc:
-            failures.append(f"{output_file}: {type(exc).__name__}: {exc}")
+            name = item.get("name") or item.get("output_file", "unknown playlist")
+            failures.append(f"{name}: {type(exc).__name__}: {exc}")
             print(f"ERROR: {failures[-1]}")
+
+    # Workflow stages only files listed here, so adding a source never causes
+    # the original input playlists to be accidentally committed as outputs.
+    with open(MANIFEST_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(generated_files) + ("\n" if generated_files else ""))
 
     if failures:
         raise RuntimeError("One or more playlists failed:\n" + "\n".join(failures))
-
+    print(f"All {len(playlists)} configured playlists processed successfully.")
 
 
 if __name__ == "__main__":
