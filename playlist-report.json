@@ -1,26 +1,66 @@
 {
-  "checked_at_utc": "2026-12-20T03:29:41.328988+00:00",
-  "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/Daily-edit-PlayON.m3u",
-  "total": 641,
-  "active": 617,
-  "unavailable": 24,
+  "checked_at_utc": "2026-12-20T09:16:19.072083+00:00",
+  "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/bdix.m3u",
+  "total": 865,
+  "active": 790,
+  "unavailable": 75,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "ATN News",
+      "reason": "http_404"
+    },
     {
       "channel": "Channel 24",
       "reason": "http_404"
     },
     {
-      "channel": "9X Tashan",
+      "channel": "DBC News",
       "reason": "http_404"
     },
     {
-      "channel": "Manoranjan TV",
+      "channel": "Amc",
       "reason": "http_404"
     },
     {
-      "channel": "Taaza TV",
+      "channel": "Bharat Samachar",
+      "reason": "http_404"
+    },
+    {
+      "channel": "CP 24",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Fox 5",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Bahrain Sports 2",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TNT Sport 1",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Khushboo",
+      "reason": "http_404"
+    },
+    {
+      "channel": "B4U Kadak",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Dangal",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Dangal 2",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TheQ",
       "reason": "http_404"
     },
     {
@@ -28,79 +68,243 @@
       "reason": "http_403"
     },
     {
-      "channel": "BHI tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Channel",
+      "channel": "TLC HD",
       "reason": "http_404"
     },
     {
-      "channel": "Zee tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Cinema APAC",
-      "reason": "http_404"
-    },
-    {
-      "channel": "AKD tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Calcutta News",
+      "channel": "Times Now KB",
       "reason": "http_403"
     },
     {
-      "channel": "BIG tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ET tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Now",
+      "channel": "Travelxp 4K HDR KB",
       "reason": "http_403"
     },
     {
-      "channel": "ET tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Now Swadesh",
+      "channel": "Bhakti Play KB",
+      "reason": "http_504"
+    },
+    {
+      "channel": "ET Now Swadesh KB",
       "reason": "http_403"
     },
     {
-      "channel": "HMTV tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\"",
+      "channel": "Gangaur TV KB",
+      "reason": "URLError"
+    },
+    {
+      "channel": "KBC News KB",
       "reason": "http_404"
     },
     {
-      "channel": "Hosanna tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" TV",
-      "reason": "http_404"
+      "channel": "Knock Bhakti KB",
+      "reason": "URLError"
     },
     {
-      "channel": "INews tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\"",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Madhimugam tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Times tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Now",
+      "channel": "Shemaroo Filmi Gaane KB",
       "reason": "http_403"
     },
     {
-      "channel": "Times tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Now Navbharat",
+      "channel": "Sun Surya HD KB",
       "reason": "http_403"
     },
     {
-      "channel": "Travelxp tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" 4K HDR",
+      "channel": "TV45 KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Zee Cine Classic KB",
       "reason": "http_403"
     },
     {
-      "channel": "Travelxp tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" HD",
-      "reason": "http_503"
-    },
-    {
-      "channel": "WOW tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Kidz",
+      "channel": "Zee Cinema HD KB",
       "reason": "http_404"
     },
     {
-      "channel": "WOW tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Kidz",
+      "channel": "Zee Comedy Nation KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Zee Dil Se KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Zee Horror Nights KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Zee South Flix KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Bharat AtoZ KB",
       "reason": "http_404"
     },
     {
-      "channel": "WOW tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Kidz Tamil",
+      "channel": "DD Bharati KB",
       "reason": "http_404"
     },
     {
-      "channel": "Zee tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" Tamil HD",
+      "channel": "Dharsan TV KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "ET Now KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Manoranjan Grand KB",
       "reason": "http_404"
     },
     {
-      "channel": "CMAC tvg-logo=\"https://raw.githubusercontent.com/Avijeet72/my-playlist/playon-branding/PlayON-exact.jpg\" TV",
+      "channel": "Raj Musix Telugu KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "RDX Goa KB",
+      "reason": "http_401"
+    },
+    {
+      "channel": "Sindh TV KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Steelbird Music KB",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Tunes 6 KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Wayanad Vision Movies KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "24 News KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Anand Wari TV KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Andy Haryana KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Bharat Samachar KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "BRK News KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Chithiram KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DD Arun Prabha KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DD Kashir KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Goldmines 2 KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Goldmines Bollywood KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "HNN 24x7 KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Janam TV KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Kairali Arabia KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Mojo TV KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Non Stop Bharat KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Only Bharat KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Pratham News KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Republic Business KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Sadhna Plus News KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Sahana News KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Sathiyam TV KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Siri Kannada All Time KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Siri Kannada KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Soham TV KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Thanthi One KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Thanthi TV KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "TV5 Kannada KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Valam TV Dayro KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Vissa TV KB",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Zee Telugu HD KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Boishakhi TV KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Pocket Films KB",
       "reason": "http_403"
     }
   ]
