@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-12-20T09:44:28.936435+00:00",
+  "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
+  "output": "neoxinic-active.m3u",
+  "total": 514,
+  "active": 501,
+  "unavailable": 13,
+  "workers": 20,
+  "retry_attempts": 3,
+  "unavailable_samples": [
+    {
+      "channel": "IBC 24",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Bharat AtoZ",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DD Arun Prabha",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DD Bharati",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Goldmines",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Gujarat First",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Metro TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Raj Musix Telugu",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Santvani Channel",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Steelbird Music",
+      "reason": "URLError"
+    },
+    {
+      "channel": "The Movie Club",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TV45",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Vande Bharat News",
+      "reason": "http_404"
+    }
+  ]
+}

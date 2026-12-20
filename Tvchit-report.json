@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-12-20T09:41:14.378248+00:00",
+  "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
+  "output": "Tvchit-active.m3u",
+  "total": 594,
+  "active": 581,
+  "unavailable": 13,
+  "workers": 20,
+  "retry_attempts": 3,
+  "unavailable_samples": [
+    {
+      "channel": "Big TV 24x7 (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Gangaur TV (1080p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "R Plus (768p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Steelbird Music (720p) [Not 24/7]",
+      "reason": "URLError"
+    },
+    {
+      "channel": "The Movie Club (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Bollywood HD Russia (576p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sony KAL Hindi (1080p)",
+      "reason": "http_416"
+    },
+    {
+      "channel": "MKN Marathi (576p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Asianet HD (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Chithiram (576p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DD Bharati (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Raj Musix Telugu (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TV45 (1080p)",
+      "reason": "http_404"
+    }
+  ]
+}
