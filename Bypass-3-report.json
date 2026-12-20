@@ -1,15 +1,19 @@
 {
-  "checked_at_utc": "2026-12-20T20:40:55.387833+00:00",
+  "checked_at_utc": "2026-12-20T20:51:58.387970+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 763,
-  "unavailable": 38,
+  "active": 759,
+  "unavailable": 42,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
       "channel": "Balurghat TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Bangla+ HD",
       "reason": "http_404"
     },
     {
@@ -33,11 +37,15 @@
       "reason": "http_403"
     },
     {
-      "channel": "Bharat AtoZ",
+      "channel": "Gangaur",
+      "reason": "URLError"
+    },
+    {
+      "channel": "ATN Samachar",
       "reason": "http_404"
     },
     {
-      "channel": "Dunya News",
+      "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
     {
@@ -58,6 +66,10 @@
     },
     {
       "channel": "Trace Latina",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Metaleitor TV",
       "reason": "http_403"
     },
     {
@@ -135,6 +147,10 @@
     {
       "channel": "Trace Vanilla Islands",
       "reason": "http_403"
+    },
+    {
+      "channel": "Finest TV",
+      "reason": "URLError"
     },
     {
       "channel": "Trace Naija",

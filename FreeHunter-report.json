@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-20T20:43:25.299106+00:00",
+  "checked_at_utc": "2026-12-20T20:54:30.375047+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 142,
-  "unavailable": 49,
+  "active": 145,
+  "unavailable": 46,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -17,16 +17,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "Balapan International (1080p)",
+      "reason": "http_503"
+    },
+    {
       "channel": "Bolajon (576p)",
       "reason": "http_404"
     },
     {
       "channel": "Box Kids TV (720p)",
       "reason": "URLError"
-    },
-    {
-      "channel": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
-      "reason": "http_403"
     },
     {
       "channel": "Cartoon Network Asia Thailand",
@@ -93,10 +93,6 @@
       "reason": "URLError"
     },
     {
-      "channel": "JimJam Europe (720p)",
-      "reason": "http_403"
-    },
-    {
       "channel": "Kapitan Fantastika (1080p)",
       "reason": "http_403"
     },
@@ -110,10 +106,6 @@
     },
     {
       "channel": "Nick Jr. (Russia) (576p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Nick Jr. (United States) (720p)",
       "reason": "http_403"
     },
     {
@@ -187,10 +179,6 @@
     {
       "channel": "V gostyakh u skazki (1080p)",
       "reason": "http_404"
-    },
-    {
-      "channel": "Watch it KID! (720p)",
-      "reason": "URLError"
     },
     {
       "channel": "WOW Kidz (720p)",

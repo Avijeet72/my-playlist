@@ -1,13 +1,17 @@
 {
-  "checked_at_utc": "2026-12-20T20:39:24.179445+00:00",
+  "checked_at_utc": "2026-12-20T20:50:07.060793+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 582,
-  "unavailable": 12,
+  "active": 583,
+  "unavailable": 11,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "Gangaur TV (1080p)",
+      "reason": "URLError"
+    },
     {
       "channel": "R Plus (768p)",
       "reason": "http_404"
@@ -21,35 +25,27 @@
       "reason": "http_404"
     },
     {
-      "channel": "ZB Bhakti (720p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ZB Cartoon (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ZB Cinema (720p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ZB Music (720p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bollywood HD Russia (576p)",
       "reason": "http_404"
+    },
+    {
+      "channel": "Kanshi TV (720p) [Not 24/7]",
+      "reason": "URLError"
     },
     {
       "channel": "Sony KAL Hindi (1080p)",
       "reason": "http_416"
     },
     {
-      "channel": "OM TV (576p)",
-      "reason": "http_403"
+      "channel": "MKN Marathi (576p)",
+      "reason": "http_404"
     },
     {
       "channel": "Asianet HD (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Hosanna TV Hindi",
       "reason": "http_404"
     },
     {

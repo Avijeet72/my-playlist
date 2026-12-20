@@ -1,43 +1,19 @@
 {
-  "checked_at_utc": "2026-12-20T20:37:58.582648+00:00",
+  "checked_at_utc": "2026-12-20T20:48:27.913577+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 842,
-  "active": 834,
-  "unavailable": 8,
+  "total": 834,
+  "active": 832,
+  "unavailable": 2,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Deepto TV",
+      "channel": "News Tamil 24x7 KB",
       "reason": "http_404"
     },
     {
-      "channel": "Independent TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Fateh TV KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "M3U World 4K KB",
-      "reason": "http_429"
-    },
-    {
-      "channel": "Malappuram Cable Vision KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "NM Media Channel HD KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "The Bonus KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Prameya News7 KB",
+      "channel": "Bhakti Dhara KB",
       "reason": "http_404"
     }
   ]

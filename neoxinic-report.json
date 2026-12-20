@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T20:42:27.814218+00:00",
+  "checked_at_utc": "2026-12-20T20:53:32.194444+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
@@ -9,8 +9,8 @@
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "9 Plus News",
-      "reason": "http_404"
+      "channel": "IBC 24",
+      "reason": "URLError"
     },
     {
       "channel": "Bharat AtoZ",
@@ -21,15 +21,15 @@
       "reason": "http_404"
     },
     {
+      "channel": "CTV",
+      "reason": "http_404"
+    },
+    {
       "channel": "DD Arun Prabha",
       "reason": "http_404"
     },
     {
-      "channel": "Mahua Play",
-      "reason": "http_404"
-    },
-    {
-      "channel": "NKR TV Kannada",
+      "channel": "KBP Times",
       "reason": "http_404"
     },
     {
@@ -41,12 +41,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "R Plus Gold",
-      "reason": "http_404"
-    },
-    {
       "channel": "Steelbird Music",
       "reason": "URLError"
+    },
+    {
+      "channel": "Subin TV",
+      "reason": "http_404"
     },
     {
       "channel": "The Movie Club",
