@@ -19,6 +19,8 @@ https://kcltv.livebox.co.in/kclhls/live.m3u8
 https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
 #EXTINF:-1 tvg-id="NDTVProfit.in@SD" tvg-name="NDTV Profit" tvg-country="IN" tvg-language="English" group-title="Business",NDTV Profit
 https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
+#EXTINF:-1 tvg-id="OliTV.in@SD" tvg-name="Oli TV" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Oli TV
+https://hlslive.olidigital.in/olitv/olitv/index.m3u8
 #EXTINF:-1 tvg-id="PragNews.in@SD" tvg-name="Prag News" tvg-country="IN" tvg-language="Assamese" group-title="News",Prag News
 https://hls.pragnews.com/master.m3u8
 #EXTINF:-1 tvg-id="SansadTV1.in@SD" tvg-name="Sansad TV 1" tvg-country="IN" tvg-language="Hindi" group-title="Legislative",Sansad TV 1
@@ -109,8 +111,6 @@ https://stream.ottlive.co.in/apnnews/index.m3u8
 https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="AradanaTV.in@SD" tvg-name="Aradana TV" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://dtil.tmsimg.com/assets/s142649_ld_h9_aa.png?lock=720x540" group-title="Culture" x-tier="community" x-status="verified" x-quality="sd",Aradana TV
 https://cdn.pishow.tv/ott/live/961/master.m3u8
-#EXTINF:-1 tvg-id="ArgusNews.in@SD" tvg-name="Argus News" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://dtil.tmsimg.com/assets/s142650_ld_h15_aa.png?lock=720x540" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",Argus News
-https://stream.ottlive.co.in/argus/index.m3u8
 #EXTINF:-1 tvg-id="AsianNews.in@SD" tvg-name="Asian News" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Asian_News.png" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",Asian News
 https://stream.ottlive.co.in/asiannews/index.m3u8
 #EXTINF:-1 tvg-id="Asianet.in@HD" tvg-name="Asianet" tvg-country="IN" tvg-language="Malayalam" tvg-logo="https://dtil.tmsimg.com/assets/s142668_ld_h15_aa.png?lock=720x540" group-title="Entertainment" x-tier="community" x-status="verified" x-quality="1080p",Asianet
@@ -345,6 +345,8 @@ https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8
 https://neotv.ottlive.co.in/gtcpunjabiuk/index.m3u8
 #EXTINF:-1 tvg-id="GTCPunjabi.in@US" tvg-name="GTC Punjabi (US)" tvg-country="IN" tvg-language="Punjabi" tvg-logo="https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg" group-title="Entertainment" x-tier="community" x-status="verified" x-quality="1080p",GTC Punjabi (US)
 https://neotv.ottlive.co.in/gtcpunjabiusa/index.m3u8
+#EXTINF:-1 tvg-id="GujaratFirst.in@SD" tvg-name="Gujarat First" tvg-country="IN" tvg-language="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",Gujarat First
+https://vglivessai.akamaized.net/ptnr-lg/title-Gujarat_First_News/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bdacf79b-158c-4ddf-ac17-6fabbb9249ae/index.m3u8
 #EXTINF:-1 tvg-id="Gyandarshan.in@SD" tvg-name="Gyandarshan" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://dtil.tmsimg.com/assets/s143100_ld_h15_aa.png?lock=720x540" group-title="Education" x-tier="community" x-status="verified" x-quality="sd",Gyandarshan
 https://cdn.pishow.tv/ott/live/14/master.m3u8
 #EXTINF:-1 tvg-id="Gyandarshan.in@HD" tvg-name="Gyandarshan" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://dtil.tmsimg.com/assets/s143100_ld_h15_aa.png?lock=720x540" group-title="Education" x-tier="community" x-status="verified" x-quality="720p",Gyandarshan
@@ -369,8 +371,6 @@ https://cdn.pishow.tv/ott/live/224/master.m3u8
 https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
 #EXTINF:-1 tvg-id="HindiHits.in@SD" tvg-name="Hindi Hits" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.ibb.co/SwWjbPSv/hindi-hits-hd.png" group-title="Music" x-tier="community" x-status="verified" x-quality="720p",Hindi Hits
 https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="HindiKhabar.in@SD" tvg-name="Hindi Khabar" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.imgur.com/iuz6K6i.png" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",Hindi Khabar
-https://stream.ottlive.co.in/hindikhabar/index.m3u8
 #EXTINF:-1 tvg-id="HinduDharmam.in@SD" tvg-name="Hindu Dharmam" tvg-country="IN" tvg-language="Telugu" tvg-logo="https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540" group-title="Culture" x-tier="community" x-status="verified" x-quality="720p",Hindu Dharmam
 https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8
 #EXTINF:-1 tvg-id="HMTV.in@SD" tvg-name="HMTV" tvg-country="IN" tvg-language="Telugu" tvg-logo="https://dtil.tmsimg.com/assets/s143136_ld_h15_aa.png?lock=720x540" group-title="News" x-tier="community" x-status="verified" x-quality="sd",HMTV
@@ -383,8 +383,6 @@ https://mumt01.tangotv.in/O5aw8Zn3HORNBILLTV/index.m3u8
 https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HSTV.in@SD" tvg-name="HSTV" tvg-country="IN" tvg-language="Hindi;English" tvg-logo="https://ibb.co/Ng5nkX6F" group-title="General" x-tier="community" x-status="verified" x-quality="720p",HSTV
 https://live.castmaxcloud.com/live/hstv.m3u8
-#EXTINF:-1 tvg-id="IN24News.in@SD" tvg-name="IN 24 News" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/in24news.png" group-title="News" x-tier="community" x-status="verified" x-quality="720p",IN 24 News
-https://stream.ottlive.co.in/in24news/index.m3u8
 #EXTINF:-1 tvg-id="Ind24.in@SD" tvg-name="Ind 24" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.imgur.com/exRpVmL.png" group-title="News" x-tier="community" x-status="verified" x-quality="sd",Ind 24
 https://livestream.jswk.online/ind24/live/index.m3u8
 #EXTINF:-1 tvg-id="IndiaAhead.in@SD" tvg-name="India Ahead" tvg-country="IN" tvg-language="English" tvg-logo="https://i.imgur.com/hBkTmf9.png" group-title="News" x-tier="community" x-status="verified" x-quality="720p",India Ahead
@@ -443,6 +441,8 @@ https://live.skystream.in/live/kasaragodvsn/index.m3u8
 https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
 #EXTINF:-1 tvg-id="KaumudyTV.in@SD" tvg-name="Kaumudy TV" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://dtil.tmsimg.com/assets/s143259_ld_h15_aa.png?lock=720x540" group-title="General" x-tier="community" x-status="verified" x-quality="sd",Kaumudy TV
 https://oqgdrkxby4rm-hls-live.5centscdn.com/kaumudytv/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="KBPTimes.in@SD" tvg-name="KBP Times" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png" group-title="News" x-tier="community" x-status="verified" x-quality="720p",KBP Times
+https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
 #EXTINF:-1 tvg-id="KCNKasargod.in@SD" tvg-name="KCN Kasargod" tvg-country="IN" tvg-language="Malayalam" tvg-logo="https://play-lh.googleusercontent.com/sfxGAj8et5iKbygQ7Plp6gSvsvLodM4b7HU0K_1dx_etJMo3FUEIkf0z7KdWTEb-Gwhx5Vz9bQjpB8g_oz6jry0=w240-h480" group-title="Entertainment" x-tier="community" x-status="verified" x-quality="sd",KCN Kasargod
 https://live.skystream.in/live/kcnksrgod/index.m3u8
 #EXTINF:-1 tvg-id="KeralaVision.in@SD" tvg-name="Kerala Vision" tvg-country="IN" tvg-language="Malayalam" tvg-logo="https://i.imgur.com/SWNjyyp.png" group-title="Entertainment" x-tier="community" x-status="verified" x-quality="720p",Kerala Vision
@@ -507,20 +507,14 @@ https://samitaorigin.tangotv.in/MBCTV/SAMITAORIGIN/index.m3u8
 https://cdn.pishow.tv/ott/live/1481/master.m3u8
 #EXTINF:-1 tvg-id="MediaTodayNewsHD.in@SD" tvg-name="Media Today News HD" tvg-country="IN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8NN2CHm8hxb4cvs3MVWnHwk7bPKROjAgKhSBAH1b2CZo9Aw-eyXS_KgY&s=10" group-title="Entertainment" x-tier="community" x-status="verified" x-quality="1080p",Media Today News HD
 https://live.skystream.in/live/mediatday/index.m3u8
-#EXTINF:-1 tvg-id="MediaVisionLiveTV.in@SD" tvg-name="Media Vision Live TV" tvg-country="IN" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif" group-title="News" x-tier="community" x-status="verified" x-quality="sd",Media Vision Live TV
-https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8
 #EXTINF:-1 tvg-id="Media9.in@SD" tvg-name="Media9" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",Media9
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3a24ad7f-632f-47f2-acdd-6409bd2e9ec2/playlist.m3u8
-#EXTINF:-1 tvg-id="MediavisionTV.in@SD" tvg-name="Mediavision TV" tvg-country="IN" tvg-language="Malayalam" tvg-logo="https://iptv.mediavisionlive.in/image/Media-Vision-TV.png" group-title="General" x-tier="community" x-status="verified" x-quality="sd",Mediavision TV
-https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8
 #EXTINF:-1 tvg-id="MediBizTV.in@SD" tvg-name="MediBizTV" tvg-country="IN" tvg-language="English" tvg-logo="https://www.medibiztv.com/assets/logo-E76jcvP9.png" group-title="Science" x-tier="community" x-status="verified" x-quality="720p",MediBizTV
 https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="MeiAlaiTV.in@SD" tvg-name="Mei Alai TV" tvg-country="IN" tvg-language="Tamil" tvg-logo="https://www.meialai.com/assets/meialai-DBaBUZTH.png" group-title="General" x-tier="community" x-status="verified" x-quality="sd",Mei Alai TV
 https://meialai.iptelevishion.com/meialai/2/index.m3u8
 #EXTINF:-1 tvg-id="MercyTV.in@SD" tvg-name="Mercy TV" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.imgur.com/klNH4tV.png" group-title="Culture" x-tier="community" x-status="verified" x-quality="1080p",Mercy TV
 https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8
-#EXTINF:-1 tvg-id="MetroTV.in@SD" tvg-name="Metro TV" tvg-country="IN" tvg-language="Telugu" tvg-logo="https://i.ibb.co/CBgJ4QV/metro-logo.jpg" group-title="General" x-tier="community" x-status="verified" x-quality="720p",Metro TV
-https://stream.ottlive.co.in/metrotv/index.m3u8
 #EXTINF:-1 tvg-id="Mh1Music.in@SD" tvg-name="Mh 1 Music" tvg-country="IN" tvg-language="Punjabi" tvg-logo="https://dtil.tmsimg.com/assets/s143539_ld_h15_aa.png?lock=720x540" group-title="Music" x-tier="community" x-status="verified" x-quality="1080p",Mh 1 Music
 https://livestream.jswk.online/playlisttest/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Mh1News.in@SD" tvg-name="Mh 1 News" tvg-country="IN" tvg-language="Punjabi" tvg-logo="https://dtil.tmsimg.com/assets/s143540_ld_h15_aa.png?lock=720x540" group-title="News" x-tier="community" x-status="verified" x-quality="720p",Mh 1 News

@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-20T21:47:56.785174+00:00",
+  "checked_at_utc": "2026-12-20T23:44:15.345350+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 936,
-  "unavailable": 115,
+  "active": 939,
+  "unavailable": 112,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -62,10 +62,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "NTV TV UK",
-      "reason": "http_500"
-    },
-    {
       "channel": "SA TV HD",
       "reason": "http_403"
     },
@@ -110,6 +106,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "ticker News",
+      "reason": "http_404"
+    },
+    {
       "channel": "CP 24",
       "reason": "http_403"
     },
@@ -146,6 +146,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Aaj ki Khabar",
+      "reason": "http_404"
+    },
+    {
       "channel": "Discover Pakistan",
       "reason": "http_403"
     },
@@ -178,14 +182,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
-      "reason": "http_403"
-    },
-    {
       "channel": "FX TV",
       "reason": "http_403"
     },
@@ -196,6 +192,10 @@
     {
       "channel": "LAFF TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Bounce",
+      "reason": "TimeoutError"
     },
     {
       "channel": "TBS",
@@ -219,10 +219,6 @@
     },
     {
       "channel": "Discovery Turbo",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Discovery World Brazil",
       "reason": "http_403"
     },
     {
@@ -250,15 +246,15 @@
       "reason": "IncompleteRead"
     },
     {
+      "channel": "Vantage Music",
+      "reason": "http_404"
+    },
+    {
       "channel": "Trace Brazuca",
       "reason": "http_403"
     },
     {
       "channel": "Trace Latina",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Metaleitor TV",
       "reason": "http_403"
     },
     {
@@ -280,10 +276,6 @@
     {
       "channel": "Generations TV",
       "reason": "http_302"
-    },
-    {
-      "channel": "FRATA TV",
-      "reason": "URLError"
     },
     {
       "channel": "Rouge TV",
@@ -407,6 +399,14 @@
     },
     {
       "channel": "Weather Spy",
+      "reason": "http_403"
+    },
+    {
+      "channel": "AXS TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Travel Channel",
       "reason": "http_403"
     }
   ]

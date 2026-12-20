@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-20T21:43:10.234247+00:00",
+  "checked_at_utc": "2026-12-20T23:38:46.127745+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 756,
-  "unavailable": 45,
+  "active": 762,
+  "unavailable": 39,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -15,10 +15,6 @@
     },
     {
       "channel": "Bangla+ HD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Deepto TV HD",
       "reason": "http_404"
     },
     {
@@ -46,16 +42,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Discovery World Brazil",
-      "reason": "http_403"
+      "channel": "Bounce",
+      "reason": "http_404"
     },
     {
       "channel": "Trace Urban",
@@ -75,10 +63,6 @@
     },
     {
       "channel": "Trace Latina",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Metaleitor TV",
       "reason": "http_403"
     },
     {
@@ -108,10 +92,6 @@
     {
       "channel": "Generations TV",
       "reason": "http_302"
-    },
-    {
-      "channel": "FRATA TV",
-      "reason": "URLError"
     },
     {
       "channel": "Rouge TV",
@@ -184,10 +164,6 @@
     {
       "channel": "Trace Urban Africa Franco",
       "reason": "http_403"
-    },
-    {
-      "channel": "DBM TV",
-      "reason": "http_302"
     }
   ]
 }

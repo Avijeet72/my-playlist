@@ -1,17 +1,17 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-20T21:39:35.199647+00:00",
+  "checked_at_utc": "2026-12-20T23:35:19.947578+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 832,
-  "active": 831,
+  "total": 831,
+  "active": 830,
   "unavailable": 1,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Oli TV KB",
-      "reason": "http_403"
+      "channel": "My TV KB",
+      "reason": "http_404"
     }
   ]
 }

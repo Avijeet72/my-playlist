@@ -1,11 +1,11 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-20T21:45:21.504964+00:00",
+  "checked_at_utc": "2026-12-20T23:41:13.946375+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 138,
-  "unavailable": 53,
+  "active": 145,
+  "unavailable": 46,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -30,15 +30,7 @@
       "reason": "URLError"
     },
     {
-      "channel": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
-      "reason": "http_403"
-    },
-    {
       "channel": "Cartoon Network Asia Thailand",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Cartoon Network Latin America Brazil (720p) [Geo-blocked]",
       "reason": "http_403"
     },
     {
@@ -62,16 +54,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
-      "reason": "http_403"
-    },
-    {
       "channel": "Disney Channel (Germany) (576p)",
       "reason": "http_441"
-    },
-    {
-      "channel": "Disney Channel Latin America (1080p)",
-      "reason": "http_403"
     },
     {
       "channel": "Disney Channel Latin America Panregional HD (1080p)",
@@ -110,10 +94,6 @@
       "reason": "URLError"
     },
     {
-      "channel": "JimJam Europe (720p)",
-      "reason": "http_403"
-    },
-    {
       "channel": "Kapitan Fantastika (1080p)",
       "reason": "http_403"
     },
@@ -127,10 +107,6 @@
     },
     {
       "channel": "Nick Jr. (Russia) (576p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Nick Jr. (United States) (720p)",
       "reason": "http_403"
     },
     {
@@ -200,10 +176,6 @@
     {
       "channel": "ToonGoggles (720p)",
       "reason": "URLError"
-    },
-    {
-      "channel": "TRT Diyanet Cocuk (720p)",
-      "reason": "http_404"
     },
     {
       "channel": "V gostyakh u skazki (1080p)",

@@ -1,18 +1,14 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-20T21:40:40.069663+00:00",
+  "checked_at_utc": "2026-12-20T23:36:38.920179+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 585,
-  "unavailable": 9,
+  "active": 584,
+  "unavailable": 10,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "Oli TV (1080p)",
-      "reason": "http_403"
-    },
     {
       "channel": "R Plus (768p)",
       "reason": "http_404"
@@ -30,11 +26,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "OM TV (576p)",
-      "reason": "http_403"
+      "channel": "Sony KAL Hindi (1080p)",
+      "reason": "http_416"
+    },
+    {
+      "channel": "My TV",
+      "reason": "http_404"
     },
     {
       "channel": "Asianet HD (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Hosanna TV Hindi",
       "reason": "http_404"
     },
     {
@@ -42,7 +46,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "9 Plus News (1080p)",
+      "channel": "Pradesh24 Gujarati (1080p)",
       "reason": "http_404"
     }
   ]

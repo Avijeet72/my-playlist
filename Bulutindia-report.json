@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-20T21:50:40.315455+00:00",
+  "checked_at_utc": "2026-12-20T23:47:32.924342+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 710,
-  "unavailable": 62,
+  "active": 715,
+  "unavailable": 57,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -22,6 +22,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "BIG TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bollygold",
       "reason": "http_404"
     },
@@ -30,15 +34,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Daily Post TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "DD Arun Prabha",
-      "reason": "http_404"
-    },
-    {
-      "channel": "DD Kashir",
       "reason": "http_404"
     },
     {
@@ -70,8 +66,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "KBP Times",
+      "reason": "http_404"
+    },
+    {
       "channel": "Knock Bhakti",
       "reason": "URLError"
+    },
+    {
+      "channel": "KTV Bangla",
+      "reason": "http_404"
     },
     {
       "channel": "Mojo TV",
@@ -96,10 +100,6 @@
     {
       "channel": "NTC TV",
       "reason": "http_404"
-    },
-    {
-      "channel": "Oli TV",
-      "reason": "http_403"
     },
     {
       "channel": "Only Bharat",
@@ -194,10 +194,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Zee Cinema",
-      "reason": "http_404"
-    },
-    {
       "channel": "Zee Comedy Nation",
       "reason": "http_403"
     },
@@ -222,31 +218,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Malappuram Cable Vision",
-      "reason": "http_404"
-    },
-    {
       "channel": "NM Media Channel",
       "reason": "http_404"
-    },
-    {
-      "channel": "Periyar Vision",
-      "reason": "http_503"
     },
     {
       "channel": "Thanima",
       "reason": "http_404"
     },
     {
-      "channel": "Wayanad Vision Movies",
-      "reason": "http_404"
-    },
-    {
       "channel": "CC NET",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Lokmat Bharat",
       "reason": "http_404"
     },
     {

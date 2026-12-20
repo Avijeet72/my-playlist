@@ -1,17 +1,17 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-20T21:44:26.024265+00:00",
+  "checked_at_utc": "2026-12-20T23:40:16.263141+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 505,
-  "unavailable": 9,
+  "active": 502,
+  "unavailable": 12,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Oli TV",
-      "reason": "http_403"
+      "channel": "Argus News",
+      "reason": "http_404"
     },
     {
       "channel": "Bharat AtoZ",
@@ -22,12 +22,24 @@
       "reason": "http_404"
     },
     {
-      "channel": "Gujarat First",
+      "channel": "Hindi Khabar",
       "reason": "http_404"
     },
     {
-      "channel": "KBP Times",
-      "reason": "URLError"
+      "channel": "IN 24 News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Media Vision Live TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Mediavision TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Metro TV",
+      "reason": "http_404"
     },
     {
       "channel": "NM Media Channel HD",
