@@ -106,14 +106,14 @@ def check_one(item):
             time.sleep(1.2)
     return index, False, last_error
 
-def main():
-    status, raw, _ = fetch(SOURCE_URL)
+def process_source(source_url, output_file, report_file):
+    status, raw, _ = fetch(source_url)
     if not 200 <= status < 300 or not raw:
-        raise RuntimeError(f"Could not download source playlist (HTTP {status})")
+        raise RuntimeError(f"Could not download source playlist {source_url} (HTTP {status})")
     source = raw.decode("utf-8-sig", errors="replace")
     header, entries = parse_playlist(source)
     if not entries:
-        raise RuntimeError("Source playlist contains no EXTINF entries; refusing to overwrite output.")
+        raise RuntimeError(f"Source playlist contains no EXTINF entries: {source_url}")
 
     indexed = list(enumerate(entries))
     results = {}
@@ -125,36 +125,84 @@ def main():
 
     active_entries = [entry for i, entry in enumerate(entries) if results[i][0]]
     dead_entries = len(entries) - len(active_entries)
+
+    # Never replace a generated playlist after a suspiciously low pass rate.
+    if len(active_entries) == 0 or len(active_entries) < max(1, int(len(entries) * 0.05)):
+        raise RuntimeError(
+            f"Safety stop for {output_file}: only {len(active_entries)}/{len(entries)} streams passed. "
+            "Existing generated playlist was not replaced."
+        )
+
     output = header.rstrip() + "\n"
     for entry in active_entries:
         output += "\n".join(entry).rstrip() + "\n"
 
-    # Guard against an unexpected upstream/network failure wiping the playlist.
-    if len(active_entries) == 0 or len(active_entries) < max(1, int(len(entries) * 0.05)):
-        raise RuntimeError(
-            f"Safety stop: only {len(active_entries)}/{len(entries)} streams passed. "
-            "Existing generated playlist was not replaced."
-        )
-
-    with open(OUTPUT_FILE, "w", encoding="utf-8", newline="\n") as f:
+    with open(output_file, "w", encoding="utf-8", newline="\n") as f:
         f.write(output)
+
     report = {
         "checked_at_utc": datetime.now(timezone.utc).isoformat(),
-        "source": SOURCE_URL,
+        "source": source_url,
+        "output": output_file,
         "total": len(entries),
         "active": len(active_entries),
         "unavailable": dead_entries,
         "workers": WORKERS,
         "retry_attempts": RETRIES,
         "unavailable_samples": [
-            {"channel": next((line.rsplit(",", 1)[-1] for line in entries[i] if line.startswith("#EXTINF")), "Unknown"),
-             "reason": results[i][1]}
+            {
+                "channel": next((line.rsplit(",", 1)[-1] for line in entries[i] if line.startswith("#EXTINF")), "Unknown"),
+                "reason": results[i][1]
+            }
             for i in range(len(entries)) if not results[i][0]
         ][:100],
     }
-    with open(REPORT_FILE, "w", encoding="utf-8") as f:
+    with open(report_file, "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
-    print(f"Checked {len(entries)} channels: {len(active_entries)} active, {dead_entries} unavailable.")
+    print(f"{output_file}: checked {len(entries)} channels; {len(active_entries)} active, {dead_entries} unavailable.")
+
+
+def main():
+    playlists = [
+        (
+            "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
+            "Active-PlayON.m3u",
+            "playlist-report.json",
+        ),
+        (
+            "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
+            "Tvchit-active.m3u",
+            "Tvchit-report.json",
+        ),
+        (
+            "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
+            "Bypass-3-active.m3u",
+            "Bypass-3-report.json",
+        ),
+        (
+            "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
+            "neoxinic-active.m3u",
+            "neoxinic-report.json",
+        ),
+        (
+            "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
+            "FreeHunter-active.m3u",
+            "FreeHunter-report.json",
+        ),
+    ]
+
+    failures = []
+    for source_url, output_file, report_file in playlists:
+        try:
+            process_source(source_url, output_file, report_file)
+        except Exception as exc:
+            failures.append(f"{output_file}: {type(exc).__name__}: {exc}")
+            print(f"ERROR: {failures[-1]}")
+
+    if failures:
+        raise RuntimeError("One or more playlists failed:\n" + "\n".join(failures))
+
+
 
 if __name__ == "__main__":
     main()
