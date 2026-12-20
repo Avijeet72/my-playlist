@@ -23,6 +23,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Check streams and build active playlist
         run: python3 .github/scripts/update_playlist.py
@@ -37,4 +39,26 @@ jobs:
             exit 0
           fi
           git commit -m "Update PlayON server playlists and reports"
-          git push
+
+          # Rebase on the latest main before pushing. This preserves commits
+          # that may have landed while playlist checks were running.
+          for attempt in 1 2 3; do
+            echo "Push attempt $attempt/3"
+            git fetch origin main
+            if ! git rebase origin/main; then
+              echo "Rebase conflict detected; aborting safely."
+              git rebase --abort || true
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              echo "Playlist updates pushed successfully."
+              exit 0
+            fi
+
+            echo "Push was rejected because main changed again; retrying..."
+            sleep 2
+          done
+
+          echo "Could not push after 3 safe attempts."
+          exit 1
