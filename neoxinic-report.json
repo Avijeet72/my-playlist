@@ -1,17 +1,17 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-20T21:11:32.243108+00:00",
+  "checked_at_utc": "2026-12-20T21:44:26.024265+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 507,
-  "unavailable": 7,
+  "active": 505,
+  "unavailable": 9,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Argus News",
-      "reason": "http_404"
+      "channel": "Oli TV",
+      "reason": "http_403"
     },
     {
       "channel": "Bharat AtoZ",
@@ -20,6 +20,14 @@
     {
       "channel": "DD Arun Prabha",
       "reason": "http_404"
+    },
+    {
+      "channel": "Gujarat First",
+      "reason": "http_404"
+    },
+    {
+      "channel": "KBP Times",
+      "reason": "URLError"
     },
     {
       "channel": "NM Media Channel HD",

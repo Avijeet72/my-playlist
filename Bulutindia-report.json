@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-20T21:17:21.292608+00:00",
+  "checked_at_utc": "2026-12-20T21:50:40.315455+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 707,
-  "unavailable": 65,
+  "active": 710,
+  "unavailable": 62,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -16,10 +16,6 @@
     {
       "channel": "Andy Haryana",
       "reason": "http_403"
-    },
-    {
-      "channel": "Argus News",
-      "reason": "http_404"
     },
     {
       "channel": "Bharat AtoZ",
@@ -102,12 +98,20 @@
       "reason": "http_404"
     },
     {
+      "channel": "Oli TV",
+      "reason": "http_403"
+    },
+    {
       "channel": "Only Bharat",
       "reason": "http_403"
     },
     {
       "channel": "Pocket Films",
       "reason": "http_403"
+    },
+    {
+      "channel": "Prameya News7",
+      "reason": "http_404"
     },
     {
       "channel": "Public First",
@@ -128,14 +132,6 @@
     {
       "channel": "Sahana News",
       "reason": "http_403"
-    },
-    {
-      "channel": "Sana Plus",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sandesh News",
-      "reason": "http_404"
     },
     {
       "channel": "Sathiyam TV",
@@ -170,10 +166,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Tabbar Hits",
-      "reason": "http_404"
-    },
-    {
       "channel": "Thanthi One",
       "reason": "http_403"
     },
@@ -184,14 +176,6 @@
     {
       "channel": "Travelxp",
       "reason": "http_503"
-    },
-    {
-      "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TV7 Bharat",
-      "reason": "http_404"
     },
     {
       "channel": "VCV",
@@ -208,6 +192,10 @@
     {
       "channel": "Zee Cine Classic",
       "reason": "http_403"
+    },
+    {
+      "channel": "Zee Cinema",
+      "reason": "http_404"
     },
     {
       "channel": "Zee Comedy Nation",
@@ -230,10 +218,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Bhakti Play",
-      "reason": "http_504"
-    },
-    {
       "channel": "N Vision",
       "reason": "http_404"
     },
@@ -254,16 +238,20 @@
       "reason": "http_404"
     },
     {
+      "channel": "Wayanad Vision Movies",
+      "reason": "http_404"
+    },
+    {
       "channel": "CC NET",
       "reason": "http_404"
     },
     {
-      "channel": "NE Bharat24",
+      "channel": "Lokmat Bharat",
       "reason": "http_404"
     },
     {
-      "channel": "Vande Bharat News",
-      "reason": "http_404"
+      "channel": "Powran Media",
+      "reason": "http_503"
     },
     {
       "channel": "Zee Action",

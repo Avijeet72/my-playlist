@@ -1,16 +1,20 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-20T21:10:25.696863+00:00",
+  "checked_at_utc": "2026-12-20T21:43:10.234247+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 761,
-  "unavailable": 40,
+  "active": 756,
+  "unavailable": 45,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
       "channel": "Balurghat TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Bangla+ HD",
       "reason": "http_404"
     },
     {
@@ -34,12 +38,24 @@
       "reason": "http_403"
     },
     {
+      "channel": "Tunes 6",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
     {
-      "channel": "TNP News",
-      "reason": "http_404"
+      "channel": "Warner Channel",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Star Channel Latin America",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Discovery World Brazil",
+      "reason": "http_403"
     },
     {
       "channel": "Trace Urban",
@@ -62,8 +78,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "Radio Punto 9",
-      "reason": "http_404"
+      "channel": "Metaleitor TV",
+      "reason": "http_403"
     },
     {
       "channel": "Teleritmo",
@@ -92,6 +108,10 @@
     {
       "channel": "Generations TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "FRATA TV",
+      "reason": "URLError"
     },
     {
       "channel": "Rouge TV",
