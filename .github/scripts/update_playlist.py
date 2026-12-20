@@ -10,7 +10,7 @@ import urllib.request
 import urllib.parse
 from datetime import datetime, timezone
 
-SOURCE_URL = "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/bdix.m3u"
+SOURCE_URL = "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u"
 OUTPUT_FILE = "Active-PlayON.m3u"
 REPORT_FILE = "playlist-report.json"
 WORKERS = 20
