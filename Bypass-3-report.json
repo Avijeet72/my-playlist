@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-20T11:07:51.136339+00:00",
+  "checked_at_utc": "2026-12-20T16:14:12.524757+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 764,
-  "unavailable": 37,
+  "active": 762,
+  "unavailable": 39,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -13,16 +13,16 @@
       "reason": "http_523"
     },
     {
-      "channel": "Rana Cables",
-      "reason": "http_500"
+      "channel": "Jalsha Movies HD",
+      "reason": "URLError"
     },
     {
       "channel": "Time Television",
       "reason": "http_404"
     },
     {
-      "channel": "KTV Bangla",
-      "reason": "http_404"
+      "channel": "Epic Bhojpuri Digital",
+      "reason": "http_504"
     },
     {
       "channel": "Pocket Films",
@@ -33,7 +33,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Cnews Bharat",
+      "channel": "Hum Sitaray",
       "reason": "http_404"
     },
     {
@@ -57,12 +57,20 @@
       "reason": "http_403"
     },
     {
+      "channel": "Mi Musica Popular",
+      "reason": "http_404"
+    },
+    {
       "channel": "Teleritmo",
       "reason": "http_403"
     },
     {
       "channel": "Trace Ayiti",
       "reason": "http_403"
+    },
+    {
+      "channel": "Union TV",
+      "reason": "http_404"
     },
     {
       "channel": "BIZ Music",

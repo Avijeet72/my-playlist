@@ -1,56 +1,72 @@
 {
-  "checked_at_utc": "2026-12-20T11:04:17.115374+00:00",
+  "checked_at_utc": "2026-12-20T16:10:44.644379+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 868,
-  "active": 857,
-  "unavailable": 11,
+  "total": 857,
+  "active": 842,
+  "unavailable": 15,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "India Today",
-      "reason": "http_403"
-    },
-    {
-      "channel": "9X Tashan",
+      "channel": "ABN Andhra Jyoti KB",
       "reason": "http_404"
     },
     {
-      "channel": "Pix 11",
+      "channel": "Daily Post TV KB",
       "reason": "http_404"
     },
     {
-      "channel": "NK TV 24x7 KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "BT TV KB",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Santvani Channel KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Mei Alai TV KB",
-      "reason": "URLError"
-    },
-    {
-      "channel": "OM TV KB",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Zee 24 Ghanta KB",
-      "reason": "missing_or_invalid_url"
-    },
-    {
-      "channel": "Bhakti Play (1080p)",
+      "channel": "DocuBay TV KB",
       "reason": "http_504"
     },
     {
-      "channel": "#EXTINF:-1 tvg-id=\"DDArunPrabha.in@SD\" tvg-logo=\"https://dtil.tmsimg.com/assets/s142776_ld_h15_aa.png?lock=720x540\" tvg-countr",
-      "reason": "missing_or_invalid_url"
+      "channel": "Epic Bharat Digital KB",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic Bhojpuri Digital KB",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic Crimes KB",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic Kids Digital KB",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic Music Digital KB",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic TV Digital KB",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Joy TV KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "NE Bharat24 KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sada TV KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Suriya TV KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TV7 National KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Daily Post TV (1080p)",
+      "reason": "http_404"
     }
   ]
 }

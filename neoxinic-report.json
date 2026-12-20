@@ -1,23 +1,19 @@
 {
-  "checked_at_utc": "2026-12-20T11:09:21.827150+00:00",
+  "checked_at_utc": "2026-12-20T16:15:40.876400+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 502,
-  "unavailable": 12,
+  "active": 492,
+  "unavailable": 22,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "ANB News",
+      "channel": "ABN Andhra Jyoti",
       "reason": "http_404"
     },
     {
       "channel": "Bharat AtoZ",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Cnews Bharat",
       "reason": "http_404"
     },
     {
@@ -29,19 +25,67 @@
       "reason": "http_404"
     },
     {
-      "channel": "DNN",
+      "channel": "DocuBay TV",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic Bharat (Digital)",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic Bhojpuri (Digital)",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic Crimes",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic Kids (Digital)",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic Music (Digital)",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic TV (Digital)",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Goldmines",
       "reason": "http_404"
     },
     {
-      "channel": "Mei Alai TV",
-      "reason": "URLError"
+      "channel": "Gujarat First",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Hare Krsna TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Joy TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Lokmat Bharat",
+      "reason": "http_404"
     },
     {
       "channel": "NKR TV Kannada",
       "reason": "http_404"
     },
     {
-      "channel": "Raj Musix Telugu",
+      "channel": "Public First",
+      "reason": "http_404"
+    },
+    {
+      "channel": "SADA TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sakshi TV",
       "reason": "http_404"
     },
     {
@@ -50,10 +94,6 @@
     },
     {
       "channel": "The Movie Club",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TV45",
       "reason": "http_404"
     }
   ]

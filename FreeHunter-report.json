@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-20T11:10:24.737632+00:00",
+  "checked_at_utc": "2026-12-20T16:16:39.562973+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 140,
-  "unavailable": 51,
+  "active": 143,
+  "unavailable": 48,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -29,10 +29,6 @@
       "reason": "URLError"
     },
     {
-      "channel": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
-      "reason": "http_403"
-    },
-    {
       "channel": "Cartoon Network Asia Thailand",
       "reason": "http_403"
     },
@@ -45,15 +41,15 @@
       "reason": "URLError"
     },
     {
-      "channel": "Chithiram (576p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "DeA Kids",
       "reason": "http_403"
     },
     {
       "channel": "Detskiy (576p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Discovery Kids Latin America (1080p)",
       "reason": "http_404"
     },
     {
@@ -65,24 +61,28 @@
       "reason": "http_403"
     },
     {
+      "channel": "Epic Kids Digital (1080p)",
+      "reason": "http_504"
+    },
+    {
       "channel": "FMH Kids (720p)",
       "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "God Stands Kids Club TV Arabic",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "God Stands Kids Club TV Chinese",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "God Stands Kids Club TV Urdu",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "Gulli Girl (720p)",
@@ -95,10 +95,6 @@
     {
       "channel": "IRIB Omid",
       "reason": "URLError"
-    },
-    {
-      "channel": "JimJam Europe (720p)",
-      "reason": "http_403"
     },
     {
       "channel": "Kapitan Fantastika (1080p)",
@@ -118,10 +114,6 @@
     },
     {
       "channel": "Nick Jr. (Russia) (576p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Nick Jr. (United States) (720p)",
       "reason": "http_403"
     },
     {
@@ -191,10 +183,6 @@
     {
       "channel": "ToonGoggles (720p)",
       "reason": "URLError"
-    },
-    {
-      "channel": "TRT Diyanet Cocuk (720p)",
-      "reason": "http_404"
     },
     {
       "channel": "V gostyakh u skazki (1080p)",

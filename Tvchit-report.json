@@ -1,24 +1,20 @@
 {
-  "checked_at_utc": "2026-12-20T11:06:03.861134+00:00",
+  "checked_at_utc": "2026-12-20T16:12:22.697432+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 577,
-  "unavailable": 17,
+  "active": 574,
+  "unavailable": 20,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Aaj Tak HD (1080p)",
-      "reason": "http_403"
+      "channel": "DocuBay TV (1080p)",
+      "reason": "http_504"
     },
     {
-      "channel": "Arputhar Yesu TV (720p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "BT TV (720p)",
-      "reason": "http_403"
+      "channel": "Joy TV (1080p)",
+      "reason": "http_404"
     },
     {
       "channel": "Steelbird Music (720p) [Not 24/7]",
@@ -33,35 +29,51 @@
       "reason": "http_404"
     },
     {
+      "channel": "Kanshi TV (720p) [Not 24/7]",
+      "reason": "URLError"
+    },
+    {
       "channel": "Sony KAL Hindi (1080p)",
       "reason": "http_416"
     },
     {
-      "channel": "IBC Bakthi (1080p)",
-      "reason": "http_404"
+      "channel": "Epic Crimes (1080p)",
+      "reason": "http_504"
     },
     {
-      "channel": "IBC Tamil (1080p)",
-      "reason": "http_404"
+      "channel": "Epic Kids Digital (1080p)",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Epic Music Digital (1080p)",
+      "reason": "http_504"
     },
     {
       "channel": "MKN Marathi (576p)",
       "reason": "http_404"
     },
     {
-      "channel": "OM TV (576p)",
-      "reason": "http_403"
-    },
-    {
       "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Mei Alai TV (576p)",
-      "reason": "URLError"
+      "channel": "Daily Post TV (1080p)",
+      "reason": "http_404"
     },
     {
-      "channel": "Chithiram (576p)",
+      "channel": "Epic Bhojpuri Digital (1080p)",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Hosanna TV Hindi",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Bharat24 (576p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "All Time Movies (576p)",
       "reason": "http_404"
     },
     {
@@ -69,11 +81,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Raj Musix Telugu (720p)",
-      "reason": "http_404"
+      "channel": "KBP Times (1080p)",
+      "reason": "URLError"
     },
     {
-      "channel": "TV45 (1080p)",
+      "channel": "News Tamil 24x7 (576p)",
       "reason": "http_404"
     }
   ]
