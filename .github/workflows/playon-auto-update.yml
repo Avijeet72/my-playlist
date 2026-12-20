@@ -5,6 +5,7 @@ on:
     paths:
       - ".github/workflows/playon-auto-update.yml"
       - ".github/scripts/update_playlist.py"
+      - "playon-sources.json"
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
@@ -19,22 +20,31 @@ concurrency:
 jobs:
   update-playlist:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: Check streams and build active playlist
+      - name: Check streams and build active playlists
         run: python3 .github/scripts/update_playlist.py
 
-      - name: Commit updated playlist and report
+      - name: Commit updated playlists and reports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f -- Active-PlayON.m3u playlist-report.json Tvchit-active.m3u Tvchit-report.json Bypass-3-active.m3u Bypass-3-report.json neoxinic-active.m3u neoxinic-report.json FreeHunter-active.m3u FreeHunter-report.json Rokonip-active.m3u Rokonip-report.json
-          if git diff --cached --quiet -- Active-PlayON.m3u playlist-report.json Tvchit-active.m3u Tvchit-report.json Bypass-3-active.m3u Bypass-3-report.json neoxinic-active.m3u neoxinic-report.json FreeHunter-active.m3u FreeHunter-report.json Rokonip-active.m3u Rokonip-report.json; then
+
+          if [ ! -f .playon-generated-files.txt ]; then
+            echo "Generated-file manifest is missing."
+            exit 1
+          fi
+
+          while IFS= read -r file; do
+            [ -n "$file" ] && git add -f -- "$file"
+          done < .playon-generated-files.txt
+
+          if git diff --cached --quiet; then
             echo "No playlist changes."
             exit 0
           fi
