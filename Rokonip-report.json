@@ -1,10 +1,11 @@
 {
-  "checked_at_utc": "2026-12-20T20:56:31.351015+00:00",
+  "name": "Rokonip",
+  "checked_at_utc": "2026-12-20T21:14:11.851748+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 941,
-  "unavailable": 110,
+  "active": 940,
+  "unavailable": 111,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -43,10 +44,6 @@
     {
       "channel": "Channel i",
       "reason": "http_403"
-    },
-    {
-      "channel": "Deepto TV HD",
-      "reason": "http_404"
     },
     {
       "channel": "Desh TV",
@@ -149,16 +146,16 @@
       "reason": "http_403"
     },
     {
+      "channel": "Tabbar Hits",
+      "reason": "http_404"
+    },
+    {
       "channel": "Discover Pakistan",
       "reason": "http_403"
     },
     {
       "channel": "SEE TV",
       "reason": "URLError"
-    },
-    {
-      "channel": "Hum Sitaray",
-      "reason": "http_404"
     },
     {
       "channel": "GNN",
@@ -237,6 +234,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
+    },
+    {
       "channel": "Vantage Music",
       "reason": "http_404"
     },
@@ -267,6 +268,10 @@
     {
       "channel": "Generations TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "FRATA TV",
+      "reason": "URLError"
     },
     {
       "channel": "Rouge TV",
@@ -402,10 +407,6 @@
     },
     {
       "channel": "Food Network",
-      "reason": "http_403"
-    },
-    {
-      "channel": "COOKING TV",
       "reason": "http_403"
     }
   ]

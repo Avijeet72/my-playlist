@@ -1,19 +1,16 @@
 {
-  "checked_at_utc": "2026-12-20T20:51:58.387970+00:00",
+  "name": "Bypass 3",
+  "checked_at_utc": "2026-12-20T21:10:25.696863+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 759,
-  "unavailable": 42,
+  "active": 761,
+  "unavailable": 40,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
       "channel": "Balurghat TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bangla+ HD",
       "reason": "http_404"
     },
     {
@@ -37,15 +34,11 @@
       "reason": "http_403"
     },
     {
-      "channel": "Gangaur",
-      "reason": "URLError"
-    },
-    {
-      "channel": "ATN Samachar",
+      "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
     {
-      "channel": "Bharat AtoZ",
+      "channel": "TNP News",
       "reason": "http_404"
     },
     {
@@ -69,8 +62,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "Metaleitor TV",
-      "reason": "http_403"
+      "channel": "Radio Punto 9",
+      "reason": "http_404"
     },
     {
       "channel": "Teleritmo",

@@ -1,35 +1,24 @@
 {
-  "checked_at_utc": "2026-12-20T20:53:32.194444+00:00",
+  "name": "Neoxinic",
+  "checked_at_utc": "2026-12-20T21:11:32.243108+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 501,
-  "unavailable": 13,
+  "active": 507,
+  "unavailable": 7,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "IBC 24",
-      "reason": "URLError"
+      "channel": "Argus News",
+      "reason": "http_404"
     },
     {
       "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
     {
-      "channel": "Bharat24",
-      "reason": "http_404"
-    },
-    {
-      "channel": "CTV",
-      "reason": "http_404"
-    },
-    {
       "channel": "DD Arun Prabha",
-      "reason": "http_404"
-    },
-    {
-      "channel": "KBP Times",
       "reason": "http_404"
     },
     {
@@ -45,19 +34,7 @@
       "reason": "URLError"
     },
     {
-      "channel": "Subin TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "The Movie Club",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TV7 Bharat",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TV7 National",
       "reason": "http_404"
     }
   ]

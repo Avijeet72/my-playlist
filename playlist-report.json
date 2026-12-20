@@ -1,20 +1,12 @@
 {
-  "checked_at_utc": "2026-12-20T20:48:27.913577+00:00",
+  "name": "PlayON",
+  "checked_at_utc": "2026-12-20T21:07:45.864878+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 834,
+  "total": 832,
   "active": 832,
-  "unavailable": 2,
+  "unavailable": 0,
   "workers": 20,
   "retry_attempts": 3,
-  "unavailable_samples": [
-    {
-      "channel": "News Tamil 24x7 KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bhakti Dhara KB",
-      "reason": "http_404"
-    }
-  ]
+  "unavailable_samples": []
 }

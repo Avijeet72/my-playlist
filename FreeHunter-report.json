@@ -1,10 +1,11 @@
 {
-  "checked_at_utc": "2026-12-20T20:54:30.375047+00:00",
+  "name": "FreeHunter",
+  "checked_at_utc": "2026-12-20T21:12:26.751746+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 145,
-  "unavailable": 46,
+  "active": 144,
+  "unavailable": 47,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -175,6 +176,10 @@
     {
       "channel": "ToonGoggles (720p)",
       "reason": "URLError"
+    },
+    {
+      "channel": "TRT Diyanet Cocuk (720p)",
+      "reason": "http_404"
     },
     {
       "channel": "V gostyakh u skazki (1080p)",
