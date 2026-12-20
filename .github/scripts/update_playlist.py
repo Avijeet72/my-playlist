@@ -189,6 +189,11 @@ def main():
             "FreeHunter-active.m3u",
             "FreeHunter-report.json",
         ),
+        (
+            "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
+            "Rokonip-active.m3u",
+            "Rokonip-report.json",
+        ),
     ]
 
     failures = []
