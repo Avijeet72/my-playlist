@@ -1,19 +1,15 @@
 {
-  "checked_at_utc": "2026-12-20T16:12:22.697432+00:00",
+  "checked_at_utc": "2026-12-20T20:39:24.179445+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 574,
-  "unavailable": 20,
+  "active": 582,
+  "unavailable": 12,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "DocuBay TV (1080p)",
-      "reason": "http_504"
-    },
-    {
-      "channel": "Joy TV (1080p)",
+      "channel": "R Plus (768p)",
       "reason": "http_404"
     },
     {
@@ -25,67 +21,39 @@
       "reason": "http_404"
     },
     {
-      "channel": "Bollywood HD Russia (576p)",
+      "channel": "ZB Bhakti (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Kanshi TV (720p) [Not 24/7]",
-      "reason": "URLError"
+      "channel": "ZB Cartoon (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "ZB Cinema (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "ZB Music (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Bollywood HD Russia (576p)",
+      "reason": "http_404"
     },
     {
       "channel": "Sony KAL Hindi (1080p)",
       "reason": "http_416"
     },
     {
-      "channel": "Epic Crimes (1080p)",
-      "reason": "http_504"
-    },
-    {
-      "channel": "Epic Kids Digital (1080p)",
-      "reason": "http_504"
-    },
-    {
-      "channel": "Epic Music Digital (1080p)",
-      "reason": "http_504"
-    },
-    {
-      "channel": "MKN Marathi (576p)",
-      "reason": "http_404"
+      "channel": "OM TV (576p)",
+      "reason": "http_403"
     },
     {
       "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Daily Post TV (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Epic Bhojpuri Digital (1080p)",
-      "reason": "http_504"
-    },
-    {
-      "channel": "Hosanna TV Hindi",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bharat24 (576p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "All Time Movies (576p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "DD Bharati (720p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "KBP Times (1080p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "News Tamil 24x7 (576p)",
       "reason": "http_404"
     }
   ]

@@ -1,0 +1,412 @@
+{
+  "checked_at_utc": "2026-12-20T20:45:14.744973+00:00",
+  "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
+  "output": "Rokonip-active.m3u",
+  "total": 1051,
+  "active": 942,
+  "unavailable": 109,
+  "workers": 20,
+  "retry_attempts": 3,
+  "unavailable_samples": [
+    {
+      "channel": "Asian TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "ATN Bangla",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Bangla TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Bangla Vision",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Bijoy TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Boishakhi TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "BTV Chattogram",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Channel i",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Channel S",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Deepto TV HD",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Desh TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "G-Series",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Maasranga HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Mohona TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "NTV HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "SA TV HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Thikana Television",
+      "reason": "http_403"
+    },
+    {
+      "channel": "DBC News HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "ATN News",
+      "reason": "http_403"
+    },
+    {
+      "channel": "News24 BD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Kolkata TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Sky News",
+      "reason": "http_403"
+    },
+    {
+      "channel": "ABC News",
+      "reason": "http_403"
+    },
+    {
+      "channel": "MSNBC News",
+      "reason": "http_403"
+    },
+    {
+      "channel": "CNN",
+      "reason": "http_403"
+    },
+    {
+      "channel": "CGTN",
+      "reason": "http_403"
+    },
+    {
+      "channel": "CP 24",
+      "reason": "http_403"
+    },
+    {
+      "channel": "OAN",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Colors HD",
+      "reason": "http_429"
+    },
+    {
+      "channel": "&TV HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "& Pictures",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Hindi Movie Classic 24",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Pocket Films",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Zing",
+      "reason": "http_403"
+    },
+    {
+      "channel": "9X Tashan",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Discover Pakistan",
+      "reason": "http_403"
+    },
+    {
+      "channel": "SEE TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Dunya News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "GNN",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Neo News",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Lahore Rang",
+      "reason": "URLError"
+    },
+    {
+      "channel": "HBO",
+      "reason": "http_403"
+    },
+    {
+      "channel": "HBO 2",
+      "reason": "http_403"
+    },
+    {
+      "channel": "FX TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "EPIX TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "LAFF TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "TBS",
+      "reason": "http_403"
+    },
+    {
+      "channel": "NACTV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Nat Geo TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Discovery Science",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Discovery HD Hindi",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Discovery Turbo",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Sony BBC Earth HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Investigation Discovery HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Urban",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace UK",
+      "reason": "http_403"
+    },
+    {
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
+    },
+    {
+      "channel": "Vantage Music",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Trace Brazuca",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Latina",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Teleritmo",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Ayiti",
+      "reason": "http_403"
+    },
+    {
+      "channel": "BIZ Music",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Muz TV Uzbekistan",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Generations TV",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Rouge TV",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Trace Caribbean",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Ivoire",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Kitoko",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Mboa",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Muzika",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Ngoma",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Toca",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Urban Caribbean And Indian Ocean",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Urban International HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Urban Southern Africa",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Vanilla Islands",
+      "reason": "http_403"
+    },
+    {
+      "channel": "TVM 3",
+      "reason": "http_302"
+    },
+    {
+      "channel": "TVM3",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Trace Naija",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Mziki",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Afrikora",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Jama",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Urban Africa Franco",
+      "reason": "http_403"
+    },
+    {
+      "channel": "DBM TV",
+      "reason": "http_302"
+    },
+    {
+      "channel": "CBS TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "pix 11",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Fox 5",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Lifetime",
+      "reason": "http_403"
+    },
+    {
+      "channel": "SYFY TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Animal Planet HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Channel News Asia",
+      "reason": "http_403"
+    },
+    {
+      "channel": "MTV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "OTHER | Afroturk TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Weather Spy",
+      "reason": "http_403"
+    },
+    {
+      "channel": "AXS TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Travel Channel",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Food Network",
+      "reason": "http_403"
+    },
+    {
+      "channel": "COOKING TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "PTV Sports",
+      "reason": "http_403"
+    }
+  ]
+}

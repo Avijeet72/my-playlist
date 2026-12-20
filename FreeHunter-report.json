@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-20T16:16:39.562973+00:00",
+  "checked_at_utc": "2026-12-20T20:43:25.299106+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 143,
-  "unavailable": 48,
+  "active": 142,
+  "unavailable": 49,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -17,16 +17,16 @@
       "reason": "http_404"
     },
     {
-      "channel": "Balapan International (1080p)",
-      "reason": "http_503"
-    },
-    {
       "channel": "Bolajon (576p)",
       "reason": "http_404"
     },
     {
       "channel": "Box Kids TV (720p)",
       "reason": "URLError"
+    },
+    {
+      "channel": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
+      "reason": "http_403"
     },
     {
       "channel": "Cartoon Network Asia Thailand",
@@ -61,10 +61,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Epic Kids Digital (1080p)",
-      "reason": "http_504"
-    },
-    {
       "channel": "FMH Kids (720p)",
       "reason": "URLError"
     },
@@ -97,12 +93,12 @@
       "reason": "URLError"
     },
     {
-      "channel": "Kapitan Fantastika (1080p)",
+      "channel": "JimJam Europe (720p)",
       "reason": "http_403"
     },
     {
-      "channel": "MCN6 Music Channel (1080p) [Not 24/7]",
-      "reason": "http_404"
+      "channel": "Kapitan Fantastika (1080p)",
+      "reason": "http_403"
     },
     {
       "channel": "Mult i muzyka (576p)",
@@ -114,6 +110,10 @@
     },
     {
       "channel": "Nick Jr. (Russia) (576p)",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Nick Jr. (United States) (720p)",
       "reason": "http_403"
     },
     {
@@ -187,6 +187,10 @@
     {
       "channel": "V gostyakh u skazki (1080p)",
       "reason": "http_404"
+    },
+    {
+      "channel": "Watch it KID! (720p)",
+      "reason": "URLError"
     },
     {
       "channel": "WOW Kidz (720p)",

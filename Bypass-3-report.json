@@ -1,28 +1,32 @@
 {
-  "checked_at_utc": "2026-12-20T16:14:12.524757+00:00",
+  "checked_at_utc": "2026-12-20T20:40:55.387833+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 762,
-  "unavailable": 39,
+  "active": 763,
+  "unavailable": 38,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Jalsha Bangla BD",
-      "reason": "http_523"
-    },
-    {
-      "channel": "Jalsha Movies HD",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Time Television",
+      "channel": "Balurghat TV",
       "reason": "http_404"
     },
     {
-      "channel": "Epic Bhojpuri Digital",
-      "reason": "http_504"
+      "channel": "Deepto TV HD",
+      "reason": "http_404"
+    },
+    {
+      "channel": "RCTV Sangbad",
+      "reason": "http_404"
+    },
+    {
+      "channel": "EAC News TV",
+      "reason": "http_523"
+    },
+    {
+      "channel": "Colors HD",
+      "reason": "http_429"
     },
     {
       "channel": "Pocket Films",
@@ -33,7 +37,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Hum Sitaray",
+      "channel": "Dunya News",
       "reason": "http_404"
     },
     {
@@ -55,10 +59,6 @@
     {
       "channel": "Trace Latina",
       "reason": "http_403"
-    },
-    {
-      "channel": "Mi Musica Popular",
-      "reason": "http_404"
     },
     {
       "channel": "Teleritmo",
@@ -135,10 +135,6 @@
     {
       "channel": "Trace Vanilla Islands",
       "reason": "http_403"
-    },
-    {
-      "channel": "Finest TV",
-      "reason": "URLError"
     },
     {
       "channel": "Trace Naija",
