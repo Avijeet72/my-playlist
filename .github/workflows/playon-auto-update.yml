@@ -51,15 +51,39 @@ jobs:
           fi
           git commit -m "Update PlayON server playlists and reports"
 
-          # Rebase on the latest main before pushing. This preserves commits
-          # that may have landed while playlist checks were running.
+          # Generated playlists/reports may be updated by another commit
+          # while stream checks are running. Resolve conflicts only for files
+          # listed in this run's generated-file manifest, preferring this
+          # freshly generated output. Preserve all unrelated upstream changes.
           for attempt in 1 2 3; do
             echo "Push attempt $attempt/3"
             git fetch origin main
             if ! git rebase origin/main; then
-              echo "Rebase conflict detected; aborting safely."
-              git rebase --abort || true
-              exit 1
+              echo "Checking whether all rebase conflicts are generated outputs..."
+              resolved=0
+              while IFS= read -r file; do
+                [ -n "$file" ] || continue
+                if [ -n "$(git ls-files -u -- "$file")" ]; then
+                  echo "Resolving generated output conflict: $file"
+                  git checkout --theirs -- "$file"
+                  git add -f -- "$file"
+                  resolved=1
+                fi
+              done < .playon-generated-files.txt
+
+              if [ -n "$(git ls-files -u)" ]; then
+                echo "A non-generated-file conflict remains; aborting safely."
+                git rebase --abort || true
+                exit 1
+              fi
+
+              if [ "$resolved" -eq 1 ]; then
+                GIT_EDITOR=true git rebase --continue
+              else
+                echo "No generated-file conflict could be resolved; aborting."
+                git rebase --abort || true
+                exit 1
+              fi
             fi
 
             if git push origin HEAD:main; then
