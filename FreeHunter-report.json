@@ -1,6 +1,6 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-21T05:46:22.003819+00:00",
+  "checked_at_utc": "2026-12-21T15:22:40.126753+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
@@ -36,6 +36,10 @@
     {
       "channel": "Cartoon Network Asia Thailand",
       "reason": "http_403"
+    },
+    {
+      "channel": "Cartoon Network Latin America South Atlantic (1080p)",
+      "reason": "URLError"
     },
     {
       "channel": "CBeebies (Poland) (576p)",
@@ -180,10 +184,6 @@
     {
       "channel": "ToonGoggles (720p)",
       "reason": "URLError"
-    },
-    {
-      "channel": "TRT Diyanet Cocuk (720p)",
-      "reason": "http_404"
     },
     {
       "channel": "V gostyakh u skazki (1080p)",

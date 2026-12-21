@@ -1,6 +1,6 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-21T05:43:58.834446+00:00",
+  "checked_at_utc": "2026-12-21T15:20:18.730933+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
@@ -14,15 +14,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "Khushboo Bangla",
+      "channel": "Bangla+ HD",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Deepto TV HD",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Desh Bangla Tv",
       "reason": "http_404"
     },
     {
       "channel": "RCTV Sangbad",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ticker News",
       "reason": "http_404"
     },
     {
@@ -34,24 +38,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "Gangaur",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Aagaaz Times",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bharat AtoZ",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ITN National",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Oscar Movies Bhojpuri",
-      "reason": "http_404"
+      "channel": "9X Jhakaas",
+      "reason": "http_504"
     },
     {
       "channel": "Paramount Network",
@@ -63,6 +51,10 @@
     },
     {
       "channel": "American Heroes Channel",
+      "reason": "http_404"
+    },
+    {
+      "channel": "CMT",
       "reason": "http_404"
     },
     {
@@ -90,6 +82,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Metaleitor TV",
+      "reason": "http_403"
+    },
+    {
       "channel": "Teleritmo",
       "reason": "http_403"
     },
@@ -107,6 +103,10 @@
     },
     {
       "channel": "Muz TV Uzbekistan",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Музыка Кино International",
       "reason": "http_404"
     },
     {
@@ -195,7 +195,7 @@
     },
     {
       "channel": "Outdoor Channel",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     },
     {
       "channel": "Destination America",

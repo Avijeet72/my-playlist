@@ -1,17 +1,25 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-21T05:53:20.957988+00:00",
+  "checked_at_utc": "2026-12-21T15:28:45.766163+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 709,
-  "unavailable": 63,
+  "active": 708,
+  "unavailable": 64,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Aaj Ki Khabar",
-      "reason": "http_404"
+      "channel": "9X Jalwa",
+      "reason": "http_502"
+    },
+    {
+      "channel": "9X Jhakaas",
+      "reason": "http_502"
+    },
+    {
+      "channel": "9XM",
+      "reason": "http_502"
     },
     {
       "channel": "Anand Wari TV",
@@ -22,7 +30,7 @@
       "reason": "http_403"
     },
     {
-      "channel": "Bharat AtoZ",
+      "channel": "Arputhar Yesu TV",
       "reason": "http_404"
     },
     {
@@ -35,10 +43,6 @@
     },
     {
       "channel": "DD Arun Prabha",
-      "reason": "http_404"
-    },
-    {
-      "channel": "DD Bihar",
       "reason": "http_404"
     },
     {
@@ -62,16 +66,20 @@
       "reason": "http_404"
     },
     {
-      "channel": "Gangaur TV",
-      "reason": "URLError"
+      "channel": "Fateh TV",
+      "reason": "http_404"
     },
     {
-      "channel": "IBC 24",
+      "channel": "Hosanna TV",
       "reason": "URLError"
     },
     {
       "channel": "Janam TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Joy TV",
+      "reason": "http_404"
     },
     {
       "channel": "KBC News",
@@ -110,24 +118,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "Oscar Movies Bhojpuri",
-      "reason": "http_404"
-    },
-    {
       "channel": "Pocket Films",
       "reason": "http_403"
-    },
-    {
-      "channel": "Prime9 News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "PTC News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Public First",
-      "reason": "http_404"
     },
     {
       "channel": "RDX Goa",
@@ -144,6 +136,10 @@
     {
       "channel": "Sahana News",
       "reason": "http_403"
+    },
+    {
+      "channel": "Santvani Channel",
+      "reason": "http_404"
     },
     {
       "channel": "Sathiyam TV",
@@ -190,7 +186,7 @@
       "reason": "http_503"
     },
     {
-      "channel": "Tunes 6",
+      "channel": "TV45",
       "reason": "http_404"
     },
     {
@@ -200,6 +196,10 @@
     {
       "channel": "Vissa TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Vistaar News",
+      "reason": "http_404"
     },
     {
       "channel": "Zee Cine Classic",
@@ -226,15 +226,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Bhakti Play",
-      "reason": "http_504"
-    },
-    {
       "channel": "Parvasi TV",
       "reason": "http_404"
     },
     {
       "channel": "N Vision",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Kerala Today TV",
       "reason": "http_404"
     },
     {
@@ -250,7 +250,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Tara TV",
+      "channel": "IN 24 News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sristi TV",
       "reason": "http_404"
     },
     {

@@ -1,6 +1,6 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-21T05:41:56.444810+00:00",
+  "checked_at_utc": "2026-12-21T15:18:30.507896+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
@@ -10,8 +10,8 @@
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Gangaur TV (1080p)",
-      "reason": "URLError"
+      "channel": "Joy TV (1080p)",
+      "reason": "http_404"
     },
     {
       "channel": "Steelbird Music (720p) [Not 24/7]",
@@ -22,11 +22,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Bollywood HD Russia (576p)",
+      "channel": "TNP News (1080p)",
       "reason": "http_404"
     },
     {
-      "channel": "MKN Marathi (576p)",
+      "channel": "Bollywood HD Russia (576p)",
       "reason": "http_404"
     },
     {
@@ -34,19 +34,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "DD Bihar (720p)",
+      "channel": "Hosanna TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Hosanna TV Hindi",
       "reason": "http_404"
     },
     {
-      "channel": "Oscar Movies Bhojpuri (720p)",
-      "reason": "http_404"
+      "channel": "9X Jalwa (1080p)",
+      "reason": "http_502"
     },
     {
-      "channel": "Pradesh24 Gujarati (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "PTC News (576p)",
+      "channel": "All Time Movies (576p)",
       "reason": "http_404"
     }
   ]

@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-21T05:49:13.332046+00:00",
+  "checked_at_utc": "2026-12-21T15:26:12.176690+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 929,
-  "unavailable": 122,
+  "active": 927,
+  "unavailable": 124,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -42,16 +42,16 @@
       "reason": "http_403"
     },
     {
+      "channel": "Deepto TV HD",
+      "reason": "http_404"
+    },
+    {
       "channel": "Desh TV",
       "reason": "http_403"
     },
     {
       "channel": "G-Series",
       "reason": "http_403"
-    },
-    {
-      "channel": "Khushboo Bangla",
-      "reason": "http_404"
     },
     {
       "channel": "Maasranga HD",
@@ -70,12 +70,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Tara TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Thikana Television",
       "reason": "http_403"
+    },
+    {
+      "channel": "Desh Bangla Tv",
+      "reason": "http_404"
     },
     {
       "channel": "DBC News HD",
@@ -126,6 +126,14 @@
       "reason": "http_403"
     },
     {
+      "channel": "The Q TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Zee TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "& Pictures",
       "reason": "http_403"
     },
@@ -142,23 +150,15 @@
       "reason": "http_403"
     },
     {
+      "channel": "9X Jhakaas",
+      "reason": "http_504"
+    },
+    {
       "channel": "9X Tashan",
       "reason": "http_403"
     },
     {
       "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Aagaaz Times",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TNP News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Oscar Movies Bhojpuri",
       "reason": "http_404"
     },
     {
@@ -243,11 +243,15 @@
     },
     {
       "channel": "American Heroes Channel",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     },
     {
       "channel": "Investigation Discovery HD",
       "reason": "http_403"
+    },
+    {
+      "channel": "CMT",
+      "reason": "http_404"
     },
     {
       "channel": "Trace Urban",
@@ -262,12 +266,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
+      "channel": "Music Information Channel",
+      "reason": "http_404"
     },
     {
-      "channel": "Vantage Music",
-      "reason": "http_404"
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
     },
     {
       "channel": "Trace Brazuca",
@@ -278,8 +282,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "Latin Zone TV",
-      "reason": "http_404"
+      "channel": "Metaleitor TV",
+      "reason": "http_403"
     },
     {
       "channel": "Teleritmo",
@@ -403,10 +407,6 @@
     },
     {
       "channel": "SYFY TV",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Animal Planet HD",
       "reason": "http_403"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-21T05:45:22.926612+00:00",
+  "checked_at_utc": "2026-12-21T15:21:42.504102+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
@@ -10,43 +10,43 @@
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "ANB News",
-      "reason": "http_404"
+      "channel": "9X Jalwa",
+      "reason": "http_502"
     },
     {
-      "channel": "Bharat AtoZ",
-      "reason": "http_404"
+      "channel": "9X Jhakaas",
+      "reason": "http_502"
     },
     {
-      "channel": "BIG TV",
-      "reason": "http_404"
+      "channel": "9X Tashan",
+      "reason": "http_502"
+    },
+    {
+      "channel": "9XM",
+      "reason": "http_502"
     },
     {
       "channel": "DD Arun Prabha",
       "reason": "http_404"
     },
     {
-      "channel": "DD Bihar",
+      "channel": "Goldmines",
       "reason": "http_404"
     },
     {
-      "channel": "Khushboo Bangla",
+      "channel": "Gujarat First",
       "reason": "http_404"
     },
     {
-      "channel": "Oscar Movies Bhojpuri",
+      "channel": "Hosanna TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Munsif TV",
       "reason": "http_404"
     },
     {
-      "channel": "PTC News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Public First",
-      "reason": "http_404"
-    },
-    {
-      "channel": "R Plus Gold",
+      "channel": "Sakshi TV",
       "reason": "http_404"
     },
     {
@@ -54,11 +54,11 @@
       "reason": "URLError"
     },
     {
-      "channel": "Suriya TV",
+      "channel": "The Movie Club",
       "reason": "http_404"
     },
     {
-      "channel": "The Movie Club",
+      "channel": "TV45",
       "reason": "http_404"
     }
   ]

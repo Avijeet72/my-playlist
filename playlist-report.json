@@ -1,41 +1,181 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-21T05:40:42.461545+00:00",
+  "checked_at_utc": "2026-12-21T15:17:17.895105+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 830,
-  "active": 823,
-  "unavailable": 7,
+  "total": 823,
+  "active": 781,
+  "unavailable": 42,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Goldmines Bollywood",
+      "channel": "Ekattor TV",
       "reason": "http_404"
     },
     {
-      "channel": "Munsif TV KB",
+      "channel": "Ananda TV",
       "reason": "http_404"
     },
     {
-      "channel": "Vistaar News KB",
+      "channel": "Asian TV",
       "reason": "http_404"
     },
     {
-      "channel": "DD Bihar KB",
+      "channel": "Bangla TV",
       "reason": "http_404"
     },
     {
-      "channel": "Khushboo Bangla KB",
+      "channel": "Bangla Vision",
       "reason": "http_404"
     },
     {
-      "channel": "Oscar Movies Bhojpuri KB",
+      "channel": "Bijoy TV",
       "reason": "http_404"
     },
     {
-      "channel": "Parvasi TV KB",
+      "channel": "Boishakhi TV",
       "reason": "http_404"
+    },
+    {
+      "channel": "BTV CTG",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Channel I",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Desh TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Ekhon TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "ETV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Global TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Jamuna TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Maasranga TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Mohona TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "My TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "News 24 BD",
+      "reason": "http_404"
+    },
+    {
+      "channel": "NEXUS TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "NTV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "RTV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "SA TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "T Sports HD",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Aljazeera News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "CNN",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DW News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "FX TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "PTV Sports",
+      "reason": "http_404"
+    },
+    {
+      "channel": "kolkata TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Goldmines Movies",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TVC Arabic Kids",
+      "reason": "http_404"
+    },
+    {
+      "channel": "9X Jalwa KB",
+      "reason": "http_502"
+    },
+    {
+      "channel": "9XM KB",
+      "reason": "http_502"
+    },
+    {
+      "channel": "Big TV 24x7 KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "K7 Keralam Channel KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Mahua Khabar KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TNP News KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Hosanna TV KB",
+      "reason": "URLError"
+    },
+    {
+      "channel": "News 24 KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sadvidya TV KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Arputhar Yesu TV KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Asianet Cinema KB",
+      "reason": "URLError"
     }
   ]
 }
