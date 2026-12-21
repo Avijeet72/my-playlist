@@ -1,11 +1,11 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-20T23:41:13.946375+00:00",
+  "checked_at_utc": "2026-12-21T05:46:22.003819+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 145,
-  "unavailable": 46,
+  "active": 143,
+  "unavailable": 48,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -23,6 +23,10 @@
     },
     {
       "channel": "Bolajon (576p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Boomerang (United States) (720p)",
       "reason": "http_404"
     },
     {
@@ -176,6 +180,10 @@
     {
       "channel": "ToonGoggles (720p)",
       "reason": "URLError"
+    },
+    {
+      "channel": "TRT Diyanet Cocuk (720p)",
+      "reason": "http_404"
     },
     {
       "channel": "V gostyakh u skazki (1080p)",

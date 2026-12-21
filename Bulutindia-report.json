@@ -1,14 +1,18 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-20T23:47:32.924342+00:00",
+  "checked_at_utc": "2026-12-21T05:53:20.957988+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 715,
-  "unavailable": 57,
+  "active": 709,
+  "unavailable": 63,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "Aaj Ki Khabar",
+      "reason": "http_404"
+    },
     {
       "channel": "Anand Wari TV",
       "reason": "http_403"
@@ -22,10 +26,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "BIG TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bollygold",
       "reason": "http_404"
     },
@@ -35,6 +35,10 @@
     },
     {
       "channel": "DD Arun Prabha",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DD Bihar",
       "reason": "http_404"
     },
     {
@@ -58,6 +62,14 @@
       "reason": "http_404"
     },
     {
+      "channel": "Gangaur TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "IBC 24",
+      "reason": "URLError"
+    },
+    {
       "channel": "Janam TV",
       "reason": "http_403"
     },
@@ -66,16 +78,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "KBP Times",
-      "reason": "http_404"
-    },
-    {
       "channel": "Knock Bhakti",
       "reason": "URLError"
-    },
-    {
-      "channel": "KTV Bangla",
-      "reason": "http_404"
     },
     {
       "channel": "Mojo TV",
@@ -106,11 +110,19 @@
       "reason": "http_403"
     },
     {
+      "channel": "Oscar Movies Bhojpuri",
+      "reason": "http_404"
+    },
+    {
       "channel": "Pocket Films",
       "reason": "http_403"
     },
     {
-      "channel": "Prameya News7",
+      "channel": "Prime9 News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "PTC News",
       "reason": "http_404"
     },
     {
@@ -178,11 +190,11 @@
       "reason": "http_503"
     },
     {
-      "channel": "VCV",
+      "channel": "Tunes 6",
       "reason": "http_404"
     },
     {
-      "channel": "Vision",
+      "channel": "VCV",
       "reason": "http_404"
     },
     {
@@ -214,12 +226,20 @@
       "reason": "http_404"
     },
     {
+      "channel": "Bhakti Play",
+      "reason": "http_504"
+    },
+    {
+      "channel": "Parvasi TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "N Vision",
       "reason": "http_404"
     },
     {
-      "channel": "NM Media Channel",
-      "reason": "http_404"
+      "channel": "Periyar Vision",
+      "reason": "http_503"
     },
     {
       "channel": "Thanima",
@@ -227,6 +247,10 @@
     },
     {
       "channel": "CC NET",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Tara TV",
       "reason": "http_404"
     },
     {

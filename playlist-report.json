@@ -1,16 +1,40 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-20T23:35:19.947578+00:00",
+  "checked_at_utc": "2026-12-21T05:40:42.461545+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 831,
-  "active": 830,
-  "unavailable": 1,
+  "total": 830,
+  "active": 823,
+  "unavailable": 7,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "My TV KB",
+      "channel": "Goldmines Bollywood",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Munsif TV KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Vistaar News KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DD Bihar KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Khushboo Bangla KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Oscar Movies Bhojpuri KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Parvasi TV KB",
       "reason": "http_404"
     }
   ]

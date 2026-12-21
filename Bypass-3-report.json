@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-20T23:38:46.127745+00:00",
+  "checked_at_utc": "2026-12-21T05:43:58.834446+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 762,
-  "unavailable": 39,
+  "active": 753,
+  "unavailable": 48,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -14,7 +14,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Bangla+ HD",
+      "channel": "Khushboo Bangla",
       "reason": "http_404"
     },
     {
@@ -22,19 +22,23 @@
       "reason": "http_404"
     },
     {
-      "channel": "EAC News TV",
-      "reason": "http_523"
+      "channel": "ticker News",
+      "reason": "http_404"
     },
     {
-      "channel": "Colors HD",
-      "reason": "http_429"
+      "channel": "EAC News TV",
+      "reason": "hls_child_http_200"
     },
     {
       "channel": "Pocket Films",
       "reason": "http_403"
     },
     {
-      "channel": "Tunes 6",
+      "channel": "Gangaur",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Aagaaz Times",
       "reason": "http_404"
     },
     {
@@ -42,7 +46,23 @@
       "reason": "http_404"
     },
     {
+      "channel": "ITN National",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Oscar Movies Bhojpuri",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Paramount Network",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bounce",
+      "reason": "http_404"
+    },
+    {
+      "channel": "American Heroes Channel",
       "reason": "http_404"
     },
     {
@@ -52,6 +72,10 @@
     {
       "channel": "Trace UK",
       "reason": "http_403"
+    },
+    {
+      "channel": "MTV Live",
+      "reason": "http_404"
     },
     {
       "channel": "SCTV11",
@@ -164,6 +188,18 @@
     {
       "channel": "Trace Urban Africa Franco",
       "reason": "http_403"
+    },
+    {
+      "channel": "DBM TV",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Outdoor Channel",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Destination America",
+      "reason": "http_404"
     }
   ]
 }

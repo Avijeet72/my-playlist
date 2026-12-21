@@ -1,16 +1,16 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-20T23:40:16.263141+00:00",
+  "checked_at_utc": "2026-12-21T05:45:22.926612+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 502,
-  "unavailable": 12,
+  "active": 501,
+  "unavailable": 13,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Argus News",
+      "channel": "ANB News",
       "reason": "http_404"
     },
     {
@@ -18,31 +18,27 @@
       "reason": "http_404"
     },
     {
+      "channel": "BIG TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "DD Arun Prabha",
       "reason": "http_404"
     },
     {
-      "channel": "Hindi Khabar",
+      "channel": "DD Bihar",
       "reason": "http_404"
     },
     {
-      "channel": "IN 24 News",
+      "channel": "Khushboo Bangla",
       "reason": "http_404"
     },
     {
-      "channel": "Media Vision Live TV",
+      "channel": "Oscar Movies Bhojpuri",
       "reason": "http_404"
     },
     {
-      "channel": "Mediavision TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Metro TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "NM Media Channel HD",
+      "channel": "PTC News",
       "reason": "http_404"
     },
     {
@@ -50,8 +46,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "R Plus Gold",
+      "reason": "http_404"
+    },
+    {
       "channel": "Steelbird Music",
       "reason": "URLError"
+    },
+    {
+      "channel": "Suriya TV",
+      "reason": "http_404"
     },
     {
       "channel": "The Movie Club",

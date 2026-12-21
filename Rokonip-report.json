@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-20T23:44:15.345350+00:00",
+  "checked_at_utc": "2026-12-21T05:49:13.332046+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 939,
-  "unavailable": 112,
+  "active": 929,
+  "unavailable": 122,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -50,6 +50,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Khushboo Bangla",
+      "reason": "http_404"
+    },
+    {
       "channel": "Maasranga HD",
       "reason": "http_403"
     },
@@ -64,6 +68,10 @@
     {
       "channel": "SA TV HD",
       "reason": "http_403"
+    },
+    {
+      "channel": "Tara TV",
+      "reason": "http_404"
     },
     {
       "channel": "Thikana Television",
@@ -106,20 +114,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "ticker News",
-      "reason": "http_404"
-    },
-    {
       "channel": "CP 24",
       "reason": "http_403"
     },
     {
       "channel": "OAN",
       "reason": "http_403"
-    },
-    {
-      "channel": "Colors HD",
-      "reason": "http_429"
     },
     {
       "channel": "&TV HD",
@@ -146,7 +146,19 @@
       "reason": "http_403"
     },
     {
-      "channel": "Aaj ki Khabar",
+      "channel": "Tunes 6",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Aagaaz Times",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TNP News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Oscar Movies Bhojpuri",
       "reason": "http_404"
     },
     {
@@ -156,10 +168,6 @@
     {
       "channel": "SEE TV",
       "reason": "URLError"
-    },
-    {
-      "channel": "Hum Sitaray",
-      "reason": "http_404"
     },
     {
       "channel": "GNN",
@@ -182,6 +190,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Paramount Network",
+      "reason": "TimeoutError"
+    },
+    {
       "channel": "FX TV",
       "reason": "http_403"
     },
@@ -195,7 +207,7 @@
     },
     {
       "channel": "Bounce",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "TBS",
@@ -203,6 +215,10 @@
     },
     {
       "channel": "NACTV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Discovery Channel",
       "reason": "http_404"
     },
     {
@@ -226,6 +242,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "American Heroes Channel",
+      "reason": "http_404"
+    },
+    {
       "channel": "Investigation Discovery HD",
       "reason": "http_403"
     },
@@ -238,7 +258,7 @@
       "reason": "http_403"
     },
     {
-      "channel": "Music Information Channel",
+      "channel": "MTV Live",
       "reason": "http_404"
     },
     {
@@ -256,6 +276,10 @@
     {
       "channel": "Trace Latina",
       "reason": "http_403"
+    },
+    {
+      "channel": "Latin Zone TV",
+      "reason": "http_404"
     },
     {
       "channel": "Teleritmo",
@@ -383,30 +407,6 @@
     },
     {
       "channel": "Animal Planet HD",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Channel News Asia",
-      "reason": "http_403"
-    },
-    {
-      "channel": "MTV",
-      "reason": "http_403"
-    },
-    {
-      "channel": "OTHER | Afroturk TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Weather Spy",
-      "reason": "http_403"
-    },
-    {
-      "channel": "AXS TV",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Travel Channel",
       "reason": "http_403"
     }
   ]

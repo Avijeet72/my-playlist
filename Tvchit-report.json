@@ -1,6 +1,6 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-20T23:36:38.920179+00:00",
+  "checked_at_utc": "2026-12-21T05:41:56.444810+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
@@ -10,8 +10,8 @@
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "R Plus (768p)",
-      "reason": "http_404"
+      "channel": "Gangaur TV (1080p)",
+      "reason": "URLError"
     },
     {
       "channel": "Steelbird Music (720p) [Not 24/7]",
@@ -26,11 +26,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Sony KAL Hindi (1080p)",
-      "reason": "http_416"
-    },
-    {
-      "channel": "My TV",
+      "channel": "MKN Marathi (576p)",
       "reason": "http_404"
     },
     {
@@ -38,15 +34,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "Hosanna TV Hindi",
+      "channel": "DD Bihar (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Bharat24 (576p)",
+      "channel": "Oscar Movies Bhojpuri (720p)",
       "reason": "http_404"
     },
     {
       "channel": "Pradesh24 Gujarati (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "PTC News (576p)",
       "reason": "http_404"
     }
   ]
