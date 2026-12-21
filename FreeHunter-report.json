@@ -1,11 +1,11 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-21T15:22:40.126753+00:00",
+  "checked_at_utc": "2026-12-21T22:45:50.224201+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 143,
-  "unavailable": 48,
+  "active": 144,
+  "unavailable": 47,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -27,7 +27,7 @@
     },
     {
       "channel": "Boomerang (United States) (720p)",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     },
     {
       "channel": "Box Kids TV (720p)",
@@ -36,10 +36,6 @@
     {
       "channel": "Cartoon Network Asia Thailand",
       "reason": "http_403"
-    },
-    {
-      "channel": "Cartoon Network Latin America South Atlantic (1080p)",
-      "reason": "URLError"
     },
     {
       "channel": "CBeebies (Poland) (576p)",

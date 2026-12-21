@@ -1,16 +1,28 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-21T15:18:30.507896+00:00",
+  "checked_at_utc": "2026-12-21T22:41:51.434923+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 584,
-  "unavailable": 10,
+  "active": 581,
+  "unavailable": 13,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
+      "channel": "Ekamra Bharat Odia (400p)",
+      "reason": "http_404"
+    },
+    {
       "channel": "Joy TV (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "One Paschima (400p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "R Plus (768p)",
       "reason": "http_404"
     },
     {
@@ -30,15 +42,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Asianet HD (720p)",
+      "channel": "MKN Marathi (576p)",
       "reason": "http_404"
     },
     {
-      "channel": "Hosanna TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Hosanna TV Hindi",
+      "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
     {
@@ -47,6 +55,10 @@
     },
     {
       "channel": "All Time Movies (576p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "News Nation 81 (1080p)",
       "reason": "http_404"
     }
   ]

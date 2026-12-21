@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-21T15:26:12.176690+00:00",
+  "checked_at_utc": "2026-12-21T22:48:06.779596+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 927,
-  "unavailable": 124,
+  "active": 919,
+  "unavailable": 132,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -54,6 +54,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Global TV HD",
+      "reason": "http_500"
+    },
+    {
       "channel": "Maasranga HD",
       "reason": "http_403"
     },
@@ -76,6 +80,10 @@
     {
       "channel": "Desh Bangla Tv",
       "reason": "http_404"
+    },
+    {
+      "channel": "RTV",
+      "reason": "http_500"
     },
     {
       "channel": "DBC News HD",
@@ -194,6 +202,10 @@
       "reason": "TimeoutError"
     },
     {
+      "channel": "Warner Channel",
+      "reason": "http_404"
+    },
+    {
       "channel": "FX TV",
       "reason": "http_403"
     },
@@ -214,8 +226,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "NACTV",
-      "reason": "http_404"
+      "channel": "WTVJ NBC 6",
+      "reason": "http_403"
     },
     {
       "channel": "Discovery Channel",
@@ -243,7 +255,7 @@
     },
     {
       "channel": "American Heroes Channel",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Investigation Discovery HD",
@@ -270,10 +282,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
-    },
-    {
       "channel": "Trace Brazuca",
       "reason": "http_403"
     },
@@ -282,8 +290,16 @@
       "reason": "http_403"
     },
     {
-      "channel": "Metaleitor TV",
-      "reason": "http_403"
+      "channel": "Mi Musica Reggaeton",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Mi Musica Romantica",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Mi Musica Salsa",
+      "reason": "URLError"
     },
     {
       "channel": "Teleritmo",
@@ -391,22 +407,6 @@
     },
     {
       "channel": "CBS TV",
-      "reason": "http_403"
-    },
-    {
-      "channel": "pix 11",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Fox 5",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Lifetime",
-      "reason": "http_403"
-    },
-    {
-      "channel": "SYFY TV",
       "reason": "http_403"
     }
   ]

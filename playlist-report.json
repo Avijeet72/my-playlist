@@ -1,181 +1,53 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-21T15:17:17.895105+00:00",
+  "checked_at_utc": "2026-12-21T22:40:32.766829+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 823,
-  "active": 781,
-  "unavailable": 42,
+  "total": 781,
+  "active": 771,
+  "unavailable": 10,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Ekattor TV",
+      "channel": "9 Plus News KB",
       "reason": "http_404"
     },
     {
-      "channel": "Ananda TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Asian TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bangla TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bangla Vision",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bijoy TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Boishakhi TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "BTV CTG",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Channel I",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Desh TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Ekhon TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ETV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Global TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Jamuna TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Maasranga TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Mohona TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "My TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "News 24 BD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "NEXUS TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "NTV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "RTV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "SA TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "T Sports HD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Aljazeera News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "CNN",
-      "reason": "http_404"
-    },
-    {
-      "channel": "DW News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "FX TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "PTV Sports",
-      "reason": "http_404"
-    },
-    {
-      "channel": "kolkata TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Goldmines Movies",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TVC Arabic Kids",
-      "reason": "http_404"
-    },
-    {
-      "channel": "9X Jalwa KB",
-      "reason": "http_502"
-    },
-    {
-      "channel": "9XM KB",
-      "reason": "http_502"
-    },
-    {
-      "channel": "Big TV 24x7 KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "K7 Keralam Channel KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Mahua Khabar KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TNP News KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Hosanna TV KB",
+      "channel": "KBP Times KB",
       "reason": "URLError"
     },
     {
-      "channel": "News 24 KB",
+      "channel": "News Nation 81 KB",
       "reason": "http_404"
     },
     {
-      "channel": "Sadvidya TV KB",
+      "channel": "TV7 Bharat KB",
       "reason": "http_404"
     },
     {
-      "channel": "Arputhar Yesu TV KB",
+      "channel": "Channel WIN KB",
       "reason": "http_404"
     },
     {
-      "channel": "Asianet Cinema KB",
-      "reason": "URLError"
+      "channel": "B4U Kadak KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Media Vision Live TV KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Puthiya Thalaimurai KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Ekamra Bharat Odia KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "One Paschima KB",
+      "reason": "http_404"
     }
   ]
 }

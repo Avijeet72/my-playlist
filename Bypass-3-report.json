@@ -1,20 +1,16 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-21T15:20:18.730933+00:00",
+  "checked_at_utc": "2026-12-21T22:43:35.399374+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 753,
-  "unavailable": 48,
+  "active": 754,
+  "unavailable": 47,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
       "channel": "Balurghat TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bangla+ HD",
       "reason": "http_404"
     },
     {
@@ -47,7 +43,11 @@
     },
     {
       "channel": "Bounce",
-      "reason": "http_404"
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "WTVJ NBC 6",
+      "reason": "http_403"
     },
     {
       "channel": "American Heroes Channel",
@@ -55,7 +55,7 @@
     },
     {
       "channel": "CMT",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     },
     {
       "channel": "Trace Urban",
@@ -103,10 +103,6 @@
     },
     {
       "channel": "Muz TV Uzbekistan",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Музыка Кино International",
       "reason": "http_404"
     },
     {
@@ -195,11 +191,11 @@
     },
     {
       "channel": "Outdoor Channel",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Destination America",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     }
   ]
 }
