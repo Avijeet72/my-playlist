@@ -17,6 +17,11 @@ RAW = "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/"
 CONFIG = ROOT / "playon-sources.json"
 EXTRA = [{"name": "Temporary current playlist", "output_file": "temporay.m3u"}]
 OUT = ROOT / "smart-speed-ranked-candidates.m3u"
+
+# A production-style backup playlist containing only URLs that passed all repeated probes.
+BACKUP_OUT = ROOT / "backupserver4.m3u"
+BACKUP_JSON_OUT = ROOT / "reports" / "backupserver4-report.json"
+BACKUP_MD_OUT = ROOT / "reports" / "backupserver4-report.md"
 JSON_OUT = ROOT / "reports" / "smart-channel-speed-latest.json"
 MD_OUT = ROOT / "reports" / "smart-channel-speed-latest.md"
 HEADERS = {"User-Agent": "PlayON-Smart-Speed-Checker/1.0", "Accept": "*/*"}
@@ -198,6 +203,76 @@ def main():
               "Some TS streams may return a slow or large first response; results are indicative only.",
               "Private/local IP sources are skipped. No active playlist is changed."]}
     OUT.write_text("\n".join(ranked) + "\n", encoding="utf-8")
+
+    # Build Backup Server 4 from fully passed URLs only (all 3/3 attempts).
+    backup_lines = [
+        "#EXTM3U",
+        "# PlayON Backup Server 4 - only sources passing every repeated HTTP/HLS probe",
+        "# One EXTINF per normalized channel name; multiple URLs are kept as PLAYON-SOURCE entries.",
+        "# Probe success is not a guarantee of actual playback, region access, or reuse permission."
+    ]
+    backup_channels = []
+    backup_url_count = 0
+    for channel in channels:
+        passed_sources = [s for s in channel["sources"] if s["successes"] == REPEATS]
+        if not passed_sources:
+            continue
+        passed_sources.sort(key=lambda s: (
+            -(s["success_rate_pct"]),
+            s["median_response_ms"] if s["median_response_ms"] is not None else 10**9
+        ))
+        attrs = []
+        if channel["tvg_id"]:
+            attrs.append(f'tvg-id="{clean(channel["tvg_id"])}"')
+        attrs.append(f'tvg-name="{clean(channel["tvg_name"])}"')
+        if channel["logo"]:
+            attrs.append(f'tvg-logo="{clean(channel["logo"])}"')
+        attrs.append(f'group-title="{clean(channel["group"])}"')
+        backup_lines.append(f'#EXTINF:-1 {" ".join(attrs)},{clean(channel["name"])}')
+        for source in passed_sources:
+            # No spaces around the pipe: PlayON's source parser expects Server|URL.
+            backup_lines.append(f'#PLAYON-SOURCE:{clean(source["server"])}|{source["url"]}')
+            backup_url_count += 1
+        backup_channels.append({
+            "name": channel["name"],
+            "tvg_name": channel["tvg_name"],
+            "tvg_id": channel["tvg_id"],
+            "group": channel["group"],
+            "passed_source_count": len(passed_sources),
+            "sources": passed_sources
+        })
+
+    BACKUP_OUT.write_text("\n".join(backup_lines) + "\n", encoding="utf-8")
+    multi_backup = sum(1 for c in backup_channels if c["passed_source_count"] > 1)
+    backup_report = {
+        "generated_at_utc": now,
+        "playlist": BACKUP_OUT.name,
+        "qualification": f"Every included URL passed {REPEATS}/{REPEATS} repeated HTTP/HLS probes.",
+        "channel_count": len(backup_channels),
+        "passed_url_count": backup_url_count,
+        "channels_with_multiple_passed_sources": multi_backup,
+        "channels": backup_channels,
+        "limitations": [
+            "Tests run from GitHub Actions runner network, not the user's ISP or device.",
+            "HTTP/HLS probe success does not guarantee uninterrupted video playback or sub-3-second startup.",
+            "Playback, region restrictions, and redistribution permission must be verified separately."
+        ]
+    }
+    BACKUP_JSON_OUT.write_text(json.dumps(backup_report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    backup_md = [
+        "# PlayON Backup Server 4 Report", "",
+        f"- Generated UTC: {now}",
+        f"- Qualification: every included URL passed {REPEATS}/{REPEATS} attempts",
+        f"- Channels: {len(backup_channels)}",
+        f"- Passed stream URLs: {backup_url_count}",
+        f"- Channels with multiple passed URLs: {multi_backup}",
+        "",
+        "## Playlist",
+        f"- `{BACKUP_OUT.name}`: one channel entry per normalized channel name, with all fully passed URLs grouped as ordered PlayON source entries.",
+        "",
+        "## Limitations"
+    ] + [f"- {item}" for item in backup_report["limitations"]] + [""]
+    BACKUP_MD_OUT.write_text("\n".join(backup_md), encoding="utf-8")
     JSON_OUT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     md = ["# PlayON Smart Channel Speed Checker", "", f"- Generated UTC: {now}",
           f"- Configured playlists: {len(sources)}", f"- Playlist entries: {len(entries)}",
