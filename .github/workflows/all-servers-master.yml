@@ -7,6 +7,13 @@ on:
       - ".github/scripts/all_servers_master.py"
       - "playon-sources.json"
       - "*active.m3u"
+      - "Active-PlayON.m3u"
+      - "Tvchit-active.m3u"
+      - "Bypass-3-active.m3u"
+      - "neoxinic-active.m3u"
+      - "FreeHunter-active.m3u"
+      - "Rokonip-active.m3u"
+      - "Bulutindia-active.m3u"
       - "temporay.m3u"
   schedule:
     - cron: "57 * * * *"
