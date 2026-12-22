@@ -14,10 +14,14 @@ on:
       - "FreeHunter-active.m3u"
       - "Rokonip-active.m3u"
       - "Bulutindia-active.m3u"
+      - "reports/alternative-sources-latest.json"
       - "temporay.m3u"
   schedule:
     - cron: "57 * * * *"
   workflow_dispatch:
+  workflow_run:
+    workflows: ["PlayON Bangladesh India Source Discovery"]
+    types: [completed]
 
 permissions:
   contents: write
@@ -28,6 +32,7 @@ concurrency:
 
 jobs:
   build-master:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
