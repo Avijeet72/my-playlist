@@ -221,7 +221,8 @@ def main():
     JSON_OUT.write_text(json.dumps(document,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
     multi=sum(1 for c in channels if c["source_count"]>1)
-    report={"generated_at_utc":now,"source_count":len(sources),"source_results":source_report,\n        "discovery_candidates_loaded":discovery_candidates_loaded,
+    report={"generated_at_utc":now,"source_count":len(sources),"source_results":source_report,
+        "discovery_candidates_loaded":discovery_candidates_loaded,
         "raw_entries":len(entries),"unique_stream_urls_found":len(all_unique),"unique_stream_urls_tested":len(items),
         "unique_stream_urls_over_test_limit":max(0,len(all_unique)-len(items)),
         "passed_initial_probe":len(passed),"failed":sum(x["status"]=="FAILED" for x in results.values()),
@@ -233,7 +234,8 @@ def main():
         "grouped_json_file":JSON_OUT.name,"channels":channels,"important":document["important"]}
     REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     md=["# PlayON All-Servers Multi-Source Analysis","",f"- Generated UTC: {now}",
-        f"- Configured sources: {len(sources)}",f"- Source entries: {len(entries)}",\n        f"- Bangladesh/India discovery candidates loaded: {discovery_candidates_loaded}",
+        f"- Configured sources: {len(sources)}",f"- Source entries: {len(entries)}",
+        f"- Bangladesh/India discovery candidates loaded: {discovery_candidates_loaded}",
         f"- Unique URLs found: {len(all_unique)}",f"- URLs tested: {len(items)}",
         f"- URLs over test cap: {report['unique_stream_urls_over_test_limit']}",
         f"- Passed initial HTTP/HLS probe: {len(passed)}",f"- Failed: {report['failed']}",
