@@ -1,0 +1,50 @@
+name: PlayON Reliability Monitor
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Every 5 minutes; GitHub-hosted scheduling is best-effort.
+    - cron: "*/5 * * * *"
+  push:
+    paths:
+      - ".github/workflows/reliability-monitor.yml"
+      - ".github/scripts/reliability_monitor.py"
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: playon-reliability-monitor
+  cancel-in-progress: false
+
+jobs:
+  website-health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check out monitoring code
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check PlayON Pages and manage incident state
+        env:
+          PLAYON_SITE_URL: https://playon-2-0.pages.dev/
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
+          ALERT_EMAIL_FROM: ${{ secrets.ALERT_EMAIL_FROM }}
+        run: python .github/scripts/reliability_monitor.py
