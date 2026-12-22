@@ -229,6 +229,7 @@ def main():
     missing, target_note, target_sources_scanned, target_source_errors = target_channels()
     specs, skipped, errors = {}, [], []
     discovered_repositories = discover_repositories()
+    repository_countries = {item['repository']: item.get('countries', []) for item in discovered_repositories}
     profile_sources = []
     # Prioritize explicitly supplied repositories, then newly discovered country leads.
     for source in config.get("sources", []):
@@ -273,7 +274,9 @@ def main():
                                 candidates.append({
                                     "channel": target["name"], "candidate_channel": entry["name"],
                                     "candidate_tvg_id": entry["tvg_id"], "stream_url": entry["url"],
-                                    "source_repository": f"{owner}/{repo}", "source_file": path,
+                                    "source_repository": f"{owner}/{repo}",
+                                    "source_countries": repository_countries.get(f"{owner}/{repo}", []),
+                                    "source_file": path,
                                     "source_file_url": f"https://github.com/{owner}/{repo}/blob/{branch}/{path}"
                                 })
                 except Exception as exc:
