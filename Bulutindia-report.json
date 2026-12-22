@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-22T11:50:59.068336+00:00",
+  "checked_at_utc": "2026-12-22T19:29:59.350597+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 707,
-  "unavailable": 65,
+  "active": 709,
+  "unavailable": 63,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -30,19 +30,11 @@
       "reason": "http_403"
     },
     {
-      "channel": "Bharat AtoZ",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bollygold",
       "reason": "http_404"
     },
     {
       "channel": "CCV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Daily Post TV",
       "reason": "http_404"
     },
     {
@@ -70,7 +62,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "HSTV",
+      "channel": "Hebron TV",
       "reason": "http_404"
     },
     {
@@ -86,8 +78,8 @@
       "reason": "URLError"
     },
     {
-      "channel": "Mei Alai TV",
-      "reason": "URLError"
+      "channel": "Metro TV",
+      "reason": "http_404"
     },
     {
       "channel": "Mojo TV",
@@ -99,10 +91,6 @@
     },
     {
       "channel": "News Hour",
-      "reason": "http_404"
-    },
-    {
-      "channel": "News J",
       "reason": "http_404"
     },
     {
@@ -122,16 +110,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "Oli TV",
+      "reason": "http_403"
+    },
+    {
       "channel": "Only Bharat",
       "reason": "http_403"
     },
     {
       "channel": "Pocket Films",
       "reason": "http_403"
-    },
-    {
-      "channel": "Public First",
-      "reason": "http_404"
     },
     {
       "channel": "RDX Goa",
@@ -158,6 +146,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Shemaroo TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Sindh TV",
       "reason": "http_404"
     },
@@ -174,8 +166,8 @@
       "reason": "URLError"
     },
     {
-      "channel": "SVBC 2",
-      "reason": "http_404"
+      "channel": "Sun Surya",
+      "reason": "http_403"
     },
     {
       "channel": "Swadesh News",
@@ -196,10 +188,6 @@
     {
       "channel": "Travelxp",
       "reason": "http_503"
-    },
-    {
-      "channel": "Tunes 6",
-      "reason": "http_404"
     },
     {
       "channel": "VCV",
@@ -234,6 +222,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Zingabad",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bhakti Play",
       "reason": "http_504"
     },
@@ -250,19 +242,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "Kerala Today TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Periyar Vision",
-      "reason": "http_503"
-    },
-    {
       "channel": "Thanima",
       "reason": "http_404"
     },
     {
       "channel": "CC NET",
+      "reason": "http_404"
+    },
+    {
+      "channel": "IN 24 News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sristi TV",
       "reason": "http_404"
     },
     {

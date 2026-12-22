@@ -1,20 +1,16 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-22T11:38:54.244041+00:00",
+  "checked_at_utc": "2026-12-22T19:21:38.430205+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 576,
-  "unavailable": 18,
+  "active": 579,
+  "unavailable": 15,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Arputhar Yesu TV (720p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Gospel TV India (720p)",
+      "channel": "Hebron TV (1080p)",
       "reason": "http_404"
     },
     {
@@ -22,8 +18,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "Oli TV (1080p)",
+      "reason": "http_403"
+    },
+    {
       "channel": "Steelbird Music (720p) [Not 24/7]",
       "reason": "URLError"
+    },
+    {
+      "channel": "Subin TV (1080p)",
+      "reason": "http_404"
     },
     {
       "channel": "The Movie Club (1080p)",
@@ -42,18 +46,6 @@
       "reason": "http_416"
     },
     {
-      "channel": "Rajdhani TV (1080p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Network 10",
-      "reason": "http_404"
-    },
-    {
-      "channel": "MKN Marathi (576p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "OM TV (576p)",
       "reason": "http_403"
     },
@@ -62,23 +54,19 @@
       "reason": "http_404"
     },
     {
+      "channel": "Hosanna TV Hindi",
+      "reason": "http_404"
+    },
+    {
       "channel": "9X Jalwa (1080p)",
       "reason": "http_502"
     },
     {
-      "channel": "All Time Movies (576p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Mei Alai TV (576p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "BIG TV (720p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "DD Chhattisgarh (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TV7 Bharat (576p)",
       "reason": "http_404"
     }
   ]

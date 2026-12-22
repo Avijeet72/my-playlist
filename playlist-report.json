@@ -1,36 +1,36 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-22T11:37:23.747551+00:00",
+  "checked_at_utc": "2026-12-22T19:20:29.695541+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 765,
-  "active": 759,
+  "total": 759,
+  "active": 753,
   "unavailable": 6,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Rajdhani TV KB",
-      "reason": "URLError"
+      "channel": "KTV Sport Plus",
+      "reason": "http_403"
     },
     {
-      "channel": "SRK TV KB",
+      "channel": "Hebron TV KB",
       "reason": "http_404"
     },
     {
-      "channel": "DD Chhattisgarh KB",
+      "channel": "Metro TV KB",
       "reason": "http_404"
     },
     {
-      "channel": "Globe TV KB",
+      "channel": "Subin TV KB",
       "reason": "http_404"
     },
     {
-      "channel": "Network 10 KB",
+      "channel": "Citi Channel Online KB",
       "reason": "http_404"
     },
     {
-      "channel": "Namdhari TV KB",
+      "channel": "Tara TV KB",
       "reason": "http_404"
     }
   ]

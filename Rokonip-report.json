@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-22T11:46:29.417806+00:00",
+  "checked_at_utc": "2026-12-22T19:27:46.172308+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 922,
-  "unavailable": 129,
+  "active": 916,
+  "unavailable": 135,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,6 +26,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Bangla+ HD",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bijoy TV",
       "reason": "http_403"
     },
@@ -40,14 +44,6 @@
     {
       "channel": "Channel i",
       "reason": "http_403"
-    },
-    {
-      "channel": "Colors Bangla Cinema",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Deepto TV HD",
-      "reason": "http_404"
     },
     {
       "channel": "Desh TV",
@@ -66,6 +62,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Nagorik HD",
+      "reason": "URLError"
+    },
+    {
       "channel": "NTV HD",
       "reason": "http_403"
     },
@@ -80,6 +80,10 @@
     {
       "channel": "Desh Bangla Tv",
       "reason": "http_404"
+    },
+    {
+      "channel": "Somoy News",
+      "reason": "URLError"
     },
     {
       "channel": "DBC News HD",
@@ -110,10 +114,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "HLN",
-      "reason": "http_400"
-    },
-    {
       "channel": "CNN",
       "reason": "http_403"
     },
@@ -134,15 +134,7 @@
       "reason": "http_403"
     },
     {
-      "channel": "The Q TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Zee TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Star Gold Select HD",
       "reason": "http_404"
     },
     {
@@ -172,18 +164,6 @@
     {
       "channel": "9X Tashan",
       "reason": "http_403"
-    },
-    {
-      "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Aaj ki Khabar",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Network10",
-      "reason": "http_404"
     },
     {
       "channel": "TNP News",
@@ -218,8 +198,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Star Movies Select",
-      "reason": "http_404"
+      "channel": "Warner Channel",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Star Channel Latin America",
+      "reason": "http_403"
     },
     {
       "channel": "FX TV",
@@ -262,12 +246,20 @@
       "reason": "http_403"
     },
     {
+      "channel": "Discovery World Brazil",
+      "reason": "http_403"
+    },
+    {
       "channel": "Sony BBC Earth HD",
       "reason": "http_403"
     },
     {
       "channel": "Investigation Discovery HD",
       "reason": "http_403"
+    },
+    {
+      "channel": "Amazing Discoveries TV",
+      "reason": "http_404"
     },
     {
       "channel": "Trace Urban",
@@ -290,6 +282,14 @@
       "reason": "IncompleteRead"
     },
     {
+      "channel": "XITE",
+      "reason": "http_403"
+    },
+    {
+      "channel": "XITE Hits",
+      "reason": "http_403"
+    },
+    {
       "channel": "Trace Brazuca",
       "reason": "http_403"
     },
@@ -300,10 +300,6 @@
     {
       "channel": "Mi Musica Reggaeton",
       "reason": "URLError"
-    },
-    {
-      "channel": "Beats Radio",
-      "reason": "http_404"
     },
     {
       "channel": "Mi Musica Romantica",
@@ -328,6 +324,10 @@
     {
       "channel": "Muz TV Uzbekistan",
       "reason": "http_404"
+    },
+    {
+      "channel": "Нижний Новгород 24",
+      "reason": "http_403"
     },
     {
       "channel": "Generations TV",
@@ -390,6 +390,10 @@
       "reason": "http_302"
     },
     {
+      "channel": "Arabica TV",
+      "reason": "http_500"
+    },
+    {
       "channel": "Finest TV",
       "reason": "URLError"
     },
@@ -403,10 +407,6 @@
     },
     {
       "channel": "Trace Afrikora",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Jama",
       "reason": "http_403"
     }
   ]

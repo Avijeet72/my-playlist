@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-22T11:40:40.871615+00:00",
+  "checked_at_utc": "2026-12-22T19:23:14.707244+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 755,
-  "unavailable": 46,
+  "active": 751,
+  "unavailable": 50,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -14,11 +14,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Deepto TV HD",
+      "channel": "Bangla+ HD",
       "reason": "http_404"
     },
     {
       "channel": "Desh Bangla Tv",
+      "reason": "http_404"
+    },
+    {
+      "channel": "KTV Bangla",
       "reason": "http_404"
     },
     {
@@ -42,24 +46,28 @@
       "reason": "http_504"
     },
     {
-      "channel": "Bharat AtoZ",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Lokmat Bharat",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Network10",
-      "reason": "http_404"
-    },
-    {
       "channel": "TNP News",
       "reason": "http_404"
     },
     {
+      "channel": "Warner Channel",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Star Channel Latin America",
+      "reason": "http_403"
+    },
+    {
       "channel": "WTVJ NBC 6",
       "reason": "http_403"
+    },
+    {
+      "channel": "Discovery World Brazil",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Amazing Discoveries TV",
+      "reason": "http_404"
     },
     {
       "channel": "Trace Urban",
@@ -74,8 +82,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
+      "channel": "XITE Hits",
+      "reason": "http_403"
     },
     {
       "channel": "Trace Brazuca",
@@ -84,14 +92,6 @@
     {
       "channel": "Trace Latina",
       "reason": "http_403"
-    },
-    {
-      "channel": "Beats Radio",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Latin Zone TV",
-      "reason": "http_404"
     },
     {
       "channel": "Teleritmo",
@@ -170,8 +170,16 @@
       "reason": "http_403"
     },
     {
+      "channel": "Arabica TV",
+      "reason": "http_500"
+    },
+    {
       "channel": "Finest TV",
       "reason": "URLError"
+    },
+    {
+      "channel": "Number 1 TV",
+      "reason": "http_404"
     },
     {
       "channel": "Trace Naija",
@@ -192,6 +200,14 @@
     {
       "channel": "Trace Urban Africa Franco",
       "reason": "http_403"
+    },
+    {
+      "channel": "DBM TV",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Fortis TV",
+      "reason": "http_404"
     }
   ]
 }
