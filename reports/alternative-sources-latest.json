@@ -1,8 +1,833 @@
 {
-  "generated_at_utc": "2026-12-22T16:24:57.493433+00:00",
+  "generated_at_utc": "2026-12-22T16:30:01.065096+00:00",
   "target_note": "No backup exists yet; the scanner needs a backup created by the existing checker.",
+  "discovery_scope": [
+    "Bangladesh",
+    "India"
+  ],
+  "discovery_method": "GitHub public repository search sorted by most recently updated; results are leads, not verified or endorsed sources.",
   "missing_channels_detected": 0,
-  "repositories_discovered": 193,
+  "repositories_discovered": 247,
+  "new_repository_discoveries": 60,
+  "discovered_repositories": [
+    {
+      "repository": "31imran/chokh",
+      "url": "https://github.com/31imran/chokh",
+      "description": "Chokh- Live TV & IPTV streaming app for Bangladesh",
+      "last_updated": "2026-12-22T15:08:22Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh"
+      ]
+    },
+    {
+      "repository": "kananinirav/Indian-IPTV-App",
+      "url": "https://github.com/kananinirav/Indian-IPTV-App",
+      "description": "Watch 500+ live india TV channels with IPTV Android Application",
+      "last_updated": "2026-12-22T10:15:23Z",
+      "stars": 352,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "India M3U TV"
+      ]
+    },
+    {
+      "repository": "istiakrahman15/iptv-api",
+      "url": "https://github.com/istiakrahman15/iptv-api",
+      "description": "📺 Free IPTV Channels Database in JSON Format with Bangla, Sports, News, Kids, Movies, Music & International Live TV Streams.",
+      "last_updated": "2026-12-22T08:05:43Z",
+      "stars": 54,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "Bangla TV playlist"
+      ]
+    },
+    {
+      "repository": "amazeyourself/m3u",
+      "url": "https://github.com/amazeyourself/m3u",
+      "description": "Various M3U TV playlists, primarily for South Asian TV services.",
+      "last_updated": "2026-12-21T20:36:20Z",
+      "stars": 47,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "iptv India",
+        "Indian IPTV playlist",
+        "India M3U TV"
+      ]
+    },
+    {
+      "repository": "settop-box/epg",
+      "url": "https://github.com/settop-box/epg",
+      "description": "Auto-updated IPTV EPG XML & XML.GZ for India, UK, USA, Singapore, and Hong Kong\"",
+      "last_updated": "2026-12-21T09:59:47Z",
+      "stars": 1,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
+    {
+      "repository": "Tahliluzzaman/Sportiva-bangladeshi-iptv",
+      "url": "https://github.com/Tahliluzzaman/Sportiva-bangladeshi-iptv",
+      "description": "Sportiva — A modern, mobile-friendly Bengali live TV streaming website with channel search, favorites, and a built-in video player. Powered by the iptv-org Bengali playlist.",
+      "last_updated": "2026-12-20T15:54:21Z",
+      "stars": 1,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "Bangla TV playlist"
+      ]
+    },
+    {
+      "repository": "saeidrahmanbd/BDIX-IPTV",
+      "url": "https://github.com/saeidrahmanbd/BDIX-IPTV",
+      "description": "Free Bangladesh IPTV M3U/M3U8 playlists featuring Bangla TV, Indian, Pakistani, Sports, and international channels, with organized groups, local logos, backup streams, and XMLTV EPG.",
+      "last_updated": "2026-12-20T13:33:50Z",
+      "stars": 34,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "BDIX IPTV",
+        "Bangla TV playlist",
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "abusaeeidx/Mrgify-BDIX-IPTV",
+      "url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV",
+      "description": "Mrgify-Tv provides a regularly updated BDIX IPTV playlist featuring Bangladeshi and international live TV channels. It is designed for seamless streaming through BDIX networks, offering sports, news, movies, and entertainment channels.",
+      "last_updated": "2026-12-20T12:36:19Z",
+      "stars": 156,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "time2shine/Rokon-IPTV",
+      "url": "https://github.com/time2shine/Rokon-IPTV",
+      "description": "Curated and automatically maintained M3U IPTV playlist with Bangla and international live TV channels.",
+      "last_updated": "2026-12-20T12:26:48Z",
+      "stars": 13,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "BDIX IPTV",
+        "Bangla TV playlist"
+      ]
+    },
+    {
+      "repository": "Mrbotrx/BD-OTT-PLAYLIST",
+      "url": "https://github.com/Mrbotrx/BD-OTT-PLAYLIST",
+      "description": "Auto-updating IPTV M3U playlists for India & Bangladesh. Health-checked live TV links for Jalsha, Zee, Star, Sony, Sun TV, Bangla channels and more. Built with GitHub Actions by Kallyan Biswas.",
+      "last_updated": "2026-12-20T12:22:42Z",
+      "stars": 6,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "Bangla TV playlist",
+        "iptv India",
+        "India M3U TV"
+      ]
+    },
+    {
+      "repository": "bdlivetv24/Bangladesh-BDIX-IPTV-M3U",
+      "url": "https://github.com/bdlivetv24/Bangladesh-BDIX-IPTV-M3U",
+      "description": "Auto-updated Bangladesh & BDIX Live TV IPTV M3U Playlist (21 Bangladeshi Channels) for Android TV, TiviMate, OTT Navigator, and VLC.",
+      "last_updated": "2026-12-20T12:20:13Z",
+      "stars": 2,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "BDIX IPTV",
+        "Bangla TV playlist"
+      ]
+    },
+    {
+      "repository": "Mrbotrx/VIP-m3u-playlist",
+      "url": "https://github.com/Mrbotrx/VIP-m3u-playlist",
+      "description": "BD + Indian Live TV Playlists | Auto-updated Hourly | Channel Logos | Working Links",
+      "last_updated": "2026-12-20T05:57:25Z",
+      "stars": 3,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "abusaeeidx/Ayna-BDIX-IPTV-Playlist",
+      "url": "https://github.com/abusaeeidx/Ayna-BDIX-IPTV-Playlist",
+      "description": "",
+      "last_updated": "2026-12-19T19:32:37Z",
+      "stars": 5,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "AuraDTH/AuraDTH",
+      "url": "https://github.com/AuraDTH/AuraDTH",
+      "description": "Watch 12,200+ worldwide and 780+ Indian live TV channels across 200+ languages directly in your browser. Free for all, zero ads, no app download required. Made in Odisha, India.",
+      "last_updated": "2026-12-18T03:00:06Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "India M3U TV"
+      ]
+    },
+    {
+      "repository": "Zaman-Topu/Ip-tv-Collection",
+      "url": "https://github.com/Zaman-Topu/Ip-tv-Collection",
+      "description": "The Ultimate Free IPTV Playlist 2026. Auto-updating M3U links for BD Live TV, BDIX, Sports, and Movies.",
+      "last_updated": "2026-12-17T23:45:43Z",
+      "stars": 33,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "precisionmanuf-netizen/indian-iptv-service-guide",
+      "url": "https://github.com/precisionmanuf-netizen/indian-iptv-service-guide",
+      "description": "",
+      "last_updated": "2026-12-17T12:23:25Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
+    {
+      "repository": "meghlabs/iptv",
+      "url": "https://github.com/meghlabs/iptv",
+      "description": "MeghLabs IPTV - Bangla Hindi Live TV and Movies M3U playlist",
+      "last_updated": "2026-12-14T09:10:35Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "Bangla TV playlist"
+      ]
+    },
+    {
+      "repository": "rahul277892-ai/pulse-live-tv",
+      "url": "https://github.com/rahul277892-ai/pulse-live-tv",
+      "description": "Pulse Live TV - an Android IPTV player for legally licensed Indian M3U playlists",
+      "last_updated": "2026-12-12T06:34:57Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "codewithrabbi/bdix-iptv",
+      "url": "https://github.com/codewithrabbi/bdix-iptv",
+      "description": "A modern, fast, and feature-rich Web-based Live TV streaming application. Built with vanilla JavaScript, Tailwind CSS, and Firebase Firestore with a real-time admin panel.",
+      "last_updated": "2026-12-11T16:14:59Z",
+      "stars": 2,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "fahadla2001/indian-live-channels",
+      "url": "https://github.com/fahadla2001/indian-live-channels",
+      "description": "Public IPTV playlist for Indian channels",
+      "last_updated": "2026-12-11T11:58:35Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India",
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "jahidnzbd/tv-playlist",
+      "url": "https://github.com/jahidnzbd/tv-playlist",
+      "description": "Grouped live-TV playlist (Sports/Bangla/Hindi/English/News/Movies/Kids) with automatic dead-link cleanup",
+      "last_updated": "2026-12-11T04:51:38Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "Bangla TV playlist"
+      ]
+    },
+    {
+      "repository": "shibli-mahmud/my-bdix-playlist",
+      "url": "https://github.com/shibli-mahmud/my-bdix-playlist",
+      "description": "Merged, tested Bangladeshi IPTV channel list",
+      "last_updated": "2026-12-10T19:35:08Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "bermufine/dcmp",
+      "url": "https://github.com/bermufine/dcmp",
+      "description": "{\"categories\":[{\"name\":\"Movies\",\"videos\":[{\"description\":\"La Radio-Télévision nationale congolaise est créée en 1945. Elle prend le nom de « Office zaïrois de radiodiffusion et de télévision (OZRT) » à l'époque du Zaïre de 1971 à 1997, elle était d'ailleurs la seule agence zaïroise à diffuser sur le",
+      "last_updated": "2026-12-10T14:53:35Z",
+      "stars": 79,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "RohanMasters/fermata-iptv",
+      "url": "https://github.com/RohanMasters/fermata-iptv",
+      "description": "My Indian IPTV playlists for Fermata Auto",
+      "last_updated": "2026-12-10T06:51:03Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "limon-dev-only/LimonIPTVpro-WebApp",
+      "url": "https://github.com/limon-dev-only/LimonIPTVpro-WebApp",
+      "description": "LIMON IPTV PRO – browser-based web IPTV player & live TV experience for Bangladesh 🇧🇩 and India 🇮🇳. BD live TV, Bangla & Indian channel categories, search, fullscreen channel switching. Desktop & mobile. Open the website → limon-iptv-pro.pages.dev",
+      "last_updated": "2026-12-10T04:55:12Z",
+      "stars": 2,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "iptv India"
+      ]
+    },
+    {
+      "repository": "salmansmt24-cell/bdix-iptv-portal",
+      "url": "https://github.com/salmansmt24-cell/bdix-iptv-portal",
+      "description": "",
+      "last_updated": "2026-12-09T23:39:29Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "shakil159951/bdix",
+      "url": "https://github.com/shakil159951/bdix",
+      "description": "Iptv Playlist Bdix",
+      "last_updated": "2026-12-08T12:32:20Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "IPTVmine-org/IPTVmine",
+      "url": "https://github.com/IPTVmine-org/IPTVmine",
+      "description": "Watch 500+ live india TV channels with IPTV Android Application",
+      "last_updated": "2026-12-06T15:36:12Z",
+      "stars": 64,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "India M3U TV"
+      ]
+    },
+    {
+      "repository": "rajasekharburri/india-global-iptv",
+      "url": "https://github.com/rajasekharburri/india-global-iptv",
+      "description": "",
+      "last_updated": "2026-12-06T14:49:29Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
+    {
+      "repository": "naimurhamim/SCENIX-H",
+      "url": "https://github.com/naimurhamim/SCENIX-H",
+      "description": "ISP-aware BDIX Cinema, Series, Anime & Ad-Free Live TV Hub for Windows & Android with Apple Liquid Glass UI, MX-style player, BYOK metadata APIs & automatic GitHub Release updater.",
+      "last_updated": "2026-12-05T19:02:36Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "shawon100/M3u8-URL-Extractor-from-Live-Server",
+      "url": "https://github.com/shawon100/M3u8-URL-Extractor-from-Live-Server",
+      "description": "This is a Linux Bash Script that will automatically extract hidden m3u8 url from Live TV server. Free IPTV M3U Playlist 2020 Hourly Update with 76 Channels (Bangladesh, India, and International)",
+      "last_updated": "2026-12-02T22:56:31Z",
+      "stars": 57,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "India M3U TV"
+      ]
+    },
+    {
+      "repository": "safiqsamir0-hash/IPTV-Playlist3",
+      "url": "https://github.com/safiqsamir0-hash/IPTV-Playlist3",
+      "description": "Bangladesh, Indian and International IPTV channel playlist collection.",
+      "last_updated": "2026-12-01T12:08:12Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "tunnabri-ops/bdstreamhub-admin",
+      "url": "https://github.com/tunnabri-ops/bdstreamhub-admin",
+      "description": "BDStreamHub admin panel and live-TV playlist for Bangladeshi and international channels — a curated M3U channel list for the BDStreamHub IPTV app.",
+      "last_updated": "2026-12-01T05:32:57Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh"
+      ]
+    },
+    {
+      "repository": "tunnabri-ops/BDIX-IPTV",
+      "url": "https://github.com/tunnabri-ops/BDIX-IPTV",
+      "description": "Curated IPTV playlist of Bangladeshi and international live TV channels in M3U format — 326 channels, auto-updated every 6 hours.",
+      "last_updated": "2026-12-01T05:32:26Z",
+      "stars": 2,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "subhadeephazra/India-Global-IPTV",
+      "url": "https://github.com/subhadeephazra/India-Global-IPTV",
+      "description": "Config files for my GitHub profile.",
+      "last_updated": "2026-11-30T09:23:06Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
+    {
+      "repository": "safiqsamir0-hash/IPTV-Playlist2",
+      "url": "https://github.com/safiqsamir0-hash/IPTV-Playlist2",
+      "description": "Bangladesh, Indian and International IPTV channel playlist collection.",
+      "last_updated": "2026-11-29T15:17:06Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "znxare/free-tv-channels",
+      "url": "https://github.com/znxare/free-tv-channels",
+      "description": "📺 Free TV India: free IPTV player for Android TV, Google TV, Fire TV & projectors. 94 official free live channels (Aaj Tak, ABP, Zee News, NDTV, DD News, Aastha, 9XM, kids, nature). M3U8/HLS, 560 KB APK, no login.",
+      "last_updated": "2026-11-28T11:09:15Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
+    {
+      "repository": "TariqueRahman/bangladesh-iptv-live-tv",
+      "url": "https://github.com/TariqueRahman/bangladesh-iptv-live-tv",
+      "description": "Bangladesh-first IPTV playlist for Android TV, featuring BTV National, BTV News, T Sports, and Bengali and Hindi channels. Includes playback-tested streams, channel logos, and TV guide links.",
+      "last_updated": "2026-11-28T04:52:26Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "Bangla TV playlist"
+      ]
+    },
+    {
+      "repository": "akshaynaidu-dev/Netplayer-iptv",
+      "url": "https://github.com/akshaynaidu-dev/Netplayer-iptv",
+      "description": "Modern web IPTV broadcast console & universal stream player with adaptive HLS, M3U/M3U8 playlist import (including one-click India IPTV), interactive EPG guide, and dual-theme studio UI.",
+      "last_updated": "2026-11-28T02:52:06Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
+    {
+      "repository": "justjibon/NAZ-IPTV",
+      "url": "https://github.com/justjibon/NAZ-IPTV",
+      "description": "An open M3U IPTV playlist with 100+ Bangladeshi, Indian, sports, news, entertainment, music, Islamic & kids channels.",
+      "last_updated": "2026-11-27T05:08:58Z",
+      "stars": 1,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "salah11375511-lang/bangladesh-tv",
+      "url": "https://github.com/salah11375511-lang/bangladesh-tv",
+      "description": "Bangladesh Free TV Playlist",
+      "last_updated": "2026-11-25T09:37:07Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "Bangla TV playlist"
+      ]
+    },
+    {
+      "repository": "tunnabri-ops/iptv-database-bangla",
+      "url": "https://github.com/tunnabri-ops/iptv-database-bangla",
+      "description": "25 Bangladeshi TV channels in one CSV, with a validator and JSON export — ready for IPTV and EPG projects.",
+      "last_updated": "2026-11-25T06:31:00Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh"
+      ]
+    },
+    {
+      "repository": "tunnabri-ops/iptv-bangladesh",
+      "url": "https://github.com/tunnabri-ops/iptv-bangladesh",
+      "description": "Free-to-air Bangladeshi TV channels in one playlist — VLC, IPTV player, or browser.",
+      "last_updated": "2026-11-25T06:30:10Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "Bangla TV playlist"
+      ]
+    },
+    {
+      "repository": "tunnabri-ops/epg-bangla",
+      "url": "https://github.com/tunnabri-ops/epg-bangla",
+      "description": "TV program guide for world news channels — fetch the guide and load it next to your playlist.",
+      "last_updated": "2026-11-24T10:19:25Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "Bangla TV playlist"
+      ]
+    },
+    {
+      "repository": "devfahim00/TvCore",
+      "url": "https://github.com/devfahim00/TvCore",
+      "description": "Live TV core in Rust: channel listing, search & stream playback resolution (itcnbd.live + any M3U/M3U8 playlist). C-ABI FFI for Flutter, Kotlin, Swift & CLI included.",
+      "last_updated": "2026-11-24T05:12:35Z",
+      "stars": 0,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "rmia41735-commits/BDIX-Live-TV",
+      "url": "https://github.com/rmia41735-commits/BDIX-Live-TV",
+      "description": "BDIX PLAY TV | Live IPTV Streaming Platform",
+      "last_updated": "2026-11-24T02:38:28Z",
+      "stars": 1,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "Swagger306/rajat-iptv-india",
+      "url": "https://github.com/Swagger306/rajat-iptv-india",
+      "description": "Rajat IPTV India – Playlist Manager and EPG Support",
+      "last_updated": "2026-11-22T16:09:16Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
+    {
+      "repository": "amey2002/my-iptv",
+      "url": "https://github.com/amey2002/my-iptv",
+      "description": "India IPTV guide for web and Android, with VLC on phone, tablet, and TV.",
+      "last_updated": "2026-11-22T10:54:13Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
+    {
+      "repository": "Diljan707/new",
+      "url": "https://github.com/Diljan707/new",
+      "description": "Indian IPTV M3U playlist hub with centralized playlist management and GitHub Pages hosting.",
+      "last_updated": "2026-11-22T04:54:10Z",
+      "stars": 6,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV",
+      "url": "https://github.com/shahriyarsojibhasan/SHAHRIYAR-LIVE-TV",
+      "description": "New Bangladeshi IPTV Open Source Provider - SHAHRIAYR LIVE TV",
+      "last_updated": "2026-11-19T23:38:57Z",
+      "stars": 5,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh"
+      ]
+    },
+    {
+      "repository": "hmripon66/Indian-IPTV-By-Tech-Edu-bYte",
+      "url": "https://github.com/hmripon66/Indian-IPTV-By-Tech-Edu-bYte",
+      "description": "The owner of this playlist is Tech Edu Byte",
+      "last_updated": "2026-11-19T16:00:50Z",
+      "stars": 11,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "ashik-maybe/bdix-ftp-server-tester",
+      "url": "https://github.com/ashik-maybe/bdix-ftp-server-tester",
+      "description": "BDIX FTP server tester — check which BDIX FTP, media and live TV servers actually work right now. Async Python CLI with HTTP + FTP:21 probes, CSV/JSON output.",
+      "last_updated": "2026-11-18T14:14:29Z",
+      "stars": 1,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "Bmunish/M3U-Player-Tv-SBTV-",
+      "url": "https://github.com/Bmunish/M3U-Player-Tv-SBTV-",
+      "description": "SBTV M3U Parser & Player - High-performance IPTV player with M3U8 parsing, EPG, HLS/DASH streaming, favorites, search, PiP. Built with React/Flutter + Tailwind + Video.js + Node.js. Web/Android/PWA ready. Made in India by [Munish Bhardwaj] | Chandigarh University CSE",
+      "last_updated": "2026-11-16T07:48:47Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India",
+        "India M3U TV"
+      ]
+    },
+    {
+      "repository": "ritu037-iptv/India-IPTV",
+      "url": "https://github.com/ritu037-iptv/India-IPTV",
+      "description": "HD Channels ",
+      "last_updated": "2026-11-16T04:39:29Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
+    {
+      "repository": "precisionmanuf-netizen/indian-iptv-usa",
+      "url": "https://github.com/precisionmanuf-netizen/indian-iptv-usa",
+      "description": "",
+      "last_updated": "2026-11-13T10:27:49Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
+    {
+      "repository": "Mrbotrx/BDXI_KB",
+      "url": "https://github.com/Mrbotrx/BDXI_KB",
+      "description": "📺 BDXI_KB IPTV — Free M3U/M3U8 IPTV playlist for Bangladesh, India & international live TV channels. HLS streaming, IPTV playlist management and automatic updates for educational & testing purposes.",
+      "last_updated": "2026-11-12T15:28:20Z",
+      "stars": 4,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "iptv India",
+        "India M3U TV"
+      ]
+    },
+    {
+      "repository": "ashik4u/mrgify-clean",
+      "url": "https://github.com/ashik4u/mrgify-clean",
+      "description": "A GitHub Actions bot/utility that automatically downloads and cleans the latest playlist.m3u every hour from an upstream source: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/",
+      "last_updated": "2026-11-12T10:01:06Z",
+      "stars": 18,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "sultanarabi161/filoox-bdix",
+      "url": "https://github.com/sultanarabi161/filoox-bdix",
+      "description": "— filoox-bdix offers a free auto-updating IPTV playlist with 600+ live channels. The playlist refreshes hourly with working links for reliable streaming. Simply use our M3U URL in any compatible player like Tivimate or NS player.",
+      "last_updated": "2026-11-12T09:59:35Z",
+      "stars": 29,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "BDIX IPTV"
+      ]
+    },
+    {
+      "repository": "nishuastic/tv-playlist",
+      "url": "https://github.com/nishuastic/tv-playlist",
+      "description": "Free Indian IPTV playlist with matched EPG, rebuilt daily",
+      "last_updated": "2026-11-12T08:29:48Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "Mayankawake/iptv-org-india-epg",
+      "url": "https://github.com/Mayankawake/iptv-org-india-epg",
+      "description": "Automatically updated IPTV-Org India XMLTV EPG",
+      "last_updated": "2026-11-12T07:43:27Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    }
+  ],
   "playlist_files_scanned": 300,
   "candidate_count": 0,
   "probe_passed_count": 0,
@@ -21,27 +846,6 @@
       "reason": "website_or_topic_requires_manual_playlist_endpoint_review"
     }
   ],
-  "scan_errors": [
-    {
-      "repository": "mahdiridoy/MahSuratStream",
-      "reason": "HTTPError"
-    },
-    {
-      "repository": "ahan443/CopperTv",
-      "reason": "HTTPError"
-    },
-    {
-      "repository": "MRM3UK/FTPbd",
-      "reason": "HTTPError"
-    },
-    {
-      "repository": "MRM3UK/my-video-app",
-      "reason": "HTTPError"
-    },
-    {
-      "repository": "MRM3UK/Test",
-      "reason": "HTTPError"
-    }
-  ],
+  "scan_errors": [],
   "important": "A successful HTTP/HLS probe does not guarantee full playback, regional access, or redistribution rights. Report only; no playlist is modified."
 }
