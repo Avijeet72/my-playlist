@@ -55,5 +55,12 @@ jobs:
             exit 0
           fi
           git commit -m "Group same channels into multi-source master"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push race detected; retrying in 10 seconds."
+            sleep 10
+          done
+          exit 1
