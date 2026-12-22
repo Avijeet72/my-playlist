@@ -143,11 +143,54 @@ def probe(url):
     except Exception as exc:
         return False, type(exc).__name__
 
+
+DISCOVERY_QUERIES = {
+    "Bangladesh": ["iptv Bangladesh", "BDIX IPTV", "Bangla TV playlist"],
+    "India": ["iptv India", "Indian IPTV playlist", "India M3U TV"]
+}
+MAX_DISCOVERED_REPOS = 60
+
+def discover_repositories():
+    """Find recent public repository candidates; discovery is metadata-only until scanned."""
+    found = {}
+    for country, queries in DISCOVERY_QUERIES.items():
+        for query in queries:
+            try:
+                q = urllib.parse.quote(query + " fork:false")
+                data = api_json(f"{API}/search/repositories?q={q}&sort=updated&order=desc&per_page=30")
+                for repo in data.get("items", []):
+                    if repo.get("archived") or not repo.get("full_name"):
+                        continue
+                    key = repo["full_name"].casefold()
+                    item = found.setdefault(key, {
+                        "repository": repo["full_name"],
+                        "url": repo.get("html_url", ""),
+                        "description": (repo.get("description") or "")[:300],
+                        "last_updated": repo.get("updated_at", ""),
+                        "stars": repo.get("stargazers_count", 0),
+                        "countries": [],
+                        "matched_queries": []
+                    })
+                    if country not in item["countries"]:
+                        item["countries"].append(country)
+                    if query not in item["matched_queries"]:
+                        item["matched_queries"].append(query)
+            except Exception as exc:
+                # Search endpoint may be rate-limited; keep the rest of the scan running.
+                continue
+    items = sorted(found.values(), key=lambda x: (x["last_updated"], x["stars"]), reverse=True)
+    return items[:MAX_DISCOVERED_REPOS]
+
 def main():
     REPORTS.mkdir(exist_ok=True)
     config = json.loads(CATALOG.read_text(encoding="utf-8"))
     missing, target_note = target_channels()
     specs, skipped, errors = {}, [], []
+    discovered_repositories = discover_repositories()
+    for item in discovered_repositories:
+        owner_repo = item["repository"].split("/", 1)
+        if len(owner_repo) == 2:
+            specs[(owner_repo[0], owner_repo[1])] = None
     for source in config.get("sources", []):
         url = source.get("url", "")
         owner, repo = repo_from_url(url)
@@ -209,6 +252,8 @@ def main():
     report = {
         "generated_at_utc": now, "target_note": target_note,
         "missing_channels_detected": len(missing), "repositories_discovered": len(specs),
+        "new_repository_discoveries": len(discovered_repositories),
+        "discovered_repositories": discovered_repositories,
         "playlist_files_scanned": files_scanned, "candidate_count": len(candidates),
         "probe_passed_count": sum(1 for x in candidates if x["probe_passed"]),
         "candidates": candidates, "skipped_sources": skipped, "scan_errors": errors[:100],
@@ -223,6 +268,14 @@ def main():
           "> Probe success is not a guarantee of full playback or authorization. Manual review is required. Nothing is pushed automatically.", ""]
     if not missing:
         md += ["## No target channels identified", "A backup created by the existing checker is required to compare removed entries with the current playlist.", ""]
+    if discovered_repositories:
+        md += ["## Newly discovered Bangladesh / India repositories",
+               "These are repository leads, not verified stream sources. Check the repository's license, update workflow, and stream permissions before use.", ""]
+        for d in discovered_repositories:
+            md += [f"### {d['repository']}", f"- Countries matched: {', '.join(d['countries'])}",
+                   f"- Last repository update: {d['last_updated'] or 'unknown'}",
+                   f"- Stars: {d['stars']}", f"- Description: {d['description'] or 'none'}",
+                   f"- Repository: {d['url']}", ""]
     if candidates:
         for c in candidates:
             md += [f"## {c['channel'] or 'Unknown channel'}", f"- Candidate channel: {c['candidate_channel']}",
