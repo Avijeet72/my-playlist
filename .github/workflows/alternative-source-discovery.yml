@@ -30,7 +30,7 @@ jobs:
 
       - name: Run report-only source discovery
         env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/alternative_source_discovery.py
 
       - name: Commit discovery reports only
