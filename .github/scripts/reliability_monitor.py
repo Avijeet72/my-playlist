@@ -12,7 +12,11 @@ from email.message import EmailMessage
 from datetime import datetime, timezone
 
 TARGET_URL = os.getenv("PLAYON_SITE_URL", "https://playon-2-0.pages.dev/")
-INCIDENT_TITLE = "[PlayON Monitor] Website availability incident"
+PROXY_URL = os.getenv("PLAYON_PROXY_URL", "https://gentle-dawn-5afd.avijeetroy072.workers.dev/")
+INCIDENT_TITLES = {
+    "website": "[PlayON Monitor] Website availability incident",
+    "proxy": "[PlayON Monitor] Stream Proxy availability incident",
+}
 TIMEOUT = 15
 RETRIES = 2
 GITHUB_API = "https://api.github.com"
@@ -21,6 +25,38 @@ def request(url, method="GET", headers=None, data=None, timeout=TIMEOUT):
     req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
     with urllib.request.urlopen(req, timeout=timeout) as response:
         return response.status, response.read(65536)
+
+def check_proxy():
+    """Probe the Worker root without requesting or relaying any stream."""
+    attempts = []
+    for attempt in range(RETRIES + 1):
+        started = time.perf_counter()
+        try:
+            status, body = request(PROXY_URL, headers={
+                "User-Agent": "PlayON-Reliability-Monitor/1.0",
+                "Accept": "text/plain,*/*",
+                "Cache-Control": "no-cache",
+            })
+            elapsed = round((time.perf_counter() - started) * 1000, 1)
+            ok = status == 200 or (status == 400 and body.strip() == b"Missing url parameter.")
+            attempts.append({"ok": ok, "status": status, "latency_ms": elapsed,
+                             "bytes_read": len(body), "error": None})
+            if ok:
+                return True, attempts
+        except urllib.error.HTTPError as exc:
+            body = exc.read(65536)
+            elapsed = round((time.perf_counter() - started) * 1000, 1)
+            ok = exc.code == 400 and body.strip() == b"Missing url parameter."
+            attempts.append({"ok": ok, "status": exc.code, "latency_ms": elapsed,
+                             "bytes_read": len(body), "error": None if ok else "HTTPError"})
+            if ok:
+                return True, attempts
+        except Exception as exc:
+            attempts.append({"ok": False, "status": None, "latency_ms": None,
+                             "bytes_read": 0, "error": type(exc).__name__})
+        if attempt < RETRIES:
+            time.sleep(3)
+    return False, attempts
 
 def check_site():
     attempts = []
@@ -52,21 +88,21 @@ def github_headers(token):
     return {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
             "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "PlayON-Reliability-Monitor"}
 
-def get_open_incident(repo, token):
+def get_open_incident(repo, token, incident_title):
     url = f"{GITHUB_API}/repos/{repo}/issues?state=open&per_page=100"
     _, raw = request(url, headers=github_headers(token))
     issues = json.loads(raw.decode("utf-8"))
     for item in issues:
-        if "pull_request" not in item and item.get("title") == INCIDENT_TITLE:
+        if "pull_request" not in item and item.get("title") == incident_title:
             return item
     return None
 
-def create_incident(repo, token, attempts):
+def create_incident(repo, token, incident_title, target_url, attempts):
     url = f"{GITHUB_API}/repos/{repo}/issues"
     body = {
-        "title": INCIDENT_TITLE,
+        "title": incident_title,
         "body": "Automated PlayON website monitor detected repeated availability failures.\n\n"
-                + "Target: " + TARGET_URL + "\n\n"
+                + "Target: " + target_url + "\n\n"
                 + "Attempts:\n" + json.dumps(attempts, indent=2)
                 + "\n\nThis incident will be closed automatically after a successful check."
     }
@@ -118,46 +154,55 @@ def notify_all(subject, message):
 def main():
     repo = os.getenv("GITHUB_REPOSITORY", "")
     token = os.getenv("GITHUB_TOKEN", "")
-    ok, attempts = check_site()
+    checks = [
+        ("website", "PlayON website", TARGET_URL, check_site),
+        ("proxy", "PlayON Stream Proxy", PROXY_URL, check_proxy),
+    ]
+    results = []
     now = datetime.now(timezone.utc).isoformat()
-    print(json.dumps({"target": TARGET_URL, "checked_at_utc": now,
-                      "healthy": ok, "attempts": attempts}, indent=2))
+
+    for key, label, target, checker in checks:
+        healthy, attempts = checker()
+        results.append((key, label, target, healthy, attempts))
+        print(json.dumps({"service": label, "target": target, "checked_at_utc": now,
+                          "healthy": healthy, "attempts": attempts}, indent=2))
 
     if not repo or not token:
         print("GitHub incident tracking unavailable; repository token missing.")
-        return 0 if ok else 1
+        return 0 if all(item[3] for item in results) else 1
 
-    try:
-        incident = get_open_incident(repo, token)
-    except Exception as exc:
-        print(f"Could not read incident state: {type(exc).__name__}: {exc}")
-        return 0 if ok else 1
-
-    if not ok:
-        if incident is None:
-            try:
-                incident = create_incident(repo, token, attempts)
-                details = (f"Target: {TARGET_URL}\nTime (UTC): {now}\n"
-                           f"Attempts: {json.dumps(attempts)}\n"
-                           f"GitHub incident: {incident.get('html_url', '')}")
-                notify_all("🚨 PlayON website is not responding", details)
-            except Exception as exc:
-                print(f"Could not create incident: {type(exc).__name__}: {exc}")
-        else:
-            print(f"Existing incident #{incident.get('number')} remains open; duplicate alerts suppressed.")
-        return 1
-
-    if incident is not None:
+    for key, label, target, healthy, attempts in results:
+        incident_title = INCIDENT_TITLES[key]
         try:
-            close_incident(repo, token, incident["number"])
-            details = (f"Target: {TARGET_URL}\nRecovered at (UTC): {now}\n"
-                       f"Latest response: {json.dumps(attempts[-1])}")
-            notify_all("✅ PlayON website recovered", details)
+            incident = get_open_incident(repo, token, incident_title)
         except Exception as exc:
-            print(f"Could not close incident: {type(exc).__name__}: {exc}")
-    else:
-        print("PlayON website check passed; no active incident.")
-    return 0
+            print(f"Could not read {label} incident state: {type(exc).__name__}: {exc}")
+            continue
+
+        if not healthy:
+            if incident is None:
+                try:
+                    incident = create_incident(repo, token, incident_title, target, attempts)
+                    details = (f"Service: {label}\nTarget: {target}\nTime (UTC): {now}\n"
+                               f"Attempts: {json.dumps(attempts)}\n"
+                               f"GitHub incident: {incident.get('html_url', '')}")
+                    notify_all(f"🚨 {label} is not responding", details)
+                except Exception as exc:
+                    print(f"Could not create {label} incident: {type(exc).__name__}: {exc}")
+            else:
+                print(f"Existing {label} incident #{incident.get('number')} remains open; duplicate alerts suppressed.")
+        elif incident is not None:
+            try:
+                close_incident(repo, token, incident["number"])
+                details = (f"Service: {label}\nTarget: {target}\nRecovered at (UTC): {now}\n"
+                           f"Latest response: {json.dumps(attempts[-1])}")
+                notify_all(f"✅ {label} recovered", details)
+            except Exception as exc:
+                print(f"Could not close {label} incident: {type(exc).__name__}: {exc}")
+        else:
+            print(f"{label} check passed; no active incident.")
+
+    return 0 if all(item[3] for item in results) else 1
 
 if __name__ == "__main__":
     sys.exit(main())
