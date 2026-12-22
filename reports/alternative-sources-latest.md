@@ -1,6 +1,6 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-22T16:22:29.687185+00:00
+- Generated: 2026-12-22T16:24:57.493433+00:00
 - Target channels detected: 0
 - Repositories discovered: 193
 - Playlist files scanned: 300
