@@ -16,7 +16,7 @@ REPORT=ROOT/"reports"/"all-servers-master-latest.json"
 MD=ROOT/"reports"/"all-servers-master-latest.md"
 HEAD={"User-Agent":"PlayON-All-Servers-Master/2.0","Accept":"*/*"}
 TIMEOUT=8
-MAX_UNIQUE_URLS=2500
+MAX_UNIQUE_URLS=6000
 
 def get(url,limit=12000000,extra=None):
     req=urllib.request.Request(url,headers={**HEAD,**(extra or {})})
