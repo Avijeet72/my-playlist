@@ -24,7 +24,7 @@ def get(url, limit=12000000, extra=None):
 
 def parse(text,server):
     out=[]; ext=None
-    for line in text.replace("\\r","").splitlines():
+    for line in text.replace("\r","").splitlines():
         s=line.strip()
         if s.startswith("#EXTINF"): ext=s
         elif ext and s.lower().startswith(("http://","https://")):
@@ -100,12 +100,12 @@ def main():
         lines.append("#PLAYON-SOURCE: "+", ".join(e["servers"]))
         lines.append(f'#EXTINF:-1 {" ".join(attrs)},{e["name"]}')
         lines.append(e["url"])
-    OUT.write_text("\\n".join(lines)+"\\n",encoding="utf-8")
+    OUT.write_text("\n".join(lines)+"\n",encoding="utf-8")
     report={"generated_at_utc":now,"source_count":len(sources),"source_results":source_report,"raw_entries":len(entries),"unique_stream_urls":len(items),"passed_initial_probe":len(passed),"failed":sum(x["status"]=="FAILED" for x in results.values()),"uncertain":sum(x["status"]=="UNCERTAIN" for x in results.values()),"skipped_private_or_local":sum(x["status"]=="SKIPPED_PRIVATE_OR_LOCAL" for x in results.values()),"master_playlist_entries":len(passed),"master_playlist_file":OUT.name,"entries":items,"important":"Initial HTTP/HLS probe only; not actual playback, regional availability, startup speed, or redistribution permission. Existing source playlists and temporay.m3u are not modified."}
-    REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     md=["# PlayON All-Servers Master Analysis","",f"- Generated UTC: {now}",f"- Configured sources: {len(sources)}",f"- Source entries: {len(entries)}",f"- Unique stream URLs: {len(items)}",f"- Passed initial HTTP/HLS probe: {len(passed)}",f"- Failed: {report['failed']}",f"- Uncertain: {report['uncertain']}",f"- Skipped private/local: {report['skipped_private_or_local']}","","## Per-server scan"]
     for s in source_report: md.append(f"- **{s['server']}** ({s['file']}): {s['status']}; entries: {s.get('entries',0)}")
     md += ["","## Limitations","- Probe success is not a guarantee of actual video playback, region access, or sub-3-second startup.","- Private/BDIX/local addresses are skipped, not labelled dead.","- Same-channel alternate URLs are preserved as repeated EXTINF entries; some players may show duplicates.","- This is a separate candidate playlist. No active source or temporay.m3u is changed.",""]
-    MD.write_text("\\n".join(md),encoding="utf-8")
+    MD.write_text("\n".join(md),encoding="utf-8")
     print(f"Done: {len(sources)} sources; {len(entries)} entries; {len(items)} unique URLs; {len(passed)} passed initial probe.")
 if __name__=="__main__": main()
