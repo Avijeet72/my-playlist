@@ -346,6 +346,21 @@ def main():
     if errors:
         md += ["## Scan errors"] + [f"- {x}" for x in errors[:50]] + [""]
     (REPORTS / "alternative-sources-latest.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    status = {
+        "status": "success",
+        "generated_at_utc": now,
+        "discovery_scope": ["Bangladesh", "India"],
+        "target_server_playlists_loaded": len(target_sources_scanned),
+        "target_channels": len(missing),
+        "repositories_discovered": len(specs),
+        "repositories_scanned": min(len(specs), MAX_REPOSITORIES_TO_SCAN),
+        "playlist_files_scanned": files_scanned,
+        "candidate_urls": len(candidates),
+        "initial_probe_passed": report["probe_passed_count"]
+    }
+    (REPORTS / "alternative-source-discovery-status.json").write_text(
+        json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
     print(f"Discovery complete: {len(discovered_repositories)} new Bangladesh/India repository leads; {len(missing)} target channels; {files_scanned} playlist files; {len(candidates)} stream candidates; {report['probe_passed_count']} passed probe.")
 
 if __name__ == "__main__":
