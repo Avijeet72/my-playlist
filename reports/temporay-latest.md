@@ -1,127 +1,25 @@
-# Temporary playlist health check
+# PlayON temporary playlist ranking
 
-- Checked at: 2026-12-22T19:11:17.458561+00:00
-- Unique stream URLs checked: 1153
-- Responding: 1041
-- Confirmed dead and removed (HTTP 404/410): 21
-- Uncertain and retained: 93
+- Generated UTC: 2026-12-22T19:57:25.837130+00:00
+- Channels grouped: 1243
+- Unique URLs found: 1118
+- URLs tested: 1118
+- Kept URLs: 1271
+- Strong (3/3): 931
+- Medium (2/3): 47
+- Weak (1/3): 8
+- Uncertain retained: 119
+- Confirmed dead and removed: 15
 
-Only HTTP 404/410 URLs are removed. Timeouts, geo-blocks, rate limits and server errors are retained to avoid false removals.
+## Ranking policy
+- STRONG: passed all 3 checks; ordered by median response time.
+- MEDIUM: passed 2 of 3 checks.
+- WEAK: passed 1 of 3 checks.
+- UNCERTAIN: no successful check, but not confirmed dead; retained at the bottom.
+- DEAD: HTTP 404/410 on all 3 checks; removed.
 
-## Removed URLs
-- https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8 — HTTP 404
-- http://cloud.logichost.in:1935/live/citi/playlist.m3u8 — HTTP 404
-- https://stream.galaxyott.live/live/subintv/index.m3u8 — HTTP 404
-- http://27.124.71.27/Love_Nature/index.m3u8 — HTTP 404
-- https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8 — HTTP 404
-- https://tvsen6.aynaott.com/hT5jHczt/index.m3u8 — HTTP 404
-- https://box.bbaria.net/DurontoTV/index.m3u8 — HTTP 404
-- https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8 — HTTP 404
-- https://tvsen5.aynaott.com/RtvHD/index.m3u8 — HTTP 404
-- http://27.124.71.27/Sony_Aath/index.m3u8 — HTTP 404
-- https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8 — HTTP 404
-- https://tvsen6.aynaott.com/ZeeBangla/index.m3u8 — HTTP 404
-- https://tvsen6.aynaott.com/cp24zsdertdjuzsderjzj/index.m3u8 — HTTP 404
-- https://account20.livebox.co.in/charleshls/live.m3u8 — HTTP 404
-- https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8 — HTTP 404
-- https://namdhari.tv/live/sbs1.m3u8 — HTTP 404
-- https://stream.galaxyott.live/live/subintv/index.m3u8 — HTTP 404
-- https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8 — HTTP 404
-- https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8 — HTTP 404
-- https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8 — HTTP 404
-- https://m3uworld4k.paid4k.workers.dev/index.m3u8 — HTTP 404
-
-## Uncertain URLs (retained)
-- https://hlslive.olidigital.in/olitv/olitv/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HCTVNAKDPLUS/index.m3u8 — HTTP 403
-- https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8 — HTTP 451
-- https://deltatesttatasky.akamaized.net/out/i/968284.m3u8 — HTTP 403
-- https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8 — HTTP 403
-- https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8 — HTTP 403
-- http://origin5.mediacdn.ru/live/kidstv/index.m3u8 — HTTP 503
-- http://103.165.93.31:8095/enter10Bangla/index.m3u8 — ConnectTimeout
-- http://103.165.93.31:8095/sangeetBangla/index.m3u8 — ConnectTimeout
-- http://tvn3.chowdhury-shaheb.com/rtv/index.m3u8 — ConnectionError
-- http://103.165.93.31:8095/sonyAath/index.m3u8 — ConnectTimeout
-- http://103.99.249.139/anandatv/index.m3u8 — ConnectTimeout
-- http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8 — ConnectionError
-- https://live.olidigital.in/olitv/olitv/index.m3u8 — HTTP 403
-- https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8 — HTTP 403
-- https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8 — ReadTimeout
-- https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8 — HTTP 504
-- https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8 — HTTP 403
-- https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etnow/etnow_master.m3u8 — HTTP 403
-- https://8yzmq2gbdvax-hls-live.wmncdn.net/bansalnewstv1/live1.stream/playlist.m3u8 — HTTP 401
-- https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8 — HTTP 401
-- https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/timesnow_master.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3H9XJALWA/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3H9XJHAKAAS/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8 — HTTP 403
-- https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8 — HTTP 403
-- https://amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c6-amgplt0173/playlist.m3u8 — HTTP 403
-- https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8 — HTTP 403
-- https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8 — HTTP 403
-- https://live.vipnews24x7.co.in/vipnews24x7/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8 — HTTP 401
-- https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HASIANETMIDDLEEAST/index.m3u8 — HTTP 403
-- https://live.jswk.online/IK_RTPM/live/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HFOODFOOD/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HSIRIKANNADA/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlSIRIKANNADAALLTIME/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlTHANTHIONE/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HJANAMTV/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HAWAKENINGTV/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3H1STINDIANEWS/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HJAIHIND/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HGUJARATFIRST/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HKAPPATV/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlMADHATV/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlMAHAANEWS/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HPRAMEYANEWS7/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HSAITV/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlTV5KANNADA/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8 — HTTP 403
-- https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8 — HTTP 403
-- https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etswadesh/etswadesh_master.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlFAKTMARATHI/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlKNEWSINDIA/index.m3u8 — HTTP 403
-- https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HGOLDMINESACTION/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HSHUBHSANDESH/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8 — HTTP 403
-- https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HSAHANANEWS/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlNEWS11BHARAT/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8 — HTTP 403
-- https://b4u-bhojpuri.cdn.runn.tv/master.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlGOODNESSTV/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HPRATHAMNEWS/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HINDIANEWSPBHPJ&K/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HINDIANEWS/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HTHANTHITV/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8 — HTTP 403
-- https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8 — HTTP 403
-- https://mumt03.tangotv.in/Dsly5z3HSADHNAPLUSNEWS/index.m3u8 — HTTP 403
-- https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8 — HTTP 503
+## Limitations
+- Latency is measured from the GitHub Actions runner, not the viewer's ISP or device.
+- HTTP/HLS checks do not prove full video playback or guarantee sub-3-second startup.
+- Only a URL returning HTTP 404/410 on all repeated attempts is removed; timeouts and other errors are retained as uncertain.
+- Check stream usage rights and regional availability separately.
