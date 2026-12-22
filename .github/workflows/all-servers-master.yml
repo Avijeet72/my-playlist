@@ -1,6 +1,13 @@
 name: PlayON All Servers Master Analysis
 
 on:
+  push:
+    paths:
+      - ".github/workflows/all-servers-master.yml"
+      - ".github/scripts/all_servers_master.py"
+      - "playon-sources.json"
+      - "*active.m3u"
+      - "temporay.m3u"
   schedule:
     - cron: "57 * * * *"
   workflow_dispatch:
