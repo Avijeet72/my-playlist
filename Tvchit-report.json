@@ -1,6 +1,6 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-22T03:59:09.649373+00:00",
+  "checked_at_utc": "2026-12-22T11:38:54.244041+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
@@ -14,15 +14,11 @@
       "reason": "URLError"
     },
     {
-      "channel": "Ekamra Bharat Odia (400p)",
+      "channel": "Gospel TV India (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Joy TV (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "One Paschima (400p)",
+      "channel": "Namdhari (404p) [Not 24/7]",
       "reason": "http_404"
     },
     {
@@ -46,19 +42,23 @@
       "reason": "http_416"
     },
     {
+      "channel": "Rajdhani TV (1080p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Network 10",
+      "reason": "http_404"
+    },
+    {
+      "channel": "MKN Marathi (576p)",
+      "reason": "http_404"
+    },
+    {
       "channel": "OM TV (576p)",
       "reason": "http_403"
     },
     {
       "channel": "Asianet HD (720p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Daily Post TV (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Hosanna TV Hindi",
       "reason": "http_404"
     },
     {
@@ -74,11 +74,11 @@
       "reason": "URLError"
     },
     {
-      "channel": "News Nation 81 (1080p)",
+      "channel": "BIG TV (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Pradesh24 Gujarati (1080p)",
+      "channel": "DD Chhattisgarh (720p)",
       "reason": "http_404"
     }
   ]

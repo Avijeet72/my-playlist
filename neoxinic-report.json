@@ -1,11 +1,11 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-22T04:03:15.629388+00:00",
+  "checked_at_utc": "2026-12-22T11:42:20.950472+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 497,
-  "unavailable": 17,
+  "active": 495,
+  "unavailable": 19,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,7 +26,15 @@
       "reason": "http_502"
     },
     {
+      "channel": "Bharat AtoZ",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bharat24",
+      "reason": "http_404"
+    },
+    {
+      "channel": "BHI Channel",
       "reason": "http_404"
     },
     {
@@ -34,7 +42,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Ekamra Bharat Odia",
+      "channel": "DD Chhattisgarh",
       "reason": "http_404"
     },
     {
@@ -50,11 +58,11 @@
       "reason": "URLError"
     },
     {
-      "channel": "News J",
+      "channel": "Namdhari TV",
       "reason": "http_404"
     },
     {
-      "channel": "One Paschima",
+      "channel": "News J",
       "reason": "http_404"
     },
     {
@@ -62,19 +70,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "Steelbird Music",
-      "reason": "URLError"
+      "channel": "SRK TV",
+      "reason": "http_404"
     },
     {
-      "channel": "Tara TV",
-      "reason": "http_404"
+      "channel": "Steelbird Music",
+      "reason": "URLError"
     },
     {
       "channel": "The Movie Club",
       "reason": "http_404"
     },
     {
-      "channel": "TV7 National",
+      "channel": "TNP News",
       "reason": "http_404"
     }
   ]

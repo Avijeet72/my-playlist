@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-22T04:01:41.810310+00:00",
+  "checked_at_utc": "2026-12-22T11:40:40.871615+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 761,
-  "unavailable": 40,
+  "active": 755,
+  "unavailable": 46,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,10 +26,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "ticker News",
-      "reason": "http_404"
-    },
-    {
       "channel": "EAC News TV",
       "reason": "hls_child_http_200"
     },
@@ -38,11 +34,27 @@
       "reason": "http_403"
     },
     {
+      "channel": "SRK Live Movies",
+      "reason": "http_404"
+    },
+    {
       "channel": "9X Jhakaas",
       "reason": "http_504"
     },
     {
-      "channel": "Tunes 6",
+      "channel": "Bharat AtoZ",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Lokmat Bharat",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Network10",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TNP News",
       "reason": "http_404"
     },
     {
@@ -58,6 +70,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Play TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "SCTV11",
       "reason": "IncompleteRead"
     },
@@ -68,6 +84,14 @@
     {
       "channel": "Trace Latina",
       "reason": "http_403"
+    },
+    {
+      "channel": "Beats Radio",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Latin Zone TV",
+      "reason": "http_404"
     },
     {
       "channel": "Teleritmo",
@@ -146,6 +170,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Finest TV",
+      "reason": "URLError"
+    },
+    {
       "channel": "Trace Naija",
       "reason": "http_403"
     },
@@ -164,10 +192,6 @@
     {
       "channel": "Trace Urban Africa Franco",
       "reason": "http_403"
-    },
-    {
-      "channel": "DBM TV",
-      "reason": "http_302"
     }
   ]
 }

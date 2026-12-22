@@ -1,11 +1,11 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-22T04:04:18.786344+00:00",
+  "checked_at_utc": "2026-12-22T11:43:22.540295+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 139,
-  "unavailable": 52,
+  "active": 140,
+  "unavailable": 51,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -55,10 +55,6 @@
     },
     {
       "channel": "Detskiy (576p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Discovery Kids Latin America (1080p)",
       "reason": "http_404"
     },
     {
@@ -159,11 +155,11 @@
     },
     {
       "channel": "ON BiBi (1080p)",
-      "reason": "http_525"
+      "reason": "http_502"
     },
     {
       "channel": "ON Kids (720p)",
-      "reason": "http_525"
+      "reason": "http_502"
     },
     {
       "channel": "Pakapaka (1080p)",

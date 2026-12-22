@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-22T04:09:21.963896+00:00",
+  "checked_at_utc": "2026-12-22T11:50:59.068336+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 704,
-  "unavailable": 68,
+  "active": 707,
+  "unavailable": 65,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -30,7 +30,7 @@
       "reason": "http_403"
     },
     {
-      "channel": "Big TV 24x7",
+      "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
     {
@@ -39,6 +39,10 @@
     },
     {
       "channel": "CCV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Daily Post TV",
       "reason": "http_404"
     },
     {
@@ -51,10 +55,6 @@
     },
     {
       "channel": "Divya Bhajan",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Ekamra Bharat Odia (360p)",
       "reason": "http_404"
     },
     {
@@ -78,16 +78,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "Joy TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "KBC News",
       "reason": "http_404"
-    },
-    {
-      "channel": "KBP Times",
-      "reason": "URLError"
     },
     {
       "channel": "Knock Bhakti",
@@ -102,15 +94,15 @@
       "reason": "http_403"
     },
     {
+      "channel": "Namdhari TV (360p)",
+      "reason": "http_404"
+    },
+    {
       "channel": "News Hour",
       "reason": "http_404"
     },
     {
       "channel": "News J",
-      "reason": "http_404"
-    },
-    {
-      "channel": "News Nation 81",
       "reason": "http_404"
     },
     {
@@ -130,10 +122,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "One Paschima (360p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "Only Bharat",
       "reason": "http_403"
     },
@@ -142,20 +130,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Prime News",
-      "reason": "http_404"
-    },
-    {
       "channel": "Public First",
       "reason": "http_404"
     },
     {
       "channel": "RDX Goa",
       "reason": "http_401"
-    },
-    {
-      "channel": "Rozana Spokesman",
-      "reason": "http_404"
     },
     {
       "channel": "Saang",
@@ -190,12 +170,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Spondon",
-      "reason": "http_404"
-    },
-    {
       "channel": "Steelbird Music",
       "reason": "URLError"
+    },
+    {
+      "channel": "SVBC 2",
+      "reason": "http_404"
     },
     {
       "channel": "Swadesh News",
@@ -210,12 +190,16 @@
       "reason": "http_403"
     },
     {
-      "channel": "Top News Marathi",
+      "channel": "TNP News",
       "reason": "http_404"
     },
     {
       "channel": "Travelxp",
       "reason": "http_503"
+    },
+    {
+      "channel": "Tunes 6",
+      "reason": "http_404"
     },
     {
       "channel": "VCV",
@@ -250,6 +234,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Bhakti Play",
+      "reason": "http_504"
+    },
+    {
       "channel": "Parvasi TV",
       "reason": "http_404"
     },
@@ -266,15 +254,15 @@
       "reason": "http_404"
     },
     {
+      "channel": "Periyar Vision",
+      "reason": "http_503"
+    },
+    {
       "channel": "Thanima",
       "reason": "http_404"
     },
     {
       "channel": "CC NET",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TVN News",
       "reason": "http_404"
     },
     {

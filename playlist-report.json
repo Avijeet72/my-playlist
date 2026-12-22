@@ -1,36 +1,36 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-22T03:57:40.345436+00:00",
+  "checked_at_utc": "2026-12-22T11:37:23.747551+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 771,
-  "active": 765,
+  "total": 765,
+  "active": 759,
   "unavailable": 6,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Thikana",
+      "channel": "Rajdhani TV KB",
+      "reason": "URLError"
+    },
+    {
+      "channel": "SRK TV KB",
       "reason": "http_404"
     },
     {
-      "channel": "Mahua Play KB",
+      "channel": "DD Chhattisgarh KB",
       "reason": "http_404"
     },
     {
-      "channel": "HSTV KB",
+      "channel": "Globe TV KB",
       "reason": "http_404"
     },
     {
-      "channel": "News J KB",
+      "channel": "Network 10 KB",
       "reason": "http_404"
     },
     {
-      "channel": "News 7 Tamil KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TVN News KB",
+      "channel": "Namdhari TV KB",
       "reason": "http_404"
     }
   ]

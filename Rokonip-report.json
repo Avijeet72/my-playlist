@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-22T04:06:43.229994+00:00",
+  "checked_at_utc": "2026-12-22T11:46:29.417806+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 930,
-  "unavailable": 121,
+  "active": 922,
+  "unavailable": 129,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -40,6 +40,10 @@
     {
       "channel": "Channel i",
       "reason": "http_403"
+    },
+    {
+      "channel": "Colors Bangla Cinema",
+      "reason": "http_404"
     },
     {
       "channel": "Deepto TV HD",
@@ -106,6 +110,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "HLN",
+      "reason": "http_400"
+    },
+    {
       "channel": "CNN",
       "reason": "http_403"
     },
@@ -134,6 +142,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Star Gold Select HD",
+      "reason": "http_404"
+    },
+    {
       "channel": "& Pictures",
       "reason": "http_403"
     },
@@ -146,6 +158,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "SRK Live Movies",
+      "reason": "http_404"
+    },
+    {
       "channel": "Zing",
       "reason": "http_403"
     },
@@ -156,6 +172,22 @@
     {
       "channel": "9X Tashan",
       "reason": "http_403"
+    },
+    {
+      "channel": "Tunes 6",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Aaj ki Khabar",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Network10",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TNP News",
+      "reason": "http_404"
     },
     {
       "channel": "Discover Pakistan",
@@ -184,6 +216,10 @@
     {
       "channel": "HBO 2",
       "reason": "http_403"
+    },
+    {
+      "channel": "Star Movies Select",
+      "reason": "http_404"
     },
     {
       "channel": "FX TV",
@@ -246,6 +282,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Play TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "SCTV11",
       "reason": "IncompleteRead"
     },
@@ -262,16 +302,16 @@
       "reason": "URLError"
     },
     {
+      "channel": "Beats Radio",
+      "reason": "http_404"
+    },
+    {
       "channel": "Mi Musica Romantica",
       "reason": "URLError"
     },
     {
       "channel": "Mi Musica Salsa",
       "reason": "URLError"
-    },
-    {
-      "channel": "Radio Punto 9",
-      "reason": "http_404"
     },
     {
       "channel": "Teleritmo",
@@ -350,6 +390,10 @@
       "reason": "http_302"
     },
     {
+      "channel": "Finest TV",
+      "reason": "URLError"
+    },
+    {
       "channel": "Trace Naija",
       "reason": "http_403"
     },
@@ -364,50 +408,6 @@
     {
       "channel": "Trace Jama",
       "reason": "http_403"
-    },
-    {
-      "channel": "Trace Urban Africa Franco",
-      "reason": "http_403"
-    },
-    {
-      "channel": "DBM TV",
-      "reason": "http_302"
-    },
-    {
-      "channel": "CBS TV",
-      "reason": "http_403"
-    },
-    {
-      "channel": "pix 11",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Fox 5",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Lifetime",
-      "reason": "http_403"
-    },
-    {
-      "channel": "SYFY TV",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Animal Planet HD",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Channel News Asia",
-      "reason": "http_403"
-    },
-    {
-      "channel": "MTV",
-      "reason": "http_403"
-    },
-    {
-      "channel": "OTHER | Afroturk TV",
-      "reason": "URLError"
     }
   ]
 }
