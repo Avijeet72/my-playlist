@@ -27,7 +27,7 @@ def get(url,limit=12000000,extra=None):
 
 def parse(text,server):
     rows=[]; ext=None
-    for line in text.replace("\\r","").splitlines():
+    for line in text.replace("\r","").splitlines():
         value=line.strip()
         if value.startswith("#EXTINF"): ext=value
         elif ext and value.lower().startswith(("http://","https://")):
@@ -78,7 +78,7 @@ def probe(e):
     except Exception as e: return url,("UNCERTAIN",type(e).__name__)
 
 def clean(v):
-    return (v or "").replace('"',"'").replace("\\r"," ").replace("\\n"," ").strip()
+    return (v or "").replace('"',"'").replace("\r"," ").replace("\n"," ").strip()
 
 def main():
     (ROOT/"reports").mkdir(exist_ok=True)
@@ -153,9 +153,9 @@ def main():
     document={"format":"playon-multisource-v1","generated_at_utc":now,"candidate_only":True,
         "matching":"exact normalized tvg-name or channel name; no fuzzy matching","channels":channels,
         "important":"HTTP/HLS probe only, not actual playback, regional availability, startup speed, or redistribution permission. PlayON must parse #PLAYON-SOURCE and implement fallback before one-card multi-source behavior works."}
-    PLAYON_OUT.write_text("\\n".join(playon)+"\\n",encoding="utf-8")
-    COMPAT_OUT.write_text("\\n".join(compat)+"\\n",encoding="utf-8")
-    JSON_OUT.write_text(json.dumps(document,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    PLAYON_OUT.write_text("\n".join(playon)+"\n",encoding="utf-8")
+    COMPAT_OUT.write_text("\n".join(compat)+"\n",encoding="utf-8")
+    JSON_OUT.write_text(json.dumps(document,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
     multi=sum(1 for c in channels if c["source_count"]>1)
     report={"generated_at_utc":now,"source_count":len(sources),"source_results":source_report,
@@ -168,7 +168,7 @@ def main():
         "grouped_source_count":sum(c["source_count"] for c in channels),
         "compatibility_playlist_file":COMPAT_OUT.name,"playon_multisource_playlist_file":PLAYON_OUT.name,
         "grouped_json_file":JSON_OUT.name,"channels":channels,"important":document["important"]}
-    REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     md=["# PlayON All-Servers Multi-Source Analysis","",f"- Generated UTC: {now}",
         f"- Configured sources: {len(sources)}",f"- Source entries: {len(entries)}",
         f"- Unique URLs found: {len(all_unique)}",f"- URLs tested: {len(items)}",
@@ -190,7 +190,7 @@ def main():
         "- Private/BDIX/local addresses are skipped, not labelled dead.",
         "- All sources remain candidates pending manual playback and permission review.",
         "- No source playlist or active temporay.m3u is modified.",""]
-    MD.write_text("\\n".join(md),encoding="utf-8")
+    MD.write_text("\n".join(md),encoding="utf-8")
     print(f"Done: {len(sources)} sources; {len(entries)} entries; {len(all_unique)} unique URLs; {len(passed)} passed; {len(channels)} grouped channels; {multi} multi-source.")
 
 if __name__=="__main__": main()
