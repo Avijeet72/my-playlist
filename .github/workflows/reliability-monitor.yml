@@ -72,7 +72,7 @@ jobs:
       - name: Check PlayON website and Stream Proxy and manage incidents
         env:
           PLAYON_SITE_URL: https://playon-2-0.pages.dev/
-          PLAYON_PROXY_URL: https://gentle-dawn-5afd.avijeetroy072.workers.dev/
+          PLAYON_PROXY_URL: https://playon-custom-stream-proxy.playon2.workers.dev/
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
