@@ -1,0 +1,47 @@
+{
+  "generated_at_utc": "2026-12-22T16:22:29.687185+00:00",
+  "target_note": "No backup exists yet; the scanner needs a backup created by the existing checker.",
+  "missing_channels_detected": 0,
+  "repositories_discovered": 193,
+  "playlist_files_scanned": 300,
+  "candidate_count": 0,
+  "probe_passed_count": 0,
+  "candidates": [],
+  "skipped_sources": [
+    {
+      "source": "https://doubo.tv/en/playlists/",
+      "reason": "website_or_topic_requires_manual_playlist_endpoint_review"
+    },
+    {
+      "source": "https://mitthu786.github.io/tvepg/",
+      "reason": "website_or_topic_requires_manual_playlist_endpoint_review"
+    },
+    {
+      "source": "https://github.com/topics/tv-channels",
+      "reason": "website_or_topic_requires_manual_playlist_endpoint_review"
+    }
+  ],
+  "scan_errors": [
+    {
+      "repository": "mahdiridoy/MahSuratStream",
+      "reason": "HTTPError"
+    },
+    {
+      "repository": "ahan443/CopperTv",
+      "reason": "HTTPError"
+    },
+    {
+      "repository": "MRM3UK/FTPbd",
+      "reason": "HTTPError"
+    },
+    {
+      "repository": "MRM3UK/my-video-app",
+      "reason": "HTTPError"
+    },
+    {
+      "repository": "MRM3UK/Test",
+      "reason": "HTTPError"
+    }
+  ],
+  "important": "A successful HTTP/HLS probe does not guarantee full playback, regional access, or redistribution rights. Report only; no playlist is modified."
+}
