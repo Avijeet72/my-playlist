@@ -170,23 +170,51 @@ def main():
     output = ["#EXTM3U", "# PlayON all-server master playlist",
               "# Channel order follows temporay.m3u; sources ranked Strong > Medium > Slow > Uncertain.",
               "# Dead means HTTP 404/410 on all three repeated probes; uncertain sources are retained."]
-    counts = {x: 0 for x in ("STRONG", "MEDIUM", "SLOW", "UNCERTAIN", "DEAD")}
+    tested_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "SLOW", "UNCERTAIN", "DEAD")}
+    output_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "SLOW", "UNCERTAIN")}
     kept_urls = 0
+    channels_with_three_sources = 0
+    channels_with_fewer_than_three_sources = 0
     for key in ordered_keys:
         channel = grouped[key]
         results = tested.get(key, [])
         results.sort(key=lambda x: (["STRONG", "MEDIUM", "SLOW", "UNCERTAIN", "DEAD"].index(x["tier"]),
                                     x["median_ms"] if x["median_ms"] is not None else 10**12))
         for result in results:
-            tier = result["tier"]
-            counts[tier] += 1
-            if tier == "DEAD":
-                continue
-            kept_urls += 1
+            tested_tier_counts[result["tier"]] += 1
+
+        viable = [r for r in results if r["tier"] != "DEAD"]
+        # Prefer one source from each requested tier: Strong, Medium, then Slow/Uncertain.
+        selected = []
+        for preferred in ("STRONG", "MEDIUM"):
+            match = next((r for r in viable if r["tier"] == preferred and r not in selected), None)
+            if match:
+                selected.append(match)
+        third = next((r for r in viable if r["tier"] in ("SLOW", "UNCERTAIN") and r not in selected), None)
+        if third:
+            selected.append(third)
+        # If a tier is unavailable, fill remaining slots with the next best tested source.
+        for result in viable:
+            if len(selected) >= 3:
+                break
+            if result not in selected:
+                selected.append(result)
+
+        if len(selected) == 3:
+            channels_with_three_sources += 1
+        elif selected:
+            channels_with_fewer_than_three_sources += 1
+
+        if selected:
+            # Exactly one EXTINF per channel; PLAYON-SOURCE directives hold its backups.
             output.append(channel["extinf"])
+        for result in selected:
+            tier = result["tier"]
+            output_tier_counts[tier] += 1
+            kept_urls += 1
             ms = f"|median_ms={result['median_ms']}" if result["median_ms"] is not None else ""
             output.append(f"#PLAYON-SOURCE-TIER:{tier}|success={result['successes']}/3{ms}|server={safe(result['server'])}")
-            output.append(result["url"])
+            output.append(f"#PLAYON-SOURCE:{safe(result['server'])}|{result['url']}")
 
     if kept_urls == 0:
         raise SystemExit("All sources failed or were dead; refusing to replace PlayON.m3u.")
@@ -194,9 +222,12 @@ def main():
     report = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "channel_count": len(ordered_keys), "channels_in_temporay_order": sum(k in order for k in ordered_keys),
-        "tested_urls": len(jobs), "kept_urls": kept_urls, "tier_counts": counts,
+        "tested_urls": len(jobs), "kept_urls": kept_urls,
+        "channels_with_three_sources": channels_with_three_sources,
+        "channels_with_fewer_than_three_sources": channels_with_fewer_than_three_sources,
+        "output_tier_counts": output_tier_counts, "tested_tier_counts": tested_tier_counts,
         "dead_removed": counts["DEAD"],
-        "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Slow=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained.",
+        "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Slow=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Slow/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
         "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately."
     }
     REPORT.parent.mkdir(exist_ok=True)
