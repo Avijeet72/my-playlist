@@ -9,6 +9,13 @@ on:
       - "playon-sources.json"
       - "temporay.m3u"
       - "*active.m3u"
+      - "Active-PlayON.m3u"
+      - "Tvchit-active.m3u"
+      - "Bypass-3-active.m3u"
+      - "neoxinic-active.m3u"
+      - "FreeHunter-active.m3u"
+      - "Rokonip-active.m3u"
+      - "Bulutindia-active.m3u"
   schedule:
     - cron: "47 * * * *"
   workflow_dispatch:
