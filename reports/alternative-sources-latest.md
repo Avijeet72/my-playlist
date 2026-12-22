@@ -1,18 +1,29 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-22T16:41:14.752720+00:00
-- Target channels detected: 1292
-- Repositories discovered: 247
-- Playlist files scanned: 300
-- Candidate URLs: 150
-- Passed initial HTTP/HLS probe: 86
+- Generated: 2026-12-22T17:43:22.342969+00:00
+- Target channels across configured servers: 28
+- Repositories discovered: 335
+- Repositories selected for scan: 220
+- Playlist-file scan limit: 500
+- Candidate probe limit: 300
+- Configured target playlists loaded: 8
+- Playlist files scanned: 500
+- Candidate URLs: 135
+- Passed initial HTTP/HLS probe: 54
 
-Target identification: Compared temporay-baseline-20261222.m3u against current temporay.m3u No removed channels found, so all current channels are used as targets.
+Target identification: Compared temporay-baseline-20261222.m3u against all configured active server playlists.
 
 > Probe success is not a guarantee of full playback or authorization. Manual review is required. Nothing is pushed automatically.
 
 ## Newly discovered Bangladesh / India repositories
 These are repository leads, not verified stream sources. Check the repository's license, update workflow, and stream permissions before use.
+
+### salmankaran24-ship-it/india-free-tv-hub
+- Countries matched: India
+- Last repository update: 2026-12-22T16:38:26Z
+- Stars: 0
+- Description: India Free TV Hub — 87 free-to-air / official public Indian TV channels (web player + VLC M3U playlist)
+- Repository: https://github.com/salmankaran24-ship-it/india-free-tv-hub
 
 ### 31imran/chokh
 - Countries matched: Bangladesh
@@ -34,6 +45,20 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 54
 - Description: 📺 Free IPTV Channels Database in JSON Format with Bangla, Sports, News, Kids, Movies, Music & International Live TV Streams.
 - Repository: https://github.com/istiakrahman15/iptv-api
+
+### shamim0183/janala
+- Countries matched: Bangladesh
+- Last repository update: 2026-12-22T05:58:56Z
+- Stars: 28
+- Description: জানালা (Janala) — Netflix-style free app for every BDIX FTP & Live TV server in Bangladesh. Movies, series, anime & live TV from all servers your ISP can reach, auto-discovered. Android, Android TV, Samsung, LG, Windows & any browser. Bangla voice search. Open source.
+- Repository: https://github.com/shamim0183/janala
+
+### shahriar-ahmed-seam/IPTV-lite
+- Countries matched: Bangladesh
+- Last repository update: 2026-12-22T01:55:03Z
+- Stars: 2
+- Description: তরঙ্গ (Tarango) — lightweight Bangla-first IPTV for Android TV boxes and phones, with stream checks and D-pad navigation.
+- Repository: https://github.com/shahriar-ahmed-seam/IPTV-lite
 
 ### amazeyourself/m3u
 - Countries matched: Bangladesh, India
@@ -104,6 +129,13 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 5
 - Description: none
 - Repository: https://github.com/abusaeeidx/Ayna-BDIX-IPTV-Playlist
+
+### abusaeeidx/T-Sports-Playlist-Auto-Update
+- Countries matched: Bangladesh
+- Last repository update: 2026-12-18T15:39:31Z
+- Stars: 22
+- Description: T Sports is the first sports TV channel in Bangladesh. It shows live cricket, football, and other sports. You can watch it on TV, online. This repository provides an auto-updating system that fetches working stream links, headers, and formats them into .m3u playlists and .json output. 
+- Repository: https://github.com/abusaeeidx/T-Sports-Playlist-Auto-Update
 
 ### AuraDTH/AuraDTH
 - Countries matched: India
@@ -225,7 +257,7 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: https://github.com/naimurhamim/SCENIX-H
 
 ### shawon100/M3u8-URL-Extractor-from-Live-Server
-- Countries matched: India
+- Countries matched: Bangladesh, India
 - Last repository update: 2026-12-02T22:56:31Z
 - Stars: 57
 - Description: This is a Linux Bash Script that will automatically extract hidden m3u8 url from Live TV server. Free IPTV M3U Playlist 2020 Hourly Update with 76 Channels (Bangladesh, India, and International)
@@ -287,6 +319,13 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Description: Modern web IPTV broadcast console & universal stream player with adaptive HLS, M3U/M3U8 playlist import (including one-click India IPTV), interactive EPG guide, and dual-theme studio UI.
 - Repository: https://github.com/akshaynaidu-dev/Netplayer-iptv
 
+### vraomoturi/smartiptv-playlist
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-27T10:26:53Z
+- Stars: 1
+- Description: M3U Playlist file for Smart iptv player - All Bangladeshi channels and Sports channels available here
+- Repository: https://github.com/vraomoturi/smartiptv-playlist
+
 ### justjibon/NAZ-IPTV
 - Countries matched: Bangladesh, India
 - Last repository update: 2026-11-27T05:08:58Z
@@ -315,6 +354,20 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Description: Free-to-air Bangladeshi TV channels in one playlist — VLC, IPTV player, or browser.
 - Repository: https://github.com/tunnabri-ops/iptv-bangladesh
 
+### tunnabri-ops/awesome-iptv-bangla
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-25T06:29:33Z
+- Stars: 0
+- Description: Bangla IPTV guide + starter playlist
+- Repository: https://github.com/tunnabri-ops/awesome-iptv-bangla
+
+### yashiels/live-tv
+- Countries matched: India
+- Last repository update: 2026-11-24T16:40:19Z
+- Stars: 0
+- Description: Free live TV playlist + XMLTV guide for OpenTV (SA, news, kids, movies, Indian, music)
+- Repository: https://github.com/yashiels/live-tv
+
 ### tunnabri-ops/epg-bangla
 - Countries matched: Bangladesh
 - Last repository update: 2026-11-24T10:19:25Z
@@ -335,6 +388,20 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 1
 - Description: BDIX PLAY TV | Live IPTV Streaming Platform
 - Repository: https://github.com/rmia41735-commits/BDIX-Live-TV
+
+### minhazchy73/Bangladeshi-Live-Tv-Ad-Free
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-23T16:01:12Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/minhazchy73/Bangladeshi-Live-Tv-Ad-Free
+
+### noobuser476/BD-News-Channels
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-22T17:44:05Z
+- Stars: 0
+- Description: M3U playlist of Bangladeshi news channels
+- Repository: https://github.com/noobuser476/BD-News-Channels
 
 ### Swagger306/rajat-iptv-india
 - Countries matched: India
@@ -377,6 +444,13 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 1
 - Description: BDIX FTP server tester — check which BDIX FTP, media and live TV servers actually work right now. Async Python CLI with HTTP + FTP:21 probes, CSV/JSON output.
 - Repository: https://github.com/ashik-maybe/bdix-ftp-server-tester
+
+### TheBigZero1/iptv-logo
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-18T07:47:04Z
+- Stars: 1
+- Description: Ultimate collection of 100% transparent PNG logos for all Bangladeshi and Indian TV channels. High-quality FHD/SD logo repository for every television network, optimized for quick search and official branding across all digital platforms.
+- Repository: https://github.com/TheBigZero1/iptv-logo
 
 ### Bmunish/M3U-Player-Tv-SBTV-
 - Countries matched: India
@@ -434,405 +508,565 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Description: Automatically updated IPTV-Org India XMLTV EPG
 - Repository: https://github.com/Mayankawake/iptv-org-india-epg
 
-## Channel 24
-- Candidate channel: Channel 24
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### JOGINDHARR/iptv
+- Countries matched: India
+- Last repository update: 2026-11-12T05:28:49Z
+- Stars: 2
+- Description: IPTV FOR TATAPLAY INDIA , DISHTV ETC 
+- Repository: https://github.com/JOGINDHARR/iptv
 
-## Channel i
-- Candidate channel: Channel I
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### CaptainCo0L/iptv-curated
+- Countries matched: India
+- Last repository update: 2026-11-12T04:50:39Z
+- Stars: 0
+- Description: Curated India and English IPTV playlist
+- Repository: https://github.com/CaptainCo0L/iptv-curated
 
-## Channel i
-- Candidate channel: Channel I
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### ImLuke954/phoenix-iptv-india
+- Countries matched: India
+- Last repository update: 2026-11-12T02:11:58Z
+- Stars: 0
+- Description: India-only IPTV playlists organized by category
+- Repository: https://github.com/ImLuke954/phoenix-iptv-india
 
-## Channel i
-- Candidate channel: Channel I
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### actionanand/vizhi-tivi
+- Countries matched: India
+- Last repository update: 2026-11-11T12:49:20Z
+- Stars: 0
+- Description: Vizhi TiVi — Free Live TV from India and around the world. Watch channels and import IPTV playlists on Android, Google TV, Android TV & Web.
+- Repository: https://github.com/actionanand/vizhi-tivi
 
-## Channel i
-- Candidate channel: Channel I
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/FNHpYdrthsdrthshhh/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### himanshusuryawanshi123-oss/my-india-live-tv
+- Countries matched: India
+- Last repository update: 2026-11-11T05:30:08Z
+- Stars: 0
+- Description: My free Indian live TV playlist for VLC Media Player
+- Repository: https://github.com/himanshusuryawanshi123-oss/my-india-live-tv
 
-## Channel i
-- Candidate channel: Channel I
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### devgalib/livetv-plus-webos
+- Countries matched: Bangladesh, India
+- Last repository update: 2026-11-10T10:48:46Z
+- Stars: 0
+- Description: Clean live-TV home screen for LG webOS TVs: opens on a news channel instead of "No signal", with an app dock and News/Kids/Movies/Music rows. No root.
+- Repository: https://github.com/devgalib/livetv-plus-webos
 
-## Me Tv
-- Candidate channel: Me TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.175.242.10:8080/metv/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### nazelahi/LiveTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-10T10:21:12Z
+- Stars: 0
+- Description: A small Flutter IPTV player that loads the BDIX-IPTV International playlist and plays channels in-app.
+- Repository: https://github.com/nazelahi/LiveTV
 
-## Channel 9
-- Candidate channel: Channel 9
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://nkafmbewiff.gpcdn.net/tile_7/1080p.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### rikul06/Indian-IPTV-App-Redesign
+- Countries matched: India
+- Last repository update: 2026-11-09T11:46:47Z
+- Stars: 0
+- Description: A redesign of [kananinirav/Indian-IPTV-App](https://github.com/kananinirav/Indian-IPTV-App) with a channel browser modelled on the Tata Play TV app. The original shows hundreds of channels as one long unsorted list. This version groups them by genre and language and puts the most-watched channels fi
+- Repository: https://github.com/rikul06/Indian-IPTV-App-Redesign
 
-## Channel 9
-- Candidate channel: Channel 9
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel9hd.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### vikranth1845/Iptv-india
+- Countries matched: India
+- Last repository update: 2026-11-09T08:21:42Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/vikranth1845/Iptv-india
 
-## Channel 9
-- Candidate channel: Channel 9
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### godwinabraham314-create/india-iptv-playlist-new
+- Countries matched: India
+- Last repository update: 2026-11-07T09:05:09Z
+- Stars: 0
+- Description: Custom Indian IPTV playlist organized by language and category
+- Repository: https://github.com/godwinabraham314-create/india-iptv-playlist-new
 
-## Channel 9
-- Candidate channel: Channel 9
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### nayan00112/nayan-iptv-india
+- Countries matched: India
+- Last repository update: 2026-11-07T05:53:16Z
+- Stars: 0
+- Description: This project is for entertainment purposes only.
+- Repository: https://github.com/nayan00112/nayan-iptv-india
 
-## Channel 9
-- Candidate channel: Channel 9
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### zvibekoderz/Indian-IPTV
+- Countries matched: India
+- Last repository update: 2026-11-07T03:52:00Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/zvibekoderz/Indian-IPTV
 
-## R TV
-- Candidate channel: RTV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### godwinabraham314-create/india-iptv-playlist
+- Countries matched: India
+- Last repository update: 2026-11-07T03:09:41Z
+- Stars: 0
+- Description: Custom Indian IPTV playlist organized by language and category
+- Repository: https://github.com/godwinabraham314-create/india-iptv-playlist
 
-## R TV
-- Candidate channel: RTV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### lokmancu/IPTV-BDIX
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-05T20:08:02Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/lokmancu/IPTV-BDIX
 
-## R TV
-- Candidate channel: RTV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/rtv/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### masumbill/bdiptv
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-05T10:49:28Z
+- Stars: 7
+- Description: Bangladeshi IPTV Channel
+- Repository: https://github.com/masumbill/bdiptv
 
-## R TV
-- Candidate channel: RTV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### lover4evry1yash/Indian-Iptv
+- Countries matched: India
+- Last repository update: 2026-11-05T07:44:03Z
+- Stars: 0
+- Description: Curated list of just indian channels from various sources
+- Repository: https://github.com/lover4evry1yash/Indian-Iptv
 
-## R TV
-- Candidate channel: RTV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen5.aynaott.com/RtvHD/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### marufmoinuddin/iptv
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-05T06:42:09Z
+- Stars: 1
+- Description: Latest working IPTV links for Bangladesh
+- Repository: https://github.com/marufmoinuddin/iptv
 
-## Global TV
-- Candidate channel: Global TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://190.93.224.42/GLOBAL/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### mhmimxl/filoox-bdix-selected
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-04T10:02:00Z
+- Stars: 2
+- Description: filoox-bdix - Selected for Bangladesh, Pakistan, and India - Auto-updated M3U playlist with selected premium categories from xtreme server - Auto-updates every hour
+- Repository: https://github.com/mhmimxl/filoox-bdix-selected
 
-## Global TV
-- Candidate channel: Global TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### vickyraj0315/Indian-iptv
+- Countries matched: India
+- Last repository update: 2026-11-04T08:01:29Z
+- Stars: 0
+- Description: India
+- Repository: https://github.com/vickyraj0315/Indian-iptv
 
-## Global TV
-- Candidate channel: Global TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### bossofiptv/indian-iptv
+- Countries matched: India
+- Last repository update: 2026-11-04T06:28:26Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/bossofiptv/indian-iptv
 
-## Global TV
-- Candidate channel: Global TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### copeters07-pixel/india-iptv
+- Countries matched: India
+- Last repository update: 2026-11-04T06:16:20Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/copeters07-pixel/india-iptv
 
-## Global TV
-- Candidate channel: Global TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### thebossiptv048-cyber/indian-iptv-channels
+- Countries matched: India
+- Last repository update: 2026-11-04T06:02:17Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/thebossiptv048-cyber/indian-iptv-channels
 
-## Nexus TV
-- Candidate channel: Nexus TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### 4yck52py9g-bot/Nazrul-IPTV
+- Countries matched: Bangladesh, India
+- Last repository update: 2026-11-01T07:44:03Z
+- Stars: 5
+- Description: #EXTM3U #EXTINF:-1 tvg-logo="https://da.gd/iAYuP" group-title="🇧🇩 Bangladesh",STAR JALSHA HD (Ads Only) https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/3a36a406fcc961
+- Repository: https://github.com/4yck52py9g-bot/Nazrul-IPTV
 
-## Nexus TV
-- Candidate channel: Nexus TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://premiumtvs.space/live/YqXTywueEV/damp2purchase/411.ts
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
+### laymantitu/ajwadmuntaha
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-01T01:56:37Z
+- Stars: 2
+- Description: #EXTINF:-1,INDIA: ABP ANANDA https://abp-i.akamaihd.net/hls/live/765530/abpananda/masterhls_1564.m3u8 #EXTINF:-1,INDIA: CAlCUTTA NEWS https://d39iawgzv3h0yo.cloudfront.net/out/v1/1ef4344a3b4a41908915d58ac7bd5e23/index.m3u8 #EXTINF:-1,INDIA: 24 GHANTA http://t100v.com/play.php?token=RED_m0wY7_53BFD8L
+- Repository: https://github.com/laymantitu/ajwadmuntaha
 
-## Nexus TV
-- Candidate channel: Nexus TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### dhrubonai/Free-BD-IPTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-01T01:56:33Z
+- Stars: 2
+- Description: 📺 Free IPTV stream links for Bangladeshi viewers — BD news, movies, music, cartoons, sports & weather. Works with VLC & any IPTV player. ⭐ Star if you like it!
+- Repository: https://github.com/dhrubonai/Free-BD-IPTV
 
-## Nexus TV
-- Candidate channel: Nexus TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### MONIR1560/iptv-1
+- Countries matched: Bangladesh
+- Last repository update: 2026-11-01T01:56:12Z
+- Stars: 4
+- Description: Online Live Bangla, English, Hindi, Cartoon, Movies, Music IPTV channels playlist (m3u) collection.
+- Repository: https://github.com/MONIR1560/iptv-1
 
-## Mohona Tv
-- Candidate channel: Mohona TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### SudipMHX/jolsha-tv
+- Countries matched: Bangladesh
+- Last repository update: 2026-10-29T10:22:19Z
+- Stars: 1
+- Description: Jolsha is a premium, modern, lightweight native Android TV IPTV player built with Kotlin, native Android Views, and AndroidX Media3 ExoPlayer. Designed from the ground up specifically for large television displays and 100% remote control (D-pad) operation.
+- Repository: https://github.com/SudipMHX/jolsha-tv
 
-## Mohona Tv
-- Candidate channel: Mohona TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### skmasum98/IPTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-10-27T19:15:32Z
+- Stars: 5
+- Description: bdix iptv m3u
+- Repository: https://github.com/skmasum98/IPTV
 
-## Mohona Tv
-- Candidate channel: Mohona TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### v5on/filoox-bdix-selected
+- Countries matched: Bangladesh
+- Last repository update: 2026-10-26T19:15:49Z
+- Stars: 4
+- Description: filoox-bdix - Selected for Bangladesh, Pakistan, and India - Auto-updated M3U playlist with selected premium categories from xtreme server - Auto-updates every hour
+- Repository: https://github.com/v5on/filoox-bdix-selected
 
-## Mohona Tv
-- Candidate channel: Mohona TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/tracks-v1a1/mono.ts.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### singh7u-alt/indian-iptv
+- Countries matched: India
+- Last repository update: 2026-10-26T11:40:22Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/singh7u-alt/indian-iptv
 
-## Deshi Tv
-- Candidate channel: Deshi TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### safayatul-islam/IPTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-10-25T12:36:02Z
+- Stars: 0
+- Description: IPTV for Bangladeshi
+- Repository: https://github.com/safayatul-islam/IPTV
 
-## Channel S
-- Candidate channel: Channel S
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### ado1d/bdix-iptv-player
+- Countries matched: Bangladesh
+- Last repository update: 2026-10-23T12:25:54Z
+- Stars: 0
+- Description: Live TV web player for the Mrgify BDIX IPTV playlist — working/down status checks, instant zapping, auto-synced channels
+- Repository: https://github.com/ado1d/bdix-iptv-player
 
-## Channel S
-- Candidate channel: Channel S
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### krshnaprsad/tv-playlist
+- Countries matched: India
+- Last repository update: 2026-10-19T09:08:04Z
+- Stars: 1
+- Description: Personal M3U playlist of Indian TV channels, based on the iptv-org stream index. Streams can change or go offline.
+- Repository: https://github.com/krshnaprsad/tv-playlist
 
-## Channel S
-- Candidate channel: Channel S
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### TheBigZero1/bdix-iptv
+- Countries matched: Bangladesh
+- Last repository update: 2026-10-17T06:23:57Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/TheBigZero1/bdix-iptv
 
-## Channel S
-- Candidate channel: Channel S
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### SUBROTO-2/india-iptv
+- Countries matched: India
+- Last repository update: 2026-10-14T13:23:21Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/SUBROTO-2/india-iptv
 
-## Zee Bangla HD
-- Candidate channel: Zee Bangla HD
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### Varun2365/OpenTV
+- Countries matched: India
+- Last repository update: 2026-10-14T10:31:47Z
+- Stars: 0
+- Description: OpenTV-RPI is a free India-first TV app for Raspberry Pi 4: a 10-foot interface with sidebar, live channel grid, favourites and hardware-decoded playback, plus a built-in phone remote over Wi-Fi for D-pad control, custom M3U lists, stream-health dots and playback settings — one executable, no accoun
+- Repository: https://github.com/Varun2365/OpenTV
 
-## Sony Aath
-- Candidate channel: Sony Aath
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### guru-indian-iptv/guru-indian-iptv.github.io
+- Countries matched: India
+- Last repository update: 2026-10-12T12:14:48Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/guru-indian-iptv/guru-indian-iptv.github.io
 
-## Sony Aath
-- Candidate channel: Sony Aath
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### aivoicehacker/IPTV-India-Unlimited-Valid-24-7-
+- Countries matched: India
+- Last repository update: 2026-10-12T00:00:31Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/aivoicehacker/IPTV-India-Unlimited-Valid-24-7-
 
-## Colors
-- Candidate channel: Colors
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### fahadskt/IPTV-Playlists
+- Countries matched: Bangladesh
+- Last repository update: 2026-10-10T08:26:33Z
+- Stars: 1
+- Description: 📺 IPTV Playlists (🇮🇳 🇵🇰 🇧🇩) A well-organized, regularly updated collection of free IPTV playlists for India, Pakistan, Bangladesh, sports, and OTT platforms. Easily browse and stream your favorite channels in one place.
+- Repository: https://github.com/fahadskt/IPTV-Playlists
 
-## Colors Cineplex
-- Candidate channel: Colors Cineplex
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### indian-IPTV-usa/indian-IPTV-usa.github.io
+- Countries matched: India
+- Last repository update: 2026-09-30T08:37:17Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/indian-IPTV-usa/indian-IPTV-usa.github.io
 
-## Colors Cineplex
-- Candidate channel: Colors Cineplex
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### apodea8/indian-iptv-plans
+- Countries matched: India
+- Last repository update: 2026-09-28T01:10:49Z
+- Stars: 1
+- Description: Indian IPTV：Flexible Plans, 24-Hour Free Trial
+- Repository: https://github.com/apodea8/indian-iptv-plans
 
-## Star Plus
-- Candidate channel: Star Plus
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### aivoicehacker/IPTV-India-Unlimited-24-7
+- Countries matched: India
+- Last repository update: 2026-09-25T12:29:05Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/aivoicehacker/IPTV-India-Unlimited-24-7
 
-## Star Plus
-- Candidate channel: Star Plus
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://38.96.178.205/STARPLUS/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### Ashok-Kumar-Yadaw/IPTV-INDIA
+- Countries matched: India
+- Last repository update: 2026-09-25T11:17:07Z
+- Stars: 0
+- Description: IPTV-INDIA
+- Repository: https://github.com/Ashok-Kumar-Yadaw/IPTV-INDIA
 
-## Star Bharat
-- Candidate channel: Star Bharat
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### HidayatQureshi/indian-iptv
+- Countries matched: India
+- Last repository update: 2026-09-24T08:16:21Z
+- Stars: 1
+- Description: ip tv 
+- Repository: https://github.com/HidayatQureshi/indian-iptv
 
-## Unknown channel
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+### MehrabBillah/Mehrab-TV-BDIX
+- Countries matched: Bangladesh
+- Last repository update: 2026-09-22T15:43:11Z
+- Stars: 0
+- Description: # Mehrab TV BDIX 🇧🇩  A curated BDIX-based IPTV playlist project designed to stream live television channels seamlessly through high-speed BDIX network connectivity without any buffering.
+- Repository: https://github.com/MehrabBillah/Mehrab-TV-BDIX
 
-## Unknown channel
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
+### Rak-git/OWN_BDIX-IPTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-09-21T05:41:34Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/Rak-git/OWN_BDIX-IPTV
 
-## Unknown channel
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
-- Probe: FAILED (http_500)
-- Approval: DO_NOT_APPROVE
+### mdislammondol160-del/Bangladesh-IPTV-Scraper
+- Countries matched: Bangladesh, India
+- Last repository update: 2026-09-15T19:21:33Z
+- Stars: 0
+- Description: 🇧🇩 Automatic M3U IPTV playlist scraper for Bangladesh and Indian TV channels with hourly GitHub Actions updates
+- Repository: https://github.com/mdislammondol160-del/Bangladesh-IPTV-Scraper
 
-## Unknown channel
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### premiumentertainment08-dot/indian-iptv
+- Countries matched: India
+- Last repository update: 2026-09-14T21:14:22Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/premiumentertainment08-dot/indian-iptv
 
-## Unknown channel
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/tracks-v1a1/mono.ts.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### ranurial/iptv-playlist
+- Countries matched: Bangladesh, India
+- Last repository update: 2026-09-12T11:03:31Z
+- Stars: 0
+- Description: IPTV M3U Playlist with Bangladeshi, Indian, and International channels
+- Repository: https://github.com/ranurial/iptv-playlist
 
-## Unknown channel
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+### Nirob-Nisho/BD-Indian-IPTV-Channels
+- Countries matched: India
+- Last repository update: 2026-09-09T09:43:17Z
+- Stars: 0
+- Description: Complete BD and Indian IPTV Channels Playlist - All channels combined
+- Repository: https://github.com/Nirob-Nisho/BD-Indian-IPTV-Channels
+
+### deep002993/india-IPTV-public-
+- Countries matched: India
+- Last repository update: 2026-09-06T13:36:21Z
+- Stars: 1
+- Description: none
+- Repository: https://github.com/deep002993/india-IPTV-public-
+
+### kanizafroza859-pixel/m3u8-playlist
+- Countries matched: Bangladesh
+- Last repository update: 2026-09-04T18:30:51Z
+- Stars: 0
+- Description: M3U8 playlist with Bangla TV channels
+- Repository: https://github.com/kanizafroza859-pixel/m3u8-playlist
+
+### Indiblog/india-iptv
+- Countries matched: India
+- Last repository update: 2026-09-04T10:14:30Z
+- Stars: 0
+- Description: my playlist
+- Repository: https://github.com/Indiblog/india-iptv
+
+### theindianiptvusa/Indian-IPTV-Service
+- Countries matched: India
+- Last repository update: 2026-09-02T11:27:08Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/theindianiptvusa/Indian-IPTV-Service
+
+### precisionmanuf-netizen/indian-iptv-service
+- Countries matched: India
+- Last repository update: 2026-09-01T11:34:55Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/precisionmanuf-netizen/indian-iptv-service
+
+### bangladeshdijital980-tech/M3U-IPTV-banglades-
+- Countries matched: Bangladesh
+- Last repository update: 2026-08-28T07:06:55Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/bangladeshdijital980-tech/M3U-IPTV-banglades-
+
+### theindianiptvusa/Indian-IPTV-USA
+- Countries matched: India
+- Last repository update: 2026-08-26T11:42:26Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/theindianiptvusa/Indian-IPTV-USA
+
+### LS-Station/iptvpulse-news
+- Countries matched: Bangladesh
+- Last repository update: 2026-08-18T14:52:08Z
+- Stars: 2
+- Description: Daily updated live sports links, IPTV M3U playlist, and BDIX TV server updates from IPTV Pulse.
+- Repository: https://github.com/LS-Station/iptvpulse-news
+
+### Rajebulalam/my-iptv-playlist-01
+- Countries matched: India
+- Last repository update: 2026-08-05T04:16:27Z
+- Stars: 1
+- Description: Dadur indian.m3u
+- Repository: https://github.com/Rajebulalam/my-iptv-playlist-01
+
+### TasnimAnas/Mrgify-BDIX-IPTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-07-29T11:12:49Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/TasnimAnas/Mrgify-BDIX-IPTV
+
+### Rifatur28/RedPeachTV
+- Countries matched: Bangladesh, India
+- Last repository update: 2026-07-19T17:44:40Z
+- Stars: 0
+- Description: RedPeach TV is a modern web application for streaming IPTV channels from various countries. It provides a sleek, user-friendly interface for accessing thousands of live channels in HD and 4K quality. The application supports channels from the US, Bangladesh, India, Pakistan, and custom M3U playlists
+- Repository: https://github.com/Rifatur28/RedPeachTV
+
+### MohammadKobirShah/Iptv.m3u
+- Countries matched: Bangladesh, India
+- Last repository update: 2026-07-19T17:44:33Z
+- Stars: 0
+- Description: Watch Bangladeshi and india tv channel free with any player, 
+- Repository: https://github.com/MohammadKobirShah/Iptv.m3u
+
+### itshimelz/bdix-iptv-player
+- Countries matched: Bangladesh
+- Last repository update: 2026-07-14T18:17:54Z
+- Stars: 0
+- Description: Premium BDIX IPTV & sports player — Next.js 16, shadcn/ui, HLS/MPEG-TS, local CORS proxy
+- Repository: https://github.com/itshimelz/bdix-iptv-player
+
+### Gtajisan/Free-BD-IPTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-07-12T16:42:22Z
+- Stars: 0
+- Description: 📺 Free IPTV stream links for Bangladeshi viewers — BD news, movies, music, cartoons, sports & weather. Works with VLC & any IPTV player. ⭐ Star if you like it!
+- Repository: https://github.com/Gtajisan/Free-BD-IPTV
+
+### LORDGIGA9/LORDUDOY-BDIX-FIFA-IPTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-07-09T18:04:48Z
+- Stars: 0
+- Description: none
+- Repository: https://github.com/LORDGIGA9/LORDUDOY-BDIX-FIFA-IPTV
+
+### Masud2026/Tv
+- Countries matched: Bangladesh
+- Last repository update: 2026-07-04T15:19:01Z
+- Stars: 0
+- Description: All Network IPTV Best server from Bangladesh
+- Repository: https://github.com/Masud2026/Tv
+
+### shoaibsanto/bdtv-live
+- Countries matched: Bangladesh
+- Last repository update: 2026-07-02T02:54:29Z
+- Stars: 0
+- Description: Watch 200+ Bangladeshi & popular live TV channels — free, HD, mobile friendly. Next.js + hls.js.
+- Repository: https://github.com/shoaibsanto/bdtv-live
+
+### ROHITH-777-g/FREEE-INDIAN--IPTV-PLAYLIST-VAULT
+- Countries matched: India
+- Last repository update: 2026-06-30T09:54:44Z
+- Stars: 1
+- Description: > Curated indian IPTV playlist with free and public news channels. Updated regularly and compatible with IPTV players like VLC, TiviMate, and IPTV Smarters. For support or takedown requests, contact via Telegram @vaultIPTV or email rohith777.g@gmail.com.
+- Repository: https://github.com/ROHITH-777-g/FREEE-INDIAN--IPTV-PLAYLIST-VAULT
+
+### Masud2026/Torikul
+- Countries matched: Bangladesh
+- Last repository update: 2026-06-28T14:32:33Z
+- Stars: 0
+- Description: All Network IPTV Best server from Bangladesh
+- Repository: https://github.com/Masud2026/Torikul
+
+### Shahnewaz-saadi/IPTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-06-16T19:43:58Z
+- Stars: 0
+- Description: it's a free bangladeshi iptv
+- Repository: https://github.com/Shahnewaz-saadi/IPTV
+
+### Mojib-Rsm/iptv
+- Countries matched: Bangladesh
+- Last repository update: 2026-06-15T14:27:35Z
+- Stars: 0
+- Description: Free IPtv bangladesh
+- Repository: https://github.com/Mojib-Rsm/iptv
+
+### aynulrahat1991-sketch/iptv-liveban
+- Countries matched: Bangladesh
+- Last repository update: 2026-06-10T17:37:16Z
+- Stars: 0
+- Description: Liveip tv Bangladesh
+- Repository: https://github.com/aynulrahat1991-sketch/iptv-liveban
+
+### ahnafnazmul/nazmulsblogBDIXtv
+- Countries matched: Bangladesh
+- Last repository update: 2026-06-10T05:31:17Z
+- Stars: 2
+- Description: BDIX supported IPTV
+- Repository: https://github.com/ahnafnazmul/nazmulsblogBDIXtv
+
+### AKASH331122/Iptv.10
+- Countries matched: Bangladesh
+- Last repository update: 2026-05-14T09:35:14Z
+- Stars: 0
+- Description: BDIX
+- Repository: https://github.com/AKASH331122/Iptv.10
+
+### jahidulislam7447/iptv
+- Countries matched: Bangladesh
+- Last repository update: 2026-04-29T02:31:17Z
+- Stars: 1
+- Description: Best BDIX IPTV
+- Repository: https://github.com/jahidulislam7447/iptv
+
+### nikhil80roy/BDIXTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-04-28T05:24:11Z
+- Stars: 0
+- Description: iptv
+- Repository: https://github.com/nikhil80roy/BDIXTV
+
+### forashm/freeBanglaIPTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-04-04T14:35:27Z
+- Stars: 0
+- Description: A collection of free to air Bengali (Bangla) channels in the UK as an m3u link
+- Repository: https://github.com/forashm/freeBanglaIPTV
+
+### taukir007/TV-Playlists
+- Countries matched: Bangladesh
+- Last repository update: 2026-02-25T07:52:53Z
+- Stars: 1
+- Description: M3U8 playlist of various live TV channels (Bangla, Hindi, Sports). Requires BDIX/specific ISP access.
+- Repository: https://github.com/taukir007/TV-Playlists
+
+### SparkLinkBD/IPTV-BDIX
+- Countries matched: Bangladesh
+- Last repository update: 2026-02-20T15:27:55Z
+- Stars: 1
+- Description: BDIX
+- Repository: https://github.com/SparkLinkBD/IPTV-BDIX
+
+### vkrml/IPTV-Filters
+- Countries matched: India
+- Last repository update: 2026-02-02T12:39:05Z
+- Stars: 0
+- Description: This is a repo, that fetch from all the playlists and creates one perfect playlist for you, but only Indian.
+- Repository: https://github.com/vkrml/IPTV-Filters
 
 ## Unknown channel
 - Candidate channel: Asian TV
@@ -871,8 +1105,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_500)
+- Approval: DO_NOT_APPROVE
 
 ## Unknown channel
 - Candidate channel: ATN Bangla
@@ -895,8 +1129,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Unknown channel
 - Candidate channel: Bangla TV
@@ -975,32 +1209,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: Boishakhi TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: Boishakhi TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: Boishakhi TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/tracks-v1a1/mono.ts.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Unknown channel
 - Candidate channel: BTV National
@@ -1017,46 +1227,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stream URL: https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8
 - Probe: FAILED (ValueError)
 - Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: Channel 1
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Channel 1
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Channel 52
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/channel52/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Channel 52
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Channel 52
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel25usa.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
 
 ## Unknown channel
 - Candidate channel: Channel 9
@@ -1095,8 +1265,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Unknown channel
 - Candidate channel: Channel I
@@ -1219,54 +1389,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Approval: DO_NOT_APPROVE
 
 ## Unknown channel
-- Candidate channel: Ekattor TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Ekattor TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/EWDrV5Qskaeryhajhjhjh/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: Ekattor TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: Ekhon TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Ekhon TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Ekhon TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Unknown channel
 - Candidate channel: G Series Drama
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
@@ -1279,64 +1401,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://vods2.aynaott.com/gseriesDrama/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: G TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: G TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: G TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app.ncare.live/live-orgin/gazibdz.stream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: G TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Independent TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://premiumtvs.space/live/YqXTywueEV/damp2purchase/423.ts
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: Independent TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Independent TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
 
 ## Unknown channel
 - Candidate channel: Jago News 24
@@ -1363,44 +1429,12 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Approval: PENDING_MANUAL_REVIEW
 
 ## Unknown channel
-- Candidate channel: Jalsha Bangla BD
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://dish.porosh.com.bd/hls/jalshabangla.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Jamuna TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Jamuna TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: Jamuna TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/KGdZEdA7qzsdtjusdrjhadjhdh/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Unknown channel
 - Candidate channel: Jonmo Bhumi TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/tracks-v1a1/mono.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Unknown channel
 - Candidate channel: Maasranga TV
@@ -1447,8 +1481,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://live.playmax.live/matribhumi/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Unknown channel
 - Candidate channel: Matribhumi TV
@@ -1463,64 +1497,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Mohona TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Mohona TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Mohona TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8
-- Probe: FAILED (http_404)
+- Probe: FAILED (http_500)
 - Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: Mohona TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/tracks-v1a1/mono.ts.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: Movie Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://alvetv.com/moviebanglatv/8080/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Movie Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Unknown channel
-- Candidate channel: Movie Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
 
 ## Unknown channel
 - Candidate channel: Music Bangla
@@ -1551,16 +1529,16 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_500)
+- Approval: DO_NOT_APPROVE
 
 ## Unknown channel
 - Candidate channel: My TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
-- Probe: FAILED (http_500)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Unknown channel
 - Candidate channel: My TV
@@ -1569,14 +1547,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stream URL: https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
-
-## Unknown channel
-- Candidate channel: News 21 Bangla TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.190.133.68:1935/news21live/live/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
 
 ## Unknown channel
 - Candidate channel: News 24
@@ -1603,34 +1573,578 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Approval: DO_NOT_APPROVE
 
 ## Unknown channel
-- Candidate channel: Nexus TV
+- Candidate channel: SA TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
+- Stream URL: https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
 ## Unknown channel
-- Candidate channel: Nexus TV
+- Candidate channel: SA TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://premiumtvs.space/live/YqXTywueEV/damp2purchase/411.ts
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
+- Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Unknown channel
-- Candidate channel: Nexus TV
+- Candidate channel: SA TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
+- Stream URL: https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: SA TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
 ## Unknown channel
-- Candidate channel: Nexus TV
+- Candidate channel: Sangsad TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8
+- Stream URL: https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Vision 24
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/vision24.stream/tracks-v1a1/mono.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: Cinema (Russia)
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Barbie and Friends
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://d1xqdnwy1bo05f.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/barb.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: ATN Bangla
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://tvsen5.aynascope.net/atnbangla/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Bangla TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://116.204.149.16/banglatv/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Deepto TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/47.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: BTV National
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://btv.hridoytv-channel.workers.dev/btv.m3u8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: BTV News
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://btv.hridoytv-channel.workers.dev/news.m3u8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Channel I
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/42.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: DBC News
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/41.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: DBC News
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Duronto TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://103.135.253.32:8080/DORONTU-TV/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Duronto TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/55.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Jago News 24
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://iptvlive.ahmed-bd-org.workers.dev/jago-news-24-1/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Maasranga TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://116.204.149.16/maasranga/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Maasranga TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/45.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Maasranga TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://tvsen5.aynascope.net/maasrangatv/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Maasranga TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://mtv.sunplex.live/MAASRANGA/tracks-v1a1/mono.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: My TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://116.204.149.16/mytv/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: SA TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: http://116.204.149.16/satv/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: SA TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://iptvlive.ahmed-bd-org.workers.dev/sa-tv-1/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: SA TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: Duronto TV KB
+- Repository: Mrbotrx/BDXI_KB
+- Playlist file: https://github.com/Mrbotrx/BDXI_KB/blob/main/playlists/BDXI.m3u8
+- Stream URL: https://box.bbaria.net/DurontoTV/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Asian TV
+- Repository: time2shine/Rokon-IPTV
+- Playlist file: https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u
+- Stream URL: https://ay-obiram.emonsa4.workers.dev/asian-tv.m3u8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: ATN Bangla
+- Repository: time2shine/Rokon-IPTV
+- Playlist file: https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u
+- Stream URL: https://ay-obiram.emonsa4.workers.dev/atn-bangla.m3u8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Bangla TV
+- Repository: time2shine/Rokon-IPTV
+- Playlist file: https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u
+- Stream URL: https://ay-obiram.emonsa4.workers.dev/bangla-tv.m3u8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Bijoy TV
+- Repository: time2shine/Rokon-IPTV
+- Playlist file: https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u
+- Stream URL: https://ay-obiram.emonsa4.workers.dev/bijoy-tv.m3u8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Channel i
+- Repository: time2shine/Rokon-IPTV
+- Playlist file: https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u
+- Stream URL: https://ay-obiram.emonsa4.workers.dev/channel-i.m3u8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: DBC News HD
+- Repository: time2shine/Rokon-IPTV
+- Playlist file: https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u
+- Stream URL: https://ay-obiram.emonsa4.workers.dev/dbc-news.m3u8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Matribhumi TV
+- Repository: time2shine/Rokon-IPTV
+- Playlist file: https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u
+- Stream URL: http://27.124.71.27/T-Sports/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: News24 BD
+- Repository: time2shine/Rokon-IPTV
+- Playlist file: https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u
+- Stream URL: https://ay-obiram.emonsa4.workers.dev/news-24-bd.m3u8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Asian TV [Backup 1]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: https://stream.ottplus.live/live/asian_tv_abr/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Asian TV [Backup 2]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/asian-test-sample-ok-d.stream/tracks-v1a1/mono.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Bangla TV [Backup 1]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: Bijoy TV
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: https://stream.ottplus.live/live/bijoy_tv_abr/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Bijoy TV [Backup 2]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: https://drk6xq0vhn.gpcdn.net/live/bijoy_tv_abr/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Deepto TV [Backup 1]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: https://byphdgllyk.gpcdn.net/hls/deeptotv/0_1/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Deepto TV [Backup 2]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: https://byphdgllyk.gpcdn.net/hls/DeeptoTV/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Channel 9
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: http://1204786.01739.aquafina.live/live/YqXTywueEV/damp2purchase/434.ts?token=ShJcU0BbQQNHCwcJA1QAXwECBAdVAAIDVwFWD1cAAVZSVQVWCgNVD1MbGBpEF0dcWF1vWQIXXlUCVk4VEBdWQG5ZUBAJEVILVQ0DAAFBGRtNWV1VRA9VVglbWgVdUgYLHRJEW1cRWRtdCQwMD1UXFRtVSEQDRwoAXT0GUhMNUFcTClpHX19PGwpXa1xSDlRXXRIKElYXSENYERIVX0ZhXVNZFh4RUQpNF1hAXRVZFwgPCQMSShcHDkQMFkUcRgkQc3QWHhFWG00AV0dRWA0XAxtEQxJKFw0SbhAHRBEWVlNcVUYQCRFTG0kbWVlPPFZWV15VUxJcCw9CQFgVVEYfEFxfWltHXBFmFVBQGg1BAgEKBRIcREARCFVAWBVSBQcBUAQBBQAKBQBdX1EPAVoGDAoIAQECA1VZUwMGBkcZ
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Channel 9 [Backup 1]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: http://103.141.70.136:8080/auth/egENFXAABLJfSQM3xEtuxnpt9TnpjzEE9Ts0Q4XUKZoVADzw_MZj5ii1qtmVpa5eL_tPWi3YR_z6xIj-kmvxp0zNeyOG1o0JcwEuFgYWGMN_ijkU0MtCvcCV_Co7J6xmMr0QPALHlHVg3ki1AI0ReSWATN5XCJDc4-i8Z3U1v2NvLMHROx-_mo0Uxg_wXWwbR7llGKpysm0SfBkYTb1ntTbykaL7gx17X_ivTdTPqTo8q2MxyjF-90yrtHn90qW7zuiuwfke0Me2JinliR6Jj1w2QZ-OfXolvwwcJ4rJLZGYLpVguPDKYsNOGfGQltwtq9bNqTrwpbOkHaB7cslqElE8TcCz4MUsjjI4ykozGTIVMz0tK-TqnRLWZ2LZFcJxhlzmXw438EdTMh5Id2_v0D1zo0c2Lu_1YQQsJ8VdQl5AWc12mZy6te76ZdGd8iU-hZtSX12tJc1OOBhWJJ45IDE6Gv_zpMDGUmlyi_RRkboy-i8Vt2wjpOTAchfo-p_CtpxGc2OFpo1PkCxFbB_bB8NW_jUEkdmeI4BLCdLDn1LZ9gKoBu6P0G_H3JPcb8s7DVHDiohMr7VzxxDgG0yiXQ
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Desh TV [Backup 1]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: https://stream.ottplus.live/live/desh_tv_abr/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Maasranga TV [Backup 2]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: http://1204786.01744.aquafina.live/live/YqXTywueEV/damp2purchase/1036.ts?token=ShJcU0BbQQNHAQNZVFtXAAEBB1JWV1VTCFcBVgcCVgACAFFXBVZQDwQbGBpEF0dcWF1vWQIXXlABUVQbRxFAV0NvXVYRCUEIVwkADw9VFxUbRFldAxdeUAZaWw9XXQoHBhwWQlpXQQNHCwMOAVYHCRscElUeQQETXwMOaAEBRVtSVRYIXUYPVUkbW1ZoB1BUWF5UElwXVEMdQAtEFUYJEGNfVlsRH0FbDE1GWUMGFwMbCAIDUBdIQ1INF1kRFkoQCxJ2dhEfQVwdTVFWRApaVxsKEkQVF0hDWBE9RQAXR0BUUVlXQRFZG1UbGBpaAk1mWl9eXgNWEAheDBEVX0YCEB0SWV1dWhdWF2ZEUVNBDxsMBwgGRBlGFEQLBhVfRgFRVQcGBAUFAAkBCAVcAFMDXF8EVglQAgdWBwcBBFcGEU8=
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: My Tv [Backup 1]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: My TV [Backup 2]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/tracks-v1a1/mono.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: News 24 [Backup 1]
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
+- Stream URL: https://tv.balkanweb.com/news24/livestream/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: Duronto TV
+- Repository: IMAN-Py/open-tv-atlas
+- Playlist file: https://github.com/IMAN-Py/open-tv-atlas/blob/main/categories/kids.m3u
+- Stream URL: https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8
+- Probe: FAILED (TimeoutError)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Ayna TV
+- Repository: shibli-mahmud/my-bdix-playlist
+- Playlist file: https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u
+- Stream URL: https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayanatv.stream/tracks-v1a1/mono.m3u8?wmsAuthSign=
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Banglar Kontho 24
+- Repository: shibli-mahmud/my-bdix-playlist
+- Playlist file: https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u
+- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: DBC News
+- Repository: shibli-mahmud/my-bdix-playlist
+- Playlist file: https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u
+- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: Desh Bangla TV
+- Repository: shibli-mahmud/my-bdix-playlist
+- Playlist file: https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u
+- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/playlist.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Desh TV
+- Repository: shibli-mahmud/my-bdix-playlist
+- Playlist file: https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u
+- Stream URL: https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Jago News 24
+- Repository: shibli-mahmud/my-bdix-playlist
+- Playlist file: https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u
+- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jagonews24.stream/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: JonmoBhumi TV
+- Repository: shibli-mahmud/my-bdix-playlist
+- Playlist file: https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u
+- Stream URL: https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: My TV
+- Repository: shibli-mahmud/my-bdix-playlist
+- Playlist file: https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u
+- Stream URL: https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: ATN Bangla
+- Repository: TariqueRahman/bangladesh-iptv-live-tv
+- Playlist file: https://github.com/TariqueRahman/bangladesh-iptv-live-tv/blob/main/South_Asian_Live_TV_US.m3u
+- Stream URL: https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: BTV News HD
+- Repository: TariqueRahman/bangladesh-iptv-live-tv
+- Playlist file: https://github.com/TariqueRahman/bangladesh-iptv-live-tv/blob/main/South_Asian_Live_TV_US.m3u
+- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/btv_world_720/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: Asian TV
+- Repository: lokmancu/IPTV-BDIX
+- Playlist file: https://github.com/lokmancu/IPTV-BDIX/blob/main/Favorite_TV_Channels_EPG.m3u
+- Stream URL: https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e4293f68c5bc8aa8e6ac3e088ca754f4
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: ATN Bangla
+- Repository: lokmancu/IPTV-BDIX
+- Playlist file: https://github.com/lokmancu/IPTV-BDIX/blob/main/Favorite_TV_Channels_EPG.m3u
+- Stream URL: https://tvsen5.aynaott.com/atnbangla/index.m3u8?e=1784102561&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a4c195d9bcdfa5daa8df1dfd6b28455b
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Bangla TV
+- Repository: lokmancu/IPTV-BDIX
+- Playlist file: https://github.com/lokmancu/IPTV-BDIX/blob/main/Favorite_TV_Channels_EPG.m3u
+- Stream URL: https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8?e=1784102569&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=fb1f6e0c49c7406611ea2bbd605ed275
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Bijoy TV
+- Repository: lokmancu/IPTV-BDIX
+- Playlist file: https://github.com/lokmancu/IPTV-BDIX/blob/main/Favorite_TV_Channels_EPG.m3u
+- Stream URL: https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8?e=1784102572&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e11a2b199c36c7359982e55ec018196d
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Deepto TV
+- Repository: lokmancu/IPTV-BDIX
+- Playlist file: https://github.com/lokmancu/IPTV-BDIX/blob/main/Favorite_TV_Channels_EPG.m3u
+- Stream URL: https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=89a6bfdee0a7ecb358080b2c44f18b41
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: Channel i
+- Repository: lokmancu/IPTV-BDIX
+- Playlist file: https://github.com/lokmancu/IPTV-BDIX/blob/main/Favorite_TV_Channels_EPG.m3u
+- Stream URL: https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8?e=1784102558&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=1b6ef0107d8addd36bcab3ca1175877a
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: DBC News
+- Repository: lokmancu/IPTV-BDIX
+- Playlist file: https://github.com/lokmancu/IPTV-BDIX/blob/main/Favorite_TV_Channels_EPG.m3u
+- Stream URL: https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/tracks-v1a1/mono.ts.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: Duronto TV
+- Repository: lokmancu/IPTV-BDIX
+- Playlist file: https://github.com/lokmancu/IPTV-BDIX/blob/main/Favorite_TV_Channels_EPG.m3u
+- Stream URL: https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Unknown channel
+- Candidate channel: Maasranga TV
+- Repository: lokmancu/IPTV-BDIX
+- Playlist file: https://github.com/lokmancu/IPTV-BDIX/blob/main/Favorite_TV_Channels_EPG.m3u
+- Stream URL: https://tvsen5.aynaott.com/maasrangatv/index.m3u8?e=1784102562&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=2044540ee613d44b1175f2885b2ab1ee
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: My TV
+- Repository: lokmancu/IPTV-BDIX
+- Playlist file: https://github.com/lokmancu/IPTV-BDIX/blob/main/Favorite_TV_Channels_EPG.m3u
+- Stream URL: https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8?e=1784102573&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ae3f9c12e1d065b5ae78d27fb2e192fc
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Unknown channel
+- Candidate channel: SA TV
+- Repository: lokmancu/IPTV-BDIX
+- Playlist file: https://github.com/lokmancu/IPTV-BDIX/blob/main/Favorite_TV_Channels_EPG.m3u
+- Stream URL: https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8?e=1784102564&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ed25297bf867135d78cb6ad3e1c2b495
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
@@ -1638,4 +2152,13 @@ These are repository leads, not verified stream sources. Check the repository's 
 - https://doubo.tv/en/playlists/: website_or_topic_requires_manual_playlist_endpoint_review
 - https://mitthu786.github.io/tvepg/: website_or_topic_requires_manual_playlist_endpoint_review
 - https://github.com/topics/tv-channels: website_or_topic_requires_manual_playlist_endpoint_review
+
+## Scan errors
+- {'repository': 'precisionmanuf-netizen/indian-iptv-service-guide', 'reason': 'HTTPError'}
+- {'repository': 'salmansmt24-cell/bdix-iptv-portal', 'reason': 'HTTPError'}
+- {'repository': 'rajasekharburri/india-global-iptv', 'reason': 'HTTPError'}
+- {'repository': 'vikranth1845/Iptv-india', 'reason': 'HTTPError'}
+- {'repository': 'godwinabraham314-create/india-iptv-playlist', 'reason': 'HTTPError'}
+- {'repository': 'vickyraj0315/Indian-iptv', 'reason': 'HTTPError'}
+- {'repository': 'laymantitu/ajwadmuntaha', 'reason': 'HTTPError'}
 
