@@ -12,7 +12,7 @@ from email.message import EmailMessage
 from datetime import datetime, timezone
 
 TARGET_URL = os.getenv("PLAYON_SITE_URL", "https://playon-2-0.pages.dev/")
-PROXY_URL = os.getenv("PLAYON_PROXY_URL", "https://gentle-dawn-5afd.avijeetroy072.workers.dev/")
+PROXY_URL = os.getenv("PLAYON_PROXY_URL", "https://playon-custom-stream-proxy.playon2.workers.dev/")
 INCIDENT_TITLES = {
     "website": "[PlayON Monitor] Website availability incident",
     "proxy": "[PlayON Monitor] Stream Proxy availability incident",
