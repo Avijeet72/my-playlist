@@ -299,7 +299,13 @@ def main():
         "generated_at_utc": now, "target_note": target_note,
         "discovery_scope": ["Bangladesh", "India"],
         "discovery_method": "GitHub public repository search sorted by most recently updated; results are leads, not verified or endorsed sources.",
-        "missing_channels_detected": len(missing), "repositories_discovered": len(specs),\n        "target_server_playlists": target_sources_scanned,\n        "target_server_playlist_errors": target_source_errors,\n        "repositories_selected_for_scan": min(len(specs), MAX_REPOSITORIES_TO_SCAN),\n        "repository_scan_limit": MAX_REPOSITORIES_TO_SCAN,\n        "playlist_file_scan_limit": MAX_TOTAL_FILES,\n        "candidate_probe_limit": MAX_CANDIDATES_TO_PROBE,
+        "missing_channels_detected": len(missing), "repositories_discovered": len(specs),
+        "target_server_playlists": target_sources_scanned,
+        "target_server_playlist_errors": target_source_errors,
+        "repositories_selected_for_scan": min(len(specs), MAX_REPOSITORIES_TO_SCAN),
+        "repository_scan_limit": MAX_REPOSITORIES_TO_SCAN,
+        "playlist_file_scan_limit": MAX_TOTAL_FILES,
+        "candidate_probe_limit": MAX_CANDIDATES_TO_PROBE,
         "new_repository_discoveries": len(discovered_repositories),
         "discovered_repositories": discovered_repositories,
         "playlist_files_scanned": files_scanned, "candidate_count": len(candidates),
@@ -309,13 +315,16 @@ def main():
     }
     (REPORTS / "alternative-sources-latest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     md = ["# PlayON Alternative Source Discovery Report", "", f"- Generated: {now}",
-          f"- Target channels across configured servers: {len(missing)}", f"- Repositories discovered: {len(specs)}",\n          f"- Repositories selected for scan: {min(len(specs), MAX_REPOSITORIES_TO_SCAN)}",\n          f"- Playlist-file scan limit: {MAX_TOTAL_FILES}", f"- Candidate probe limit: {MAX_CANDIDATES_TO_PROBE",
-          f"- Configured target playlists loaded: {len(target_sources_scanned)}",\n          f"- Playlist files scanned: {files_scanned}", f"- Candidate URLs: {len(candidates)}",
+          f"- Target channels across configured servers: {len(missing)}", f"- Repositories discovered: {len(specs)}",
+          f"- Repositories selected for scan: {min(len(specs), MAX_REPOSITORIES_TO_SCAN)}",
+          f"- Playlist-file scan limit: {MAX_TOTAL_FILES}", f"- Candidate probe limit: {MAX_CANDIDATES_TO_PROBE}",
+          f"- Configured target playlists loaded: {len(target_sources_scanned)}",
+          f"- Playlist files scanned: {files_scanned}", f"- Candidate URLs: {len(candidates)}",
           f"- Passed initial HTTP/HLS probe: {report['probe_passed_count']}", "",
           f"Target identification: {target_note}", "",
           "> Probe success is not a guarantee of full playback or authorization. Manual review is required. Nothing is pushed automatically.", ""]
     if not missing:
-        md += ["## No target channels identified", "A backup created by the existing checker is required to compare removed entries with the current playlist.", ""]
+        md += ["Current configured server playlists are the discovery targets; no historical backup is required.", ""]
     if discovered_repositories:
         md += ["## Newly discovered Bangladesh / India repositories",
                "These are repository leads, not verified stream sources. Check the repository's license, update workflow, and stream permissions before use.", ""]
