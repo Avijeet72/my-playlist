@@ -1,6 +1,13 @@
 name: PlayON Smart Channel Speed Checker
 
 on:
+  push:
+    paths:
+      - ".github/workflows/smart-channel-speed-checker.yml"
+      - ".github/scripts/smart_channel_speed_checker.py"
+      - "playon-sources.json"
+      - "temporay.m3u"
+      - "*active.m3u"
   workflow_dispatch:
   schedule:
     # Runs after source discovery and all-server grouping (India local approx :40 each hour).
