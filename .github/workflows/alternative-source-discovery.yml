@@ -38,15 +38,15 @@ jobs:
 
       - name: Run Bangladesh and India source discovery with retries
         env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
           for attempt in 1 2 3; do
-            echo "Discovery attempt \${attempt}/3"
+            echo "Discovery attempt ${attempt}/3"
             if python .github/scripts/alternative_source_discovery.py; then
               exit 0
             fi
-            if [ "\${attempt}" -lt 3 ]; then
+            if [ "${attempt}" -lt 3 ]; then
               echo "Discovery failed; waiting 30 seconds before retry."
               sleep 30
             fi
