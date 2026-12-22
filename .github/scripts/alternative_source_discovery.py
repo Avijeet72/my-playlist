@@ -187,10 +187,8 @@ def main():
     missing, target_note = target_channels()
     specs, skipped, errors = {}, [], []
     discovered_repositories = discover_repositories()
-    for item in discovered_repositories:
-        owner_repo = item["repository"].split("/", 1)
-        if len(owner_repo) == 2:
-            specs[(owner_repo[0], owner_repo[1])] = None
+    profile_sources = []
+    # Prioritize explicitly supplied repositories, then newly discovered country leads.
     for source in config.get("sources", []):
         url = source.get("url", "")
         owner, repo = repo_from_url(url)
@@ -199,18 +197,24 @@ def main():
             ref = parts[3] if len(parts) >= 4 and parts[2] in ("tree", "blob") else None
             specs[(owner, repo)] = ref
         elif source.get("type") == "profile":
-            owner = urllib.parse.urlparse(url).path.strip("/").split("/")[0]
-            if owner:
-                try:
-                    for item in profile_repos(owner):
-                        specs[(owner, item["name"])] = None
-                except Exception as exc:
-                    errors.append({"source": url, "reason": type(exc).__name__})
+            profile_sources.append((url, urllib.parse.urlparse(url).path.strip("/").split("/")[0]))
         else:
             skipped.append({"source": url, "reason": "website_or_topic_requires_manual_playlist_endpoint_review"})
+    for item in discovered_repositories:
+        owner_repo = item["repository"].split("/", 1)
+        if len(owner_repo) == 2:
+            specs.setdefault((owner_repo[0], owner_repo[1]), None)
+    # Profile repositories are lower priority so they do not crowd out country discoveries.
+    for source_url, owner in profile_sources:
+        if owner:
+            try:
+                for item in profile_repos(owner):
+                    specs.setdefault((owner, item["name"]), None)
+            except Exception as exc:
+                errors.append({"source": source_url, "reason": type(exc).__name__})
 
     candidates, files_scanned = [], 0
-    for (owner, repo), ref in list(specs.items())[:100]:
+    for (owner, repo), ref in list(specs.items())[:150]:
         try:
             for path, branch in playlist_files(owner, repo, ref):
                 if files_scanned >= MAX_TOTAL_FILES:
