@@ -145,7 +145,7 @@ def main():
         attr_text=" ".join(attrs)
         playon.append(f'#EXTINF:-1 {attr_text},{clean(c["name"])}')
         for s in c["sources"]:
-            playon.append(f'#PLAYON-SOURCE:{clean(", ".join(s["also_found_on"]))}|{s["url"]}')
+            playon.append(f'#PLAYON-SOURCE:{clean(s["server"])}|{s["url"]}')
             compat.append(f'#EXTINF:-1 {attr_text},{clean(c["name"])} [{clean(s["server"])}]')
             compat.append(s["url"])
 
