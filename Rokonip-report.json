@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-21T22:48:06.779596+00:00",
+  "checked_at_utc": "2026-12-22T04:06:43.229994+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 919,
-  "unavailable": 132,
+  "active": 930,
+  "unavailable": 121,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -54,10 +54,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Global TV HD",
-      "reason": "http_500"
-    },
-    {
       "channel": "Maasranga HD",
       "reason": "http_403"
     },
@@ -80,10 +76,6 @@
     {
       "channel": "Desh Bangla Tv",
       "reason": "http_404"
-    },
-    {
-      "channel": "RTV",
-      "reason": "http_500"
     },
     {
       "channel": "DBC News HD",
@@ -166,10 +158,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
       "channel": "Discover Pakistan",
       "reason": "http_403"
     },
@@ -198,14 +186,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Paramount Network",
-      "reason": "TimeoutError"
-    },
-    {
-      "channel": "Warner Channel",
-      "reason": "http_404"
-    },
-    {
       "channel": "FX TV",
       "reason": "http_403"
     },
@@ -218,10 +198,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Bounce",
-      "reason": "http_404"
-    },
-    {
       "channel": "TBS",
       "reason": "http_403"
     },
@@ -230,7 +206,7 @@
       "reason": "http_403"
     },
     {
-      "channel": "Discovery Channel",
+      "channel": "NACTV",
       "reason": "http_404"
     },
     {
@@ -254,16 +230,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "American Heroes Channel",
-      "reason": "http_404"
-    },
-    {
       "channel": "Investigation Discovery HD",
       "reason": "http_403"
-    },
-    {
-      "channel": "CMT",
-      "reason": "http_404"
     },
     {
       "channel": "Trace Urban",
@@ -274,12 +242,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "MTV Live",
+      "channel": "Music Information Channel",
       "reason": "http_404"
     },
     {
-      "channel": "Music Information Channel",
-      "reason": "http_404"
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
     },
     {
       "channel": "Trace Brazuca",
@@ -300,6 +268,10 @@
     {
       "channel": "Mi Musica Salsa",
       "reason": "URLError"
+    },
+    {
+      "channel": "Radio Punto 9",
+      "reason": "http_404"
     },
     {
       "channel": "Teleritmo",
@@ -378,10 +350,6 @@
       "reason": "http_302"
     },
     {
-      "channel": "Finest TV",
-      "reason": "URLError"
-    },
-    {
       "channel": "Trace Naija",
       "reason": "http_403"
     },
@@ -408,6 +376,38 @@
     {
       "channel": "CBS TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "pix 11",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Fox 5",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Lifetime",
+      "reason": "http_403"
+    },
+    {
+      "channel": "SYFY TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Animal Planet HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Channel News Asia",
+      "reason": "http_403"
+    },
+    {
+      "channel": "MTV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "OTHER | Afroturk TV",
+      "reason": "URLError"
     }
   ]
 }

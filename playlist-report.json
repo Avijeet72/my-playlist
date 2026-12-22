@@ -1,52 +1,36 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-21T22:40:32.766829+00:00",
+  "checked_at_utc": "2026-12-22T03:57:40.345436+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 781,
-  "active": 771,
-  "unavailable": 10,
+  "total": 771,
+  "active": 765,
+  "unavailable": 6,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "9 Plus News KB",
+      "channel": "Thikana",
       "reason": "http_404"
     },
     {
-      "channel": "KBP Times KB",
-      "reason": "URLError"
-    },
-    {
-      "channel": "News Nation 81 KB",
+      "channel": "Mahua Play KB",
       "reason": "http_404"
     },
     {
-      "channel": "TV7 Bharat KB",
+      "channel": "HSTV KB",
       "reason": "http_404"
     },
     {
-      "channel": "Channel WIN KB",
+      "channel": "News J KB",
       "reason": "http_404"
     },
     {
-      "channel": "B4U Kadak KB",
+      "channel": "News 7 Tamil KB",
       "reason": "http_404"
     },
     {
-      "channel": "Media Vision Live TV KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Puthiya Thalaimurai KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Ekamra Bharat Odia KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "One Paschima KB",
+      "channel": "TVN News KB",
       "reason": "http_404"
     }
   ]

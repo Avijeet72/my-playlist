@@ -1,11 +1,11 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-21T22:45:50.224201+00:00",
+  "checked_at_utc": "2026-12-22T04:04:18.786344+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 144,
-  "unavailable": 47,
+  "active": 139,
+  "unavailable": 52,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,16 +26,20 @@
       "reason": "http_404"
     },
     {
-      "channel": "Boomerang (United States) (720p)",
-      "reason": "TimeoutError"
-    },
-    {
       "channel": "Box Kids TV (720p)",
       "reason": "URLError"
     },
     {
+      "channel": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
+      "reason": "http_403"
+    },
+    {
       "channel": "Cartoon Network Asia Thailand",
       "reason": "http_403"
+    },
+    {
+      "channel": "Cartoon Network Latin America South Atlantic (1080p)",
+      "reason": "http_404"
     },
     {
       "channel": "CBeebies (Poland) (576p)",
@@ -71,19 +75,19 @@
     },
     {
       "channel": "God Stands Kids Club TV",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Arabic",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Chinese",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Urdu",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "Gulli Girl (720p)",
@@ -96,6 +100,10 @@
     {
       "channel": "IRIB Omid",
       "reason": "URLError"
+    },
+    {
+      "channel": "JimJam Europe (720p)",
+      "reason": "http_403"
     },
     {
       "channel": "Kapitan Fantastika (1080p)",
@@ -111,6 +119,10 @@
     },
     {
       "channel": "Nick Jr. (Russia) (576p)",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Nick Jr. (United States) (720p)",
       "reason": "http_403"
     },
     {
@@ -144,6 +156,14 @@
     {
       "channel": "O! International (720p)",
       "reason": "http_503"
+    },
+    {
+      "channel": "ON BiBi (1080p)",
+      "reason": "http_525"
+    },
+    {
+      "channel": "ON Kids (720p)",
+      "reason": "http_525"
     },
     {
       "channel": "Pakapaka (1080p)",

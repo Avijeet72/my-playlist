@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-21T22:43:35.399374+00:00",
+  "checked_at_utc": "2026-12-22T04:01:41.810310+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 754,
-  "unavailable": 47,
+  "active": 761,
+  "unavailable": 40,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,6 +26,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "ticker News",
+      "reason": "http_404"
+    },
+    {
       "channel": "EAC News TV",
       "reason": "hls_child_http_200"
     },
@@ -38,24 +42,12 @@
       "reason": "http_504"
     },
     {
-      "channel": "Paramount Network",
+      "channel": "Tunes 6",
       "reason": "http_404"
-    },
-    {
-      "channel": "Bounce",
-      "reason": "TimeoutError"
     },
     {
       "channel": "WTVJ NBC 6",
       "reason": "http_403"
-    },
-    {
-      "channel": "American Heroes Channel",
-      "reason": "http_404"
-    },
-    {
-      "channel": "CMT",
-      "reason": "TimeoutError"
     },
     {
       "channel": "Trace Urban",
@@ -64,10 +56,6 @@
     {
       "channel": "Trace UK",
       "reason": "http_403"
-    },
-    {
-      "channel": "MTV Live",
-      "reason": "http_404"
     },
     {
       "channel": "SCTV11",
@@ -79,10 +67,6 @@
     },
     {
       "channel": "Trace Latina",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Metaleitor TV",
       "reason": "http_403"
     },
     {
@@ -162,10 +146,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Finest TV",
-      "reason": "URLError"
-    },
-    {
       "channel": "Trace Naija",
       "reason": "http_403"
     },
@@ -188,14 +168,6 @@
     {
       "channel": "DBM TV",
       "reason": "http_302"
-    },
-    {
-      "channel": "Outdoor Channel",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Destination America",
-      "reason": "TimeoutError"
     }
   ]
 }

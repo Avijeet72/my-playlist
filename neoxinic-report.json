@@ -1,6 +1,6 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-21T22:44:54.506006+00:00",
+  "checked_at_utc": "2026-12-22T04:03:15.629388+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
@@ -9,10 +9,6 @@
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "7X Music",
-      "reason": "http_404"
-    },
     {
       "channel": "9X Jalwa",
       "reason": "http_502"
@@ -30,6 +26,10 @@
       "reason": "http_502"
     },
     {
+      "channel": "Bharat24",
+      "reason": "http_404"
+    },
+    {
       "channel": "DD Arun Prabha",
       "reason": "http_404"
     },
@@ -42,19 +42,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Gujarat First",
+      "channel": "HSTV",
       "reason": "http_404"
     },
     {
-      "channel": "Media Vision Live TV",
-      "reason": "http_404"
+      "channel": "Mei Alai TV",
+      "reason": "URLError"
     },
     {
-      "channel": "Mediavision TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "NKR TV Kannada",
+      "channel": "News J",
       "reason": "http_404"
     },
     {
@@ -66,15 +62,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "Sandesh News",
-      "reason": "http_404"
-    },
-    {
       "channel": "Steelbird Music",
       "reason": "URLError"
     },
     {
+      "channel": "Tara TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "The Movie Club",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TV7 National",
       "reason": "http_404"
     }
   ]
