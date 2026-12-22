@@ -100,19 +100,30 @@ def norm(value):
 def target_channels():
     if not PLAYLIST.is_file():
         return [], "temporay.m3u was not found"
-    active_urls = {e["url"] for e in parse_entries(PLAYLIST.read_text(encoding="utf-8-sig", errors="replace"))}
+    active_entries = parse_entries(PLAYLIST.read_text(encoding="utf-8-sig", errors="replace"))
+    active_urls = {e["url"] for e in active_entries}
     backups = sorted(BACKUPS.glob("temporay-*.m3u"), key=lambda p: p.stat().st_mtime, reverse=True)
-    if not backups:
-        return [], "No backup exists yet; the scanner needs a backup created by the existing checker."
-    old = parse_entries(backups[0].read_text(encoding="utf-8-sig", errors="replace"))
     missing, seen = [], set()
-    for entry in old:
-        if entry["url"] not in active_urls:
+    if backups:
+        old = parse_entries(backups[0].read_text(encoding="utf-8-sig", errors="replace"))
+        for entry in old:
+            if entry["url"] not in active_urls:
+                key = (norm(entry["tvg_id"]), norm(entry["name"]))
+                if key not in seen:
+                    seen.add(key)
+                    missing.append(entry)
+        comparison_note = f"Compared {backups[0].name} against current temporay.m3u"
+    else:
+        comparison_note = "No historical backup; using current playlist as discovery targets."
+    # If no removed channels are identified, search alternatives for current channels too.
+    if not missing:
+        for entry in active_entries:
             key = (norm(entry["tvg_id"]), norm(entry["name"]))
             if key not in seen:
                 seen.add(key)
                 missing.append(entry)
-    return missing, f"Compared {backups[0].name} against current temporay.m3u"
+        comparison_note += " No removed channels found, so all current channels are used as targets."
+    return missing, comparison_note
 
 def probe(url):
     try:
