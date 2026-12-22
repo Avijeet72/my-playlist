@@ -5,7 +5,6 @@ on:
     paths:
       - ".github/workflows/smart-channel-speed-checker.yml"
       - ".github/scripts/smart_channel_speed_checker.py"
-      - "backupserver4.m3u"
       - "playon-sources.json"
       - "temporay.m3u"
       - "*active.m3u"
