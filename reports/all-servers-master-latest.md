@@ -1,30 +1,29 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-22T17:47:10.388907+00:00
+- Generated UTC: 2026-12-22T21:48:29.055631+00:00
 - Configured sources: 8
-- Source entries: 5677
-- Bangladesh/India discovery candidates loaded: 54
-- Unique URLs found: 2546
-- URLs tested: 2546
+- Source entries: 5599
+- Bangladesh/India discovery candidates loaded: 0
+- Unique URLs found: 2497
+- URLs tested: 2497
 - URLs over test cap: 0
-- Passed initial HTTP/HLS probe: 2140
-- Failed: 185
-- Uncertain: 221
+- Passed initial HTTP/HLS probe: 2123
+- Failed: 161
+- Uncertain: 213
 - Skipped private/local: 0
-- Grouped channels: 2008
-- Channels with multiple sources: 115
-- Sources retained in grouped output: 2140
+- Grouped channels: 2007
+- Channels with multiple sources: 107
+- Sources retained in grouped output: 2123
 
 ## Per-server scan
-- **PlayON** (Active-PlayON.m3u): LOADED; entries: 759
-- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 576
-- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 755
-- **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 495
-- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 140
-- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 922
-- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 707
-- **Temporary current playlist** (temporay.m3u): LOADED; entries: 1269
-- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 54
+- **PlayON** (Active-PlayON.m3u): LOADED; entries: 753
+- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 579
+- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 751
+- **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 494
+- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 136
+- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 916
+- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 709
+- **Temporary current playlist** (temporay.m3u): LOADED; entries: 1261
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
