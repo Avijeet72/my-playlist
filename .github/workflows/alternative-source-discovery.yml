@@ -1,6 +1,11 @@
 name: PlayON Alternative Source Discovery
 
 on:
+  push:
+    paths:
+      - ".github/workflows/alternative-source-discovery.yml"
+      - ".github/scripts/alternative_source_discovery.py"
+      - "alternative-source-catalog.json"
   schedule:
     - cron: "47 * * * *"
   workflow_dispatch:
