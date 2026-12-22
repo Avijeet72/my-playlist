@@ -1,0 +1,53 @@
+name: PlayON Smart Channel Speed Checker
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Runs after source discovery and all-server grouping (India local approx :40 each hour).
+    - cron: "10 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playon-smart-channel-speed-checker
+  cancel-in-progress: false
+
+jobs:
+  speed-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Check out playlist repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Measure source response speed and rank channel backups
+        run: python .github/scripts/smart_channel_speed_checker.py
+
+      - name: Commit candidate playlist and reports only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add smart-speed-ranked-candidates.m3u reports/smart-channel-speed-latest.json reports/smart-channel-speed-latest.md
+          if git diff --cached --quiet; then
+            echo "No speed report changes."
+            exit 0
+          fi
+          git commit -m "Update PlayON smart channel speed ranking"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push race detected; retrying in 10 seconds."
+            sleep 10
+          done
+          exit 1
