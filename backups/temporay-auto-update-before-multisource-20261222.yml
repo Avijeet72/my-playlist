@@ -1,0 +1,47 @@
+name: Temporary Playlist Auto Update
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: temporay-playlist-update
+  cancel-in-progress: false
+
+jobs:
+  check-playlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install checker dependency
+        run: python -m pip install requests
+
+      - name: Check playlist and create backup/report
+        run: python scripts/temporay_playlist_checker.py
+
+      - name: Commit playlist, backup and report
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Auto-check temporary playlist"
+            git push origin main
+          else
+            echo "No playlist changes to commit."
+          fi
