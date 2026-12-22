@@ -96,7 +96,7 @@ def notify_email(subject, message):
     if not all([host, user, password, recipient, sender]):
         print("Email alert skipped: SMTP_HOST, SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO secrets required.")
         return
-    port = int(os.getenv("SMTP_PORT", "587"))
+    port = int(os.getenv("SMTP_PORT") or "587")
     mail = EmailMessage()
     mail["Subject"], mail["From"], mail["To"] = subject, sender, recipient
     mail.set_content(message)
