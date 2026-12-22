@@ -2,6 +2,12 @@ name: PlayON Reliability Monitor
 
 on:
   workflow_dispatch:
+    inputs:
+      test_telegram:
+        description: 'Send a one-time Telegram test message'
+        required: false
+        type: boolean
+        default: false
   schedule:
     # Every 5 minutes; GitHub-hosted scheduling is best-effort.
     - cron: "*/5 * * * *"
@@ -33,6 +39,35 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Send one-time Telegram test message
+        if: ${{ inputs.test_telegram == true }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os, sys, urllib.parse, urllib.request
+          token = os.getenv('TELEGRAM_BOT_TOKEN', '')
+          chat_id = os.getenv('TELEGRAM_CHAT_ID', '')
+          if not token or not chat_id:
+              print('Telegram secrets are missing; test cannot be sent.')
+              sys.exit(1)
+          data = urllib.parse.urlencode({
+              'chat_id': chat_id,
+              'text': '✅ PlayON Reliability Monitor: Telegram test successful. Alerts are connected.'
+          }).encode()
+          req = urllib.request.Request(
+              f'https://api.telegram.org/bot{token}/sendMessage',
+              data=data,
+              headers={'Content-Type': 'application/x-www-form-urlencoded'}
+          )
+          with urllib.request.urlopen(req, timeout=20) as response:
+              result = response.read().decode()
+              print(result)
+              if response.status != 200 or '"ok":true' not in result:
+                  sys.exit(1)
+          PY
 
       - name: Check PlayON Pages and manage incident state
         env:
