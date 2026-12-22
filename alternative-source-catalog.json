@@ -216,6 +216,31 @@
     {
       "url": "https://github.com/shiptv75/SHIPTV",
       "type": "repository"
+    },
+    {
+      "url": "https://github.com/ashik4u/mrgify-clean",
+      "type": "repository",
+      "note": "Bangladesh BDIX playlist mirror/cleaner. README documents GitHub Actions hourly refresh from abusaeeidx/Mrgify-BDIX-IPTV. Derivative of an existing catalog source, so deduplicate stream URLs and do not count it as an independent upstream.",
+      "review_status": "candidate_report_only",
+      "update_claim": "hourly automation documented",
+      "rights_review": "required"
+    },
+    {
+      "url": "https://github.com/SC-MX02/IPTV-BD",
+      "type": "repository",
+      "note": "Bangladesh-focused playlist collection with direct M3U link. Recent public activity observed; automatic update schedule not established from available evidence.",
+      "review_status": "candidate_report_only",
+      "update_claim": "recent activity observed; schedule unverified",
+      "rights_review": "required"
+    },
+    {
+      "url": "https://github.com/taukir007/TV-Playlists",
+      "type": "repository",
+      "note": "Bangla/Hindi/Sports playlist; README says streams use private BDIX/local ISP addresses (172.16.x.x), so likely unusable outside the relevant Bangladesh ISP network. Keep for metadata discovery only; do not treat HTTP failure from outside BDIX as dead.",
+      "review_status": "candidate_report_only",
+      "update_claim": "update schedule unverified",
+      "network_scope": "Bangladesh BDIX/specific ISP",
+      "rights_review": "required"
     }
   ]
 }
