@@ -226,7 +226,7 @@ def main():
         "channels_with_three_sources": channels_with_three_sources,
         "channels_with_fewer_than_three_sources": channels_with_fewer_than_three_sources,
         "output_tier_counts": output_tier_counts, "tested_tier_counts": tested_tier_counts,
-        "dead_removed": counts["DEAD"],
+        "dead_removed": tested_tier_counts["DEAD"],
         "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Slow=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Slow/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
         "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately."
     }
