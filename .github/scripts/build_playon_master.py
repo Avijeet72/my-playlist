@@ -35,7 +35,7 @@ def parse_temp(text):
         elif ext and line.lower().startswith(("http://", "https://")):
             a = attrs(ext)
             display = ext.rsplit(",", 1)[-1].strip() if "," in ext else a.get("tvg-name", "")
-            rows.append({"attrs": a, "display": display, "key": channel_key({**a, "display": display})})
+            rows.append({"extinf": ext, "attrs": a, "display": display, "key": channel_key({**a, "display": display}), "url": line})
             ext = None
     return rows
 
@@ -133,7 +133,6 @@ def main():
             order[row["key"]] = len(order)
 
     grouped = {}
-    url_seen = set()
     for channel in candidate_channels:
         meta = channel["attrs"]
         key = channel_key({**meta, "display": channel["display"]})
@@ -143,12 +142,27 @@ def main():
                                         "display": channel["display"], "sources": []})
         if not item["attrs"].get("tvg-logo") and meta.get("tvg-logo"):
             item["attrs"]["tvg-logo"] = meta["tvg-logo"]
+        seen = {s["url"].strip() for s in item["sources"]}
         for source in channel["sources"]:
             url = source["url"].strip()
-            if url in url_seen:
-                continue
-            url_seen.add(url)
-            item["sources"].append(source)
+            if url and url not in seen:
+                seen.add(url)
+                item["sources"].append(source)
+
+    # temporay.m3u is both the channel-order reference and a real source list.
+    # Include its tested URLs even when a channel is absent from the all-server candidate file.
+    for row in temp_order:
+        key = row["key"]
+        if not key or not row.get("url"):
+            continue
+        item = grouped.setdefault(key, {
+            "extinf": row["extinf"], "attrs": row["attrs"],
+            "display": row["display"], "sources": []
+        })
+        seen = {s["url"].strip() for s in item["sources"]}
+        url = row["url"].strip()
+        if url not in seen:
+            item["sources"].append({"server": "Temporary current playlist", "url": url})
 
     jobs = []
     for key, channel in grouped.items():
@@ -221,14 +235,18 @@ def main():
     OUT.write_text("\n".join(output) + "\n", encoding="utf-8")
     report = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
-        "channel_count": len(ordered_keys), "channels_in_temporay_order": sum(k in order for k in ordered_keys),
+        "channel_count": sum(bool(tested.get(k)) and any(r["tier"] != "DEAD" for r in tested[k]) for k in ordered_keys),
+        "candidate_channel_count": len(ordered_keys),
+        "channels_in_temporay_order": sum(k in order for k in ordered_keys),
+        "channels_without_kept_sources": sum(not any(r["tier"] != "DEAD" for r in tested.get(k, [])) for k in ordered_keys),
         "tested_urls": len(jobs), "kept_urls": kept_urls,
         "channels_with_three_sources": channels_with_three_sources,
         "channels_with_fewer_than_three_sources": channels_with_fewer_than_three_sources,
         "output_tier_counts": output_tier_counts, "tested_tier_counts": tested_tier_counts,
         "dead_removed": tested_tier_counts["DEAD"],
         "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Slow=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Slow/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
-        "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately."
+        "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
+        "temporary_playlist_sources_included": True
     }
     REPORT.parent.mkdir(exist_ok=True)
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
