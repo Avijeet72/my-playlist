@@ -43,4 +43,5 @@ jobs:
             exit 0
           fi
           git commit -m "Group same channels into multi-source master"
-          git push origin main
+          git pull --rebase origin main
+          git push origin HEAD:main
