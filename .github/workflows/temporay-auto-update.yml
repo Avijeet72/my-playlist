@@ -1,6 +1,11 @@
-name: Temporary Playlist Auto Update
+name: Temporary Playlist Multi-Source Auto Ranking
 
 on:
+  push:
+    paths:
+      - ".github/workflows/temporay-auto-update.yml"
+      - "scripts/temporay_playlist_ranker.py"
+      - "temporay.m3u"
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
@@ -13,9 +18,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  check-playlist:
+  rank-playlist:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -28,20 +33,25 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install checker dependency
-        run: python -m pip install requests
+      - name: Group channels, test every URL, rank sources and create report
+        run: python scripts/temporay_playlist_ranker.py
 
-      - name: Check playlist and create backup/report
-        run: python scripts/temporay_playlist_checker.py
-
-      - name: Commit playlist, backup and report
+      - name: Commit ranked playlist, backups and reports
         run: |
-          if [[ -n "$(git status --porcelain)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A
-            git commit -m "Auto-check temporary playlist"
-            git push origin main
-          else
-            echo "No playlist changes to commit."
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add temporay.m3u backups/ reports/temporay-latest.json reports/temporay-latest.md
+          if git diff --cached --quiet; then
+            echo "No playlist or report changes."
+            exit 0
           fi
+          git commit -m "Rank temporary playlist multi-source URLs"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push race detected; retrying in 10 seconds."
+            sleep 10
+          done
+          exit 1
