@@ -251,6 +251,8 @@ def main():
     now = datetime.now(timezone.utc).isoformat()
     report = {
         "generated_at_utc": now, "target_note": target_note,
+        "discovery_scope": ["Bangladesh", "India"],
+        "discovery_method": "GitHub public repository search sorted by most recently updated; results are leads, not verified or endorsed sources.",
         "missing_channels_detected": len(missing), "repositories_discovered": len(specs),
         "new_repository_discoveries": len(discovered_repositories),
         "discovered_repositories": discovered_repositories,
@@ -289,7 +291,7 @@ def main():
     if errors:
         md += ["## Scan errors"] + [f"- {x}" for x in errors[:50]] + [""]
     (REPORTS / "alternative-sources-latest.md").write_text("\n".join(md) + "\n", encoding="utf-8")
-    print(f"Discovery complete: {len(missing)} target channels; {files_scanned} playlist files; {len(candidates)} candidates; {report['probe_passed_count']} passed probe.")
+    print(f"Discovery complete: {len(discovered_repositories)} new Bangladesh/India repository leads; {len(missing)} target channels; {files_scanned} playlist files; {len(candidates)} stream candidates; {report['probe_passed_count']} passed probe.")
 
 if __name__ == "__main__":
     main()
