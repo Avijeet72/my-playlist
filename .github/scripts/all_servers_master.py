@@ -94,6 +94,66 @@ def main():
         except Exception as e:
             source_report.append({"server":server,"file":path,"status":"LOAD_FAILED","error":type(e).__name__,"url":url})
 
+    # Add freshly discovered Bangladesh/India alternatives as lower-priority candidates.
+    # These remain pending manual review and are never written into active playlists.
+    discovery_candidates_loaded = 0
+    discovery_path = ROOT/"reports"/"alternative-sources-latest.json"
+    try:
+        discovery_report = json.loads(discovery_path.read_text(encoding="utf-8"))
+        for candidate in discovery_report.get("candidates", []):
+            if not candidate.get("probe_passed"):
+                continue
+            stream_url = candidate.get("stream_url", "").strip()
+            channel_name = candidate.get("candidate_channel") or candidate.get("channel") or ""
+            if not stream_url.lower().startswith(("http://", "https://")) or not channel_name:
+                continue
+            countries = candidate.get("source_countries") or []
+            country = countries[0] if countries else (
+                "Bangladesh" if candidate.get("candidate_tvg_id", "").lower().endswith(".bd")
+                else "India" if candidate.get("candidate_tvg_id", "").lower().endswith(".in")
+                else "Unclassified"
+            )
+            repository = candidate.get("source_repository", "unknown repository")
+            source_label = f"Discovery {country}: {repository}"
+            entries.append({
+                "name": channel_name,
+                "tvg_id": candidate.get("candidate_tvg_id", ""),
+                "tvg_name": channel_name,
+                "logo": "",
+                "group": f"{country} Discovery Candidate",
+                "url": stream_url,
+                "server": source_label,
+                "discovery_source": {
+                    "countries": countries or [country],
+                    "repository": repository,
+                    "source_file": candidate.get("source_file_url", ""),
+                    "approval_status": candidate.get("approval_status", "PENDING_MANUAL_REVIEW")
+                }
+            })
+            discovery_candidates_loaded += 1
+        if discovery_candidates_loaded:
+            source_report.append({
+                "server": "Bangladesh/India discovery candidates",
+                "file": "reports/alternative-sources-latest.json",
+                "status": "LOADED",
+                "entries": discovery_candidates_loaded
+            })
+    except FileNotFoundError:
+        source_report.append({
+            "server": "Bangladesh/India discovery candidates",
+            "file": "reports/alternative-sources-latest.json",
+            "status": "NOT_YET_AVAILABLE",
+            "entries": 0
+        })
+    except Exception as error:
+        source_report.append({
+            "server": "Bangladesh/India discovery candidates",
+            "file": "reports/alternative-sources-latest.json",
+            "status": "LOAD_FAILED",
+            "error": type(error).__name__,
+            "entries": 0
+        })
+
     unique={}
     for e in entries:
         u=e["url"]
@@ -121,9 +181,12 @@ def main():
         if e["tvg_name"] and e["tvg_name"] not in c["_names"]: c["_names"].append(e["tvg_name"])
         if e["url"] not in c["_urls"]:
             c["_urls"].add(e["url"])
-            c["sources"].append({"server":e["server"],"also_found_on":e["servers"],"url":e["url"],
+            source_item = {"server":e["server"],"also_found_on":e["servers"],"url":e["url"],
                 "probe_status":e["probe"]["status"],"probe_detail":e["probe"]["detail"],
-                "priority":len(c["sources"])+1,"approval_status":e["approval_status"]})
+                "priority":len(c["sources"])+1,"approval_status":e["approval_status"]}
+            if e.get("discovery_source"):
+                source_item["discovery_source"] = e["discovery_source"]
+            c["sources"].append(source_item)
 
     channels=[]
     for c in grouped.values():
@@ -158,7 +221,7 @@ def main():
     JSON_OUT.write_text(json.dumps(document,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
     multi=sum(1 for c in channels if c["source_count"]>1)
-    report={"generated_at_utc":now,"source_count":len(sources),"source_results":source_report,
+    report={"generated_at_utc":now,"source_count":len(sources),"source_results":source_report,\n        "discovery_candidates_loaded":discovery_candidates_loaded,
         "raw_entries":len(entries),"unique_stream_urls_found":len(all_unique),"unique_stream_urls_tested":len(items),
         "unique_stream_urls_over_test_limit":max(0,len(all_unique)-len(items)),
         "passed_initial_probe":len(passed),"failed":sum(x["status"]=="FAILED" for x in results.values()),
@@ -170,7 +233,7 @@ def main():
         "grouped_json_file":JSON_OUT.name,"channels":channels,"important":document["important"]}
     REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     md=["# PlayON All-Servers Multi-Source Analysis","",f"- Generated UTC: {now}",
-        f"- Configured sources: {len(sources)}",f"- Source entries: {len(entries)}",
+        f"- Configured sources: {len(sources)}",f"- Source entries: {len(entries)}",\n        f"- Bangladesh/India discovery candidates loaded: {discovery_candidates_loaded}",
         f"- Unique URLs found: {len(all_unique)}",f"- URLs tested: {len(items)}",
         f"- URLs over test cap: {report['unique_stream_urls_over_test_limit']}",
         f"- Passed initial HTTP/HLS probe: {len(passed)}",f"- Failed: {report['failed']}",
