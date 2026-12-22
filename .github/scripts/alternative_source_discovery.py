@@ -12,7 +12,7 @@ REPORTS = ROOT / "reports"
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 UA = "PlayON-Alternative-Source-Discovery/1.0"
-MAX_FILES_PER_REPO, MAX_TOTAL_FILES, MAX_FILE_BYTES, TIMEOUT = 25, 300, 2_000_000, 15
+MAX_FILES_PER_REPO, MAX_TOTAL_FILES, MAX_FILE_BYTES, TIMEOUT = 25, 500, 2_000_000, 15
 HEADERS = {"User-Agent": UA, "Accept": "application/vnd.github+json",
            **({"Authorization": f"Bearer {TOKEN}"} if TOKEN else {})}
 
@@ -98,32 +98,55 @@ def norm(value):
     return re.sub(r"[^a-z0-9]+", "", (value or "").casefold())
 
 def target_channels():
-    if not PLAYLIST.is_file():
-        return [], "temporay.m3u was not found"
-    active_entries = parse_entries(PLAYLIST.read_text(encoding="utf-8-sig", errors="replace"))
-    active_urls = {e["url"] for e in active_entries}
+    """Use channels from every configured PlayON server, not only temporay.m3u."""
+    config_path = ROOT / "playon-sources.json"
+    active_entries, loaded_sources, source_errors = [], [], []
+    playlist_specs = []
+    if config_path.is_file():
+        try:
+            config = json.loads(config_path.read_text(encoding="utf-8"))
+            playlist_specs.extend(config.get("playlists", []))
+        except Exception as exc:
+            source_errors.append({"source": "playon-sources.json", "reason": type(exc).__name__})
+    playlist_specs.append({"name": "Temporary current playlist", "output_file": "temporay.m3u"})
+    for source in playlist_specs:
+        label = source.get("name", "Unnamed")
+        path = ROOT / source.get("output_file", "")
+        try:
+            if not path.is_file():
+                source_errors.append({"source": label, "file": path.name, "reason": "file_not_found"})
+                continue
+            entries = parse_entries(path.read_text(encoding="utf-8-sig", errors="replace"))
+            for entry in entries:
+                entry["server"] = label
+            active_entries.extend(entries)
+            loaded_sources.append({"server": label, "file": path.name, "channels": len(entries)})
+        except Exception as exc:
+            source_errors.append({"source": label, "file": path.name, "reason": type(exc).__name__})
+    active_unique, seen = [], set()
+    for entry in active_entries:
+        key = (norm(entry.get("tvg_id")), norm(entry.get("name")))
+        if key not in seen:
+            seen.add(key)
+            active_unique.append(entry)
+    active_urls = {entry["url"] for entry in active_entries}
     backups = sorted(BACKUPS.glob("temporay-*.m3u"), key=lambda p: p.stat().st_mtime, reverse=True)
-    missing, seen = [], set()
+    missing, missing_seen = [], set()
     if backups:
         old = parse_entries(backups[0].read_text(encoding="utf-8-sig", errors="replace"))
         for entry in old:
             if entry["url"] not in active_urls:
-                key = (norm(entry["tvg_id"]), norm(entry["name"]))
-                if key not in seen:
-                    seen.add(key)
+                key = (norm(entry.get("tvg_id")), norm(entry.get("name")))
+                if key not in missing_seen:
+                    missing_seen.add(key)
                     missing.append(entry)
-        comparison_note = f"Compared {backups[0].name} against current temporay.m3u"
+        comparison_note = f"Compared {backups[0].name} against all configured active server playlists."
     else:
-        comparison_note = "No historical backup; using current playlist as discovery targets."
-    # If no removed channels are identified, search alternatives for current channels too.
+        comparison_note = "No historical temporay backup; all configured server playlists are used as discovery targets."
     if not missing:
-        for entry in active_entries:
-            key = (norm(entry["tvg_id"]), norm(entry["name"]))
-            if key not in seen:
-                seen.add(key)
-                missing.append(entry)
-        comparison_note += " No removed channels found, so all current channels are used as targets."
-    return missing, comparison_note
+        missing = active_unique
+        comparison_note += " No removed channels found; scanning alternatives for all unique channels across configured servers."
+    return missing, comparison_note, loaded_sources, source_errors
 
 def probe(url):
     try:
@@ -156,10 +179,18 @@ def probe(url):
 
 
 DISCOVERY_QUERIES = {
-    "Bangladesh": ["iptv Bangladesh", "BDIX IPTV", "Bangla TV playlist"],
-    "India": ["iptv India", "Indian IPTV playlist", "India M3U TV"]
+    "Bangladesh": [
+        "iptv Bangladesh", "BDIX IPTV", "Bangla TV playlist",
+        "Bangladesh M3U playlist", "Bangla IPTV M3U", "Bangladesh free live TV"
+    ],
+    "India": [
+        "iptv India", "Indian IPTV playlist", "India M3U TV",
+        "Indian free live TV playlist", "India FAST channels M3U", "Hindi Bengali Indian TV playlist"
+    ]
 }
-MAX_DISCOVERED_REPOS = 60
+MAX_DISCOVERED_REPOS = 150
+MAX_REPOSITORIES_TO_SCAN = 220
+MAX_CANDIDATES_TO_PROBE = 300
 
 def discover_repositories():
     """Find recent public repository candidates; discovery is metadata-only until scanned."""
@@ -168,7 +199,7 @@ def discover_repositories():
         for query in queries:
             try:
                 q = urllib.parse.quote(query + " fork:false")
-                data = api_json(f"{API}/search/repositories?q={q}&sort=updated&order=desc&per_page=30")
+                data = api_json(f"{API}/search/repositories?q={q}&sort=updated&order=desc&per_page=50")
                 for repo in data.get("items", []):
                     if repo.get("archived") or not repo.get("full_name"):
                         continue
@@ -195,7 +226,7 @@ def discover_repositories():
 def main():
     REPORTS.mkdir(exist_ok=True)
     config = json.loads(CATALOG.read_text(encoding="utf-8"))
-    missing, target_note = target_channels()
+    missing, target_note, target_sources_scanned, target_source_errors = target_channels()
     specs, skipped, errors = {}, [], []
     discovered_repositories = discover_repositories()
     profile_sources = []
@@ -225,7 +256,7 @@ def main():
                 errors.append({"source": source_url, "reason": type(exc).__name__})
 
     candidates, files_scanned = [], 0
-    for (owner, repo), ref in list(specs.items())[:150]:
+    for (owner, repo), ref in list(specs.items())[:MAX_REPOSITORIES_TO_SCAN]:
         try:
             for path, branch in playlist_files(owner, repo, ref):
                 if files_scanned >= MAX_TOTAL_FILES:
@@ -255,7 +286,7 @@ def main():
     unique = {}
     for item in candidates:
         unique.setdefault((norm(item["channel"]), item["stream_url"]), item)
-    candidates = list(unique.values())[:150]
+    candidates = list(unique.values())[:MAX_CANDIDATES_TO_PROBE]
     for item in candidates:
         ok, reason = probe(item["stream_url"])
         item["probe_passed"] = ok
@@ -268,7 +299,7 @@ def main():
         "generated_at_utc": now, "target_note": target_note,
         "discovery_scope": ["Bangladesh", "India"],
         "discovery_method": "GitHub public repository search sorted by most recently updated; results are leads, not verified or endorsed sources.",
-        "missing_channels_detected": len(missing), "repositories_discovered": len(specs),
+        "missing_channels_detected": len(missing), "repositories_discovered": len(specs),\n        "target_server_playlists": target_sources_scanned,\n        "target_server_playlist_errors": target_source_errors,\n        "repositories_selected_for_scan": min(len(specs), MAX_REPOSITORIES_TO_SCAN),\n        "repository_scan_limit": MAX_REPOSITORIES_TO_SCAN,\n        "playlist_file_scan_limit": MAX_TOTAL_FILES,\n        "candidate_probe_limit": MAX_CANDIDATES_TO_PROBE,
         "new_repository_discoveries": len(discovered_repositories),
         "discovered_repositories": discovered_repositories,
         "playlist_files_scanned": files_scanned, "candidate_count": len(candidates),
@@ -278,8 +309,8 @@ def main():
     }
     (REPORTS / "alternative-sources-latest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     md = ["# PlayON Alternative Source Discovery Report", "", f"- Generated: {now}",
-          f"- Target channels detected: {len(missing)}", f"- Repositories discovered: {len(specs)}",
-          f"- Playlist files scanned: {files_scanned}", f"- Candidate URLs: {len(candidates)}",
+          f"- Target channels across configured servers: {len(missing)}", f"- Repositories discovered: {len(specs)}",\n          f"- Repositories selected for scan: {min(len(specs), MAX_REPOSITORIES_TO_SCAN)}",\n          f"- Playlist-file scan limit: {MAX_TOTAL_FILES}", f"- Candidate probe limit: {MAX_CANDIDATES_TO_PROBE",
+          f"- Configured target playlists loaded: {len(target_sources_scanned)}",\n          f"- Playlist files scanned: {files_scanned}", f"- Candidate URLs: {len(candidates)}",
           f"- Passed initial HTTP/HLS probe: {report['probe_passed_count']}", "",
           f"Target identification: {target_note}", "",
           "> Probe success is not a guarantee of full playback or authorization. Manual review is required. Nothing is pushed automatically.", ""]
