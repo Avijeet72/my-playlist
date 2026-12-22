@@ -25,7 +25,7 @@ def http_get(url, headers=None, limit=MAX_FILE_BYTES):
         return response.status, body, dict(response.headers.items())
 
 def api_json(url):
-    _, body, _ = http_get(url)
+    _, body, _ = http_get(url, limit=20_000_000)
     return json.loads(body.decode("utf-8"))
 
 def repo_from_url(url):
