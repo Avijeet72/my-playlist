@@ -367,7 +367,17 @@ def _country_from_text(value):
     for country, aliases in COUNTRY_ALIASES.items():
         for alias in aliases:
             if re.search(r"(?<![a-z0-9])" + re.escape(alias) + r"(?![a-z0-9])", normalized):
-                return country
+                canonical = {
+                    "bangladesh": "Bangladesh",
+                    "usa": "USA",
+                    "uk": "UK",
+                    "germany": "Germany",
+                    "uae": "UAE",
+                    "japan": "Japan",
+                    "india": "India",
+                    "italy": "Italy",
+                }
+                return canonical.get(country, country.title())
     for country in set(COUNTRIES.values()):
         name = _normalise_country_text(country)
         if name and re.search(r"(?<![a-z0-9])" + re.escape(name) + r"(?![a-z0-9])", normalized):
@@ -623,7 +633,8 @@ def main():
         "",
         "## Country-wise passed playlists",
         "Direct M3U links are generated in playlists/countries/ and indexed in playlists/COUNTRY-PLAYLISTS.md.",
-        "Country classification uses explicit two-letter tvg-id suffixes (including -in and .in) or country group-title only; unmatched channels are Unclassified.",
+        "Country classification uses canonical country names across explicit group-title, tvg-id suffix/token, country-named source files, and curated exact channel identities. Country names are normalized so aliases such as USA/United States, UK/United Kingdom, UAE/United Arab Emirates, and Bangladesh/BDIX cannot create duplicate country playlists.",
+        "Weak or ambiguous clues remain Unclassified. Only candidates passing at least 2 of 3 probes are published; country-level regional access is not tested.",
         "Only probe-verified entries (at least 2/3 attempts) are included; regional access is still not tested.",
         "",
         "## Regional verification",
