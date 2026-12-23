@@ -1,18 +1,23 @@
 # PlayON Worldwide Source Discovery
 
-- Generated UTC: 2026-12-23T07:37:10.464457+00:00
+- Generated UTC: 2026-12-23T08:12:55.377666+00:00
 - Repositories found/scanned: 79/79
 - Playlist files scanned: 113
 - Unique channel/URL candidates: 400
-- Probe verified (at least 2/3): 123
+- Probe verified (at least 2/3): 127
 - Worldwide access verified: 0 (regional probes not configured)
 
 ## Quality counts
-- STRONG: 116
-- MEDIUM: 2
-- WEAK: 5
-- UNCERTAIN: 223
-- DEAD: 54
+- STRONG: 119
+- MEDIUM: 0
+- WEAK: 8
+- UNCERTAIN: 220
+- DEAD: 53
+
+## Country-wise passed playlists
+Direct M3U links are generated in playlists/countries/ and indexed in playlists/COUNTRY-PLAYLISTS.md.
+Country classification uses explicit tvg-id suffix or group-title only; unmatched channels are Unclassified.
+Only probe-verified entries (at least 2/3 attempts) are included; regional access is still not tested.
 
 ## Regional verification
 India, Bangladesh, Singapore, UK, USA, Germany, UAE and Japan are explicitly marked NOT TESTED.
@@ -334,7 +339,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.208s
+- Average latency: 0.212s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: salmankaran24-ship-it/india-free-tv-hub / UNKNOWN
@@ -349,7 +354,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.44s
+- Average latency: 0.211s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: salmankaran24-ship-it/india-free-tv-hub / UNKNOWN
@@ -364,7 +369,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.349s
+- Average latency: 0.413s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: salmankaran24-ship-it/india-free-tv-hub / UNKNOWN
@@ -379,7 +384,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.463s
+- Average latency: 0.11s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: salmankaran24-ship-it/india-free-tv-hub / UNKNOWN
@@ -394,7 +399,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.334s
+- Average latency: 0.457s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: salmankaran24-ship-it/india-free-tv-hub / UNKNOWN
@@ -424,7 +429,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.26s
+- Average latency: 0.17s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: salmankaran24-ship-it/india-free-tv-hub / UNKNOWN
@@ -544,7 +549,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.05s
+- Average latency: 0.017s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: salmankaran24-ship-it/india-free-tv-hub / UNKNOWN
@@ -604,7 +609,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.013s
+- Average latency: 0.01s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: salmankaran24-ship-it/india-free-tv-hub / UNKNOWN
@@ -1188,9 +1193,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: not set
 - Group: Devotional
 - Stream: https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/playlist.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.118s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.054s
+- Probe results: hls_manifest_child_and_segment_pass, InvalidURL, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: salmankaran24-ship-it/india-free-tv-hub / UNKNOWN
 - Playlist: https://github.com/salmankaran24-ship-it/india-free-tv-hub/blob/main/playlist.m3u
@@ -1204,8 +1209,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Devotional
 - Stream: https://aasthaott.akamaized.net/110923/smil:bhajan.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.055s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Average latency: 0.068s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: salmankaran24-ship-it/india-free-tv-hub / UNKNOWN
 - Playlist: https://github.com/salmankaran24-ship-it/india-free-tv-hub/blob/main/playlist.m3u
@@ -1369,7 +1374,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.049s
+- Average latency: 0.021s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: Episode-lab/Episode-IPTV-Player / MPL-2.0
@@ -1384,7 +1389,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://live.rudaw.net/hls/rudaw-tv/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.417s
+- Average latency: 0.145s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1399,7 +1404,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.156s
+- Average latency: 0.088s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1414,7 +1419,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.126s
+- Average latency: 0.105s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1429,7 +1434,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.135s
+- Average latency: 0.087s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1444,7 +1449,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.18s
+- Average latency: 0.106s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1459,7 +1464,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.199s
+- Average latency: 0.092s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1474,7 +1479,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.307s
+- Average latency: 0.13s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1489,7 +1494,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://4kuhls.persiana.live/hls/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.549s
+- Average latency: 0.278s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1519,7 +1524,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.372s
+- Average latency: 0.25s
 - Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1533,13 +1538,13 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png
 - Group: 🟢 کوردی
 - Stream: https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.356s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
 - Playlist: https://github.com/safaothman1631/tv/blob/main/kurdistan.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Atrak
 - EXTINF: #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/28/Bojnourd_ATRAK_TV.svg/960px-Bojnourd_ATRAK_TV.svg.png" group-title="🟢 کوردی",Atrak
@@ -1564,7 +1569,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://avr.host247.net/live/AvarTv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.287s
+- Average latency: 0.176s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1594,7 +1599,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.796s
+- Average latency: 0.659s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1609,7 +1614,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.134s
+- Average latency: 0.097s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1639,7 +1644,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://avr.host247.net/live/FarmodaTV/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.221s
+- Average latency: 0.174s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1654,7 +1659,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.514s
+- Average latency: 0.348s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1669,7 +1674,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://live.jintv.org/medialive/jintv.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.957s
+- Average latency: 0.425s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1684,7 +1689,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://komhls.wns.live/hls/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.533s
+- Average latency: 0.304s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1699,7 +1704,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://kurdchhls.wns.live/hls/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.507s
+- Average latency: 0.302s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1729,7 +1734,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: http://54.36.110.140/live3/live3.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.463s
+- Average latency: 0.321s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1744,7 +1749,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.227s
+- Average latency: 0.138s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1759,7 +1764,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.15s
+- Average latency: 0.068s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1774,7 +1779,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.182s
+- Average latency: 0.091s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1789,7 +1794,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://live.rudaw.net/hls/rudaw-tv/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.329s
+- Average latency: 0.186s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1804,7 +1809,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.511s
+- Average latency: 0.332s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1819,8 +1824,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.318s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Average latency: 0.087s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
 - Playlist: https://github.com/safaothman1631/tv/blob/main/kurdistan.m3u
@@ -1834,7 +1839,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🟢 کوردی
 - Stream: https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.519s
+- Average latency: 0.347s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -1863,9 +1868,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://i.imgur.com/DrrlxTO.png
 - Group: ⚽ وەرزش
 - Stream: https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.228s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.205s
+- Probe results: http_404, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
 - Playlist: https://github.com/safaothman1631/tv/blob/main/kurdistan.m3u
@@ -2059,7 +2064,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: ⚽ وەرزش
 - Stream: https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.173s
+- Average latency: 0.782s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2089,7 +2094,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: ⚽ وەرزش
 - Stream: https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.868s
+- Average latency: 0.684s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2103,13 +2108,13 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://i.imgur.com/3zHdkYG.png
 - Group: ⚽ وەرزش
 - Stream: https://tjktv-live.tjk.org/tjktv.m3u8
-- Tier: UNCERTAIN (1/3 passed)
-- Average latency: 0.407s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, TimeoutError
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.55s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
 - Playlist: https://github.com/safaothman1631/tv/blob/main/kurdistan.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Jordan Sport
 - EXTINF: #EXTINF:-1 tvg-logo="https://i.imgur.com/2EmrZPQ.png" group-title="⚽ وەرزش",Jordan Sport
@@ -2134,8 +2139,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: ⚽ وەرزش
 - Stream: https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.238s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, InvalidURL
+- Average latency: 0.086s
+- Probe results: hls_manifest_and_child_pass, InvalidURL, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
 - Playlist: https://github.com/safaothman1631/tv/blob/main/kurdistan.m3u
@@ -2149,7 +2154,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: ⚽ وەرزش
 - Stream: https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.554s
+- Average latency: 0.374s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2164,7 +2169,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: ⚽ وەرزش
 - Stream: https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.545s
+- Average latency: 0.374s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2179,7 +2184,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🏀 باسکێتبۆڵ
 - Stream: https://live-manifest.production-public.tubi.io/live/553b8d5e-fd2a-4a61-bdfa-73b34c299d75/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.415s
+- Average latency: 0.377s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2209,7 +2214,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🏀 باسکێتبۆڵ
 - Stream: https://iptv.catvod.com/live.php?id=%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.164s
+- Average latency: 0.101s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2239,7 +2244,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🏀 باسکێتبۆڵ
 - Stream: https://streams2.sofast.tv/WiseM3U8_28/sofast/cleanhls/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.414s
+- Average latency: 0.094s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2269,7 +2274,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🌍 وەرزشی جیهانی
 - Stream: http://74.91.26.218:82/live/cctv16hd.m3u8
 - Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.104s
+- Average latency: 0.062s
 - Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2359,7 +2364,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🌍 وەرزشی جیهانی
 - Stream: https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.098s
+- Average latency: 0.027s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2389,7 +2394,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🌍 وەرزشی جیهانی
 - Stream: http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.239s
+- Average latency: 0.107s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2435,7 +2440,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Stream: https://live-3.otcnet.ru/sportivny/index.m3u8
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
-- Probe results: http_503, http_503, http_503
+- Probe results: URLError, URLError, URLError
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
 - Playlist: https://github.com/safaothman1631/tv/blob/main/kurdistan.m3u
@@ -2479,7 +2484,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🌍 وەرزشی جیهانی
 - Stream: http://ott.watch/XE5QWWBZ87/461/tracks-v2a1/mono.ts.m3u8?sid=c3f03b2b-bf32-49e2-8675-d1a321912ce8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.856s
+- Average latency: 0.233s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2689,7 +2694,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🌍 وەرزشی جیهانی
 - Stream: https://jmp2.uk/stvp-USBA300031OT
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.584s
+- Average latency: 0.139s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2734,7 +2739,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🌍 وەرزشی جیهانی
 - Stream: https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.15s
+- Average latency: 0.053s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2793,13 +2798,13 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png
 - Group: 🌍 وەرزشی جیهانی
 - Stream: https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.045s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
 - Playlist: https://github.com/safaothman1631/tv/blob/main/kurdistan.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Teledeporte
 - EXTINF: #EXTINF:-1 tvg-logo="https://i.ibb.co/0jxLdjnY/TDP.png" group-title="🌍 وەرزشی جیهانی",Teledeporte
@@ -2838,9 +2843,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://i.imgur.com/8qQouTW.jpg
 - Group: 🇮🇶 عێراق
 - Stream: https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.81s
-- Probe results: http_404, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.352s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
 - Playlist: https://github.com/safaothman1631/tv/blob/main/kurdistan.m3u
@@ -2854,7 +2859,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.024s
+- Average latency: 0.315s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2870,7 +2875,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Stream: https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
-- Probe results: ValueError, ValueError, ValueError
+- Probe results: ValueError, ValueError, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
 - Playlist: https://github.com/safaothman1631/tv/blob/main/kurdistan.m3u
@@ -2944,7 +2949,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://stream.alabbassia.com/live/alabbassia/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.49s
+- Average latency: 0.319s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -2989,7 +2994,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://ktvlive.online/stream/hls/ch1.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.463s
+- Average latency: 0.269s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3004,7 +3009,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://familyhls.avatv.live/hls/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.447s
+- Average latency: 0.254s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3034,7 +3039,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://ghaasiflu.online/Dijlah/index.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.519s
+- Average latency: 0.242s
 - Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3049,7 +3054,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://live.imamhossaintv.com/live/ih1.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.568s
+- Average latency: 0.355s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3064,7 +3069,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://live.imamhossaintv.com/live/ih2.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.217s
+- Average latency: 0.335s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3079,7 +3084,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://live.imamhossaintv.com/live/ih3.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.34s
+- Average latency: 0.242s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3094,7 +3099,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://live.imamhossaintv.com/live/ih4.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.215s
+- Average latency: 0.195s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3109,7 +3114,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://live.i-news.tv/hls/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.535s
+- Average latency: 0.33s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3124,7 +3129,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.508s
+- Average latency: 0.334s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3139,7 +3144,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.516s
+- Average latency: 0.349s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3199,7 +3204,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.426s
+- Average latency: 0.093s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3214,7 +3219,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: 🇮🇶 عێراق
 - Stream: https://stream.shams.tv/hls/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.498s
+- Average latency: 0.299s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: safaothman1631/tv / UNKNOWN
@@ -3319,7 +3324,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.572s
+- Average latency: 0.26s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3349,7 +3354,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.267s
+- Average latency: 0.117s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3363,8 +3368,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/10-telenorba.png
 - Group: not set
 - Stream: https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/master.m3u8
-- Tier: MEDIUM (3/3 passed)
-- Average latency: 2.515s
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.492s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3409,7 +3414,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/tgnorba/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 2.464s
+- Average latency: 0.346s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3423,9 +3428,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/14-antennasud.png
 - Group: not set
 - Stream: https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/antennasud/master.m3u8
-- Tier: MEDIUM (3/3 passed)
-- Average latency: 2.662s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.389s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, ValueError
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
 - Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
@@ -3439,7 +3444,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://str03.fluid.stream/TeleRama/livestream/chunklist_w863351056.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.506s
+- Average latency: 0.305s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3469,7 +3474,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://w1.mediastreaming.it/telebari/livestream/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.023s
+- Average latency: 0.622s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3484,7 +3489,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live2.telesveva.com/hls/svevahd.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.528s
+- Average latency: 0.312s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3499,7 +3504,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://64b16f23efbee.streamlock.net/teledehonapp/ngrp:teledehonapp_all/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.488s
+- Average latency: 0.305s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3649,7 +3654,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: http://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7D/DASH/Live.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.18s
+- Average latency: 0.095s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3679,7 +3684,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.299s
+- Average latency: 0.07s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3709,7 +3714,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.325s
+- Average latency: 0.061s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3754,7 +3759,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.245s
+- Average latency: 0.192s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3769,7 +3774,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.153s
+- Average latency: 0.061s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3784,7 +3789,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.184s
+- Average latency: 0.063s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3919,7 +3924,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.162s
+- Average latency: 0.17s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3934,7 +3939,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://rainews1-dash-live.akamaized.net/dash/live/663981/rainews1/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.269s
+- Average latency: 0.256s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -3994,7 +3999,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.25s
+- Average latency: 0.105s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4009,7 +4014,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://liveac115b.b-cdn.net/canale3.smil/chunklist_b1100000.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.117s
+- Average latency: 0.073s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4054,7 +4059,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.338s
+- Average latency: 0.104s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4099,7 +4104,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.246s
+- Average latency: 0.112s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4114,7 +4119,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.279s
+- Average latency: 0.019s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4129,7 +4134,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://5a1178b42cc03.streamlock.net/travel/travel/chunklist_w2126077193.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.803s
+- Average latency: 0.553s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4159,7 +4164,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master-3500.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.242s
+- Average latency: 0.064s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4204,7 +4209,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-col.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.529s
+- Average latency: 0.277s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4219,7 +4224,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-col.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.571s
+- Average latency: 0.205s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4234,7 +4239,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.557s
+- Average latency: 0.309s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4249,7 +4254,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.206s
+- Average latency: 0.175s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4264,7 +4269,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.186s
+- Average latency: 0.048s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4338,13 +4343,13 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/102-fifa.png
 - Group: not set
 - Stream: https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.061s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
 - Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Radio TV Serie A
 - EXTINF: #EXTINF:-1 tvg-chno="103" tvg-name="Radio TV Serie A" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/103-radiotvseriea.png", Radio TV Serie A
@@ -4369,7 +4374,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.53s
+- Average latency: 0.302s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4399,7 +4404,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streamcdnr9-c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.639s
+- Average latency: 0.373s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4414,7 +4419,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.25s
+- Average latency: 0.153s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4429,7 +4434,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://smplu.link/xN1ckuz-GamberoRosso.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.697s
+- Average latency: 0.603s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4444,7 +4449,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.158s
+- Average latency: 0.165s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4459,7 +4464,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-seg.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/manifest_hr.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.739s
+- Average latency: 0.244s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4474,7 +4479,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://stream.rdstv.radio/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.689s
+- Average latency: 0.08s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4489,7 +4494,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.22s
+- Average latency: 0.163s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4504,7 +4509,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/euronews-it.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.276s
+- Average latency: 0.045s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4534,7 +4539,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tinyurl.com/xN1ckuzTopGear
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.325s
+- Average latency: 0.21s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4549,7 +4554,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://amg00654-itv-amg00654c20-rakuten-it-3615.playouts.now.amagi.tv/1080p-cc/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.318s
+- Average latency: 0.125s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4564,7 +4569,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://origin-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.549s
+- Average latency: 0.293s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4594,8 +4599,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://fms.premio.link/fishingtv/tracks-v2a1/mono.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.659s
-- Probe results: hls_manifest_and_child_pass, http_404, hls_manifest_and_child_pass
+- Average latency: 0.402s
+- Probe results: http_404, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
 - Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
@@ -4609,7 +4614,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://57068da1deb21.streamlock.net/radiocarina/radiocarina/chunklist_w1834980759.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.526s
+- Average latency: 0.28s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4624,7 +4629,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.076s
+- Average latency: 0.18s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4639,7 +4644,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://d2d70kuzq4qhmm.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nwqkjgrx3umyk/17bac9a9-e349-47ea-bfa3-2444bf4776bf/0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.475s
+- Average latency: 0.302s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4654,7 +4659,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://d130mn8b66zi0y.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bqqljpzcglggs/de575183-fdb0-40b2-a28a-57394239e22c/0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.566s
+- Average latency: 0.298s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4669,7 +4674,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dv1e2nq0r4g7p.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n8rallqdrsy49/cd1d84f8-1ec7-4b5b-9573-1179500ce4fa/0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.536s
+- Average latency: 0.363s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4684,7 +4689,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://smplu.link/traceurban
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.009s
+- Average latency: 0.394s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4699,7 +4704,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://smplu.link/tracelatina
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.906s
+- Average latency: 0.443s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4714,7 +4719,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.139s
+- Average latency: 0.173s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4729,7 +4734,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.167s
+- Average latency: 0.16s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4744,7 +4749,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-seg.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/manifest_hr.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.464s
+- Average latency: 0.246s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4834,7 +4839,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.426s
+- Average latency: 0.082s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4849,7 +4854,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.259s
+- Average latency: 0.133s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4864,7 +4869,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.411s
+- Average latency: 0.697s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4879,7 +4884,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.261s
+- Average latency: 0.093s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -4894,7 +4899,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.258s
+- Average latency: 0.109s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -5239,7 +5244,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://rainews1-dash-live.akamaized.net/dash/live/663981/rainews1/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.272s
+- Average latency: 0.206s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -5344,7 +5349,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: THVL
 - Stream: https://oipf0znpmnliv.vcdn.cloud/hls/thvl1/index.m3u8
 - Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.956s
+- Average latency: 3.259s
 - Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: Hannstcott/SunshineTr / UNKNOWN
@@ -5359,7 +5364,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: THVL
 - Stream: https://oipf0znpmnliv.vcdn.cloud/hls/thvl2/index.m3u8
 - Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.948s
+- Average latency: 1.178s
 - Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: Hannstcott/SunshineTr / UNKNOWN
@@ -5659,7 +5664,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: VTC
 - Stream: https://oipf0znpmnliv.vcdn.cloud/hls/todaytv/index.m3u8
 - Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.944s
+- Average latency: 1.285s
 - Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Repository/license: Hannstcott/SunshineTr / UNKNOWN
