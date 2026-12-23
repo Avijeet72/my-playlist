@@ -1,6 +1,6 @@
 # PlayON Worldwide Source Discovery
 
-- Generated UTC: 2026-12-23T14:45:16.638453+00:00
+- Generated UTC: 2026-12-23T15:21:48.133944+00:00
 - Repositories found/scanned: 247/220
 - Playlist files scanned (GitHub + external catalogs): 500
 - External catalog M3U files scanned: 167
@@ -9,11 +9,11 @@
 - Worldwide access verified: 0 (regional probes not configured)
 
 ## Quality counts
-- STRONG: 457
+- STRONG: 452
 - MEDIUM: 0
-- WEAK: 27
-- UNCERTAIN: 191
-- DEAD: 125
+- WEAK: 32
+- UNCERTAIN: 190
+- DEAD: 126
 
 ## External catalog adapters
 - Doubo M3U playlists discovered: 420; scanned: 167.
@@ -45,7 +45,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Welcome to PlayZ TV | New App
 - Stream: https://playztv.pages.dev/promo/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.117s
+- Average latency: 0.077s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -61,7 +61,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Akash Go
 - Stream: http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.519s
+- Average latency: 1.5s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -93,7 +93,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: BANGLA
 - Stream: https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.145s
+- Average latency: 0.344s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -237,7 +237,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.141s
+- Average latency: 1.406s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -253,7 +253,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.078s
+- Average latency: 0.246s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -301,7 +301,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.246s
+- Average latency: 1.616s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1133,7 +1133,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.088s
+- Average latency: 0.279s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1213,7 +1213,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.124s
+- Average latency: 0.043s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1229,7 +1229,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.05s
+- Average latency: 0.041s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1261,7 +1261,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://tvsen6.aynaott.com/SportsGrid/index.m3u8?e=1784102516&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=805223f37eb8e43994f002e68e736eea
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.842s
+- Average latency: 1.31s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1277,7 +1277,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.115s
+- Average latency: 0.148s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1341,7 +1341,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.076s
+- Average latency: 0.173s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1373,7 +1373,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.379s
+- Average latency: 0.275s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1453,7 +1453,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.932s
+- Average latency: 0.975s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1485,7 +1485,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.434s
+- Average latency: 0.549s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1500,14 +1500,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/33f87783637fc95fdb8837ba9344c9e9
 - Group: Sports
 - Stream: https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.063s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, InvalidURL
+- Tier: UNCERTAIN (1/3 passed)
+- Average latency: 0.07s
+- Probe results: hls_manifest_child_and_segment_pass, InvalidURL, InvalidURL
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## speed sports 1
 - EXTINF: #EXTINF:-1 tvg-id="3f01188b-bba8-44ed-a75a-2662c108450c" tvg-name="speed sports 1" tvg-logo="https://s3.aynaott.com/storage/06f5b193bfa4d31310ee934eb3c2222e" group-title="Sports",speed sports 1
@@ -1517,7 +1517,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.146s
+- Average latency: 0.179s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1533,7 +1533,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.077s
+- Average latency: 0.194s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1581,7 +1581,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8?e=1784102529&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ae32567acc583949116a1ea5f4410044
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.816s
+- Average latency: 1.294s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1773,7 +1773,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.045s
+- Average latency: 0.143s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1805,7 +1805,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://tvsen6.aynaott.com/bloombergtv/index.m3u8?e=1784102539&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=f3fc3aaf7592e99b0e130d2c47373099
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.815s
+- Average latency: 1.399s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1869,7 +1869,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://tvsen6.aynaott.com/AbcNews/index.m3u8?e=1784102541&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=52b8ba78cc6aa66f187f91e92fe8f52c
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.828s
+- Average latency: 0.881s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1901,7 +1901,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://tvsen5.aynaott.com/skynews/index.m3u8?e=1784102543&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=adcd9273f21cb19a982ad314a5367a29
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.569s
+- Average latency: 1.078s
 - Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: UK / MEDIUM / curated_exact_channel_identity
@@ -1949,7 +1949,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://tvsen6.aynaott.com/xfJ3PuYS/index.m3u8?e=1784102545&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=dbc117649b51bf27bb2048647c01a038
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.806s
+- Average latency: 0.884s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -1997,7 +1997,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://247wlive.foxweather.com/stream/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.118s
+- Average latency: 0.269s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2013,7 +2013,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://tv-trtworld.medya.trt.com.tr/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.153s
+- Average latency: 0.121s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2045,7 +2045,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.248s
+- Average latency: 0.106s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2077,7 +2077,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.272s
+- Average latency: 0.161s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2093,7 +2093,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.172s
+- Average latency: 0.115s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2109,7 +2109,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.074s
+- Average latency: 0.057s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2157,7 +2157,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.519s
+- Average latency: 0.554s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2205,7 +2205,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://feeds.intoday.in/hltapps/api/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.47s
+- Average latency: 0.342s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2253,7 +2253,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.112s
+- Average latency: 0.21s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2413,7 +2413,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Bangla
 - Stream: https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=89a6bfdee0a7ecb358080b2c44f18b41
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.851s
+- Average latency: 1.522s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2524,9 +2524,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/51f1530c076c027e431bf18a49613f0b
 - Group: Bangla
 - Stream: https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.586s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.917s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -2765,7 +2765,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Bangla
 - Stream: https://vods2.aynaott.com/gseriesDrama/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.835s
+- Average latency: 0.898s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2781,7 +2781,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Bangla
 - Stream: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.215s
+- Average latency: 0.285s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2813,7 +2813,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Bangla
 - Stream: https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 2.014s
+- Average latency: 1.212s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2861,7 +2861,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://tvsen5.aynaott.com/nicktoons/index.m3u8?e=1784102580&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=8eaa14af29c832e9b2b22399a5dfd762
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.854s
+- Average latency: 0.952s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2877,7 +2877,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://tvsen5.aynaott.com/nickjr/index.m3u8?e=1784102581&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=1a9cf0bc5e79f08de29d345545216d31
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.859s
+- Average latency: 1.405s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -2989,7 +2989,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.205s
+- Average latency: 0.273s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3021,7 +3021,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://s.emisoras.tv:8081/diostevekids/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.087s
+- Average latency: 0.265s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3037,7 +3037,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://tvsen6.aynaott.com/MoonbugKids/index.m3u8?e=1784102587&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=bb483e4de44847e04d2d1fbbf8098cd7
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.819s
+- Average latency: 0.887s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3052,9 +3052,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/76e36f75bf11c815a76c5622d627c814
 - Group: Kids
 - Stream: https://tvsen6.aynaott.com/3abnkids/index.m3u8?e=1784102588&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=3a88dd05abf3d2a88da7c3754b99c5e6
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.814s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.585s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -3069,7 +3069,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
 - Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.243s
+- Average latency: 0.122s
 - Probe results: hls_playlist_has_no_child, hls_playlist_has_no_child, hls_playlist_has_no_child
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: USA / MEDIUM / curated_exact_channel_identity
@@ -3132,14 +3132,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/d2d8f00a60dc64dad6c0181cd86f7869
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8?e=1784102591&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=6ff3e5a92d4d71f3fc281780d3831c05
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.89s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Music India
 - EXTINF: #EXTINF:-1 tvg-id="6a3da04b-dacc-441f-9549-71da39b5af07" tvg-name="Music India" tvg-logo="https://s3.aynaott.com/storage/20c3a2638df99ece9eb12aabfc03a8c3" group-title="Hindi",Music India
@@ -3165,7 +3165,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/hKrngve2/index.m3u8?e=1784102592&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=c2995b4981869497cd8659e3a739f2d1
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.812s
+- Average latency: 1.254s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3180,9 +3180,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/f8d9220406fa9ae79006914639f52e9b
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/FsD43fcG/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=5da1770fba3540984206a834fafb382a
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.819s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.933s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -3196,14 +3196,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/e92e9e2fb70909f3dd30a8d89e644119
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/55xNrLdf/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=bdf9e0d52656d2f220337254a719a208
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.82s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## Dangal 2
 - EXTINF: #EXTINF:-1 tvg-id="31e02282-4cac-4747-ac93-bd74be3c78d5" tvg-name="Dangal 2" tvg-logo="https://s3.aynaott.com/storage/67b12df982bbb07b6a5af35d691dbb54" group-title="Hindi",Dangal 2
@@ -3213,7 +3213,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/U8SSRsqP/index.m3u8?e=1784102594&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e51e1a1419a8e13a78b319b915184125
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.814s
+- Average latency: 0.872s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3228,14 +3228,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/cb1c3e153b951760fb0396cd27b8a715
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/uS9QwrbB/index.m3u8?e=1784102594&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=1f2a210560b673b66b0d398f2d6fc2fd
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.592s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Shemaroo TV
 - EXTINF: #EXTINF:-1 tvg-id="2571fc63-ed1e-4107-b92d-bd4335d601dc" tvg-name="Shemaroo TV" tvg-logo="https://s3.aynaott.com/storage/c63628e7301ba1eded68c0f75ab8d903" group-title="Hindi",Shemaroo TV
@@ -3260,9 +3260,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/5e07d993dda4763f4c35125fb9734e72
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/3PjZZahm/index.m3u8?e=1784102596&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=92ddc6a5821e135aef133dbd8b8b6fc7
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.542s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.249s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -3292,14 +3292,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/f4edcca7247bbb4a263a51d7ebb82282
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8?e=1784102597&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=18f202477e23fba0f1d6d5e94ac5c4f3
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.543s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## Hindi Movie Classic 24
 - EXTINF: #EXTINF:-1 tvg-id="4d5c3f29-c835-4920-8fa0-c0bafeaa31ed" tvg-name="Hindi Movie Classic 24" tvg-logo="https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084" group-title="Hindi",Hindi Movie Classic 24
@@ -3309,8 +3309,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Hindi
 - Stream: https://vods2.aynaott.com/hindimovies/index.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.544s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Average latency: 0.596s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -3324,9 +3324,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/1a62a70103bac9999411a72b8a8b7ccc
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8?e=1784102598&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a7992b8a768b673dd9befef8df89c6e8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.552s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.656s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -3341,7 +3341,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.172s
+- Average latency: 0.871s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3357,7 +3357,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.419s
+- Average latency: 0.098s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3373,7 +3373,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.074s
+- Average latency: 0.068s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3388,14 +3388,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/14a329b450239b9a4beaa4953c33367b
 - Group: English
 - Stream: https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.064s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## CGTN Docu
 - EXTINF: #EXTINF:-1 tvg-id="8077a601-7b7f-4e58-88bd-7370c25d7001" tvg-name="CGTN Docu" tvg-logo="https://s3.aynaott.com/storage/319020b844885cbabcd34e3f2f84d283" group-title="English",CGTN Docu
@@ -3421,7 +3421,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://korhls.persiana.live/hls/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.399s
+- Average latency: 0.469s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3437,7 +3437,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.398s
+- Average latency: 0.402s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3453,7 +3453,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://tvsen6.aynaott.com/axs/index.m3u8?e=1784102603&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=5b48c4a7bd1890ccb2bba27e4471f1db
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.822s
+- Average latency: 1.23s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3469,7 +3469,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.082s
+- Average latency: 0.155s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3485,7 +3485,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.356s
+- Average latency: 1.096s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3501,7 +3501,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.111s
+- Average latency: 0.145s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3517,7 +3517,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.128s
+- Average latency: 0.354s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3533,7 +3533,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://ptravelhls.persiana.live/hls/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.325s
+- Average latency: 0.467s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3549,7 +3549,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.094s
+- Average latency: 0.207s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3581,7 +3581,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.828s
+- Average latency: 0.562s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3597,7 +3597,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.223s
+- Average latency: 0.033s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3613,7 +3613,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://tvsen6.aynaott.com/mtv/index.m3u8?e=1784102610&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=b99f4b905260714794250d1410a936a2
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.815s
+- Average latency: 0.889s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3629,7 +3629,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.1s
+- Average latency: 0.047s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3660,9 +3660,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/2dce8297266bbc9c235c27119f914e1b
 - Group: English
 - Stream: https://tvsen6.aynaott.com/natgeo/index.m3u8?e=1784102611&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=be23b688e0d8482e77b3a038a220a900
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.541s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.888s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -3837,7 +3837,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://tvsen6.aynaott.com/ytv/index.m3u8?e=1784102618&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=984e9148885e8c2f8cc1fbbf456eaa27
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.819s
+- Average latency: 0.879s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -3964,9 +3964,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/f1fbcbc6cd325f5324eabb3bc733584e
 - Group: English
 - Stream: https://tvsen6.aynaott.com/RDSSocialTV/index.m3u8?e=1784102624&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=1ac300264468f2f6fe391b1cac109e95
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.546s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.887s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -3981,8 +3981,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.143s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Average latency: 0.161s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -4109,7 +4109,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Weather
 - Stream: https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.334s
+- Average latency: 0.478s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4124,14 +4124,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/80424ce0682e14e7d51e28de33d5f380
 - Group: Music
 - Stream: https://tvsen6.aynaott.com/hT5jHczt/index.m3u8?e=1784102630&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36c90e8e5a1cee8374378d93fb7c4971
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.817s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## Geo ENT
 - EXTINF: #EXTINF:-1 tvg-id="edc93090-78ee-4af8-9d81-8c4a70ae632d" tvg-name="Geo ENT" tvg-logo="https://s3.aynaott.com/storage/e0d54d73e6b9cf211cd760650467e596" group-title="Urdhu",Geo ENT
@@ -4156,9 +4156,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/d90eb718a6674494d2dac28e1d96bf44
 - Group: Indian Bangla
 - Stream: https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8?e=1784102631&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=98108f8c82a0dc91e30e52fe77713a09
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.808s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.602s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -4189,7 +4189,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Indian Bangla
 - Stream: https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.539s
+- Average latency: 0.504s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4221,7 +4221,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Indian Bangla
 - Stream: https://tvsen6.aynaott.com/kolkatatv/index.m3u8?e=1784102634&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7dd61eff112afc871fa5ff030faacde9
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.817s
+- Average latency: 0.975s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4253,7 +4253,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Indian Bangla
 - Stream: https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.95s
+- Average latency: 1.194s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4300,14 +4300,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/296b530024a470f52313692636810e04
 - Group: Indian Bangla
 - Stream: https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.613s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: UNCERTAIN (1/3 passed)
+- Average latency: 0.267s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## DD Bangla
 - EXTINF: #EXTINF:-1 tvg-id="8df44874-5511-4c78-a854-8ab6dd6861e5" tvg-name="DD Bangla" tvg-logo="https://s3.aynaott.com/storage/e5117c508d18adf0a3f2475eb1fd5a9d" group-title="Indian Bangla",DD Bangla
@@ -4317,7 +4317,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Indian Bangla
 - Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.104s
+- Average latency: 0.207s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4333,7 +4333,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Indian Bangla
 - Stream: https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.31s
+- Average latency: 0.265s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4365,7 +4365,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Radio
 - Stream: https://stream.spicefmbd.com/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.903s
+- Average latency: 0.787s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4397,7 +4397,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Radio
 - Stream: http://s3.myradiostream.com:14498/;stream.mp3
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.973s
+- Average latency: 1.203s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4429,7 +4429,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Radio
 - Stream: http://stream.spicefmbd.com/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.6s
+- Average latency: 0.509s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4461,7 +4461,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Radio
 - Stream: https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.193s
+- Average latency: 0.45s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4572,9 +4572,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/7d20b575edc4e4b5276faa8c246e72a4
 - Group: Cricket
 - Stream: https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8?e=1784102657&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=46102f1b8150e3d7fda5eb1ee9ffd94e
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.826s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.979s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -4637,7 +4637,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Unknown
 - Stream: https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.204s
+- Average latency: 0.28s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4652,14 +4652,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: not set
 - Group: Unknown
 - Stream: https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-- Tier: UNCERTAIN (1/3 passed)
-- Average latency: 0.168s
-- Probe results: http_404, http_404, hls_manifest_and_child_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.35s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Rajdhani TV (1080p)
 - EXTINF: #EXTINF:-1 tvg-name="Rajdhani TV (1080p)" group-title="Unknown",Rajdhani TV (1080p)
@@ -4669,7 +4669,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Unknown
 - Stream: https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.828s
+- Average latency: 0.756s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4685,7 +4685,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Unknown
 - Stream: https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.842s
+- Average latency: 0.741s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4701,7 +4701,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Unknown
 - Stream: https://ekusheyserver.com/etvlivesn.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.155s
+- Average latency: 0.789s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4733,7 +4733,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.067s
+- Average latency: 0.062s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4749,7 +4749,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.208s
+- Average latency: 0.038s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4765,7 +4765,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://hncfree-samsungau.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.171s
+- Average latency: 0.061s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4781,7 +4781,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: India
 - Stream: http://premimum.online:80/live/jen12345/jen54321/98854.ts
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.118s
+- Average latency: 0.098s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: India / HIGH / explicit_country_in_group_title
@@ -4797,7 +4797,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.25s
+- Average latency: 0.079s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4813,7 +4813,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: India
 - Stream: http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.237s
+- Average latency: 0.18s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: India / HIGH / explicit_country_in_group_title
@@ -4845,7 +4845,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Others
 - Stream: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.131s
+- Average latency: 0.163s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4861,7 +4861,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Music
 - Stream: http://146.59.253.52:8080/hindihitshd/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.173s
+- Average latency: 0.307s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4877,7 +4877,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: India
 - Stream: https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.284s
+- Average latency: 0.259s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: India / HIGH / explicit_country_in_group_title
@@ -4893,7 +4893,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Music
 - Stream: http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.407s
+- Average latency: 0.638s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4909,7 +4909,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.813s
+- Average latency: 0.873s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4925,7 +4925,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Music
 - Stream: https://30a-tv.com/music.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.566s
+- Average latency: 0.583s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4941,7 +4941,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Radio
 - Stream: https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.216s
+- Average latency: 0.177s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4957,7 +4957,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.914s
+- Average latency: 0.784s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -4972,9 +4972,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: not set
 - Group: Music
 - Stream: https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.265s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.088s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -5037,7 +5037,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.171s
+- Average latency: 1.388s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Bangladesh / MEDIUM / country_named_source_file
@@ -5053,7 +5053,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.056s
+- Average latency: 0.18s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Bangladesh / MEDIUM / country_named_source_file
@@ -5101,7 +5101,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.205s
+- Average latency: 1.204s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Bangladesh / MEDIUM / country_named_source_file
@@ -5163,7 +5163,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/n_tv/playlist.m3u8?edge-cache-token=Expires=1798037945~Starts=1798034345~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=X-S4Lolq98wsZpx332AZnguhIywcfCLBuAjK-z7W0aeX0TGO13ysZKBhZtw_ozRnugsOCIBa5nN-936pSCFPBA&nocache=1798034337329
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/n_tv/playlist.m3u8?edge-cache-token=Expires=1798040386~Starts=1798036786~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=mlLlq3pmTqkKWPO6ykovzIf6SKdnTkSwu2GBvBqQxVKKYC77I--Cwi0_S-KFtzkngWvV5Y4IzYKFvKFjtmROCw&nocache=1798036777947
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5179,7 +5179,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/channel_i/playlist.m3u8?edge-cache-token=Expires=1798037946~Starts=1798034346~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=-WySOJdU2LcfOSMOGWtZhMx_R4piATSqJSmJaFBM70CegW6rKzMNATpaho9awiScHH5uUonKV4jqF4LuiQrGCQ&nocache=1798034338540
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/channel_i/playlist.m3u8?edge-cache-token=Expires=1798040387~Starts=1798036787~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=VOo2mVrQEZ3PD0QuxlpCJpxBzQjQuFAtJn76r1qU9F3X5EQ2gt0Q5snm0fcrzV2wPC9y85PO0fTYdvhThx0eAQ&nocache=1798036779156
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5195,7 +5195,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1798037947~Starts=1798034347~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=rtx2bqVcnXTOvA041SXd-0giBBD85O8Y56pAGSgPxMCDIC4q8Wp74ZzyI8i8T6_rzpWLlqasgbDOFcwF8rFfAA&nocache=1798034339443
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1798040388~Starts=1798036788~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=0DQ7mgw2UOazgsC2NhIE23P4-stesX3qWKlmeC9yft7vyzBpwuCAPM2LGWtPMB5TDbE57HWM6caZifY3J6ObCw&nocache=1798036780324
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5211,7 +5211,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/bangla_tv/playlist.m3u8?edge-cache-token=Expires=1798037948~Starts=1798034348~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=lmbNxmvr8-MgeSVmnjnq1ThWdmSHL_rmkhFkM1ediEwkGWuCWfSrZlaVg2no7x_XUUWvgvl7uXY9GGgf5UM4Dw&nocache=1798034340701
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/bangla_tv/playlist.m3u8?edge-cache-token=Expires=1798040389~Starts=1798036789~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=vn2bevvU96rgI-nDEDtKDIbbYr882GxOYjvXt6apkgqLBgHWLbYVZYAEpzZKrxZHD89xFy27mVOjkvWi2Ii6Dw&nocache=1798036781370
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5227,7 +5227,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/globaltv/playlist.m3u8?edge-cache-token=Expires=1798037949~Starts=1798034349~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=JexmuG7OzJD0J5pxI6C4TevfIPXugLqDKrxVgPxNL-CZYJliAe1mccAtDjfZwm8B7H7s5l5c1wf9RntmZwODAg&nocache=1798034341650
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/globaltv/playlist.m3u8?edge-cache-token=Expires=1798040390~Starts=1798036790~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=_BCbHZBI9KSI2CVluiitdIhAbWYi9C04VAdS2WsS2wfDeAQXxBLmSZss0hLvbm4LYLbNKwlyBxOLyeLTZWSNBA&nocache=1798036782460
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5243,7 +5243,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1798037950~Starts=1798034350~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=Y5rBbgN-u10geNpQWP_h0GTJjZVtT0U5CxM14rwtov1Ifscbp-nJCKBFZWnzBVrU0SK704NF_GhM-367LdVYAw&nocache=1798034342622
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1798040391~Starts=1798036791~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=BF2w0aBkDk7d_K4j2_kWGVOEBVRYuX_hEb3JMgp0IX01mSM3WVPgO3aNG7w_jlMScSM1Q60w6DQStm7xARd-Ag&nocache=1798036783547
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5259,7 +5259,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/jamuna_tv/playlist.m3u8?edge-cache-token=Expires=1798037951~Starts=1798034351~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=g7dqt2EJFNt28JVDVWRDULIYPdhRO3HZw5ZWdFr2cFjFl6Z01LvbF8rS8c96i4UyilGVS4yQthsqsnDzn-eaAg&nocache=1798034343714
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/jamuna_tv/playlist.m3u8?edge-cache-token=Expires=1798040392~Starts=1798036792~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=-ku4Z7t-ZnSMYtSTcIfQwTpZh1uYWRUrGXdmhIrXUmpML5uOTFtHNQoSEe_QBKKV3toiihA1-b660vZrsHE3BQ&nocache=1798036784688
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5275,7 +5275,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/playlist.m3u8?edge-cache-token=Expires=1798037952~Starts=1798034352~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=-hDxw6JmTqzTsI0AhN8cFgpKGhPy8jUVzv25HwxztvdZzvGMSjwSiP0n-yVLMppSAMF-Jrhcz5MltulX0t3yCQ&nocache=1798034344629
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/playlist.m3u8?edge-cache-token=Expires=1798040393~Starts=1798036793~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=YpA58zX2Rztwupq7APHnM_6P-cW46FCmdogmh0WyV-Rc8p7XF7fkekbVJdyXALOcIQyl2fb5drCfQ7-J4IRXAw&nocache=1798036785645
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5291,7 +5291,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/independent_tv/playlist.m3u8?edge-cache-token=Expires=1798037953~Starts=1798034353~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=PEK5sqrbA6Ro31PhsK4SICUwNiU7muYHR85RqBTow_pLo9fpaeQgpoORLXIlGd6LiACfwrkcnOL339iCbgHZDw&nocache=1798034345666
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/independent_tv/playlist.m3u8?edge-cache-token=Expires=1798040395~Starts=1798036795~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=zJ2R360fnRIStF-ClTok47_Tnz2rBXk2owKWjw1QdrJJVIbPULZNHAiiFpu4qcTEerti8FIAbS9lsFJ3KLx5Cw&nocache=1798036786878
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5307,7 +5307,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1798037954~Starts=1798034354~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=YjFaf9oqskZKBEPiMI3SRCaAsJ-f5W2BV2CNVNmDwTDSLDeDYuaOtY20PLT-e77lAJpVPwq8AUoLV07l9Z7PAw&nocache=1798034346551
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1798040396~Starts=1798036796~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=ctkRSxdHyZcQLrNh27Wu-23rrjGpUEhUvMIcBS5RrOV31rhfIfV2qxtIeDpRxciLfgGdQ1oXMU0oF_3CPmIVCA&nocache=1798036787988
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5323,7 +5323,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/channel_s_tv/playlist.m3u8?edge-cache-token=Expires=1798037955~Starts=1798034355~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=zMI-DC_zmfhvTYgnTkY6B4gfZro_2SJmxLcd9kfZ3Zh3Xxyb7dRM2NQ3l_qK2MAH2jXSPTlMCgdkulewnQLEDQ&nocache=1798034347527
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/channel_s_tv/playlist.m3u8?edge-cache-token=Expires=1798040397~Starts=1798036797~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=DycgrVc2UdpxxbZfc5UqR64d6gm6OTtoSsDo1_HxhVh_Jbtns7WM8rf9APFsHaYggE5tZaR28fic_8kEGxZ1Dg&nocache=1798036788871
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5339,7 +5339,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/ekattor_tv/playlist.m3u8?edge-cache-token=Expires=1798037956~Starts=1798034356~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=-qvFUum5cAyzKPUqS3NA3dkO7u3wGaj80Iec99A6Ue8ZViqtklYI7QiQyDeKAGGdshHawGUgcCIPkUlzOohIAA&nocache=1798034348567
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/ekattor_tv/playlist.m3u8?edge-cache-token=Expires=1798040398~Starts=1798036798~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=3GNC3v-O3JQ284G2-Ifc48rnQ2w1Spl3GK98W1a6Y3u7oxfjt_20h8OOZWbQ04pVKXaKRagPD1_9edbdiuZZAg&nocache=1798036790019
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5355,7 +5355,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/anandatv/playlist.m3u8?edge-cache-token=Expires=1798037957~Starts=1798034357~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=duFGxtneRFXXRJxUYY1es0J0i3YYLVXSnKgCvEtbV0Si7THVvxdYdsWWEPYUm_8Hu97utv3CoFqPDPb7F2yGCg&nocache=1798034349669
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/anandatv/playlist.m3u8?edge-cache-token=Expires=1798040399~Starts=1798036799~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=QUn1oOIGYkNNyASE48k_Zpo6tFCG9zcu--ibHvG2NtHrTq6CTUF6lvWKfm11FKX0cQjn-k5dGLqpSD-lZTt2Dg&nocache=1798036791234
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5371,7 +5371,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/bijoytv/playlist.m3u8?edge-cache-token=Expires=1798037958~Starts=1798034358~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=TQIjMh7_-ugWJcKSah2kVmjq6ybqTINaqsHdXPvqJGspPImX6ec3ZEFBJp_FHM01uaqsc6kgE1C0sdoQGApODw&nocache=1798034350637
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/bijoytv/playlist.m3u8?edge-cache-token=Expires=1798040400~Starts=1798036800~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=MQjB5C_miFkdMfnHHty2G-ISg-m8gvAmi0qN3CGWOUJzN9RyulFSv-Xlik4g7jtP48f3B4AI9L4-A3AVJLMmDg&nocache=1798036792305
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5387,7 +5387,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/islamic_tv/playlist.m3u8?edge-cache-token=Expires=1798037959~Starts=1798034359~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=AJVD0KIW5NilSgW0eqSLz2JQNrpkhStbKrhMJaWKb6dKf6q_GLIB0CG2Q01KPENOhiAl8KEwxogXuh7i9FRdBw&nocache=1798034351506
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/islamic_tv/playlist.m3u8?edge-cache-token=Expires=1798040401~Starts=1798036801~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=e-jUnSCb89xqsNgtIwEmixhlpIJOVxO-KbVwHiLloghxNFdO7N4lK7F9dgAnVUbWT51QtwnAwxXIuSonOAmhBw&nocache=1798036793542
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5403,7 +5403,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/desh_tv/playlist.m3u8?edge-cache-token=Expires=1798037960~Starts=1798034360~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=aQScrXP6BgMTV9Nwf_ztwWPzmIuRU21hxTk9OPezxV-AWtQyVakqcoIzg5z-nPmr-PWRYhrke1xZPG8hC8NpAg&nocache=1798034352442
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/desh_tv/playlist.m3u8?edge-cache-token=Expires=1798040403~Starts=1798036803~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=nrgTcujYIug_zXWvm6u51Xw2lEfflSA2aoEP_qfiInFbeAtrnjlv5IduLynbSZ8kQNp0xg3fWLFeyjifOyjOBQ&nocache=1798036794938
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5419,7 +5419,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/nexus_tv/playlist.m3u8?edge-cache-token=Expires=1798037961~Starts=1798034361~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=q_PnBQNP3zfGP0nmznIP2Y7-0tLPiAu7_oOra1nOkpIwVo3FdMU5EDk4hHQWwYBoc_2VeKezdWWiVnYJr43dAA&nocache=1798034353460
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/nexus_tv/playlist.m3u8?edge-cache-token=Expires=1798040404~Starts=1798036804~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=CCMc1MkiiQR3LFaSkzGWz399dBosqwJm5bFm_LGzqtB-BwIei4CwUGzjV44iHg-tY6aI8Klca5xf-OcLMuThDA&nocache=1798036795809
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5435,7 +5435,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1798037962~Starts=1798034362~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=hy9ixgCysrint2rtGF6SWCTl6KCAtcpkimsXpkKi_O1FhiQ12lfszgY5UnwgOBTOKLxfBNncbKFODP65jiiwCg&nocache=1798034354465
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1798040405~Starts=1798036805~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=-yYecYPeWh6waBBhFAlkS0P0bwtCP7-1IDd4vK0KdipRQL40OeOaNx8jIwpacr4B8MkgMRmoXgr1PvkjDyodDA&nocache=1798036796969
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5451,7 +5451,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/movie_bangla/playlist.m3u8?edge-cache-token=Expires=1798037963~Starts=1798034363~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=3ugZXHDh1HF8P9H84Oh6QdUgYULwPCBh4HXFcc7HQ5LElhVl3kjbaCGRgw-AsJuja-lZETifaNW7pJNy_L2LDA&nocache=1798034355369
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/movie_bangla/playlist.m3u8?edge-cache-token=Expires=1798040406~Starts=1798036806~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=ZDACBUocPQeq-BhF154i4bDHxigJokOFQzS7SFCgu2HC4sNZM2v7pF-BYjmENKzupOO40wUXeQybZJiNGncpAg&nocache=1798036797945
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5467,7 +5467,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/ekhon_tv/playlist.m3u8?edge-cache-token=Expires=1798037964~Starts=1798034364~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=FHs5fKDmsWNpKxyDoc1BmKABwvrawIhaZgaWCT5DazgbRsr2kATQVukZQMrCCVn8ugkoiqX1Qf7tjwaRs7HvAQ&nocache=1798034356550
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/ekhon_tv/playlist.m3u8?edge-cache-token=Expires=1798040407~Starts=1798036807~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=-79PSdgqfo-CkJYWJvAynF0Qp5OtSxr1RsUA0JXuexYXZkiPN7c2UBJ7KDwlhJmZym2BuPW0jCcWN_xCHtTtCw&nocache=1798036799098
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5483,7 +5483,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - tvg-id: not set
 - Logo: not set
 - Group: Bangladesh
-- Stream: https://prod-linear-media.toffeelive.com/cdn/live/asian_tv/playlist.m3u8?edge-cache-token=Expires=1798037965~Starts=1798034365~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMzM2NTE2MWUtOTkxNi00NWE3LTlhYjMtNjljMmIzZTI1MTM3In0~Signature=qMi2kudQ5UdeFm3T0iZ-pRv195hljfSvypK6iEdIJekTRs8h-mj0XY2XNdPrYUtkCAd6WYAAATFHOnOtnMvtDw&nocache=1798034357484
+- Stream: https://prod-linear-media.toffeelive.com/cdn/live/asian_tv/playlist.m3u8?edge-cache-token=Expires=1798040408~Starts=1798036808~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTE3ZDAyNTQtMDY2Mi00YTZkLWJiOTYtMGI4NTYzYjQwYTU0In0~Signature=6i-uXx3Jlq7w9onVL8nVwwfY_kvpFSBoI1IwolzcA6cqz50pnqQJOQtduJRfBZcWZnWeEIcVuefNp168NDQiDQ&nocache=1798036800167
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
 - Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
@@ -5613,7 +5613,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.427s
+- Average latency: 0.4s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -5645,7 +5645,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.1s
+- Average latency: 0.085s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -5661,7 +5661,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 2.046s
+- Average latency: 0.704s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -5709,7 +5709,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/tgnorba/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.526s
+- Average latency: 0.562s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -5725,7 +5725,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/antennasud/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.362s
+- Average latency: 0.662s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -5741,7 +5741,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://str03.fluid.stream/TeleRama/livestream/chunklist_w863351056.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.304s
+- Average latency: 0.517s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -5757,8 +5757,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://www.youtube.com/watch?v=88vVV1k84Qo
 - Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.128s
-- Probe results: html_or_json_error_body, html_or_json_error_body, html_or_json_error_body
+- Average latency: 0.0s
+- Probe results: http_429, http_429, http_429
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
@@ -5773,7 +5773,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://w1.mediastreaming.it/telebari/livestream/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.711s
+- Average latency: 0.895s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -5789,7 +5789,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live2.telesveva.com/hls/svevahd.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.369s
+- Average latency: 0.533s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -5805,7 +5805,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://64b16f23efbee.streamlock.net/teledehonapp/ngrp:teledehonapp_all/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.374s
+- Average latency: 0.452s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -5965,7 +5965,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: http://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7D/DASH/Live.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.139s
+- Average latency: 0.175s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -5997,7 +5997,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.145s
+- Average latency: 0.073s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6029,7 +6029,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.13s
+- Average latency: 0.081s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6077,7 +6077,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.896s
+- Average latency: 0.37s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6093,7 +6093,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.079s
+- Average latency: 0.076s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6109,7 +6109,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.105s
+- Average latency: 0.073s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6253,7 +6253,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.689s
+- Average latency: 0.352s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6269,7 +6269,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://rainews1-dash-live.akamaized.net/dash/live/663981/rainews1/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.3s
+- Average latency: 0.26s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6333,7 +6333,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.061s
+- Average latency: 0.079s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6349,7 +6349,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://liveac115b.b-cdn.net/canale3.smil/chunklist_b1100000.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.094s
+- Average latency: 0.154s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6397,7 +6397,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.09s
+- Average latency: 0.163s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6445,7 +6445,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.054s
+- Average latency: 0.156s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6461,7 +6461,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.174s
+- Average latency: 0.063s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6477,7 +6477,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://5a1178b42cc03.streamlock.net/travel/travel/chunklist_w2126077193.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.609s
+- Average latency: 0.873s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6509,7 +6509,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master-3500.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.05s
+- Average latency: 0.24s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6557,7 +6557,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-col.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.301s
+- Average latency: 0.314s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6573,7 +6573,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-col.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.193s
+- Average latency: 0.356s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6589,7 +6589,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.334s
+- Average latency: 0.569s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6605,7 +6605,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.674s
+- Average latency: 0.353s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6621,7 +6621,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.205s
+- Average latency: 0.243s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6701,7 +6701,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.072s
+- Average latency: 0.189s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6733,7 +6733,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.291s
+- Average latency: 0.491s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6765,7 +6765,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streamcdnr9-c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.368s
+- Average latency: 0.598s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6781,7 +6781,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.071s
+- Average latency: 0.082s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6797,7 +6797,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://smplu.link/xN1ckuz-GamberoRosso.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.025s
+- Average latency: 1.003s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6813,7 +6813,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.632s
+- Average latency: 0.33s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6829,7 +6829,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-seg.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/manifest_hr.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.278s
+- Average latency: 0.312s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6845,7 +6845,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://stream.rdstv.radio/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.337s
+- Average latency: 0.141s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6861,7 +6861,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.628s
+- Average latency: 0.389s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6877,7 +6877,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/euronews-it.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.109s
+- Average latency: 0.236s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6893,7 +6893,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8_output_0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.561s
+- Average latency: 0.591s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6909,7 +6909,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tinyurl.com/xN1ckuzTopGear
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.276s
+- Average latency: 0.367s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6925,7 +6925,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://amg00654-itv-amg00654c20-rakuten-it-3615.playouts.now.amagi.tv/1080p-cc/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.101s
+- Average latency: 0.162s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6941,7 +6941,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://origin-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.415s
+- Average latency: 0.459s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -6973,7 +6973,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://fms.premio.link/fishingtv/tracks-v2a1/mono.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.726s
+- Average latency: 1.099s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6989,7 +6989,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://57068da1deb21.streamlock.net/radiocarina/radiocarina/chunklist_w1834980759.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.336s
+- Average latency: 0.474s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7005,7 +7005,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.133s
+- Average latency: 0.112s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -7021,7 +7021,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://d2d70kuzq4qhmm.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nwqkjgrx3umyk/17bac9a9-e349-47ea-bfa3-2444bf4776bf/0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.396s
+- Average latency: 0.339s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7037,7 +7037,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://d130mn8b66zi0y.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bqqljpzcglggs/de575183-fdb0-40b2-a28a-57394239e22c/0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.303s
+- Average latency: 0.663s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7053,7 +7053,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dv1e2nq0r4g7p.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n8rallqdrsy49/cd1d84f8-1ec7-4b5b-9573-1179500ce4fa/0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.411s
+- Average latency: 0.337s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7069,7 +7069,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://smplu.link/traceurban
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.686s
+- Average latency: 0.623s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7085,7 +7085,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://smplu.link/tracelatina
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.715s
+- Average latency: 0.631s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7101,7 +7101,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.64s
+- Average latency: 0.33s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7117,7 +7117,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.619s
+- Average latency: 0.34s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7133,7 +7133,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-seg.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/manifest_hr.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.229s
+- Average latency: 0.371s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -7229,7 +7229,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.935s
+- Average latency: 0.336s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7245,7 +7245,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.106s
+- Average latency: 0.379s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7261,7 +7261,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.103s
+- Average latency: 1.567s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7277,7 +7277,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.139s
+- Average latency: 0.375s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7293,7 +7293,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.125s
+- Average latency: 0.313s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7533,7 +7533,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: BD | News
 - Stream: https://ekusheyserver.com/etvlivesn.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.464s
+- Average latency: 2.033s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7549,7 +7549,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: BD | News
 - Stream: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.189s
+- Average latency: 0.348s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7565,7 +7565,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: BD | News
 - Stream: http://103.190.133.68:1935/news21live/live/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.813s
+- Average latency: 0.694s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7580,9 +7580,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://i.imgur.com/yu8ugqt.png
 - Group: BD | Entertainment
 - Stream: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.332s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.34s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -7613,7 +7613,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: BD | Entertainment
 - Stream: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.203s
+- Average latency: 0.44s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7629,7 +7629,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: BD | Entertainment
 - Stream: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.182s
+- Average latency: 0.267s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7645,7 +7645,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: BD | Movies
 - Stream: http://alvetv.com/moviebanglatv/8080/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.64s
+- Average latency: 1.014s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7661,7 +7661,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: BD | Religious
 - Stream: https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.3s
+- Average latency: 0.476s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7677,7 +7677,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: BD | Culture
 - Stream: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.17s
+- Average latency: 0.22s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7693,7 +7693,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: BD | General
 - Stream: https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.779s
+- Average latency: 0.799s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7709,7 +7709,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://live.wrencdn.in/wrencdn/hls/tv13_web/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.332s
+- Average latency: 0.938s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7724,9 +7724,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/TV27_News.png
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/tv27/index.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.152s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.406s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -7741,7 +7741,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.tv30bharat.com/hls/shree/bhattji.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.923s
+- Average latency: 0.897s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7756,9 +7756,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/TV45.png
 - Group: IN | News
 - Stream: https://server.livelegitpro.in/bnews24/bnews24/video.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.978s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.801s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -7773,7 +7773,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/387/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.738s
+- Average latency: 0.79s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7788,14 +7788,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg
 - Group: IN | News
 - Stream: https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8
-- Tier: UNCERTAIN (1/3 passed)
-- Average latency: 0.113s
-- Probe results: http_404, http_404, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.758s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
 - Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## TV7 National KBCT
 - EXTINF: #EXTINF:-1 tvg-id="TV7National.in@SD" tvg-name="TV7 National KBCT" tvg-logo="https://d3jnkp3lrs2hd5.cloudfront.net/images/100x100/52ac91e7-2c9d-415b-a63f-fb41413105ff.jpg" group-title="IN | News",TV7 National KBCT
@@ -7805,7 +7805,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/tv7national/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.631s
+- Average latency: 0.691s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7821,7 +7821,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.087s
+- Average latency: 0.06s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7837,7 +7837,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.119s
+- Average latency: 0.061s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7853,7 +7853,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv/amg01106c6/hls.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.092s
+- Average latency: 0.066s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7869,7 +7869,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv/amg01106c5/hls.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.071s
+- Average latency: 0.057s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7885,7 +7885,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv/amg01106c7/hls.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.073s
+- Average latency: 0.056s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7901,7 +7901,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.083s
+- Average latency: 0.06s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7917,7 +7917,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/10010/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.68s
+- Average latency: 0.935s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7933,7 +7933,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.183s
+- Average latency: 0.314s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7949,7 +7949,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.24s
+- Average latency: 0.271s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7965,7 +7965,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.438s
+- Average latency: 0.508s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7981,7 +7981,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.227s
+- Average latency: 0.274s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7997,7 +7997,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/471/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.774s
+- Average latency: 0.862s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8013,7 +8013,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.227s
+- Average latency: 0.343s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8029,7 +8029,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/641/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.857s
+- Average latency: 0.87s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8045,7 +8045,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.13s
+- Average latency: 0.394s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8061,7 +8061,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.051s
+- Average latency: 0.064s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8077,7 +8077,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.165s
+- Average latency: 0.305s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8093,7 +8093,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.269s
+- Average latency: 0.147s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8109,7 +8109,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.143s
+- Average latency: 0.231s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8125,7 +8125,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.147s
+- Average latency: 0.084s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8141,7 +8141,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.409s
+- Average latency: 0.155s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8157,7 +8157,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/270/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.74s
+- Average latency: 0.725s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8173,7 +8173,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1053/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.009s
+- Average latency: 1.35s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8188,9 +8188,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RSYMDOTKANNADA/images/LOGO_HD/image.png
 - Group: IN | News
 - Stream: https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.818s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.664s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -8205,7 +8205,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.433s
+- Average latency: 0.44s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8221,7 +8221,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.144s
+- Average latency: 0.365s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8237,7 +8237,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.286s
+- Average latency: 0.043s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8253,7 +8253,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.2s
+- Average latency: 0.235s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8269,7 +8269,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.235s
+- Average latency: 0.211s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8285,7 +8285,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_JKLH_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.186s
+- Average latency: 0.134s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8301,7 +8301,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Gujarati_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.205s
+- Average latency: 0.269s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8317,7 +8317,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.14s
+- Average latency: 0.343s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8333,7 +8333,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.293s
+- Average latency: 0.196s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8349,7 +8349,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.137s
+- Average latency: 0.286s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8365,7 +8365,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.205s
+- Average latency: 0.289s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8381,7 +8381,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.14s
+- Average latency: 0.291s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8397,7 +8397,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Odia_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.247s
+- Average latency: 0.506s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8413,7 +8413,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.138s
+- Average latency: 0.379s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8429,7 +8429,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Rajasthan_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.248s
+- Average latency: 0.406s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8445,7 +8445,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.389s
+- Average latency: 0.131s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8461,7 +8461,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Urdu_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.357s
+- Average latency: 0.299s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8477,7 +8477,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.141s
+- Average latency: 0.278s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8493,7 +8493,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.485s
+- Average latency: 0.353s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8508,9 +8508,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_10TV/images/LOGO_HD/image.png
 - Group: IN | News
 - Stream: https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.905s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.658s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -8525,7 +8525,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1007/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.91s
+- Average latency: 0.942s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8541,7 +8541,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.783s
+- Average latency: 0.986s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8556,9 +8556,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/9plusnews.png
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/9plusnews/index.m3u8
-- Tier: UNCERTAIN (1/3 passed)
-- Average latency: 0.1s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, http_404
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -8573,7 +8573,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1211/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.417s
+- Average latency: 0.755s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8589,7 +8589,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/aajkikhabar/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.519s
+- Average latency: 0.297s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8604,9 +8604,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/abcnews/index.m3u8
-- Tier: UNCERTAIN (1/3 passed)
-- Average latency: 0.028s
-- Probe results: http_404, http_404, hls_manifest_child_and_segment_pass
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -8621,7 +8621,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.513s
+- Average latency: 0.661s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8636,9 +8636,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png
 - Group: IN | News
 - Stream: https://live.legitpro.co.in/cnnnews/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.897s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.803s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -8653,8 +8653,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.729s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Average latency: 0.786s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -8669,7 +8669,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.926s
+- Average latency: 1.058s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8685,7 +8685,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/anb/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.425s
+- Average latency: 0.299s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8700,14 +8700,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://play-lh.googleusercontent.com/VWNeFRQ9uppvZmcO_qVulTHYC8hXd92d3D9Yqbx_UrlTl4trL9AxwmqCrsXmGfN8VS9A_T185BwdVY5O-TTQly4=w1200
 - Group: IN | News
 - Stream: https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8
-- Tier: UNCERTAIN (1/3 passed)
-- Average latency: 0.253s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, http_404
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.986s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
 - Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## APN KBCT
 - EXTINF: #EXTINF:-1 tvg-id="APN.in@SD" tvg-name="APN KBCT" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/APN.png" group-title="IN | News",APN KBCT
@@ -8717,7 +8717,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.056s
+- Average latency: 0.031s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8748,14 +8748,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Asian_News.png
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/asiannews/index.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.199s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
 - Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Asianet News KBCT
 - EXTINF: #EXTINF:-1 tvg-id="AsianetNews.in@SD" tvg-name="Asianet News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASIANET_NEWS/images/LOGO_HD/image.png" group-title="IN | News",Asianet News KBCT
@@ -8765,7 +8765,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.126s
+- Average latency: 0.209s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8781,7 +8781,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.223s
+- Average latency: 0.229s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8797,7 +8797,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/258/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.79s
+- Average latency: 1.347s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8813,7 +8813,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.087s
+- Average latency: 1.098s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8829,7 +8829,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.944s
+- Average latency: 0.81s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8845,7 +8845,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f8d92312b9a4783bbd706cf7ed86085/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.184s
+- Average latency: 0.215s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8860,9 +8860,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_AtoZ.png
 - Group: IN | News
 - Stream: https://live.ekamraott.com/4tv/bharata2z/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.949s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.709s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -8877,7 +8877,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/bharatexpress/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.479s
+- Average latency: 0.687s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8893,7 +8893,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.17s
+- Average latency: 0.112s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8908,9 +8908,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/BHI.png
 - Group: IN | News
 - Stream: https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.581s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.201s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -8924,14 +8924,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Big_TV.png
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/bigtv/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.478s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
 - Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## Big TV 24x7 KBCT
 - EXTINF: #EXTINF:-1 tvg-id="BigTV24x7.in@SD" tvg-name="Big TV 24x7 KBCT" tvg-logo="https://i.postimg.cc/rpHrRxR5/big_tv_malayalam.png" group-title="IN | News",Big TV 24x7 KBCT
@@ -8941,7 +8941,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.367s
+- Average latency: 0.298s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8957,7 +8957,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.904s
+- Average latency: 1.115s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8973,7 +8973,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://feeds.intoday.in/bttv/itgd.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.356s
+- Average latency: 0.347s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8989,7 +8989,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.901s
+- Average latency: 1.061s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9005,7 +9005,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.36s
+- Average latency: 0.27s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9021,7 +9021,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.283s
+- Average latency: 0.278s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9037,7 +9037,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.271s
+- Average latency: 0.262s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9053,7 +9053,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.309s
+- Average latency: 0.307s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9069,7 +9069,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.262s
+- Average latency: 0.285s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9085,7 +9085,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.245s
+- Average latency: 0.216s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9101,7 +9101,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.229s
+- Average latency: 0.122s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9116,9 +9116,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/C_News_Bharat.png
 - Group: IN | News
 - Stream: https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.863s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.788s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -9133,7 +9133,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.127s
+- Average latency: 0.279s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9148,9 +9148,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540
 - Group: IN | News
 - Stream: https://live.legitpro.co.in/ctvnakdplus/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.962s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.804s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -9165,7 +9165,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/425/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.108s
+- Average latency: 1.528s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9181,7 +9181,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.817s
+- Average latency: 0.977s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9197,7 +9197,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d5.tv360.ca:3453/live/cd5live.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.44s
+- Average latency: 0.702s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9212,14 +9212,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://papaji.freetvindia.com/media/Daily_post.png
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/dailypost/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.084s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: UNCERTAIN (1/3 passed)
+- Average latency: 0.1s
+- Probe results: http_404, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
 - Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## DD News HD KBCT
 - EXTINF: #EXTINF:-1 tvg-id="DDNews.in@HD" tvg-name="DD News HD KBCT" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20News%20HD.png" group-title="IN | News",DD News HD KBCT
@@ -9229,7 +9229,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/117/117_0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.727s
+- Average latency: 0.853s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9245,7 +9245,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/592/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.74s
+- Average latency: 0.852s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9260,14 +9260,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://dtil.tmsimg.com/assets/s143015_ld_h15_aa.png?lock=720x540
 - Group: IN | News
 - Stream: https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.082s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
 - Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Ekamra Bharat Odia KBCT
 - EXTINF: #EXTINF:-1 tvg-id="EkamraBharatOdia.in@SD" tvg-name="Ekamra Bharat Odia KBCT" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" group-title="IN | News",Ekamra Bharat Odia KBCT
@@ -9276,9 +9276,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png
 - Group: IN | News
 - Stream: https://live.ekamraott.com/bharat/bharat/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.923s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.7s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -9293,7 +9293,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://dydgqt7gwzwgp.cloudfront.net/v1/fbb2721f72d04c66a545fee9ca8c728c/airtFED4D.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.194s
+- Average latency: 0.366s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9309,7 +9309,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.219s
+- Average latency: 0.17s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9325,7 +9325,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2iclbsmm559pr.cloudfront.net/7dda7e8e5e4a49ff9ac6e6e78a5e6ae0/etv0NXKE.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.217s
+- Average latency: 0.361s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9341,7 +9341,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/596/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.677s
+- Average latency: 0.841s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9357,7 +9357,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.407s
+- Average latency: 0.422s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9373,7 +9373,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.901s
+- Average latency: 1.198s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9389,7 +9389,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://server.livelegitpro.in/globalpunjab/globalpunjab/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.846s
+- Average latency: 1.184s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9405,7 +9405,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.831s
+- Average latency: 0.995s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9421,7 +9421,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.306s
+- Average latency: 0.359s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9437,7 +9437,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdnplay.peanutsquare.com/560828843292539228453915.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.8s
+- Average latency: 0.767s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9453,7 +9453,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://gtc.ottlive.co.in/gtcnews/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.483s
+- Average latency: 0.393s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9469,7 +9469,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://guaranteenews.in:8443/live/gnews/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.729s
+- Average latency: 0.787s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9484,9 +9484,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png
 - Group: IN | News
 - Stream: https://live1.ottlive.co.in/gujaratfirst/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.854s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.814s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -9501,7 +9501,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.178s
+- Average latency: 0.204s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9517,7 +9517,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.815s
+- Average latency: 1.09s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9532,14 +9532,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Headlines_Tripura.png
 - Group: IN | News
 - Stream: https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
-- Tier: UNCERTAIN (1/3 passed)
-- Average latency: 0.322s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, http_404
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.797s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
 - Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## High News KBCT
 - EXTINF: #EXTINF:-1 tvg-id="HighNews.in@SD" tvg-name="High News KBCT" tvg-logo="https://pbs.twimg.com/profile_images/1104268476858937351/USUT4ykS_400x400.png" group-title="IN | News",High News KBCT
@@ -9549,7 +9549,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.428s
+- Average latency: 0.688s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9565,7 +9565,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://livingindiaottlive.akamaized.net/hindikhabar/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.084s
+- Average latency: 0.333s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9581,7 +9581,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/280/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.722s
+- Average latency: 0.828s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9597,7 +9597,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/710/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.717s
+- Average latency: 0.834s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9613,7 +9613,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.172s
+- Average latency: 0.207s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9629,7 +9629,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/in24news/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.485s
+- Average latency: 0.303s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9644,14 +9644,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://i.imgur.com/exRpVmL.png
 - Group: IN | News
 - Stream: https://livestream.jswk.online/ind24/live/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.192s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: UNCERTAIN (1/3 passed)
+- Average latency: 0.236s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
 - Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## India Ahead KBCT
 - EXTINF: #EXTINF:-1 tvg-id="IndiaAhead.in@SD" tvg-name="India Ahead KBCT" tvg-logo="https://i.imgur.com/hBkTmf9.png" group-title="IN | News",India Ahead KBCT
@@ -9661,7 +9661,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/269/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.693s
+- Average latency: 0.835s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9677,7 +9677,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.311s
+- Average latency: 0.394s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9693,7 +9693,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/297/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.79s
+- Average latency: 0.835s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9709,7 +9709,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/339/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.821s
+- Average latency: 0.757s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9725,7 +9725,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/590/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.703s
+- Average latency: 0.833s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9741,7 +9741,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/600/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.738s
+- Average latency: 0.829s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9757,7 +9757,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/642/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.74s
+- Average latency: 0.841s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9773,7 +9773,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/601/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.798s
+- Average latency: 0.832s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9789,7 +9789,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/304/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.703s
+- Average latency: 0.843s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9805,7 +9805,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.396s
+- Average latency: 0.279s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9821,7 +9821,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.705s
+- Average latency: 0.715s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9837,7 +9837,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1msejlow1t3l4.cloudfront.net/fta/indiavoice/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.024s
+- Average latency: 0.107s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9853,7 +9853,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/411/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.812s
+- Average latency: 0.923s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9869,7 +9869,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/99/99_0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.789s
+- Average latency: 0.835s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9885,7 +9885,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.023s
+- Average latency: 0.027s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9901,7 +9901,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/106/106_0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.704s
+- Average latency: 0.836s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9917,7 +9917,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.086s
+- Average latency: 0.025s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9933,7 +9933,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.884s
+- Average latency: 1.097s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9949,7 +9949,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/100/100_0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.771s
+- Average latency: 0.843s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9965,7 +9965,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.273s
+- Average latency: 0.392s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9981,7 +9981,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1469/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.757s
+- Average latency: 0.724s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9997,7 +9997,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.051s
+- Average latency: 0.063s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10013,7 +10013,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.911s
+- Average latency: 0.796s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10029,7 +10029,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.023s
+- Average latency: 0.106s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10045,7 +10045,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.logichost.in/kannurvision/live/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.09s
+- Average latency: 1.317s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10061,7 +10061,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.091s
+- Average latency: 0.303s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10077,7 +10077,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.026s
+- Average latency: 0.03s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10092,9 +10092,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png
 - Group: IN | News
 - Stream: https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.871s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.557s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -10109,7 +10109,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2gvyg6lvauoko.cloudfront.net/230226/khabarfast/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.253s
+- Average latency: 0.312s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10125,7 +10125,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/308/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.683s
+- Average latency: 0.839s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10141,7 +10141,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.ottlive.co.in/kolkatatv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.572s
+- Average latency: 0.8s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10157,7 +10157,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/livetimetv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.797s
+- Average latency: 0.696s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10173,7 +10173,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://livingindia.ottlive.co.in/livingindia/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.597s
+- Average latency: 0.39s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10189,7 +10189,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/lokmatbharat/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.275s
+- Average latency: 0.693s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10205,8 +10205,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.569s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Average latency: 0.76s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -10221,7 +10221,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.47s
+- Average latency: 0.545s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10237,7 +10237,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/711/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.897s
+- Average latency: 0.844s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10253,8 +10253,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.595s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Average latency: 0.664s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -10269,7 +10269,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.ottlive.co.in/mahuakhabar/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.622s
+- Average latency: 0.698s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10285,7 +10285,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/690/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.717s
+- Average latency: 0.83s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10301,7 +10301,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.412s
+- Average latency: 0.627s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10317,7 +10317,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.049s
+- Average latency: 0.03s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10333,7 +10333,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.668s
+- Average latency: 0.772s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10349,7 +10349,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1481/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.891s
+- Average latency: 1.078s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10365,7 +10365,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.145s
+- Average latency: 0.246s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10381,7 +10381,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://media9news.akamaized.net/media9/hls/media9tv.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.313s
+- Average latency: 0.423s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10397,7 +10397,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/643/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.8s
+- Average latency: 0.845s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10413,7 +10413,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.467s
+- Average latency: 0.658s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10429,7 +10429,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1121/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.273s
+- Average latency: 1.128s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10445,7 +10445,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/munsiftv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.226s
+- Average latency: 0.684s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10460,9 +10460,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/nationnews.png
 - Group: IN | News
 - Stream: https://server.playontv.in/nationnews/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.092s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.774s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -10477,7 +10477,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.216s
+- Average latency: 0.282s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10493,7 +10493,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/nebharat24/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.549s
+- Average latency: 0.297s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10509,7 +10509,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/681/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.803s
+- Average latency: 0.847s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10525,7 +10525,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/102/102_0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.721s
+- Average latency: 0.845s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10541,7 +10541,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/307/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.652s
+- Average latency: 0.854s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10557,7 +10557,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.024s
+- Average latency: 0.033s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10573,7 +10573,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/news21/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.552s
+- Average latency: 0.304s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10589,7 +10589,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/news24/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.164s
+- Average latency: 0.65s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10605,7 +10605,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/303/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.706s
+- Average latency: 0.84s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10621,7 +10621,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1498/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.679s
+- Average latency: 1.049s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10637,7 +10637,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://newscapital.com/hls/main4/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.316s
+- Average latency: 1.149s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10653,7 +10653,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/316/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.701s
+- Average latency: 0.831s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10669,7 +10669,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/273/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.874s
+- Average latency: 1.163s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10685,7 +10685,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1279/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.894s
+- Average latency: 0.761s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10701,7 +10701,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/newsleader/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.484s
+- Average latency: 0.295s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10717,7 +10717,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumt01.tangotv.in/O5aw8Zn3NEWSLIVE24X7/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.837s
+- Average latency: 1.112s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10733,7 +10733,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/10003/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.088s
+- Average latency: 0.948s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10749,7 +10749,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.524s
+- Average latency: 0.584s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10765,7 +10765,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/newsmarathi/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.482s
+- Average latency: 0.305s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10781,7 +10781,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cc-52950m0v2qv0p.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-52950m0v2qv0p/nntv/national/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.577s
+- Average latency: 0.553s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10797,7 +10797,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.704s
+- Average latency: 0.713s
 - Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10829,7 +10829,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://prasarbharti-nn.vidgyor.com/nntv/nnbrjh/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.747s
+- Average latency: 0.761s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10893,7 +10893,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/newstamil/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.096s
+- Average latency: 0.302s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10909,7 +10909,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://streamlive.livebox.co.in/NewsTVIndiahls/live.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.471s
+- Average latency: 0.675s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10925,7 +10925,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.072s
+- Average latency: 0.061s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10941,7 +10941,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1765/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.707s
+- Average latency: 0.941s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10957,7 +10957,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1049/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.716s
+- Average latency: 1.728s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10972,9 +10972,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://www.nktv.in/wp-content/uploads/2023/01/NEW-LOGO-NEW.png
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/nktv/index.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
+- Tier: UNCERTAIN (1/3 passed)
+- Average latency: 0.1s
+- Probe results: http_404, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -10989,7 +10989,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.881s
+- Average latency: 1.117s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11004,14 +11004,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE/images/LOGO_HD/image.png
 - Group: IN | News
 - Stream: https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.948s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: UNCERTAIN (1/3 passed)
+- Average latency: 0.266s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
 - Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## NSC9 News KBCT
 - EXTINF: #EXTINF:-1 tvg-id="NSC9News.in@SD" tvg-name="NSC9 News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nsc9.png" group-title="IN | News",NSC9 News KBCT
@@ -11021,8 +11021,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://legitpro.co.in/nsc9/index.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.595s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Average latency: 0.811s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11036,9 +11036,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://i.imgur.com/WqTIoWS.png
 - Group: IN | News
 - Stream: https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.603s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.343s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11053,7 +11053,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/onkarnews/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.089s
+- Average latency: 0.298s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11069,7 +11069,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1245/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.697s
+- Average latency: 1.745s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11085,7 +11085,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/247/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.672s
+- Average latency: 0.709s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11101,7 +11101,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1msejlow1t3l4.cloudfront.net/fta/pragnews/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.024s
+- Average latency: 0.025s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11117,7 +11117,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7c8ab820-a4ad-4c48-b326-2d7bc6639cef/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.339s
+- Average latency: 0.447s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11132,9 +11132,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://i.imgur.com/HNsg5Px.png
 - Group: IN | News
 - Stream: https://livelegitpro.in/hls2/newstime/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.209s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.786s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11149,7 +11149,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1437/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.971s
+- Average latency: 0.773s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11164,9 +11164,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Prime_News.png
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/primenews/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.353s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.201s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11181,7 +11181,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.845s
+- Average latency: 1.004s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11197,7 +11197,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://prudentmcdn.rixcast.com/prudentm.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.456s
+- Average latency: 0.127s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11213,7 +11213,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/182/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.752s
+- Average latency: 0.835s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11229,7 +11229,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: http://103.175.73.12:8080/live/237/237_0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.568s
+- Average latency: 0.561s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11245,7 +11245,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/439/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.683s
+- Average latency: 0.906s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11261,7 +11261,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.896s
+- Average latency: 1.068s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11277,7 +11277,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/pulse24news/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.083s
+- Average latency: 0.56s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11293,7 +11293,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1261/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.694s
+- Average latency: 1.281s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11309,7 +11309,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.881s
+- Average latency: 1.082s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11324,9 +11324,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/raatdinbangla.png
 - Group: IN | News
 - Stream: https://server.playontv.in/raatdinbangla/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.052s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.754s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11341,7 +11341,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1507/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.971s
+- Average latency: 0.894s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11357,7 +11357,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.928s
+- Average latency: 1.104s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11373,7 +11373,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/279/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.115s
+- Average latency: 0.712s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11389,7 +11389,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.358s
+- Average latency: 0.256s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11405,7 +11405,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/1510/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.8s
+- Average latency: 0.828s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11421,8 +11421,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://live1.ottlive.co.in/spokesman/spokesman/index.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.851s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Average latency: 0.779s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11437,7 +11437,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.945s
+- Average latency: 1.016s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11453,7 +11453,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://sbnews.nexcdn.online/sbnews/live/index.m3u8
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.933s
+- Average latency: 0.572s
 - Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11469,7 +11469,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumt04.tangotv.in/m18aqlK4SADHNEWSPMRAJ/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.87s
+- Average latency: 1.13s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11485,7 +11485,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/sakshitv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.471s
+- Average latency: 0.296s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11501,7 +11501,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.123s
+- Average latency: 0.107s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11517,7 +11517,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://fta.ektv.in/live/589/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.724s
+- Average latency: 0.845s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11533,7 +11533,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/sandeshnews/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.452s
+- Average latency: 0.659s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11549,7 +11549,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://livestream.unlimitedcdn.com/sanjhatv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.487s
+- Average latency: 0.695s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11565,7 +11565,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.186s
+- Average latency: 0.121s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11581,7 +11581,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.288s
+- Average latency: 0.35s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11597,7 +11597,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: http://103.175.73.12:8080/live/607/607_0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.526s
+- Average latency: 0.55s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11612,9 +11612,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SUDARSHAN_NEWS/images/LOGO_HD/image.png
 - Group: IN | News
 - Stream: https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.38s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.794s
+- Probe results: hls_manifest_and_child_pass, http_404, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11629,7 +11629,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.024s
+- Average latency: 0.03s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11645,7 +11645,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://streams.tangotv.in/SUVARNANEWS/ORIGIN/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.173s
+- Average latency: 1.054s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11661,7 +11661,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/465/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.966s
+- Average latency: 0.734s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11677,7 +11677,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.088s
+- Average latency: 0.025s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11693,7 +11693,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://cdn.pishow.tv/ott/live/385/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.066s
+- Average latency: 0.719s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11709,7 +11709,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.81s
+- Average latency: 1.108s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11725,7 +11725,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/taratv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.478s
+- Average latency: 0.688s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11740,14 +11740,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/thebonus/index.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.586s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
 - Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## The Unmute KBCT
 - EXTINF: #EXTINF:-1 tvg-id="TheUnmute.in@SD" tvg-name="The Unmute KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/unmute.png" group-title="IN | News",The Unmute KBCT
@@ -11757,7 +11757,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/unmute/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.091s
+- Average latency: 0.7s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11772,9 +11772,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/thevoicetv.png
 - Group: IN | News
 - Stream: https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.367s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.791s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11789,8 +11789,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://yupprestreamliveus.akamaized.net/v1/vglive-sk-717514/main.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.04s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Average latency: 0.102s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11805,7 +11805,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://live.sli.ke/live/npnhm84gz9/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.717s
+- Average latency: 0.431s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11820,9 +11820,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/topnewsmarathi.png
 - Group: IN | News
 - Stream: https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.793s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.192s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11837,7 +11837,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: http://45.122.122.61:8080/UPNOW/video.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.493s
+- Average latency: 0.574s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11853,7 +11853,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d1rc86nwwc9fag.cloudfront.net/140622/v6newsdev/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.057s
+- Average latency: 0.112s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11868,14 +11868,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Bharat.png
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/vandebharatnews/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.091s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
 - Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## VBC News KBCT
 - EXTINF: #EXTINF:-1 tvg-id="VBCNews.in@SD" tvg-name="VBC News KBCT" tvg-logo="https://i.imgur.com/SvXCjha.png" group-title="IN | News",VBC News KBCT
@@ -11885,7 +11885,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://live.skystream.in/live/vbcthdpza/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.317s
+- Average latency: 0.509s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11901,7 +11901,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.879s
+- Average latency: 1.005s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11916,9 +11916,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VISTAAR_NEWS/images/LOGO_HD/image.png
 - Group: IN | News
 - Stream: https://stream.ottlive.co.in/vistaartv/index.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.055s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.576s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11933,7 +11933,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2lk5u59tns74c.cloudfront.net/out/v1/bbbd0954bad143e783c4bd3ab6ed05bc/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.165s
+- Average latency: 0.347s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11949,7 +11949,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.083s
+- Average latency: 0.054s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11965,7 +11965,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.519s
+- Average latency: 0.496s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11980,9 +11980,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://papaji.freetvindia.com/media/World_Punjabi_TV.png
 - Group: IN | News
 - Stream: https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.903s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.191s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -11997,7 +11997,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.476s
+- Average latency: 0.271s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12013,7 +12013,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.349s
+- Average latency: 0.329s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12029,7 +12029,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.261s
+- Average latency: 0.517s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12045,7 +12045,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.578s
+- Average latency: 0.595s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12061,7 +12061,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.043s
+- Average latency: 0.062s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12077,7 +12077,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.684s
+- Average latency: 0.582s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12093,7 +12093,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.402s
+- Average latency: 0.501s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12109,7 +12109,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.746s
+- Average latency: 0.028s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12125,7 +12125,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.721s
+- Average latency: 0.405s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12141,7 +12141,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.426s
+- Average latency: 0.479s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12157,7 +12157,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.688s
+- Average latency: 0.571s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12173,7 +12173,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjcxOTc5NzJ9.O4qmdMPbHwKrCg6hFXvD70vjSPWKQd0a7NrjmFdeMB8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.322s
+- Average latency: 0.523s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12189,7 +12189,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | News
 - Stream: https://duw35ict5q7th.cloudfront.net/index_3.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.24s
+- Average latency: 0.277s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12205,7 +12205,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.052s
+- Average latency: 0.066s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12221,7 +12221,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ColorsGujarati.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.103s
+- Average latency: 0.067s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12237,7 +12237,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.024s
+- Average latency: 0.071s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12253,7 +12253,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.023s
+- Average latency: 0.069s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12269,7 +12269,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.022s
+- Average latency: 0.027s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12284,9 +12284,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://i.imgur.com/xkOunuW.png
 - Group: IN | Entertainment
 - Stream: https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.042s
-- Probe results: InvalidURL, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.194s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -12301,7 +12301,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.031s
+- Average latency: 0.104s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12317,7 +12317,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.023s
+- Average latency: 0.067s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12333,7 +12333,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: http://38.96.178.205/SONYHD/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.026s
+- Average latency: 0.168s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12349,7 +12349,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.279s
+- Average latency: 0.316s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12365,7 +12365,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://live-dangal.akamaized.net/liveabr/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.2s
+- Average latency: 0.253s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12381,7 +12381,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.045s
+- Average latency: 0.074s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12397,7 +12397,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.049s
+- Average latency: 0.063s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12413,7 +12413,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://fta.ektv.in/live/15/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.667s
+- Average latency: 0.836s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12429,7 +12429,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://cdn.pishow.tv/ott/live/969/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.195s
+- Average latency: 0.715s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12445,7 +12445,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://d3c7vdfq3tyeyw.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/v1/channel/ruskmedia/germane.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.646s
+- Average latency: 0.725s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12461,7 +12461,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://ddash74r36xqp.cloudfront.net/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.1s
+- Average latency: 0.132s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12477,7 +12477,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.777s
+- Average latency: 0.687s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12493,7 +12493,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.051s
+- Average latency: 0.07s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12509,7 +12509,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://fta.ektv.in/live/697/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.782s
+- Average latency: 0.839s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12525,7 +12525,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: http://103.175.73.12:8080/live/13/13_0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.482s
+- Average latency: 0.556s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12541,7 +12541,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://lamhas.net/bollywoodmasala/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.397s
+- Average latency: 0.723s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12557,7 +12557,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.073s
+- Average latency: 0.211s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12573,7 +12573,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.13s
+- Average latency: 0.193s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12589,7 +12589,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://live.skystream.in/live/citytv2924/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.289s
+- Average latency: 0.49s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12605,7 +12605,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://live.skystream.in/live/citykannurcity/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.309s
+- Average latency: 0.499s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12621,7 +12621,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://cdn.pishow.tv/ott/live/1453/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.673s
+- Average latency: 1.248s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12637,7 +12637,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://fta.ektv.in/live/680/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.755s
+- Average latency: 0.838s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12668,9 +12668,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://dtil.tmsimg.com/assets/s159106_ld_h15_aa.png?lock=720x540
 - Group: IN | Entertainment
 - Stream: http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.355s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.675s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: Mrbotrx/BDXI_KB / MIT
@@ -12685,7 +12685,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://live.skystream.in/live/drishya5060/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.299s
+- Average latency: 0.489s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12701,7 +12701,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://live.skystream.in/live/DrisyaPala2924/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.292s
+- Average latency: 0.497s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12717,7 +12717,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://live.skystream.in/live/drishyakarunagapally/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.292s
+- Average latency: 0.496s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12733,7 +12733,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.133s
+- Average latency: 0.251s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12749,7 +12749,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.231s
+- Average latency: 0.265s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12765,7 +12765,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://dt4psgz92awc5.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.635s
+- Average latency: 0.74s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12781,7 +12781,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.737s
+- Average latency: 0.814s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12797,7 +12797,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.527s
+- Average latency: 0.609s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12813,7 +12813,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://cc-uyh1ow5zouoio.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uyh1ow5zouoio/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.549s
+- Average latency: 0.621s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12829,7 +12829,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: IN | Entertainment
 - Stream: https://d1qqzrxc7kpb0u.cloudfront.net/v1/50e3ae620bd6496cb3ac4294c877c36a/airtTA6RA.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.124s
+- Average latency: 0.519s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
