@@ -5,6 +5,8 @@ This tool never bypasses geo-restrictions and never edits player playlists.
 A single GitHub runner cannot establish worldwide availability.
 """
 import ipaddress
+from html import unescape
+from html.parser import HTMLParser
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 import os
@@ -96,6 +98,7 @@ SEED_OWNER_QUERIES = [
 ]
 MAX_REPOSITORIES = 220
 MAX_PLAYLIST_FILES = 500
+MAX_EXTERNAL_PLAYLIST_FILES = 180
 MAX_CANDIDATES = 800
 PROBE_ATTEMPTS = 3
 PROBE_GAP_SECONDS = 0.5
@@ -245,6 +248,124 @@ def repositories():
         key=lambda x: (len(x["country_query_hits"]), len(x["queries"]), x["updated"], x["stars"]),
         reverse=True,
     )
+
+
+
+class AnchorCollector(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.hrefs = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == "a":
+            href = dict(attrs).get("href")
+            if href:
+                self.hrefs.append(unescape(href))
+
+
+def extract_m3u_urls(document):
+    text = unescape(document)
+    found = set(re.findall(
+        r"""https?://[^\s"'<> \x60]+?\.m3u8?(?:\?[^\s"'<> \x60]*)?""",
+        text,
+        flags=re.IGNORECASE,
+    ))
+    return {url.rstrip(").,;") for url in found}
+
+
+def discover_external_catalogs(errors):
+    """Scrape Doubo's public M3U directory and record TVEPG as metadata-only."""
+    playlist_urls = set()
+    metadata_sources = []
+
+    doubo_home = "https://doubo.tv/en/playlists/"
+    try:
+        _, body, _ = get(doubo_home, limit=2_000_000)
+        home_html = body.decode("utf-8", "replace")
+        playlist_urls.update(extract_m3u_urls(home_html))
+
+        anchors = AnchorCollector()
+        anchors.feed(home_html)
+        detail_pages = set()
+        for href in anchors.hrefs:
+            absolute = urllib.parse.urljoin(doubo_home, href)
+            parsed = urllib.parse.urlsplit(absolute)
+            if (
+                parsed.hostname == "doubo.tv"
+                and re.fullmatch(r"/en/playlists/[a-z0-9-]+/?", parsed.path, re.I)
+            ):
+                detail_pages.add(absolute)
+
+        def fetch_doubo_detail(page_url):
+            try:
+                _, page_body, _ = get(page_url, limit=2_000_000)
+                return page_url, extract_m3u_urls(page_body.decode("utf-8", "replace")), ""
+            except Exception as exc:
+                return page_url, set(), type(exc).__name__
+
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            futures = [
+                pool.submit(fetch_doubo_detail, page)
+                for page in sorted(detail_pages)[:150]
+            ]
+            for future in as_completed(futures):
+                page_url, urls, error = future.result()
+                playlist_urls.update(urls)
+                if error:
+                    errors.append({"source": "Doubo", "page": page_url, "error": error})
+
+        playlist_urls = {
+            url for url in playlist_urls
+            if urllib.parse.urlsplit(url).hostname in {
+                "cdn.jsdelivr.net", "raw.githubusercontent.com"
+            }
+        }
+        metadata_sources.append({
+            "source": "Doubo public channel directory",
+            "page": doubo_home,
+            "adapter": "html_country_category_language_playlist_scraper",
+            "playlist_urls_discovered": len(playlist_urls),
+            "status": "DISCOVERED",
+            "note": "M3U candidates are parsed and media-probed independently; directory counts are not treated as verified streams.",
+        })
+    except Exception as exc:
+        errors.append({"source": "Doubo", "error": type(exc).__name__})
+        metadata_sources.append({
+            "source": "Doubo public channel directory",
+            "page": doubo_home,
+            "adapter": "html_country_category_language_playlist_scraper",
+            "playlist_urls_discovered": 0,
+            "status": "FETCH_FAILED",
+        })
+
+    tvepg_page = "https://mitthu786.github.io/tvepg/"
+    try:
+        _, body, _ = get(tvepg_page, limit=1_000_000)
+        page_text = body.decode("utf-8", "replace")
+        epg_urls = sorted(set(re.findall(
+            r"""https?://[^\s"'<> \x60]+?\.(?:xml|xml\.gz)(?:\?[^\s"'<> \x60]*)?""",
+            unescape(page_text),
+            flags=re.IGNORECASE,
+        )))
+        metadata_sources.append({
+            "source": "TVEPG OTT EPG guide",
+            "page": tvepg_page,
+            "adapter": "epg_reference_discovery",
+            "epg_urls": epg_urls,
+            "status": "METADATA_ONLY",
+            "note": "EPG endpoints provide schedule/channel metadata, not playable stream URLs. No DRM/session examples are harvested.",
+        })
+    except Exception as exc:
+        errors.append({"source": "TVEPG", "error": type(exc).__name__})
+        metadata_sources.append({
+            "source": "TVEPG OTT EPG guide",
+            "page": tvepg_page,
+            "adapter": "epg_reference_discovery",
+            "epg_urls": [],
+            "status": "FETCH_FAILED",
+        })
+
+    return sorted(playlist_urls), metadata_sources
 
 
 def playlist_files(owner, repo):
@@ -597,6 +718,8 @@ def main():
         raise SystemExit(2)
 
     for repo in repo_rows[:MAX_REPOSITORIES]:
+        if scanned >= MAX_PLAYLIST_FILES - MAX_EXTERNAL_PLAYLIST_FILES:
+            break
         owner, name = repo["repository"].split("/", 1)
         try:
             paths, license_id = playlist_files(owner, name)
@@ -631,6 +754,43 @@ def main():
                 break
         except Exception as exc:
             errors.append({"repository": repo["repository"], "error": type(exc).__name__})
+
+
+    # Supplement GitHub discovery with public catalog adapters. These M3U
+    # files still pass through the same parser, dedupe logic and 3x media probe.
+    external_playlist_urls, external_metadata_sources = discover_external_catalogs(errors)
+    external_scanned = 0
+    for playlist_url in external_playlist_urls[:MAX_EXTERNAL_PLAYLIST_FILES]:
+        if scanned >= MAX_PLAYLIST_FILES:
+            break
+        try:
+            raw = get(playlist_url, limit=2_000_000)[1].decode("utf-8-sig", "replace")
+            scanned += 1
+            external_scanned += 1
+            parsed_url = urllib.parse.urlsplit(playlist_url)
+            source_path = parsed_url.path
+            for item in parse_playlist(raw):
+                normalized = re.sub(r"[^a-z0-9]", "", item["channel_name"].lower())
+                key = (item["stream_url"], normalized)
+                if key in seen:
+                    continue
+                seen.add(key)
+                candidates.append({
+                    **item,
+                    "source_repository": "Doubo / streamline-iptv/iptv-playlists",
+                    "source_repository_url": "https://doubo.tv/en/playlists/",
+                    "source_file": source_path,
+                    "source_file_url": playlist_url,
+                    "repository_license": "UNKNOWN",
+                    "rights_status": "PENDING_REVIEW",
+                    "discovery_source_type": "external_catalog",
+                })
+        except Exception as exc:
+            errors.append({
+                "source": "external_catalog",
+                "playlist": playlist_url,
+                "error": type(exc).__name__,
+            })
 
     candidates = candidates[:MAX_CANDIDATES]
     if not candidates:
@@ -686,6 +846,9 @@ def main():
         "repositories_found": len(repo_rows),
         "repositories_scanned": min(MAX_REPOSITORIES, len(repo_rows)),
         "playlist_files_scanned": scanned,
+        "github_and_external_playlist_files_scanned": scanned,
+        "external_catalog_playlist_files_scanned": external_scanned,
+        "external_catalog_sources": external_metadata_sources,
         "candidates": len(candidates),
         "quality_counts": counts,
         "probe_verified": sum(x["probe_verified"] for x in candidates),
@@ -705,7 +868,8 @@ def main():
     }
     report = {
         **status,
-        "scope": "Worldwide public GitHub M3U repository discovery",
+        "scope": "Worldwide public GitHub and external-catalog M3U discovery",
+        "external_catalog_sources": external_metadata_sources,
         "candidates": candidates,
         "country_categories": country_categories,
         "scan_errors": errors[:100],
@@ -724,7 +888,8 @@ def main():
         "",
         f"- Generated UTC: {now}",
         f"- Repositories found/scanned: {len(repo_rows)}/{min(MAX_REPOSITORIES, len(repo_rows))}",
-        f"- Playlist files scanned: {scanned}",
+        f"- Playlist files scanned (GitHub + external catalogs): {scanned}",
+        f"- External catalog M3U files scanned: {external_scanned}",
         f"- Unique channel/URL candidates: {len(candidates)}",
         f"- Probe verified (at least 2/3): {status['probe_verified']}",
         "- Worldwide access verified: 0 (regional probes not configured)",
@@ -733,6 +898,10 @@ def main():
     ]
     md.extend(f"- {tier}: {counts[tier]}" for tier in tiers)
     md.extend([
+        "",
+        "## External catalog adapters",
+        f"- Doubo M3U playlists discovered: {next((x.get('playlist_urls_discovered', 0) for x in external_metadata_sources if x.get('source', '').startswith('Doubo')), 0)}; scanned: {external_scanned}.",
+        "- TVEPG is recorded as EPG metadata only; it is not a source of playable stream URLs. DRM/session examples are excluded.",
         "",
         "## Country-wise passed playlists",
         "Direct M3U links are generated in playlists/countries/ and indexed in playlists/COUNTRY-PLAYLISTS.md.",
