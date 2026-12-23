@@ -1,0 +1,107 @@
+name: PlayON Bangladesh India Source Discovery
+
+on:
+  push:
+    paths:
+      - ".github/workflows/alternative-source-discovery.yml"
+      - ".github/scripts/alternative_source_discovery.py"
+      - "alternative-source-catalog.json"
+      - "playon-sources.json"
+      - "temporay.m3u"
+      - "*active.m3u"
+      - "Active-PlayON.m3u"
+      - "Tvchit-active.m3u"
+      - "Bypass-3-active.m3u"
+      - "neoxinic-active.m3u"
+      - "FreeHunter-active.m3u"
+      - "Rokonip-active.m3u"
+      - "Bulutindia-active.m3u"
+  schedule:
+    - cron: "47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playon-alternative-source-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - name: Check out playlist repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Bangladesh and India source discovery with retries
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          for attempt in 1 2 3; do
+            echo "Discovery attempt ${attempt}/3"
+            if python .github/scripts/alternative_source_discovery.py; then
+              exit 0
+            fi
+            if [ "${attempt}" -lt 3 ]; then
+              echo "Discovery failed; waiting 30 seconds before retry."
+              sleep 30
+            fi
+          done
+          exit 1
+
+      - name: Record failed discovery heartbeat
+        if: failure()
+        run: |
+          mkdir -p reports
+          python - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          status = {
+              "status": "failed",
+              "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+              "run_id": os.environ.get("GITHUB_RUN_ID"),
+              "run_attempt": os.environ.get("GITHUB_RUN_ATTEMPT"),
+              "message": "Discovery failed after three attempts. Check this workflow run's logs."
+          }
+          with open("reports/alternative-source-discovery-status.json", "w", encoding="utf-8") as f:
+              json.dump(status, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/alternative-source-discovery-status.json
+          git commit -m "Record source discovery failure status" || true
+          git pull --rebase origin main || true
+          git push origin HEAD:main || true
+
+      - name: Commit discovery reports and heartbeat
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/alternative-sources-latest.md reports/alternative-sources-latest.json reports/alternative-source-discovery-status.json
+          if git diff --cached --quiet; then
+            echo "No report changes."
+            exit 0
+          fi
+          git commit -m "Update Bangladesh and India source discovery"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push race detected; retrying in 10 seconds."
+            sleep 10
+          done
+          exit 1
