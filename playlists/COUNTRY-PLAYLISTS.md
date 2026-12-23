@@ -38,6 +38,6 @@ A playlist being listed under a country does not mean it was tested from that co
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/usa.m3u
 
 ## Unclassified
-- Passed channels: 447
+- Passed channels: 443
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/unclassified.m3u
 
