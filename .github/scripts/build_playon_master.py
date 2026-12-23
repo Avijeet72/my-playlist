@@ -70,29 +70,39 @@ def fetch(url):
         return data, elapsed, content_type
 
 def validate_payload(data, content_type):
-    sample = data[:1024].lstrip().lower()
     if not data:
         return False, "empty_response"
+    sample = data[:1024].lstrip().lower()
+    if data.lstrip().startswith(b"#EXTM3U"):
+        return True, "hls_manifest"
     if content_type in ("text/html", "application/xhtml+xml", "application/json", "text/json"):
-        return False, f"invalid_content_type_{content_type.replace('/', '_')}"
+        return False, "invalid_content_type_" + content_type.replace("/", "_")
     if sample.startswith((b"<!doctype html", b"<html", b"<head", b"<body", b"<script")):
         return False, "html_error_page"
     if sample.startswith((b"{", b"[")):
         return False, "json_error_payload"
-    if data.lstrip().startswith(b"#EXTM3U"):
-        return True, "hls_manifest"
-    if content_type.startswith(("video/", "audio/")) or content_type in (
-        "application/octet-stream", "application/vnd.apple.mpegurl",
-        "application/x-mpegurl", "application/dash+xml"
-    ):
-        return True, "media_content_type"
     # Common direct-stream signatures: MPEG-TS, MP4, ID3, FLV, Ogg, WebM, WAV/AVI.
-    if (len(data) > 188 and data[0] == 0x47 and data[188] == 0x47) or        b"ftyp" in data[:32] or data.startswith((b"ID3", b"FLV", b"OggS", b"RIFF", b"\x1aE\xdf\xa3")):
+    has_media_signature = (
+        (len(data) > 188 and data[0] == 0x47 and data[188] == 0x47)
+        or b"ftyp" in data[:32]
+        or data.startswith((b"ID3", b"FLV", b"OggS", b"RIFF", b"\x1aE\xdf\xa3"))
+    )
+    if has_media_signature:
         return True, "media_signature"
+    if content_type.startswith(("video/", "audio/")):
+        return True, "media_content_type"
+    # Reject readable error pages even when a server labels them octet-stream.
+    text_sample = data[:1024]
+    if b"\x00" not in text_sample:
+        printable = sum(byte in (9, 10, 13) or 32 <= byte <= 126 for byte in text_sample)
+        if text_sample and printable / len(text_sample) > 0.92:
+            return False, "plain_text_error_response"
     if content_type.startswith("text/"):
         return False, "unexpected_text_response"
+    if content_type in ("application/octet-stream", "application/vnd.apple.mpegurl",
+                        "application/x-mpegurl", "application/dash+xml"):
+        return True, "media_content_type"
     return False, "unrecognized_response"
-
 def probe_once(url):
     try:
         data, elapsed, content_type = fetch(url)
