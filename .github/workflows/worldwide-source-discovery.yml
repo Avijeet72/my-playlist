@@ -2,6 +2,8 @@ name: PlayON Worldwide Source Discovery
 
 on:
   push:
+    branches:
+      - main
     paths:
       - ".github/workflows/worldwide-source-discovery.yml"
       - ".github/scripts/worldwide_source_discovery.py"

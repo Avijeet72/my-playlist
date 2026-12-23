@@ -127,13 +127,23 @@ def public_url_check(url):
         try:
             addresses = [ipaddress.ip_address(host)]
         except ValueError:
-            try:
-                addresses = [
-                    ipaddress.ip_address(x[4][0])
-                    for x in socket.getaddrinfo(host, None, type=socket.SOCK_STREAM)
-                ]
-            except socket.gaierror as exc:
-                return False, f"dns_resolution_failed:{exc.__class__.__name__}"
+            last_dns_error = None
+            addresses = []
+            # Short bounded DNS retries reduce false UNCERTAIN results caused by
+            # transient resolver failures without adding a long channel delay.
+            for dns_attempt in range(3):
+                try:
+                    addresses = [
+                        ipaddress.ip_address(x[4][0])
+                        for x in socket.getaddrinfo(host, None, type=socket.SOCK_STREAM)
+                    ]
+                    break
+                except socket.gaierror as exc:
+                    last_dns_error = exc
+                    if dns_attempt < 2:
+                        time.sleep(0.25 * (dns_attempt + 1))
+            if not addresses:
+                return False, f"dns_resolution_failed:{last_dns_error.__class__.__name__}"
         if not addresses:
             return False, "hostname_has_no_addresses"
         if not all(address.is_global for address in addresses):
@@ -162,11 +172,35 @@ def get(url, extra=None, limit=MAX_RESPONSE_BYTES):
     if not allowed:
         raise ValueError(reason)
     req = urllib.request.Request(url, headers={**HEAD, **(extra or {})})
-    with OPENER.open(req, timeout=TIMEOUT_SECONDS) as response:
-        body = response.read(limit + 1)
-        if len(body) > limit:
-            raise ValueError("response_too_large")
-        return response.status, body, dict(response.headers.items())
+    last_error = None
+    for attempt in range(3):
+        try:
+            with OPENER.open(req, timeout=TIMEOUT_SECONDS) as response:
+                body = response.read(limit + 1)
+                if len(body) > limit:
+                    # Some hosts ignore HTTP Range. Keep the bounded prefix for
+                    # probes instead of incorrectly marking a live stream uncertain.
+                    if extra and "Range" in extra:
+                        body = body[:limit]
+                    else:
+                        raise ValueError("response_too_large")
+                return response.status, body, dict(response.headers.items())
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                raise
+            last_error = exc
+            retry_after = exc.headers.get("Retry-After", "") if exc.headers else ""
+            try:
+                delay = min(2.0, max(0.25, float(retry_after)))
+            except (TypeError, ValueError):
+                delay = 0.25 * (attempt + 1)
+            time.sleep(delay)
+        except (urllib.error.URLError, TimeoutError, socket.timeout) as exc:
+            last_error = exc
+            if attempt == 2:
+                raise
+            time.sleep(0.25 * (attempt + 1))
+    raise last_error
 
 
 def api(url):
@@ -380,6 +414,14 @@ def playlist_files(owner, repo):
         and item.get("path", "").lower().endswith((".m3u", ".m3u8", ".m3u.txt", "playlist.txt"))
     ]
     return paths[:20], (meta.get("license") or {}).get("spdx_id", "UNKNOWN")
+
+
+def normalize_channel_name(value):
+    """Normalize cosmetic playlist suffixes without merging distinct channels."""
+    value = (value or "").lower()
+    value = re.sub(r"\b(?:2160p|1440p|1080p|720p|576p|480p|4k|hd|sd)\b", " ", value)
+    value = re.sub(r"\s*\(\s*\d+\s*\)\s*$", "", value)
+    return re.sub(r"[^a-z0-9]", "", value)
 
 
 def parse_attributes(extinf):
@@ -734,7 +776,7 @@ def main():
                     raw = get(raw_url)[1].decode("utf-8-sig", "replace")
                     scanned += 1
                     for item in parse_playlist(raw):
-                        normalized = re.sub(r"[^a-z0-9]", "", item["channel_name"].lower())
+                        normalized = normalize_channel_name(item["channel_name"])
                         key = (item["stream_url"], normalized)
                         if key in seen:
                             continue
@@ -770,7 +812,7 @@ def main():
             parsed_url = urllib.parse.urlsplit(playlist_url)
             source_path = parsed_url.path
             for item in parse_playlist(raw):
-                normalized = re.sub(r"[^a-z0-9]", "", item["channel_name"].lower())
+                normalized = normalize_channel_name(item["channel_name"])
                 key = (item["stream_url"], normalized)
                 if key in seen:
                     continue
