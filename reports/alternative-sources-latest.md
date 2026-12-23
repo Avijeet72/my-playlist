@@ -1,15 +1,15 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-23T16:08:19.159436+00:00
-- Target channels across configured servers: 16
+- Generated: 2026-12-23T21:45:36.286820+00:00
+- Target channels across configured servers: 26
 - Repositories discovered: 336
 - Repositories selected for scan: 220
 - Playlist-file scan limit: 500
 - Candidate probe limit: 300
 - Configured target playlists loaded: 8
 - Playlist files scanned: 500
-- Candidate URLs: 95
-- Passed initial HTTP/HLS probe: 25
+- Candidate URLs: 152
+- Passed initial HTTP/HLS probe: 28
 
 Target identification: Compared temporay-current-backup-20261223.m3u against all configured active server playlists.
 
@@ -18,19 +18,26 @@ Target identification: Compared temporay-current-backup-20261223.m3u against all
 ## Newly discovered Bangladesh / India repositories
 These are repository leads, not verified stream sources. Check the repository's license, update workflow, and stream permissions before use.
 
+### Zaman-Topu/Ip-tv-Collection
+- Countries matched: Bangladesh
+- Last repository update: 2026-12-23T19:15:23Z
+- Stars: 33
+- Description: The Ultimate Free IPTV Playlist 2026. Auto-updating M3U links for BD Live TV, BDIX, Sports, and Movies.
+- Repository: https://github.com/Zaman-Topu/Ip-tv-Collection
+
+### AyushRao/Iptv-epgV2
+- Countries matched: India
+- Last repository update: 2026-12-23T16:52:10Z
+- Stars: 0
+- Description: Free auto-updated India & Worldwide IPTV EPG (XMLTV) — JioTV Go, Open-EPG India & 28 global regions. Updated every 12h.
+- Repository: https://github.com/AyushRao/Iptv-epgV2
+
 ### saeidrahmanbd/BDIX-IPTV
 - Countries matched: Bangladesh, India
 - Last repository update: 2026-12-23T15:11:06Z
 - Stars: 35
 - Description: Free Bangladesh IPTV M3U/M3U8 playlists featuring Bangla TV, Indian, Pakistani, Sports, and international channels, with organized groups, local logos, backup streams, and XMLTV EPG.
 - Repository: https://github.com/saeidrahmanbd/BDIX-IPTV
-
-### AyushRao/Iptv-epgV2
-- Countries matched: India
-- Last repository update: 2026-12-23T14:40:26Z
-- Stars: 0
-- Description: Free auto-updated India IPTV EPG (XMLTV) for JioTV Go & Open-EPG — works with TiviMate, OTT Navigator & Kodi. Updated every 12h.
-- Repository: https://github.com/AyushRao/Iptv-epgV2
 
 ### Kamleshpaul/apna-tv
 - Countries matched: India
@@ -171,13 +178,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 0
 - Description: Watch 12,200+ worldwide and 780+ Indian live TV channels across 200+ languages directly in your browser. Free for all, zero ads, no app download required. Made in Odisha, India.
 - Repository: https://github.com/AuraDTH/AuraDTH
-
-### Zaman-Topu/Ip-tv-Collection
-- Countries matched: Bangladesh
-- Last repository update: 2026-12-17T23:45:43Z
-- Stars: 33
-- Description: The Ultimate Free IPTV Playlist 2026. Auto-updating M3U links for BD Live TV, BDIX, Sports, and Movies.
-- Repository: https://github.com/Zaman-Topu/Ip-tv-Collection
 
 ### precisionmanuf-netizen/indian-iptv-service-guide
 - Countries matched: India
@@ -1068,6 +1068,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Description: BDIX
 - Repository: https://github.com/SparkLinkBD/IPTV-BDIX
 
+## Me Tv
+- Candidate channel: Me TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: http://103.175.242.10:8080/metv/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
 ## Sun Bangla
 - Candidate channel: Sun Bangla
 - Repository: saeidrahmanbd/BDIX-IPTV
@@ -1156,21 +1164,77 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Raj Musix Tamil (1080p)
-- Candidate channel: Raj Musix Tamil
+## KTV Bangla
+- Candidate channel: KTV Bangla
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Stream URL: https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
-## Raj TV (1080p)
-- Candidate channel: Raj TV
+## KTV Bangla
+- Candidate channel: KTV Bangla
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Stream URL: https://stream.ottlive.co.in/ktvbangla/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## KTV Bangla (720p)
+- Candidate channel: KTV Bangla
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## KTV Bangla (720p)
+- Candidate channel: KTV Bangla
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://stream.ottlive.co.in/ktvbangla/index.m3u8
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## Zainabia Channel
+- Candidate channel: Zainabia Channel
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/tracks-v1a1/mono.ts.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Chithiram (576p)
+- Candidate channel: Chithiram
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://cdn.pishow.tv/ott/live/1243/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Rupasi Bangla (720p)
 - Candidate channel: Ruposhi Bangla
@@ -1204,13 +1268,37 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
-## Falak TV
-- Candidate channel: Falak TV
+## Me Tv
+- Candidate channel: ME TV
 - Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://falak.rst.ae/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://iptvbd.live/metv1080/1080.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Me Tv
+- Candidate channel: ME TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://iptvlive.ahmed-bd-org.workers.dev/me-tv-1/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Me Tv
+- Candidate channel: ME TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://iptvlive.ahmed-bd-org.workers.dev/me-tv-2/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Me Tv
+- Candidate channel: ME TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://iptvlive.ahmed-bd-org.workers.dev/me-tv-3/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Sun Bangla
 - Candidate channel: Sun Bangla
@@ -1300,14 +1388,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Raj TV (1080p)
-- Candidate channel: Raj TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
-- Stream URL: https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/b8640d6b-d131-4401-9451-944e1e65fe79/0.m3u8
-- Probe: FAILED (http_400)
-- Approval: DO_NOT_APPROVE
-
 ## Rupasi Bangla (720p)
 - Candidate channel: Ruposhi Bangla
 - Repository: saeidrahmanbd/BDIX-IPTV
@@ -1340,6 +1420,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
 
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: Shadmanislam/bdiptv
+- Playlist file: https://github.com/Shadmanislam/bdiptv/blob/master/BD IPTV.m3u
+- Stream URL: https://itpolly.iptv.digijadoo.net/live/boishakhi_tv/chunks.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
 ## BeiN Sports 1
 - Candidate channel: Bein Sports 1
 - Repository: abusaeeidx/Mrgify-BDIX-IPTV
@@ -1348,20 +1436,84 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_403)
 - Approval: DO_NOT_APPROVE
 
-## Hindu Dharmam (576p)
-- Candidate channel: Hindu Dharmam (576p)
-- Repository: gnaidu05/Iptv
-- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
-- Stream URL: https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: abusaeeidx/Mrgify-BDIX-IPTV
+- Playlist file: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
+- Stream URL: https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8?e=1784102570&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=04a0e9e55654c1f01a51941732d5fe10
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Hosanna TV Hindi
-- Candidate channel: Hosanna TV Hindi
+## News 24 (India) (720p)
+- Candidate channel: News 24 (India) (720p)
 - Repository: gnaidu05/Iptv
 - Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
-- Stream URL: https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8
+- Stream URL: https://stream.ottlive.co.in/news24/index.m3u8
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## R Plus (768p)
+- Candidate channel: R Plus (768p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 - Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## 9 Plus News (1080p)
+- Candidate channel: 9 Plus News (1080p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://stream.ottlive.co.in/9plusnews/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## News J (720p) [Not 24/7]
+- Candidate channel: News J (720p) [Not 24/7]
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://cdn.pishow.tv/ott/live/1279/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## News Tamil 24x7 (576p)
+- Candidate channel: News Tamil 24x7 (576p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://cdn.pishow.tv/ott/live/1433/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Pradesh24 Gujarati (1080p)
+- Candidate channel: Pradesh24 Gujarati (1080p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://stream2.livebox.co.in/pradesh24hls/live.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Bharat AtoZ (720p)
+- Candidate channel: Bharat AtoZ (720p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://live.ekamraott.com/4tv/bharata2z/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Puthiya Thalaimurai (576p)
+- Candidate channel: Puthiya Thalaimurai (576p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://cdn.pishow.tv/ott/live/1261/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Puthiya Thalaimurai (576p)
+- Candidate channel: Puthiya Thalaimurai (576p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8
+- Probe: FAILED (http_403)
 - Approval: DO_NOT_APPROVE
 
 ## Movies Now HD (576p)
@@ -1380,27 +1532,67 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Hindu Dharmam (576p)
-- Candidate channel: Hindu Dharmam (576p)
+## ATN Bangla UK (576p)
+- Candidate channel: ATN Bangla UK (576p)
 - Repository: gnaidu05/Iptv
 - Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
-- Stream URL: https://cdn-1.pishow.tv/live/959/master.m3u8
+- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Hindu Dharmam (576p)
-- Candidate channel: Hindu Dharmam (1080p)
+## R Plus (768p)
+- Candidate channel: R Plus (1080p)
 - Repository: gnaidu05/Iptv
 - Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
-- Stream URL: https://mumbai-edge.smartplaytv.in/Hindudharmam/index.m3u8
+- Stream URL: https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Boishakhi TV
+- Candidate channel: Boishakhi TV (720p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://tvsen6.aynaott.com/boishakhitv/index.m3u8
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Hosanna TV Hindi
-- Candidate channel: Hosanna TV Hindi (720p)
+## Chithiram (576p)
+- Candidate channel: Chithiram (576p)
 - Repository: gnaidu05/Iptv
 - Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
-- Stream URL: https://mumbai-edge.smartplaytv.in/HosannaTV/index.m3u8
+- Stream URL: https://cdn-6.pishow.tv/live/1243/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## News J (720p) [Not 24/7]
+- Candidate channel: News J (720p) [Not 24/7]
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://cdn-3.pishow.tv/live/1279/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## News J (720p) [Not 24/7]
+- Candidate channel: News J (576p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: http://51.75.127.199:3141/newsj/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## News Tamil 24x7 (576p)
+- Candidate channel: News Tamil 24x7 (576p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://cdn-3.pishow.tv/live/1433/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## News Tamil 24x7 (576p)
+- Candidate channel: News Tamil 24x7 (1080p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://stream.ottlive.co.in/newstamil/index.m3u8
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
@@ -1409,6 +1601,38 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: gnaidu05/Iptv
 - Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
 - Stream URL: https://cdn-4.pishow.tv/live/1039/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## News 24 (India) (720p)
+- Candidate channel: News 24 (720p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://vidcdn.vidgyor.com/news24-origin/liveabr/playlist.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: BeIN Sports 1
+- Repository: Zaman-Topu/Ip-tv-Collection
+- Playlist file: https://github.com/Zaman-Topu/Ip-tv-Collection/blob/main/FINAL_IPTV_DEAD.m3u
+- Stream URL: https://www.livedoomovies.com/02_epl1_720p/chunklist.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 2
+- Candidate channel: BeIN Sports 2
+- Repository: Zaman-Topu/Ip-tv-Collection
+- Playlist file: https://github.com/Zaman-Topu/Ip-tv-Collection/blob/main/FINAL_IPTV_DEAD.m3u
+- Stream URL: https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## MatriBhumi TV
+- Candidate channel: Matribhumi TV
+- Repository: Zaman-Topu/Ip-tv-Collection
+- Playlist file: https://github.com/Zaman-Topu/Ip-tv-Collection/blob/main/FINAL_IPTV_DEAD.m3u
+- Stream URL: http://27.124.71.27/T-Sports/index.m3u8
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
@@ -1444,37 +1668,29 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
 
-## MatriBhumi TV
-- Candidate channel: Matribhumi TV
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: masumbill/bdiptv
+- Playlist file: https://github.com/masumbill/bdiptv/blob/main/new.m3u
+- Stream URL: http://103.229.254.25:7001/play/a067/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
 - Repository: time2shine/Rokon-IPTV
 - Playlist file: https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u
-- Stream URL: http://27.124.71.27/T-Sports/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Hindu Dharmam (576p)
-- Candidate channel: Hindu Dharmam (576p)
-- Repository: Mrbotrx/VIP-m3u-playlist
-- Playlist file: https://github.com/Mrbotrx/VIP-m3u-playlist/blob/main/Vip playlists/vip_kbpro.m3u8
-- Stream URL: https://cdn.pishow.tv/ott/live/959/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Jalsha Bangla
-- Candidate channel: Jalsha Bangla
-- Repository: sarsx3/aladin430
-- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/eamin-tv.m3u
-- Stream URL: https://dish.porosh.com.bd/hls/jalshabangla.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Jalsha Bangla
-- Candidate channel: JALSHA Bangla
-- Repository: sarsx3/aladin430
-- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/hk-tv.m3u
-- Stream URL: https://noisy-frost-934b.hksarverhksarver.workers.dev/stream?url=https%3A%2F%2Fdish.porosh.com.bd%2Fhls%2Fjalshabangla.m3u8&exp=1793687332&sig=d214afcafd43b119
+- Stream URL: https://ay-obiram.emonsa4.workers.dev/boishakhi-tv.m3u8
 - Probe: FAILED (http_403)
 - Approval: DO_NOT_APPROVE
+
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: sm-monirulislam/AynaOTT_Auto_Update_Playlist
+- Playlist file: https://github.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/blob/main/aynaott.m3u
+- Stream URL: https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## BeiN Sports 2
 - Candidate channel: BEIN SPORTS 2
@@ -1482,6 +1698,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/hk-tv.m3u
 - Stream URL: https://tvsen6.aynaott.com/beinsports/index.m3u8?e=1784102515&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=67d5960a5b93b5cfcf562312b4627330
 - Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## KTV Bangla
+- Candidate channel: K TV Bangla
+- Repository: sarsx3/aladin430
+- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/hk-tv.m3u
+- Stream URL: https://server1.jadubd.com/ktvbangla/ktvbangla/playlist.m3u8?Live-TV™
+- Probe: FAILED (UnicodeEncodeError)
 - Approval: DO_NOT_APPROVE
 
 ## Rupasi Bangla
@@ -1492,6 +1716,30 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
+## KTV Bangla
+- Candidate channel: KTV Bangla
+- Repository: CybermanXD/zio-tv-via-livetgtv
+- Playlist file: https://github.com/CybermanXD/zio-tv-via-livetgtv/blob/main/playlists/all.m3u
+- Stream URL: https://stream.ottlive.co.in/ktvbangla/index.m3u8|User-Agent=ExoPlayerLib%2F2.19.1
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Zainabia Channel
+- Candidate channel: Zainabia Channel
+- Repository: CybermanXD/zio-tv-via-livetgtv
+- Playlist file: https://github.com/CybermanXD/zio-tv-via-livetgtv/blob/main/playlists/all.m3u
+- Stream URL: https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8|User-Agent=ExoPlayerLib%2F2.19.1
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Me Tv
+- Candidate channel: MeTV
+- Repository: judy-gotv/iptv
+- Playlist file: https://github.com/judy-gotv/iptv/blob/main/Moveonjoy.m3u
+- Stream URL: https://84.17.40.25/ME_TV/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
 ## Sun Bangla
 - Candidate channel: Sun Bangla
 - Repository: sarsx3/tv-api
@@ -1499,6 +1747,46 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stream URL: https://live.shamim-iptv.workers.dev/SUNBANGLAHD.m3u8
 - Probe: PASSED (http_200_nonempty_response)
 - Approval: PENDING_MANUAL_REVIEW
+
+## Boishakhi TV
+- Candidate channel: BOISHAKHI TV
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/Tv 5.m3u
+- Stream URL: http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/429.ts
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## KTV Bangla (720p)
+- Candidate channel: KTV Bangla (720p)
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u
+- Stream URL: https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8#skym3u.dev
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## 9 Plus News (1080p)
+- Candidate channel: 9 Plus News (1080p)
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u
+- Stream URL: https://stream.ottlive.co.in/9plusnews/index.m3u8#skym3u.dev
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## News Tamil 24x7 (576p)
+- Candidate channel: News Tamil 24x7 (576p)
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u
+- Stream URL: https://streams.tangotv.in/NEWSTAMIL24X7/ORIGIN/index.m3u8#skym3u.dev
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Puthiya Thalaimurai (576p)
+- Candidate channel: Puthiya Thalaimurai (576p)
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u
+- Stream URL: https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8#skym3u.dev
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
 
 ## BeiN Sports 1
 - Candidate channel: beIN Sports 1
@@ -1521,8 +1809,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: sarsx3/tv-api
 - Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u
 - Stream URL: https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Rupasi Bangla
 - Candidate channel: Ruposhi Bangla [Backup 1]
@@ -1596,6 +1884,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (ValueError)
 - Approval: DO_NOT_APPROVE
 
+## News Tamil 24x7 (576p)
+- Candidate channel: News Tamil 24x7
+- Repository: nexonic-technologies/nexonic-iptv
+- Playlist file: https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/all.m3u
+- Stream URL: https://vglivessai.akamaized.net/ptnr-yupptv/title-News_Tamil/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bc657abd-5bf5-4526-9038-d42bbb9ca249/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
 ## BeiN Sports 3
 - Candidate channel: Bein Sports 3
 - Repository: azamstv00-cpu/Public_Iptv_Channels
@@ -1610,6 +1906,22 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Playlist file: https://github.com/amazeyourself/m3u/blob/2cf4412ea48c668b3e817f5e065bca13847f0bfc/jtv.m3u
 - Stream URL: http://223.25.71.211:5001/live/mpd/1669
 - Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## KTV Bangla
+- Candidate channel: KTV Bangla
+- Repository: amazeyourself/m3u
+- Playlist file: https://github.com/amazeyourself/m3u/blob/2cf4412ea48c668b3e817f5e065bca13847f0bfc/jtv.m3u
+- Stream URL: http://223.25.71.211:5001/live/mpd/1891
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## KTV Bangla
+- Candidate channel: K TV Bangla
+- Repository: amazeyourself/m3u
+- Playlist file: https://github.com/amazeyourself/m3u/blob/2cf4412ea48c668b3e817f5e065bca13847f0bfc/neotv.m3u
+- Stream URL: https://stream.ottlive.co.in/tribetv/index.m3u8
+- Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
 ## Rupasi Bangla
@@ -1636,6 +1948,22 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (ValueError)
 - Approval: DO_NOT_APPROVE
 
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: sanjoykb/-KB-TV-Playlist
+- Playlist file: https://github.com/sanjoykb/-KB-TV-Playlist/blob/main/KB M3u8 Update.m3u
+- Stream URL: http://fastshare1.com/live/1Aoen7elp5/IgMJ60tmAa/390.ts
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Me Tv
+- Candidate channel: ME TV
+- Repository: shiptv75/SHIPTV
+- Playlist file: https://github.com/shiptv75/SHIPTV/blob/main/playlist.m3u
+- Stream URL: https://iptvbd.live/metv1080/1080.m3u8#skym3u.dev
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
 ## MatriBhumi TV
 - Candidate channel: Matribhumi TV
 - Repository: shiptv75/SHIPTV
@@ -1649,8 +1977,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: SC-MX02/IPTV-BD
 - Playlist file: https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/CustomPlaylist_1.m3u
 - Stream URL: https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_2/tracks-v1a1/mono.m3u8
-- Probe: PASSED (http_200_nonempty_response)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_200_or_empty)
+- Approval: DO_NOT_APPROVE
 
 ## BeiN Sports 1
 - Candidate channel: Bein Sports 1
@@ -1665,23 +1993,31 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: SC-MX02/IPTV-BD
 - Playlist file: https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u
 - Stream URL: https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_1/tracks-v1a1/mono.m3u8
-- Probe: PASSED (http_200_nonempty_response)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_200_or_empty)
+- Approval: DO_NOT_APPROVE
 
 ## BeiN Sports 3
 - Candidate channel: Bein Sports 3
 - Repository: SC-MX02/IPTV-BD
 - Playlist file: https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u
 - Stream URL: https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_3/tracks-v1a1/mono.m3u8
-- Probe: PASSED (http_200_nonempty_response)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_200_or_empty)
+- Approval: DO_NOT_APPROVE
+
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: SC-MX02/IPTV-BD
+- Playlist file: https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u
+- Stream URL: https://torongoplus-bd.netlify.app/api/live/ch33.m3u8?token=@torongoplus
+- Probe: FAILED (http_503)
+- Approval: DO_NOT_APPROVE
 
 ## BeiN Sports 2
 - Candidate channel: beIN Sports 2
 - Repository: wizakorhd/iptv
 - Playlist file: https://github.com/wizakorhd/iptv/blob/main/playlist-english-intl.m3u
 - Stream URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
-- Probe: FAILED (TimeoutError)
+- Probe: FAILED (ValueError)
 - Approval: DO_NOT_APPROVE
 
 ## BeiN Sports 1
@@ -1690,6 +2026,22 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Playlist file: https://github.com/shahriar-ahmed-seam/IPTV-lite/blob/main/tarango-desktop/assets/sports.m3u8
 - Stream URL: https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-distrotv/playlist.m3u8
 - Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: shahriar-ahmed-seam/IPTV-lite
+- Playlist file: https://github.com/shahriar-ahmed-seam/IPTV-lite/blob/main/tarango-desktop/assets/sports.m3u8
+- Stream URL: https://tvsen6.aynaott.com/boishakhitv/index.m3u8?e=1780057797&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=90baaa60bdc98062b238d753fdd18c1b
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Boishakhi TV
+- Candidate channel: BOISHAKHI TV
+- Repository: shahriar-ahmed-seam/IPTV-lite
+- Playlist file: https://github.com/shahriar-ahmed-seam/IPTV-lite/blob/main/tarango-desktop/assets/sports.m3u8
+- Stream URL: https://edge2.roarzone.net:8447/roarzone/edge5/boishakhi-tv/index.m3u8?token=42dac04c9dd88545aeb2fa0565d1ad659beb5b24-483a0bf4a9f10986acddca4085d18f44-1780071324-1780060524
+- Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
 ## BeiN Sports 1
@@ -1716,6 +2068,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
 
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: codewithrabbi/bdix-iptv
+- Playlist file: https://github.com/codewithrabbi/bdix-iptv/blob/main/channels.m3u8
+- Stream URL: https://tvsen6.aynaott.com/boishakhitv/index.m3u8?e=1779283755&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=f3f4ec98ffbd9567c21e8b2ee98e32d5
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
 ## MatriBhumi TV
 - Candidate channel: Matribhumi TV
 - Repository: shibli-mahmud/my-bdix-playlist
@@ -1724,6 +2084,22 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: safiqsamir0-hash/IPTV-Playlist3
+- Playlist file: https://github.com/safiqsamir0-hash/IPTV-Playlist3/blob/main/IPTV-Playlist-clean(1).m3u
+- Stream URL: https://iptvlive.ahmed-bd-org.workers.dev/boishakhi-tv-1/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## KTV Bangla
+- Candidate channel: KTV Bangla
+- Repository: TariqueRahman/bangladesh-iptv-live-tv
+- Playlist file: https://github.com/TariqueRahman/bangladesh-iptv-live-tv/blob/main/South_Asian_Live_TV_US.m3u
+- Stream URL: https://stream.ottlive.co.in/ktvbangla/tracks-v3a1/mono.m3u8
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
 ## Sun Bangla
 - Candidate channel: SUN BANGLA
 - Repository: vraomoturi/smartiptv-playlist
@@ -1731,6 +2107,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stream URL: http://208.86.19.21/903.stream/tracks-v1a1/mono.m3u8
 - Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
+
+## KTV Bangla
+- Candidate channel: KTV BANGLA
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/aurno-iptv.m3u
+- Stream URL: https://server1.jadubd.com/ktvbangla/ktvbangla/playlist.m3u8?token=soheliptv01826655778
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Movies Now
 - Candidate channel: Movies Now
@@ -1764,6 +2148,30 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
 
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/06-09-2020 AMARNETTV LIVE IPTV.m3u
+- Stream URL: http://iptvthunder.thunderbd.com:25461/roarzone/roarzone/61
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Boishakhi TV
+- Candidate channel: BOISHAKHI TV
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/11.m3u
+- Stream URL: https://tempx.jagobd.com:441/c5V6mmMyX7RpbEU9Mi8xNy8yMDEOGIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PT0mdFsaWRtaW51aiPhnPTI/boishakhitv-org.stream/chunks.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/11.m3u
+- Stream URL: http://iptvbd.jagobd.com:1931/boishakhi/boishakhitv-org.stream/playlist.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
 ## BeiN Sports 3
 - Candidate channel: Bein Sports 3
 - Repository: vraomoturi/smartiptv-playlist
@@ -1788,11 +2196,43 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
 
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: devfahim00/TvCore
+- Playlist file: https://github.com/devfahim00/TvCore/blob/main/tvcore/tests/fixtures/itcnbd_playlist.m3u
+- Stream URL: https://s1.itcnbd.live/boisakhitv/tracks-v1a1/playlist.m3u8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: noobuser476/BD-News-Channels
+- Playlist file: https://github.com/noobuser476/BD-News-Channels/blob/main/bdnewsytlive _main.m3u
+- Stream URL: https://global.ncare.live/live-orgin/boishakhitv-org.stream/playlist.m3u8
+- Probe: PASSED (http_200_nonempty_response)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Boishakhi TV
+- Candidate channel: Boishakhi TV
+- Repository: noobuser476/BD-News-Channels
+- Playlist file: https://github.com/noobuser476/BD-News-Channels/blob/main/bdnewsytlive.m3u
+- Stream URL: https://livess.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/boishakhitv-org.stream/live-orgin/boishakhitv-org.stream/playlist.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
 ## Sun Bangla
 - Candidate channel: Sun Bangla
 - Repository: Diljan707/new
 - Playlist file: https://github.com/Diljan707/new/blob/main/jio.m3u
 - Stream URL: https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Bangla_MOB/WDVLive/index.mpd
+- Probe: FAILED (http_451)
+- Approval: DO_NOT_APPROVE
+
+## KTV Bangla
+- Candidate channel: KTV Bangla
+- Repository: Diljan707/new
+- Playlist file: https://github.com/Diljan707/new/blob/main/jio.m3u
+- Stream URL: https://jiotvmblive.cdn.jio.com/bpk-tv/Tribe_TV_MOB/WDVLive/index.mpd
 - Probe: FAILED (http_451)
 - Approval: DO_NOT_APPROVE
 
@@ -1804,29 +2244,45 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_403)
 - Approval: DO_NOT_APPROVE
 
-## BeiN Sports 1
-- Candidate channel: Bein Sports 1
-- Repository: skmasum98/IPTV
-- Playlist file: https://github.com/skmasum98/IPTV/blob/master/ritu.m3u
-- Stream URL: http://cdn1.52dvb.xyz:80/5000/playlist.m3u8
-- Probe: FAILED (URLError)
-- Approval: DO_NOT_APPROVE
+## R Plus (768p)
+- Candidate channel: R Plus (576p) - Backup
+- Repository: CaptainCo0L/iptv-curated
+- Playlist file: https://github.com/CaptainCo0L/iptv-curated/blob/main/playlist.m3u
+- Stream URL: https://mumt05.tangotv.in/87NeALx2RPLUS/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
-## BeiN Sports 2
-- Candidate channel: Bein Sports 2
-- Repository: skmasum98/IPTV
-- Playlist file: https://github.com/skmasum98/IPTV/blob/master/ritu.m3u
-- Stream URL: http://cdn1.52dvb.xyz:80/5001/playlist.m3u8
-- Probe: FAILED (URLError)
-- Approval: DO_NOT_APPROVE
+## News Tamil 24x7 (576p)
+- Candidate channel: News Tamil 24x7 (576p) - Backup
+- Repository: CaptainCo0L/iptv-curated
+- Playlist file: https://github.com/CaptainCo0L/iptv-curated/blob/main/playlist.m3u
+- Stream URL: https://streams.tangotv.in/NEWSTAMIL24X7/ORIGIN/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
-## BeiN Sports 3
-- Candidate channel: Bein Sports 3
-- Repository: skmasum98/IPTV
-- Playlist file: https://github.com/skmasum98/IPTV/blob/master/ritu.m3u
-- Stream URL: http://cdn1.52dvb.xyz:80/5002/playlist.m3u8
-- Probe: FAILED (URLError)
-- Approval: DO_NOT_APPROVE
+## Puthiya Thalaimurai (576p)
+- Candidate channel: Puthiya Thalaimurai (576p) - Backup
+- Repository: CaptainCo0L/iptv-curated
+- Playlist file: https://github.com/CaptainCo0L/iptv-curated/blob/main/playlist.m3u
+- Stream URL: https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## News 24 (India) (720p)
+- Candidate channel: News 24 (576p)
+- Repository: CaptainCo0L/iptv-curated
+- Playlist file: https://github.com/CaptainCo0L/iptv-curated/blob/main/playlist.m3u
+- Stream URL: https://mumt01.tangotv.in/O5aw8Zn3NEWS24/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## News 24 (India) (720p)
+- Candidate channel: News 24 (576p) - Backup
+- Repository: CaptainCo0L/iptv-curated
+- Playlist file: https://github.com/CaptainCo0L/iptv-curated/blob/main/playlist.m3u
+- Stream URL: https://tvsen5.aynaott.com/News24/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Sources requiring manual endpoint review
 - https://doubo.tv/en/playlists/: website_or_topic_requires_manual_playlist_endpoint_review
