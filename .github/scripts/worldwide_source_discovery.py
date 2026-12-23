@@ -274,6 +274,96 @@ def probe(url):
     }
 
 
+COUNTRIES = {
+    "in": "India", "bd": "Bangladesh", "us": "USA", "gb": "UK",
+    "uk": "UK", "de": "Germany", "ae": "UAE", "sg": "Singapore",
+    "jp": "Japan", "pk": "Pakistan", "lk": "Sri Lanka", "np": "Nepal",
+    "au": "Australia", "ca": "Canada", "nz": "New Zealand", "za": "South Africa",
+    "ng": "Nigeria", "ke": "Kenya", "gh": "Ghana", "ug": "Uganda",
+    "tz": "Tanzania", "rw": "Rwanda", "fr": "France", "it": "Italy",
+    "es": "Spain", "pt": "Portugal", "nl": "Netherlands", "be": "Belgium",
+    "ch": "Switzerland", "at": "Austria", "se": "Sweden", "no": "Norway",
+    "fi": "Finland", "dk": "Denmark", "ie": "Ireland", "tr": "Turkey",
+    "sa": "Saudi Arabia", "qa": "Qatar", "kw": "Kuwait", "om": "Oman",
+    "bh": "Bahrain", "il": "Israel", "kr": "South Korea", "cn": "China",
+    "hk": "Hong Kong", "tw": "Taiwan", "th": "Thailand", "my": "Malaysia",
+    "id": "Indonesia", "ph": "Philippines", "vn": "Vietnam", "br": "Brazil",
+    "mx": "Mexico", "ar": "Argentina", "cl": "Chile", "co": "Colombia",
+    "pe": "Peru", "eg": "Egypt", "ma": "Morocco",
+}
+COUNTRY_NAMES = {name.lower(): name for name in set(COUNTRIES.values())}
+
+
+def identify_country(item):
+    """Use explicit playlist metadata only; never guess from a channel brand."""
+    group = (item.get("group_title") or "").strip().lower()
+    if group in COUNTRY_NAMES:
+        return COUNTRY_NAMES[group]
+    tvg_id = (item.get("tvg_id") or "").strip().lower()
+    suffix = tvg_id.rsplit(".", 1)[-1] if "." in tvg_id else ""
+    if suffix in COUNTRIES:
+        return COUNTRIES[suffix]
+    # Some lists put the country explicitly in group-title with a region label.
+    for code, country in COUNTRIES.items():
+        if group in (country.lower() + " tv", country.lower() + " channels"):
+            return country
+    return "Unclassified"
+
+
+def write_country_playlists(candidates):
+    """Publish only probe-verified streams into country-specific M3U files."""
+    folder = ROOT / "playlists" / "countries"
+    folder.mkdir(parents=True, exist_ok=True)
+    grouped = {}
+    for item in candidates:
+        if not item.get("probe_verified") or item.get("tier") == "DEAD":
+            continue
+        country = item.get("country_category") or "Unclassified"
+        grouped.setdefault(country, []).append(item)
+
+    # Remove only files generated in this folder, so deleted categories do not linger.
+    for old in folder.glob("*.m3u"):
+        old.unlink()
+
+    categories = []
+    for country in sorted(grouped):
+        rows = grouped[country]
+        slug = re.sub(r"[^a-z0-9]+", "-", country.lower()).strip("-") or "unclassified"
+        path = folder / (slug + ".m3u")
+        lines = ["#EXTM3U"]
+        seen_urls = set()
+        for item in rows:
+            url = item["stream_url"]
+            if url in seen_urls:
+                continue
+            seen_urls.add(url)
+            lines.extend([item["extinf"], url])
+        path.write_text("\\n".join(lines) + "\\n", encoding="utf-8")
+        categories.append({
+            "country": country,
+            "slug": slug,
+            "verified_channels": len(seen_urls),
+            "playlist_path": str(path.relative_to(ROOT)).replace("\\\\", "/"),
+            "playlist_url": f"https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/{slug}.m3u",
+            "verification_note": "Probe-verified from one runner; not proof of access from this country or worldwide.",
+        })
+
+    index = [
+        "# PlayON Country-wise Passed Playlists", "",
+        "Only candidates passing at least 2 of 3 media probes are included.",
+        "Country labels are assigned only from explicit tvg-id country suffix or country group-title metadata.",
+        "A playlist being listed under a country does not mean it was tested from that country.", "",
+    ]
+    for row in categories:
+        index.extend([
+            f"## {row['country']}",
+            f"- Passed channels: {row['verified_channels']}",
+            f"- Direct playlist: {row['playlist_url']}", "",
+        ])
+    (ROOT / "playlists" / "COUNTRY-PLAYLISTS.md").write_text("\\n".join(index) + "\\n", encoding="utf-8")
+    return categories
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     repo_rows = repositories()
@@ -332,11 +422,13 @@ def main():
             "japan": "NOT_TESTED_SEPARATELY",
         }
         item["approval_status"] = "PENDING_MANUAL_REVIEW" if item["probe_verified"] else "DO_NOT_APPROVE"
+        item["country_category"] = identify_country(item)
         if index % 25 == 0:
             print(f"Validated {index}/{len(candidates)} worldwide candidates")
 
     tiers = ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")
     counts = {tier: sum(x["tier"] == tier for x in candidates) for tier in tiers}
+    country_categories = write_country_playlists(candidates)
     now = datetime.now(timezone.utc).isoformat()
     status = {
         "status": "success",
@@ -349,12 +441,15 @@ def main():
         "probe_verified": sum(x["probe_verified"] for x in candidates),
         "global_access_verified": 0,
         "global_access_unverified": len(candidates),
+        "country_categories": len(country_categories),
+        "country_playlist_channels": sum(x["verified_channels"] for x in country_categories),
         "regional_checks": "NOT_PERFORMED: GitHub-hosted runner is a single network region",
     }
     report = {
         **status,
         "scope": "Worldwide public GitHub M3U repository discovery",
         "candidates": candidates,
+        "country_categories": country_categories,
         "scan_errors": errors[:100],
         "notice": (
             "A single-region runner cannot prove worldwide access. No geo-restrictions are bypassed. "
@@ -380,6 +475,11 @@ def main():
     ]
     md.extend(f"- {tier}: {counts[tier]}" for tier in tiers)
     md.extend([
+        "",
+        "## Country-wise passed playlists",
+        "Direct M3U links are generated in playlists/countries/ and indexed in playlists/COUNTRY-PLAYLISTS.md.",
+        "Country classification uses explicit tvg-id suffix or group-title only; unmatched channels are Unclassified.",
+        "Only probe-verified entries (at least 2/3 attempts) are included; regional access is still not tested.",
         "",
         "## Regional verification",
         "India, Bangladesh, Singapore, UK, USA, Germany, UAE and Japan are explicitly marked NOT TESTED.",
