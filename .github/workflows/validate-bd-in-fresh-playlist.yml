@@ -1,0 +1,52 @@
+name: Validate BD-IN Fresh Playlist Builder
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/build_bd_in_fresh_playlist.py"
+      - ".github/workflows/bd-in-fresh-playlist.yml"
+      - ".github/workflows/validate-bd-in-fresh-playlist.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  syntax-and-country-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile builder
+        run: python -m py_compile .github/scripts/build_bd_in_fresh_playlist.py
+      - name: Test normalization, parsing and country detection
+        run: |
+          python - <<'PY'
+          import importlib.util
+          from pathlib import Path
+          path = Path(".github/scripts/build_bd_in_fresh_playlist.py")
+          spec = importlib.util.spec_from_file_location("bdin_builder", path)
+          module = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(module)
+
+          assert module.normalize_name("BBC News HD (2)") == "bbcnews"
+          assert module.identify_country({"tvg_country": "BD", "tvg_id": ""}) == "Bangladesh"
+          assert module.identify_country({"tvg_country": "IN", "tvg_id": ""}) == "India"
+          assert module.identify_country({"tvg_country": "", "tvg_id": "GTVHD.bd"}) == "Bangladesh"
+          assert module.identify_country({"tvg_country": "", "tvg_id": "AajTak.in"}) == "India"
+          assert module.identify_country({"tvg_country": "", "tvg_id": "", "group": "Bangla"}) is None
+
+          rows = module.parse_playlist("""#EXTM3U
+          #EXTINF:-1 tvg-id="btv.bd" tvg-name="BTV" tvg-country="BD" group-title="News",BTV HD
+          https://example.com/btv.m3u8
+          """, "test-server")
+          assert len(rows) == 1
+          assert rows[0]["name"] == "BTV HD"
+          assert rows[0]["server"] == "test-server"
+          print("BD-IN builder helper tests passed.")
+          PY
