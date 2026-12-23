@@ -1,14 +1,14 @@
 # Bangladesh + India Fresh Multi-Source Playlist
 
-- Generated UTC: 2026-12-23T15:30:49.016265+00:00
-- Raw entries scanned: 5549
-- Entries identified as Bangladesh/India: 2307
-- Entries without explicit country metadata: 3242
-- Unique country URLs found/tested: 1217/1217
+- Generated UTC: 2026-12-23T16:52:15.742253+00:00
+- Raw entries scanned: 5561
+- Entries identified as Bangladesh/India: 2387
+- Entries without explicit country metadata: 3174
+- Unique country URLs found/tested: 1269/1269
 - URLs over test cap: 0
-- Grouped channels with at least one passing source: 1100
-- Channels with multiple sources: 86
-- Strong / Medium / Weak source URLs: 1127 / 53 / 17
+- Grouped channels with at least one passing source: 1126
+- Channels with multiple sources: 100
+- Strong / Medium / Weak source URLs: 1167 / 59 / 13
 
 ## Source playlists
 - PlayON (Active-PlayON.m3u): LOADED; entries: 736
@@ -19,7 +19,7 @@
 - Rokonip (Rokonip-active.m3u): LOADED; entries: 912
 - Bulutindia (Bulutindia-active.m3u): LOADED; entries: 710
 - Temporary current playlist (temporay.m3u): LOADED; entries: 1227
-- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 1
+- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 13
 
 ## Tier policy
 - STRONG: 3 of 3 HTTP/HLS probes passed.
