@@ -58,7 +58,7 @@ MAX_CANDIDATES = 800
 PROBE_ATTEMPTS = 3
 PROBE_GAP_SECONDS = 0.5
 TIMEOUT_SECONDS = 8
-PROBE_WORKERS = 8
+PROBE_WORKERS = 10
 MAX_RESPONSE_BYTES = 256 * 1024
 BAD_CONTENT_MARKERS = (b"<html", b"<!doctype html", b'{"error"', b'{"message"', b"access denied")
 
@@ -337,14 +337,14 @@ COUNTRY_NAMES = {name.lower(): name for name in set(COUNTRIES.values())}
 
 
 COUNTRY_ALIASES = {
-    "bangladesh": ("bangladesh", "bd", "bangla", "bdix"),
-    "usa": ("usa", "united states", "united states of america", "us"),
+    "bangladesh": ("bangladesh", "bdix"),
+    "usa": ("usa", "united states", "united states of america"),
     "uk": ("uk", "united kingdom", "great britain", "britain", "england"),
-    "germany": ("germany", "deutschland", "de"),
+    "germany": ("germany", "deutschland"),
     "uae": ("uae", "united arab emirates", "emirates"),
-    "japan": ("japan", "jp"),
-    "india": ("india", "bharat", "in"),
-    "italy": ("italy", "italia", "it"),
+    "japan": ("japan"),
+    "india": ("india", "bharat"),
+    "italy": ("italy", "italia"),
 }
 COUNTRY_CHANNEL_HINTS = {
     "Bangladesh": {"btv", "btv national", "btv world", "btv chattogram", "channel i", "ntv", "somoy tv", "jamuna tv", "ekattor tv", "independent tv", "maasranga tv", "rtv", "atn bangla", "banglavision"},
@@ -397,7 +397,7 @@ def classify_country(item):
     # is useful metadata, but weaker than the channel's own EPG metadata.
     source_file = (item.get("source_file") or "").replace("\\\\", "/")
     for part in source_file.lower().split("/"):
-        stem = re.sub(r"\\.(m3u8?|txt)$", "", part)
+        stem = re.sub(r"\.(m3u8?|txt)$", "", part)
         country = _country_from_text(stem)
         if country:
             return country, "MEDIUM", "country_named_source_file"
