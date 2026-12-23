@@ -1,6 +1,10 @@
 name: PlayON Worldwide Source Discovery
 
 on:
+  push:
+    paths:
+      - ".github/workflows/worldwide-source-discovery.yml"
+      - ".github/scripts/worldwide_source_discovery.py"
   schedule:
     - cron: "37 * * * *"
   workflow_dispatch:
