@@ -97,3 +97,4 @@ jobs:
 
           echo "Could not push after 3 safe attempts."
           exit 1
+# Manual recovery trigger: keep scheduled workflow definition active.
