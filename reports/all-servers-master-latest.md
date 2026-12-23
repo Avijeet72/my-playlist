@@ -1,29 +1,30 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-22T22:35:53.303730+00:00
+- Generated UTC: 2026-12-23T02:25:52.612508+00:00
 - Configured sources: 8
-- Source entries: 5599
-- Bangladesh/India discovery candidates loaded: 0
-- Unique URLs found: 2497
-- URLs tested: 2497
+- Source entries: 5834
+- Bangladesh/India discovery candidates loaded: 252
+- Unique URLs found: 2563
+- URLs tested: 2563
 - URLs over test cap: 0
-- Passed initial HTTP/HLS probe: 2109
-- Failed: 156
-- Uncertain: 232
+- Passed initial HTTP/HLS probe: 2185
+- Failed: 151
+- Uncertain: 227
 - Skipped private/local: 0
-- Grouped channels: 1993
-- Channels with multiple sources: 106
-- Sources retained in grouped output: 2109
+- Grouped channels: 2021
+- Channels with multiple sources: 127
+- Sources retained in grouped output: 2185
 
 ## Per-server scan
-- **PlayON** (Active-PlayON.m3u): LOADED; entries: 753
-- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 579
-- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 751
-- **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 494
-- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 136
-- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 916
-- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 709
+- **PlayON** (Active-PlayON.m3u): LOADED; entries: 749
+- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 580
+- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 741
+- **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 492
+- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 141
+- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 913
+- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 705
 - **Temporary current playlist** (temporay.m3u): LOADED; entries: 1261
+- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 252
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
