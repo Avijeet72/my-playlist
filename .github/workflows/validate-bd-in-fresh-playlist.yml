@@ -39,7 +39,10 @@ jobs:
           assert module.identify_country({"tvg_country": "IN", "tvg_id": ""}) == "India"
           assert module.identify_country({"tvg_country": "", "tvg_id": "GTVHD.bd"}) == "Bangladesh"
           assert module.identify_country({"tvg_country": "", "tvg_id": "AajTak.in"}) == "India"
-          assert module.identify_country({"tvg_country": "", "tvg_id": "", "group": "Bangla"}) is None
+          assert module.identify_country({"tvg_country": "", "tvg_id": "", "tvg_name": "ATN Bangla", "name": "ATN Bangla", "group": "Bangla"}) == "Bangladesh"
+          assert module.identify_country({"tvg_country": "", "tvg_id": "", "tvg_name": "TV9 Bangla", "name": "TV9 Bangla", "group": "Indian Bangla"}) == "India"
+          assert module.identify_country({"tvg_country": "", "tvg_id": "", "tvg_name": "Unknown Bangla Channel", "name": "Unknown Bangla Channel", "group": "Bangla"}) is None
+          assert module.identify_country({"tvg_country": "", "tvg_id": "TV9Bangla.in", "tvg_name": "TV9 Bangla", "name": "TV9 Bangla", "group": "Bangla"}) == "India"
 
           rows = module.parse_playlist("""#EXTM3U
           #EXTINF:-1 tvg-id="btv.bd" tvg-name="BTV" tvg-country="BD" group-title="News",BTV HD

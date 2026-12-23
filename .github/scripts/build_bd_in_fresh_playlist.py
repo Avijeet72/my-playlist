@@ -66,9 +66,46 @@ def identify_country(row):
     if country in ("in", "ind", "india"):
         return "India"
     tid = (row.get("tvg_id") or "").casefold().strip()
-    if tid.endswith(".bd") or tid.endswith(".bdhd"):
+    if tid.endswith((".bd", ".bdhd")):
         return "Bangladesh"
-    if tid.endswith(".in") or tid.endswith(".inhd"):
+    if tid.endswith((".in", ".inhd")):
+        return "India"
+
+    # Curated exact-name aliases for legacy playlists that omit tvg-country
+    # and use non-standard tvg-id values. These are not language-only guesses.
+    name = normalize_name(row.get("tvg_name") or row.get("name", ""))
+    group = (row.get("group") or "").casefold().strip()
+    bd_names = {
+        "atnbangla", "ekattor", "ekattortv", "ekattorhd", "jamuna", "jamunatv",
+        "channel24", "channeli", "maasranga", "maasrangatv", "channel9",
+        "rtv", "globaltv", "nexustv", "mohonatv", "deshitv", "satv",
+        "mytv", "mytvhd", "banglatv", "banglavision", "bijoytv",
+        "anandatv", "ntv", "ntvhd", "deshtv", "rajdhani", "rajdhanitv",
+        "news24", "asian", "asiantv", "boishakhi", "boishakhitv",
+        "btvchottogram", "btvctg", "channel1", "ekushey", "ekusheytv",
+        "independenttelevision", "somoytv", "somoy", "eKhontv".casefold(),
+        "jagonews24", "rtvhd", "gazi tv".replace(" ", ""), "gtv",
+        "channelSbangladesh".casefold(), "channelS".casefold(), "deeptotv",
+        "amarbangla", "amarbanglatv", "srktv", "ubangla", "probashitv",
+        "sanandabangladesh", "timetelevision", "channel16", "doyeltv",
+        "nktvbangla", "moviebanglatv", "news21bangla", "thikana",
+    }
+    in_names = {
+        "ddbangla", "tv9bangla", "enter10bangla", "enter10banglahd",
+        "starjalsha", "starjalshahd", "zeebangla", "zeebanglahd",
+        "colorsbangla", "colorsbanglahd", "sonyaath", "sonyaathhd",
+        "akashaath", "akashaathhd", "abpananda", "zee24ghanta",
+        "republicbangla", "news18bangla", "calcuttanews",
+        "rplusnews", "highnews", "akbangla", "ktvbangla", "anandabarta",
+        "akhonkolkata", "ddtripura", "khushboobangla", "monbangla",
+        "orangebanglatv", "sn bcinema".replace(" ", ""), "sonarbangla",
+        "ruposhibangla", "sangeetbangla", "onkarnews",
+    }
+    if name in bd_names and ("bangla" in group or "news" in group):
+        return "Bangladesh"
+    if name in in_names and ("bangla" in group or "india" in group):
+        return "India"
+    if group in ("indian bangla", "indian hindi"):
         return "India"
     return None
 
