@@ -49,24 +49,38 @@ MAX_RESPONSE_BYTES = 256 * 1024
 BAD_CONTENT_MARKERS = (b"<html", b"<!doctype html", b'{"error"', b'{"message"', b"access denied")
 
 
-def safe_public_url(url):
-    """Allow only public HTTP(S) destinations; reject local/private targets."""
+def public_url_check(url):
+    """Return a safe-to-fetch decision and a compact diagnostic reason."""
     try:
         parsed = urllib.parse.urlsplit(url)
         if parsed.scheme not in ("http", "https") or not parsed.hostname:
-            return False
+            return False, "invalid_http_url"
         if parsed.username or parsed.password:
-            return False
+            return False, "embedded_url_credentials_blocked"
         host = parsed.hostname.rstrip(".").lower()
         if host == "localhost" or host.endswith((".local", ".internal")):
-            return False
+            return False, "local_hostname_blocked"
         try:
             addresses = [ipaddress.ip_address(host)]
         except ValueError:
-            addresses = [ipaddress.ip_address(x[4][0]) for x in socket.getaddrinfo(host, None, type=socket.SOCK_STREAM)]
-        return bool(addresses) and all(x.is_global for x in addresses)
-    except Exception:
-        return False
+            try:
+                addresses = [
+                    ipaddress.ip_address(x[4][0])
+                    for x in socket.getaddrinfo(host, None, type=socket.SOCK_STREAM)
+                ]
+            except socket.gaierror as exc:
+                return False, f"dns_resolution_failed:{exc.__class__.__name__}"
+        if not addresses:
+            return False, "hostname_has_no_addresses"
+        if not all(address.is_global for address in addresses):
+            return False, "private_or_non_global_address_blocked"
+        return True, "public_http_url"
+    except Exception as exc:
+        return False, f"url_validation_error:{exc.__class__.__name__}"
+
+
+def safe_public_url(url):
+    return public_url_check(url)[0]
 
 
 class SafeRedirect(urllib.request.HTTPRedirectHandler):
@@ -80,8 +94,9 @@ OPENER = urllib.request.build_opener(SafeRedirect)
 
 
 def get(url, extra=None, limit=MAX_RESPONSE_BYTES):
-    if not safe_public_url(url):
-        raise ValueError("non_public_or_invalid_url")
+    allowed, reason = public_url_check(url)
+    if not allowed:
+        raise ValueError(reason)
     req = urllib.request.Request(url, headers={**HEAD, **(extra or {})})
     with OPENER.open(req, timeout=TIMEOUT_SECONDS) as response:
         body = response.read(limit + 1)
@@ -247,6 +262,10 @@ def probe(url):
             outcomes.append(False)
             samples.append(round(0, 3))
             errors.append(f"http_{exc.code}")
+        except ValueError as exc:
+            outcomes.append(False)
+            samples.append(round(0, 3))
+            errors.append(str(exc)[:120])
         except Exception as exc:
             outcomes.append(False)
             samples.append(round(0, 3))
@@ -302,7 +321,10 @@ def identify_country(item):
     if group in COUNTRY_NAMES:
         return COUNTRY_NAMES[group]
     tvg_id = (item.get("tvg_id") or "").strip().lower()
-    suffix = tvg_id.rsplit(".", 1)[-1] if "." in tvg_id else ""
+    # IPTV identifiers commonly use both domain-style (.in) and
+    # hyphen-style (-in) country suffixes, e.g. dd-national-in.
+    match = re.search(r"(?:^|[.-])([a-z]{2})$", tvg_id)
+    suffix = match.group(1) if match else ""
     if suffix in COUNTRIES:
         return COUNTRIES[suffix]
     # Some lists put the country explicitly in group-title with a region label.
@@ -353,7 +375,7 @@ def write_country_playlists(candidates):
     index = [
         "# PlayON Country-wise Passed Playlists", "",
         "Only candidates passing at least 2 of 3 media probes are included.",
-        "Country labels are assigned only from explicit tvg-id country suffix or country group-title metadata.",
+        "Country labels are assigned only from explicit two-letter tvg-id country suffix (including hyphen and dot forms) or country group-title metadata.",
         "A playlist being listed under a country does not mean it was tested from that country.", "",
     ]
     for row in categories:
@@ -498,7 +520,7 @@ def main():
         "",
         "## Country-wise passed playlists",
         "Direct M3U links are generated in playlists/countries/ and indexed in playlists/COUNTRY-PLAYLISTS.md.",
-        "Country classification uses explicit tvg-id suffix or group-title only; unmatched channels are Unclassified.",
+        "Country classification uses explicit two-letter tvg-id suffixes (including -in and .in) or country group-title only; unmatched channels are Unclassified.",
         "Only probe-verified entries (at least 2/3 attempts) are included; regional access is still not tested.",
         "",
         "## Regional verification",
