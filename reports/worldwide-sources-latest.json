@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at_utc": "2026-12-23T09:51:45.736928+00:00",
+  "generated_at_utc": "2026-12-23T10:03:39.391993+00:00",
   "repositories_found": 83,
   "repositories_scanned": 83,
   "playlist_files_scanned": 116,
@@ -203,11 +203,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        3.324,
-        1.739,
-        0.676
+        1.029,
+        0.962,
+        0.75
       ],
-      "average_latency_seconds": 1.913,
+      "average_latency_seconds": 0.914,
       "probe_results": [
         "http_status_or_empty_body",
         "http_status_or_empty_body",
@@ -248,11 +248,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.482,
-        0.675,
-        1.29
+        1.051,
+        0.943,
+        0.752
       ],
-      "average_latency_seconds": 1.149,
+      "average_latency_seconds": 0.915,
       "probe_results": [
         "http_status_or_empty_body",
         "http_status_or_empty_body",
@@ -1148,11 +1148,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        2.722,
-        1.292,
-        0.669
+        0.924,
+        0.626,
+        0.792
       ],
-      "average_latency_seconds": 1.561,
+      "average_latency_seconds": 0.781,
       "probe_results": [
         "http_status_or_empty_body",
         "http_status_or_empty_body",
@@ -2588,11 +2588,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        4.694,
-        3.234,
-        3.266
+        5.717,
+        2.905,
+        5.483
       ],
-      "average_latency_seconds": 3.731,
+      "average_latency_seconds": 4.702,
       "probe_results": [
         "html_or_json_error_body",
         "html_or_json_error_body",
@@ -2678,11 +2678,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        6.005,
-        3.018,
-        6.238
+        4.507,
+        5.462,
+        2.909
       ],
-      "average_latency_seconds": 5.087,
+      "average_latency_seconds": 4.293,
       "probe_results": [
         "html_or_json_error_body",
         "html_or_json_error_body",
@@ -2774,7 +2774,7 @@
       ],
       "average_latency_seconds": 0.0,
       "probe_results": [
-        "http_403",
+        "URLError",
         "http_403",
         "http_403"
       ],
@@ -3128,11 +3128,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.642,
-        0.654,
-        0.649
+        0.956,
+        0.807,
+        0.742
       ],
-      "average_latency_seconds": 0.648,
+      "average_latency_seconds": 0.835,
       "probe_results": [
         "http_status_or_empty_body",
         "http_status_or_empty_body",
@@ -4298,11 +4298,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.829,
-        0.665,
-        0.63
+        0.728,
+        0.738,
+        0.613
       ],
-      "average_latency_seconds": 1.041,
+      "average_latency_seconds": 0.693,
       "probe_results": [
         "http_status_or_empty_body",
         "http_status_or_empty_body",
@@ -4388,14 +4388,14 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        5.504,
-        0,
-        5.503
+        5.841,
+        5.645,
+        5.642
       ],
-      "average_latency_seconds": 3.669,
+      "average_latency_seconds": 5.709,
       "probe_results": [
         "http_status_or_empty_body",
-        "http_401",
+        "http_status_or_empty_body",
         "http_status_or_empty_body"
       ],
       "probe_verified": false,
@@ -4613,11 +4613,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.667,
-        0.702,
-        0.641
+        0.591,
+        0.809,
+        0.591
       ],
-      "average_latency_seconds": 0.67,
+      "average_latency_seconds": 0.664,
       "probe_results": [
         "http_status_or_empty_body",
         "http_status_or_empty_body",
@@ -4703,11 +4703,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.419,
-        0.307,
-        0.384
+        0.655,
+        0.504,
+        0.379
       ],
-      "average_latency_seconds": 0.37,
+      "average_latency_seconds": 0.513,
       "probe_results": [
         "html_or_json_error_body",
         "html_or_json_error_body",
@@ -4748,11 +4748,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.297,
-        0.296,
-        0.327
+        2.84,
+        0.448,
+        0.339
       ],
-      "average_latency_seconds": 0.307,
+      "average_latency_seconds": 1.209,
       "probe_results": [
         "html_or_json_error_body",
         "html_or_json_error_body",
@@ -4883,11 +4883,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.45,
-        0.31,
-        0.309
+        0.382,
+        0.383,
+        0.953
       ],
-      "average_latency_seconds": 0.356,
+      "average_latency_seconds": 0.573,
       "probe_results": [
         "html_or_json_error_body",
         "html_or_json_error_body",
@@ -5333,11 +5333,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.042,
-        0.024,
-        0.205
+        0.029,
+        0.182,
+        0.01
       ],
-      "average_latency_seconds": 0.09,
+      "average_latency_seconds": 0.074,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -5468,11 +5468,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.119,
-        0.087,
-        0.086
+        0.114,
+        0.029,
+        0.013
       ],
-      "average_latency_seconds": 0.097,
+      "average_latency_seconds": 0.052,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -5519,9 +5519,9 @@
       ],
       "average_latency_seconds": 0.0,
       "probe_results": [
-        "http_429",
-        "http_429",
-        "http_429"
+        "response_too_large",
+        "response_too_large",
+        "response_too_large"
       ],
       "probe_verified": false,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
@@ -5828,11 +5828,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.652,
-        0.65,
-        0.638
+        0.899,
+        0.739,
+        0.789
       ],
-      "average_latency_seconds": 0.647,
+      "average_latency_seconds": 0.809,
       "probe_results": [
         "http_status_or_empty_body",
         "http_status_or_empty_body",
@@ -6458,11 +6458,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.823,
-        0.629,
-        0.695
+        0.945,
+        0.58,
+        0.771
       ],
-      "average_latency_seconds": 0.716,
+      "average_latency_seconds": 0.765,
       "probe_results": [
         "http_status_or_empty_body",
         "http_status_or_empty_body",
@@ -6503,11 +6503,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.616,
-        0.662,
-        0.946
+        0.94,
+        0.745,
+        0.76
       ],
-      "average_latency_seconds": 0.741,
+      "average_latency_seconds": 0.815,
       "probe_results": [
         "http_status_or_empty_body",
         "http_status_or_empty_body",
@@ -6593,11 +6593,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.191,
-        0.349,
-        0.404
+        1.778,
+        0.501,
+        0.261
       ],
-      "average_latency_seconds": 0.648,
+      "average_latency_seconds": 0.847,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -6908,11 +6908,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.656,
-        0.625,
-        0.705
+        0.585,
+        0.66,
+        0.626
       ],
-      "average_latency_seconds": 0.662,
+      "average_latency_seconds": 0.624,
       "probe_results": [
         "http_status_or_empty_body",
         "http_status_or_empty_body",
@@ -6953,11 +6953,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.605,
-        0.645,
-        0.671
+        0.595,
+        0.737,
+        0.764
       ],
-      "average_latency_seconds": 0.64,
+      "average_latency_seconds": 0.699,
       "probe_results": [
         "http_status_or_empty_body",
         "http_status_or_empty_body",
@@ -7898,11 +7898,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.56,
-        0.397,
-        0.152
+        0.518,
+        0.515,
+        0.383
       ],
-      "average_latency_seconds": 0.37,
+      "average_latency_seconds": 0.472,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -7943,11 +7943,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.427,
-        0.564,
-        0.874
+        0.531,
+        0.425,
+        0.519
       ],
-      "average_latency_seconds": 0.622,
+      "average_latency_seconds": 0.492,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -8078,11 +8078,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.554,
-        0.569,
-        0.265
+        0.433,
+        0.551,
+        0.595
       ],
-      "average_latency_seconds": 0.463,
+      "average_latency_seconds": 0.526,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -8393,11 +8393,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.383,
-        0.744,
-        0.616
+        2.386,
+        1.171,
+        0.621
       ],
-      "average_latency_seconds": 0.914,
+      "average_latency_seconds": 1.393,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -8618,11 +8618,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.424,
-        0.426,
-        0.943
+        0.422,
+        0.433,
+        0.526
       ],
-      "average_latency_seconds": 0.598,
+      "average_latency_seconds": 0.46,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -8978,11 +8978,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.445,
-        0.449,
-        1.538
+        0.403,
+        0.413,
+        0.408
       ],
-      "average_latency_seconds": 0.811,
+      "average_latency_seconds": 0.408,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -9158,11 +9158,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.195,
-        0.576,
-        0.401
+        1.664,
+        0.678,
+        0.368
       ],
-      "average_latency_seconds": 0.724,
+      "average_latency_seconds": 0.903,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -10733,11 +10733,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.224,
-        0.138,
-        0.146
+        0.096,
+        0.056,
+        0.079
       ],
-      "average_latency_seconds": 0.169,
+      "average_latency_seconds": 0.077,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -10778,11 +10778,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.163,
-        0.183,
-        0.147
+        0.066,
+        0.081,
+        0.089
       ],
-      "average_latency_seconds": 0.164,
+      "average_latency_seconds": 0.079,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -10823,11 +10823,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.14,
-        0.153,
-        0.136
+        0.085,
+        0.067,
+        0.063
       ],
-      "average_latency_seconds": 0.143,
+      "average_latency_seconds": 0.072,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -10868,11 +10868,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.136,
-        0.111,
-        0.153
+        0.073,
+        0.063,
+        0.073
       ],
-      "average_latency_seconds": 0.133,
+      "average_latency_seconds": 0.07,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -10913,11 +10913,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.138,
-        0.141,
-        0.119
+        0.076,
+        0.067,
+        0.058
       ],
-      "average_latency_seconds": 0.133,
+      "average_latency_seconds": 0.067,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -10958,11 +10958,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.147,
-        0.127,
-        0.126
+        0.054,
+        0.075,
+        0.055
       ],
-      "average_latency_seconds": 0.133,
+      "average_latency_seconds": 0.061,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -11003,11 +11003,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.144,
-        0.136,
-        0.13
+        0.104,
+        0.062,
+        0.067
       ],
-      "average_latency_seconds": 0.137,
+      "average_latency_seconds": 0.078,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -11048,11 +11048,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.157,
-        0.146,
-        0.122
+        0.064,
+        0.049,
+        0.095
       ],
-      "average_latency_seconds": 0.142,
+      "average_latency_seconds": 0.069,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -11093,11 +11093,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.14,
-        0.119,
-        0.113
+        0.072,
+        0.067,
+        0.066
       ],
-      "average_latency_seconds": 0.124,
+      "average_latency_seconds": 0.068,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -11138,11 +11138,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.117,
-        0.159,
-        0.125
+        0.086,
+        0.105,
+        0.078
       ],
-      "average_latency_seconds": 0.134,
+      "average_latency_seconds": 0.09,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -11183,11 +11183,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.117,
-        0.146,
-        0.103
+        0.061,
+        0.082,
+        0.059
       ],
-      "average_latency_seconds": 0.122,
+      "average_latency_seconds": 0.067,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -11228,11 +11228,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.106,
-        0.135,
-        0.117
+        0.086,
+        0.054,
+        0.064
       ],
-      "average_latency_seconds": 0.119,
+      "average_latency_seconds": 0.068,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -11273,11 +11273,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.122,
-        0.116,
-        0.097
+        0.072,
+        0.062,
+        0.107
       ],
-      "average_latency_seconds": 0.112,
+      "average_latency_seconds": 0.08,
       "probe_results": [
         "unexpected_text_content_type",
         "unexpected_text_content_type",
@@ -13028,11 +13028,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.333,
-        1.026,
-        1.014
+        1.707,
+        1.315,
+        0.946
       ],
-      "average_latency_seconds": 1.124,
+      "average_latency_seconds": 1.323,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13073,11 +13073,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.003,
-        0.957,
-        0.934
+        1.711,
+        1.236,
+        1.303
       ],
-      "average_latency_seconds": 0.965,
+      "average_latency_seconds": 1.417,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13118,11 +13118,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.96,
-        0.983,
-        0.959
+        1.556,
+        1.591,
+        1.125
       ],
-      "average_latency_seconds": 0.967,
+      "average_latency_seconds": 1.424,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13163,11 +13163,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.962,
-        0.955,
-        0.962
+        1.557,
+        1.585,
+        0.948
       ],
-      "average_latency_seconds": 0.96,
+      "average_latency_seconds": 1.363,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13208,11 +13208,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.951,
-        0.951,
-        0.96
+        1.564,
+        1.599,
+        1.119
       ],
-      "average_latency_seconds": 0.954,
+      "average_latency_seconds": 1.427,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13253,11 +13253,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.981,
-        0.972,
-        0.949
+        1.534,
+        1.087,
+        0.999
       ],
-      "average_latency_seconds": 0.967,
+      "average_latency_seconds": 1.207,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13298,11 +13298,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.947,
-        0.951,
-        1.06
+        1.1,
+        1.055,
+        0.961
       ],
-      "average_latency_seconds": 0.986,
+      "average_latency_seconds": 1.039,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13339,15 +13339,15 @@
       "source_file_url": "https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "STRONG",
+      "tier": "MEDIUM",
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.926,
-        0.964,
-        0.958
+        1.27,
+        8.97,
+        0.961
       ],
-      "average_latency_seconds": 0.949,
+      "average_latency_seconds": 3.734,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13384,15 +13384,15 @@
       "source_file_url": "https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "STRONG",
+      "tier": "MEDIUM",
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.954,
-        0.953,
-        0.962
+        0.997,
+        8.949,
+        1.0
       ],
-      "average_latency_seconds": 0.956,
+      "average_latency_seconds": 3.649,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13433,11 +13433,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.944,
-        0.959,
-        0.959
+        1.054,
+        0.939,
+        0.946
       ],
-      "average_latency_seconds": 0.954,
+      "average_latency_seconds": 0.98,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13478,11 +13478,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.94,
-        0.949,
-        0.968
+        1.006,
+        0.99,
+        0.951
       ],
-      "average_latency_seconds": 0.952,
+      "average_latency_seconds": 0.982,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13523,11 +13523,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.957,
-        0.953,
-        0.976
+        1.009,
+        0.942,
+        1.021
       ],
-      "average_latency_seconds": 0.962,
+      "average_latency_seconds": 0.991,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13568,11 +13568,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.96,
-        0.988,
-        0.953
+        1.091,
+        0.948,
+        1.111
       ],
-      "average_latency_seconds": 0.967,
+      "average_latency_seconds": 1.05,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13613,11 +13613,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.949,
-        0.945,
-        0.95
+        0.943,
+        0.955,
+        0.948
       ],
-      "average_latency_seconds": 0.948,
+      "average_latency_seconds": 0.949,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13654,15 +13654,15 @@
       "source_file_url": "https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "STRONG",
+      "tier": "MEDIUM",
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
         0.939,
-        0.937,
-        0.949
+        0.951,
+        8.947
       ],
-      "average_latency_seconds": 0.942,
+      "average_latency_seconds": 3.612,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13703,11 +13703,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.93,
-        0.989,
-        0.959
+        0.945,
+        1.002,
+        1.03
       ],
-      "average_latency_seconds": 0.959,
+      "average_latency_seconds": 0.992,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13748,11 +13748,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.951,
-        0.946,
+        0.952,
+        0.934,
         0.957
       ],
-      "average_latency_seconds": 0.951,
+      "average_latency_seconds": 0.948,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13789,15 +13789,15 @@
       "source_file_url": "https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "MEDIUM",
+      "tier": "STRONG",
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.959,
-        8.961,
-        0.958
+        0.966,
+        0.96,
+        0.953
       ],
-      "average_latency_seconds": 3.626,
+      "average_latency_seconds": 0.96,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13838,11 +13838,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.966,
-        1.002,
-        0.959
+        0.95,
+        0.933,
+        0.946
       ],
-      "average_latency_seconds": 0.976,
+      "average_latency_seconds": 0.943,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13883,11 +13883,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.981,
-        1.004,
-        1.022
+        0.926,
+        1.062,
+        0.958
       ],
-      "average_latency_seconds": 1.002,
+      "average_latency_seconds": 0.982,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13928,11 +13928,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.952,
-        0.979,
-        1.021
+        0.911,
+        0.944,
+        0.954
       ],
-      "average_latency_seconds": 0.984,
+      "average_latency_seconds": 0.936,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -13973,11 +13973,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.944,
-        0.944,
-        0.951
+        0.975,
+        0.978,
+        0.943
       ],
-      "average_latency_seconds": 0.946,
+      "average_latency_seconds": 0.965,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14018,11 +14018,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.949,
-        0.946,
+        0.922,
+        0.943,
         0.947
       ],
-      "average_latency_seconds": 0.947,
+      "average_latency_seconds": 0.937,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14063,11 +14063,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.938,
-        0.938,
-        1.008
+        0.97,
+        0.956,
+        0.961
       ],
-      "average_latency_seconds": 0.961,
+      "average_latency_seconds": 0.962,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14108,11 +14108,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.956,
-        0.971,
-        0.95
+        0.979,
+        0.938,
+        0.944
       ],
-      "average_latency_seconds": 0.959,
+      "average_latency_seconds": 0.954,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14153,11 +14153,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.945,
-        0.963,
-        0.953
+        0.932,
+        0.951,
+        0.966
       ],
-      "average_latency_seconds": 0.954,
+      "average_latency_seconds": 0.95,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14198,11 +14198,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.96,
-        0.956,
+        0.933,
+        0.946,
         0.945
       ],
-      "average_latency_seconds": 0.954,
+      "average_latency_seconds": 0.941,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14239,15 +14239,15 @@
       "source_file_url": "https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "STRONG",
+      "tier": "MEDIUM",
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
+        8.943,
         0.944,
-        0.931,
-        1.356
+        1.057
       ],
-      "average_latency_seconds": 1.077,
+      "average_latency_seconds": 3.648,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14284,15 +14284,15 @@
       "source_file_url": "https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "MEDIUM",
+      "tier": "STRONG",
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.957,
-        0.94,
-        9.108
+        1.008,
+        0.947,
+        0.986
       ],
-      "average_latency_seconds": 3.668,
+      "average_latency_seconds": 0.98,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14333,11 +14333,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
+        0.956,
         0.942,
-        0.945,
-        0.978
+        1.045
       ],
-      "average_latency_seconds": 0.955,
+      "average_latency_seconds": 0.981,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14374,15 +14374,15 @@
       "source_file_url": "https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "MEDIUM",
+      "tier": "STRONG",
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        8.98,
-        0.926,
-        0.924
+        1.049,
+        0.952,
+        1.04
       ],
-      "average_latency_seconds": 3.61,
+      "average_latency_seconds": 1.014,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14423,11 +14423,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.037,
-        0.956,
-        0.949
+        0.96,
+        0.922,
+        0.947
       ],
-      "average_latency_seconds": 0.981,
+      "average_latency_seconds": 0.943,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14468,11 +14468,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.998,
-        0.943,
-        1.026
+        0.959,
+        0.957,
+        0.947
       ],
-      "average_latency_seconds": 0.989,
+      "average_latency_seconds": 0.954,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14509,15 +14509,15 @@
       "source_file_url": "https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "MEDIUM",
+      "tier": "STRONG",
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        8.966,
-        0.968,
-        0.961
+        0.95,
+        0.958,
+        0.957
       ],
-      "average_latency_seconds": 3.632,
+      "average_latency_seconds": 0.955,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14558,11 +14558,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.961,
-        0.943,
-        0.968
+        1.133,
+        0.942,
+        0.965
       ],
-      "average_latency_seconds": 0.957,
+      "average_latency_seconds": 1.013,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14603,11 +14603,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.957,
-        0.929,
-        0.942
+        0.999,
+        0.948,
+        0.935
       ],
-      "average_latency_seconds": 0.943,
+      "average_latency_seconds": 0.961,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14648,11 +14648,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.985,
-        0.945,
-        0.955
+        0.955,
+        0.959,
+        0.978
       ],
-      "average_latency_seconds": 0.962,
+      "average_latency_seconds": 0.964,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14689,15 +14689,15 @@
       "source_file_url": "https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "WEAK",
+      "tier": "STRONG",
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        8.994,
-        0.957,
-        8.967
+        0.946,
+        0.945,
+        1.046
       ],
-      "average_latency_seconds": 6.306,
+      "average_latency_seconds": 0.979,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14738,11 +14738,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.937,
-        0.95,
-        0.942
+        0.995,
+        0.991,
+        0.963
       ],
-      "average_latency_seconds": 0.943,
+      "average_latency_seconds": 0.983,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14783,11 +14783,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.956,
-        0.97,
-        0.931
+        1.033,
+        0.949,
+        0.937
       ],
-      "average_latency_seconds": 0.952,
+      "average_latency_seconds": 0.973,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -14828,11 +14828,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.96,
-        0.973,
-        0.968
+        0.951,
+        0.952,
+        0.939
       ],
-      "average_latency_seconds": 0.967,
+      "average_latency_seconds": 0.947,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -15818,11 +15818,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.363,
-        0.332,
-        0.328
+        0.289,
+        0.344,
+        0.307
       ],
-      "average_latency_seconds": 0.341,
+      "average_latency_seconds": 0.313,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -16313,11 +16313,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.274,
-        0.214,
-        0.217
+        0.256,
+        0.153,
+        0.179
       ],
-      "average_latency_seconds": 0.235,
+      "average_latency_seconds": 0.196,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -18784,21 +18784,21 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "STRONG",
-      "probe_passes": 3,
+      "tier": "UNCERTAIN",
+      "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.281,
-        0.235,
-        0.345
+        0,
+        0,
+        0
       ],
-      "average_latency_seconds": 0.287,
+      "average_latency_seconds": 0.0,
       "probe_results": [
-        "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass"
+        "http_403",
+        "http_403",
+        "http_403"
       ],
-      "probe_verified": true,
+      "probe_verified": false,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
       "regional_checks": {
         "india": "NOT_TESTED_SEPARATELY",
@@ -18810,7 +18810,7 @@
         "uae": "NOT_TESTED_SEPARATELY",
         "japan": "NOT_TESTED_SEPARATELY"
       },
-      "approval_status": "PENDING_MANUAL_REVIEW",
+      "approval_status": "DO_NOT_APPROVE",
       "country_category": "Unclassified",
       "country_confidence": "LOW",
       "country_reason": "insufficient_country_metadata"
@@ -19013,11 +19013,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.053,
-        0.046,
-        0.043
+        0.054,
+        0.035,
+        0.018
       ],
-      "average_latency_seconds": 0.047,
+      "average_latency_seconds": 0.036,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -19058,11 +19058,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.074,
-        0.021,
-        0.022
+        0.157,
+        0.011,
+        0.007
       ],
-      "average_latency_seconds": 0.039,
+      "average_latency_seconds": 0.058,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -19144,19 +19144,19 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "WEAK",
-      "probe_passes": 2,
+      "tier": "STRONG",
+      "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.742,
-        0.763,
-        0
+        0.674,
+        0.669,
+        0.659
       ],
-      "average_latency_seconds": 0.502,
+      "average_latency_seconds": 0.667,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
-        "http_404"
+        "hls_manifest_child_and_segment_pass"
       ],
       "probe_verified": true,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
@@ -19193,11 +19193,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.193,
-        0.126,
-        0.136
+        0.24,
+        0.11,
+        0.047
       ],
-      "average_latency_seconds": 0.152,
+      "average_latency_seconds": 0.132,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -19373,11 +19373,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.231,
-        0.215,
-        0.162
+        0.157,
+        0.094,
+        0.095
       ],
-      "average_latency_seconds": 0.203,
+      "average_latency_seconds": 0.115,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -19463,11 +19463,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.328,
-        0.234,
-        0.305
+        0.397,
+        0.226,
+        0.22
       ],
-      "average_latency_seconds": 0.289,
+      "average_latency_seconds": 0.281,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -19688,11 +19688,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.11,
-        0.939,
-        0.903
+        1.766,
+        1.159,
+        1.335
       ],
-      "average_latency_seconds": 0.984,
+      "average_latency_seconds": 1.42,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -19778,11 +19778,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.552,
-        0.547,
-        0.548
+        0.653,
+        0.584,
+        0.655
       ],
-      "average_latency_seconds": 0.549,
+      "average_latency_seconds": 0.631,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -19819,21 +19819,21 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "UNCERTAIN",
-      "probe_passes": 1,
+      "tier": "WEAK",
+      "probe_passes": 2,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0,
-        0,
-        0.175
+        0.364,
+        0.342,
+        0
       ],
-      "average_latency_seconds": 0.058,
+      "average_latency_seconds": 0.235,
       "probe_results": [
-        "InvalidURL",
-        "InvalidURL",
-        "hls_manifest_child_and_segment_pass"
+        "hls_manifest_child_and_segment_pass",
+        "hls_manifest_child_and_segment_pass",
+        "InvalidURL"
       ],
-      "probe_verified": false,
+      "probe_verified": true,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
       "regional_checks": {
         "india": "NOT_TESTED_SEPARATELY",
@@ -19845,7 +19845,7 @@
         "uae": "NOT_TESTED_SEPARATELY",
         "japan": "NOT_TESTED_SEPARATELY"
       },
-      "approval_status": "DO_NOT_APPROVE",
+      "approval_status": "PENDING_MANUAL_REVIEW",
       "country_category": "Unclassified",
       "country_confidence": "LOW",
       "country_reason": "insufficient_country_metadata"
@@ -19868,11 +19868,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.193,
-        0.167,
-        0.104
+        0.609,
+        0.21,
+        0.319
       ],
-      "average_latency_seconds": 0.155,
+      "average_latency_seconds": 0.379,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -19913,11 +19913,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.224,
-        0.222,
-        0.213
+        0.096,
+        0.172,
+        0.149
       ],
-      "average_latency_seconds": 0.22,
+      "average_latency_seconds": 0.139,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -20048,11 +20048,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.764,
-        0.759,
-        0.787
+        0.652,
+        0.655,
+        0.675
       ],
-      "average_latency_seconds": 0.77,
+      "average_latency_seconds": 0.661,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -20588,11 +20588,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.245,
-        0.091,
-        0.087
+        0.229,
+        0.024,
+        0.018
       ],
-      "average_latency_seconds": 0.141,
+      "average_latency_seconds": 0.09,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -20678,11 +20678,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.761,
-        0.741,
-        0.757
+        0.664,
+        0.654,
+        0.651
       ],
-      "average_latency_seconds": 0.753,
+      "average_latency_seconds": 0.656,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -20854,19 +20854,19 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "STRONG",
-      "probe_passes": 3,
+      "tier": "WEAK",
+      "probe_passes": 2,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.79,
-        0.77,
-        0.76
+        0.655,
+        0.664,
+        0
       ],
-      "average_latency_seconds": 0.773,
+      "average_latency_seconds": 0.44,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass"
+        "http_404"
       ],
       "probe_verified": true,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
@@ -20948,15 +20948,15 @@
       "probe_passes": 2,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.753,
-        0.746,
-        0
+        0.679,
+        0,
+        0.661
       ],
-      "average_latency_seconds": 0.5,
+      "average_latency_seconds": 0.447,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass",
-        "http_404"
+        "http_404",
+        "hls_manifest_child_and_segment_pass"
       ],
       "probe_verified": true,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
@@ -21079,18 +21079,18 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "WEAK",
-      "probe_passes": 2,
+      "tier": "STRONG",
+      "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.746,
-        0,
-        0.762
+        0.686,
+        0.65,
+        0.656
       ],
-      "average_latency_seconds": 0.503,
+      "average_latency_seconds": 0.664,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
-        "http_404",
+        "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass"
       ],
       "probe_verified": true,
@@ -21218,11 +21218,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.197,
-        0.298,
-        0.305
+        0.533,
+        0.195,
+        0.564
       ],
-      "average_latency_seconds": 0.267,
+      "average_latency_seconds": 0.431,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -21353,11 +21353,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.049,
-        0.026,
-        0.266
+        0.258,
+        0.011,
+        0.017
       ],
-      "average_latency_seconds": 0.114,
+      "average_latency_seconds": 0.095,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -21443,11 +21443,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.171,
-        0.239,
-        0.127
+        0.202,
+        0.187,
+        0.128
       ],
-      "average_latency_seconds": 0.179,
+      "average_latency_seconds": 0.172,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -21488,11 +21488,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.439,
-        0.106,
-        0.114
+        0.256,
+        0.013,
+        0.017
       ],
-      "average_latency_seconds": 0.22,
+      "average_latency_seconds": 0.095,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -21533,11 +21533,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.108,
-        0.024,
-        0.025
+        0.102,
+        0.012,
+        0.011
       ],
-      "average_latency_seconds": 0.052,
+      "average_latency_seconds": 0.042,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -21668,11 +21668,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.601,
-        0.623,
-        0.783
+        0.97,
+        0.605,
+        0.559
       ],
-      "average_latency_seconds": 0.669,
+      "average_latency_seconds": 0.711,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -21709,21 +21709,21 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "DEAD",
-      "probe_passes": 0,
+      "tier": "WEAK",
+      "probe_passes": 2,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0,
-        0,
+        0.656,
+        0.661,
         0
       ],
-      "average_latency_seconds": 0.0,
+      "average_latency_seconds": 0.439,
       "probe_results": [
-        "http_404",
-        "http_404",
+        "hls_manifest_child_and_segment_pass",
+        "hls_manifest_child_and_segment_pass",
         "http_404"
       ],
-      "probe_verified": false,
+      "probe_verified": true,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
       "regional_checks": {
         "india": "NOT_TESTED_SEPARATELY",
@@ -21735,7 +21735,7 @@
         "uae": "NOT_TESTED_SEPARATELY",
         "japan": "NOT_TESTED_SEPARATELY"
       },
-      "approval_status": "DO_NOT_APPROVE",
+      "approval_status": "PENDING_MANUAL_REVIEW",
       "country_category": "Unclassified",
       "country_confidence": "LOW",
       "country_reason": "insufficient_country_metadata"
@@ -21803,11 +21803,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.972,
-        0.094,
-        0.052
+        0.325,
+        0.199,
+        0.066
       ],
-      "average_latency_seconds": 0.373,
+      "average_latency_seconds": 0.197,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -21844,21 +21844,21 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "STRONG",
-      "probe_passes": 3,
+      "tier": "DEAD",
+      "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.78,
-        0.762,
-        0.762
+        0,
+        0,
+        0
       ],
-      "average_latency_seconds": 0.768,
+      "average_latency_seconds": 0.0,
       "probe_results": [
-        "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass"
+        "http_404",
+        "http_404",
+        "http_404"
       ],
-      "probe_verified": true,
+      "probe_verified": false,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
       "regional_checks": {
         "india": "NOT_TESTED_SEPARATELY",
@@ -21870,7 +21870,7 @@
         "uae": "NOT_TESTED_SEPARATELY",
         "japan": "NOT_TESTED_SEPARATELY"
       },
-      "approval_status": "PENDING_MANUAL_REVIEW",
+      "approval_status": "DO_NOT_APPROVE",
       "country_category": "Unclassified",
       "country_confidence": "LOW",
       "country_reason": "insufficient_country_metadata"
@@ -21938,11 +21938,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.309,
-        0.289,
-        0.036
+        0.291,
+        0.012,
+        0.751
       ],
-      "average_latency_seconds": 0.211,
+      "average_latency_seconds": 0.351,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -22388,11 +22388,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.768,
-        0.767,
-        0.779
+        0.684,
+        0.665,
+        0.667
       ],
-      "average_latency_seconds": 0.771,
+      "average_latency_seconds": 0.672,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -22703,11 +22703,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.749,
-        0.761,
-        0.764
+        0.671,
+        0.672,
+        0.671
       ],
-      "average_latency_seconds": 0.758,
+      "average_latency_seconds": 0.671,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -23378,11 +23378,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.77,
-        0.764,
-        0.782
+        0.677,
+        0.688,
+        0.672
       ],
-      "average_latency_seconds": 0.772,
+      "average_latency_seconds": 0.679,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -23423,11 +23423,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.251,
-        0.214,
-        0.225
+        0.403,
+        0.21,
+        0.216
       ],
-      "average_latency_seconds": 0.23,
+      "average_latency_seconds": 0.276,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -23513,11 +23513,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.261,
-        1.235,
-        1.208
+        1.244,
+        1.27,
+        1.256
       ],
-      "average_latency_seconds": 1.235,
+      "average_latency_seconds": 1.257,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -23648,11 +23648,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.783,
-        0.775,
-        0.79
+        0.662,
+        0.654,
+        0.666
       ],
-      "average_latency_seconds": 0.783,
+      "average_latency_seconds": 0.661,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -23689,18 +23689,18 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "STRONG",
-      "probe_passes": 3,
+      "tier": "WEAK",
+      "probe_passes": 2,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.783,
-        0.782,
-        0.774
+        0.66,
+        0,
+        0.664
       ],
-      "average_latency_seconds": 0.78,
+      "average_latency_seconds": 0.441,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass",
+        "http_404",
         "hls_manifest_child_and_segment_pass"
       ],
       "probe_verified": true,
@@ -24008,15 +24008,15 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.402,
-        0.088,
-        0.373
+        0.325,
+        0.033,
+        0.306
       ],
-      "average_latency_seconds": 0.288,
+      "average_latency_seconds": 0.221,
       "probe_results": [
+        "hls_manifest_and_child_pass",
         "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass",
-        "hls_manifest_and_child_pass"
+        "hls_manifest_child_and_segment_pass"
       ],
       "probe_verified": true,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
@@ -24098,11 +24098,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.309,
-        0.236,
-        0.235
+        0.394,
+        0.378,
+        0.291
       ],
-      "average_latency_seconds": 0.26,
+      "average_latency_seconds": 0.354,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -24143,11 +24143,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.78,
-        0.756,
-        0.762
+        0.664,
+        0.663,
+        0.651
       ],
-      "average_latency_seconds": 0.766,
+      "average_latency_seconds": 0.659,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -24188,11 +24188,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.764,
-        0.764,
-        0.773
+        0.66,
+        0.659,
+        0.664
       ],
-      "average_latency_seconds": 0.767,
+      "average_latency_seconds": 0.661,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -24233,11 +24233,11 @@
       "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.125,
-        0.106,
-        0.024
+        0.173,
+        0.121,
+        0.03
       ],
-      "average_latency_seconds": 0.085,
+      "average_latency_seconds": 0.108,
       "probe_results": [
         "hls_playlist_has_no_child",
         "hls_playlist_has_no_child",
@@ -24409,19 +24409,19 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "WEAK",
-      "probe_passes": 2,
+      "tier": "STRONG",
+      "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.781,
-        0.772,
-        0
+        0.657,
+        0.655,
+        0.66
       ],
-      "average_latency_seconds": 0.518,
+      "average_latency_seconds": 0.657,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
-        "http_404"
+        "hls_manifest_child_and_segment_pass"
       ],
       "probe_verified": true,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
@@ -24544,21 +24544,21 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "STRONG",
-      "probe_passes": 3,
+      "tier": "DEAD",
+      "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.741,
-        0.778,
-        0.777
+        0,
+        0,
+        0
       ],
-      "average_latency_seconds": 0.765,
+      "average_latency_seconds": 0.0,
       "probe_results": [
-        "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass"
+        "http_404",
+        "http_404",
+        "http_404"
       ],
-      "probe_verified": true,
+      "probe_verified": false,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
       "regional_checks": {
         "india": "NOT_TESTED_SEPARATELY",
@@ -24570,7 +24570,7 @@
         "uae": "NOT_TESTED_SEPARATELY",
         "japan": "NOT_TESTED_SEPARATELY"
       },
-      "approval_status": "PENDING_MANUAL_REVIEW",
+      "approval_status": "DO_NOT_APPROVE",
       "country_category": "Unclassified",
       "country_confidence": "LOW",
       "country_reason": "insufficient_country_metadata"
@@ -24593,11 +24593,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.78,
-        0.786,
-        0.78
+        0.661,
+        0.653,
+        0.658
       ],
-      "average_latency_seconds": 0.782,
+      "average_latency_seconds": 0.657,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -24638,11 +24638,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.762,
-        0.761,
-        0.784
+        0.678,
+        0.654,
+        0.656
       ],
-      "average_latency_seconds": 0.769,
+      "average_latency_seconds": 0.663,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -24679,21 +24679,21 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "DEAD",
-      "probe_passes": 0,
+      "tier": "STRONG",
+      "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0,
-        0,
-        0
+        0.669,
+        0.661,
+        0.668
       ],
-      "average_latency_seconds": 0.0,
+      "average_latency_seconds": 0.666,
       "probe_results": [
-        "http_404",
-        "http_404",
-        "http_404"
+        "hls_manifest_child_and_segment_pass",
+        "hls_manifest_child_and_segment_pass",
+        "hls_manifest_child_and_segment_pass"
       ],
-      "probe_verified": false,
+      "probe_verified": true,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
       "regional_checks": {
         "india": "NOT_TESTED_SEPARATELY",
@@ -24705,7 +24705,7 @@
         "uae": "NOT_TESTED_SEPARATELY",
         "japan": "NOT_TESTED_SEPARATELY"
       },
-      "approval_status": "DO_NOT_APPROVE",
+      "approval_status": "PENDING_MANUAL_REVIEW",
       "country_category": "Unclassified",
       "country_confidence": "LOW",
       "country_reason": "insufficient_country_metadata"
@@ -24773,11 +24773,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.779,
-        0.765,
-        0.762
+        0.668,
+        0.655,
+        0.652
       ],
-      "average_latency_seconds": 0.769,
+      "average_latency_seconds": 0.658,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -24863,11 +24863,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.765,
-        0.785,
-        0.762
+        0.661,
+        0.666,
+        0.664
       ],
-      "average_latency_seconds": 0.771,
+      "average_latency_seconds": 0.664,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -24908,11 +24908,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.743,
-        0.765,
-        0.768
+        0.679,
+        0.662,
+        0.667
       ],
-      "average_latency_seconds": 0.759,
+      "average_latency_seconds": 0.669,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -24949,21 +24949,21 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "WEAK",
-      "probe_passes": 2,
+      "tier": "DEAD",
+      "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.743,
         0,
-        0.743
+        0,
+        0
       ],
-      "average_latency_seconds": 0.495,
+      "average_latency_seconds": 0.0,
       "probe_results": [
-        "hls_manifest_child_and_segment_pass",
         "http_404",
-        "hls_manifest_child_and_segment_pass"
+        "http_404",
+        "http_404"
       ],
-      "probe_verified": true,
+      "probe_verified": false,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
       "regional_checks": {
         "india": "NOT_TESTED_SEPARATELY",
@@ -24975,7 +24975,7 @@
         "uae": "NOT_TESTED_SEPARATELY",
         "japan": "NOT_TESTED_SEPARATELY"
       },
-      "approval_status": "PENDING_MANUAL_REVIEW",
+      "approval_status": "DO_NOT_APPROVE",
       "country_category": "Unclassified",
       "country_confidence": "LOW",
       "country_reason": "insufficient_country_metadata"
@@ -24998,11 +24998,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.109,
-        1.534,
-        3.219
+        1.066,
+        0.55,
+        0.421
       ],
-      "average_latency_seconds": 1.954,
+      "average_latency_seconds": 0.679,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25043,11 +25043,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.136,
-        0.207,
-        0.081
+        0.241,
+        0.16,
+        0.08
       ],
-      "average_latency_seconds": 0.141,
+      "average_latency_seconds": 0.16,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25088,11 +25088,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.236,
-        0.03,
-        0.03
+        0.123,
+        0.01,
+        0.021
       ],
-      "average_latency_seconds": 0.099,
+      "average_latency_seconds": 0.051,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25129,21 +25129,21 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "STRONG",
-      "probe_passes": 3,
+      "tier": "UNCERTAIN",
+      "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.433,
-        0.031,
-        0.027
+        0,
+        0,
+        0
       ],
-      "average_latency_seconds": 0.164,
+      "average_latency_seconds": 0.0,
       "probe_results": [
-        "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass"
+        "http_403",
+        "http_403",
+        "http_403"
       ],
-      "probe_verified": true,
+      "probe_verified": false,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
       "regional_checks": {
         "india": "NOT_TESTED_SEPARATELY",
@@ -25155,7 +25155,7 @@
         "uae": "NOT_TESTED_SEPARATELY",
         "japan": "NOT_TESTED_SEPARATELY"
       },
-      "approval_status": "PENDING_MANUAL_REVIEW",
+      "approval_status": "DO_NOT_APPROVE",
       "country_category": "Unclassified",
       "country_confidence": "LOW",
       "country_reason": "insufficient_country_metadata"
@@ -25223,11 +25223,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.532,
-        0.472,
-        0.473
+        0.478,
+        0.468,
+        0.481
       ],
-      "average_latency_seconds": 0.492,
+      "average_latency_seconds": 0.476,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -25268,11 +25268,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.444,
-        0.151,
-        0.391
+        0.482,
+        0.171,
+        0.443
       ],
-      "average_latency_seconds": 0.329,
+      "average_latency_seconds": 0.365,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25313,11 +25313,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.758,
-        0.764,
-        0.77
+        0.655,
+        0.662,
+        0.7
       ],
-      "average_latency_seconds": 0.764,
+      "average_latency_seconds": 0.672,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25358,11 +25358,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.042,
-        0.023,
-        0.023
+        0.058,
+        0.008,
+        0.013
       ],
-      "average_latency_seconds": 0.029,
+      "average_latency_seconds": 0.026,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25403,11 +25403,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.371,
-        0.955,
-        0.946
+        1.596,
+        2.192,
+        1.743
       ],
-      "average_latency_seconds": 1.091,
+      "average_latency_seconds": 1.844,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25448,11 +25448,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.151,
-        0.129,
-        0.12
+        0.218,
+        0.049,
+        0.048
       ],
-      "average_latency_seconds": 0.133,
+      "average_latency_seconds": 0.105,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25493,11 +25493,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.126,
-        0.116,
-        0.136
+        0.805,
+        0.051,
+        0.051
       ],
-      "average_latency_seconds": 0.126,
+      "average_latency_seconds": 0.302,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25538,11 +25538,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.518,
-        0.467,
-        0.467
+        0.503,
+        0.457,
+        0.455
       ],
-      "average_latency_seconds": 0.484,
+      "average_latency_seconds": 0.472,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -25583,11 +25583,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.207,
-        0.222,
-        0.184
+        0.254,
+        0.255,
+        0.249
       ],
-      "average_latency_seconds": 0.204,
+      "average_latency_seconds": 0.253,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25673,11 +25673,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.518,
-        0.521,
-        0.323
+        0.662,
+        0.53,
+        0.405
       ],
-      "average_latency_seconds": 0.454,
+      "average_latency_seconds": 0.532,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25718,11 +25718,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.046,
-        0.03,
-        0.026
+        0.081,
+        0.047,
+        0.038
       ],
-      "average_latency_seconds": 0.034,
+      "average_latency_seconds": 0.055,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25759,21 +25759,21 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "WEAK",
-      "probe_passes": 2,
+      "tier": "DEAD",
+      "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
         0,
-        0.787,
-        0.763
+        0,
+        0
       ],
-      "average_latency_seconds": 0.517,
+      "average_latency_seconds": 0.0,
       "probe_results": [
         "http_404",
-        "hls_manifest_child_and_segment_pass",
-        "hls_manifest_child_and_segment_pass"
+        "http_404",
+        "http_404"
       ],
-      "probe_verified": true,
+      "probe_verified": false,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
       "regional_checks": {
         "india": "NOT_TESTED_SEPARATELY",
@@ -25785,7 +25785,7 @@
         "uae": "NOT_TESTED_SEPARATELY",
         "japan": "NOT_TESTED_SEPARATELY"
       },
-      "approval_status": "PENDING_MANUAL_REVIEW",
+      "approval_status": "DO_NOT_APPROVE",
       "country_category": "Unclassified",
       "country_confidence": "LOW",
       "country_reason": "insufficient_country_metadata"
@@ -25808,11 +25808,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.056,
-        0.04,
-        0.034
+        0.091,
+        0.075,
+        0.074
       ],
-      "average_latency_seconds": 0.043,
+      "average_latency_seconds": 0.08,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -25898,11 +25898,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.762,
-        0.763,
-        0.747
+        0.659,
+        0.669,
+        0.659
       ],
-      "average_latency_seconds": 0.757,
+      "average_latency_seconds": 0.662,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -26393,11 +26393,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.774,
-        0.78,
-        0.779
+        0.663,
+        0.665,
+        0.65
       ],
-      "average_latency_seconds": 0.778,
+      "average_latency_seconds": 0.659,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -26753,11 +26753,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.763,
-        0.779,
-        0.776
+        0.664,
+        0.658,
+        0.658
       ],
-      "average_latency_seconds": 0.773,
+      "average_latency_seconds": 0.66,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -26798,11 +26798,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.256,
-        0.1,
-        0.1
+        0.192,
+        0.016,
+        0.013
       ],
-      "average_latency_seconds": 0.152,
+      "average_latency_seconds": 0.074,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_and_child_pass",
@@ -27158,11 +27158,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.499,
-        0.464,
-        0.473
+        0.493,
+        0.529,
+        0.479
       ],
-      "average_latency_seconds": 0.479,
+      "average_latency_seconds": 0.5,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -27289,21 +27289,21 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "WEAK",
-      "probe_passes": 2,
+      "tier": "DEAD",
+      "probe_passes": 0,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.749,
         0,
-        0.771
+        0,
+        0
       ],
-      "average_latency_seconds": 0.507,
+      "average_latency_seconds": 0.0,
       "probe_results": [
-        "hls_manifest_child_and_segment_pass",
         "http_404",
-        "hls_manifest_child_and_segment_pass"
+        "http_404",
+        "http_404"
       ],
-      "probe_verified": true,
+      "probe_verified": false,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
       "regional_checks": {
         "india": "NOT_TESTED_SEPARATELY",
@@ -27315,7 +27315,7 @@
         "uae": "NOT_TESTED_SEPARATELY",
         "japan": "NOT_TESTED_SEPARATELY"
       },
-      "approval_status": "PENDING_MANUAL_REVIEW",
+      "approval_status": "DO_NOT_APPROVE",
       "country_category": "Unclassified",
       "country_confidence": "LOW",
       "country_reason": "insufficient_country_metadata"
@@ -27383,11 +27383,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.69,
-        0.453,
-        0.451
+        0.746,
+        0.487,
+        0.488
       ],
-      "average_latency_seconds": 0.531,
+      "average_latency_seconds": 0.574,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -27473,11 +27473,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.763,
-        0.771,
-        0.78
+        0.658,
+        0.657,
+        0.659
       ],
-      "average_latency_seconds": 0.771,
+      "average_latency_seconds": 0.658,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -27559,18 +27559,18 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "WEAK",
-      "probe_passes": 2,
+      "tier": "STRONG",
+      "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.214,
-        0,
-        1.178
+        0.963,
+        0.928,
+        0.909
       ],
-      "average_latency_seconds": 0.797,
+      "average_latency_seconds": 0.933,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
-        "http_404",
+        "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass"
       ],
       "probe_verified": true,
@@ -27694,18 +27694,18 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "WEAK",
-      "probe_passes": 2,
+      "tier": "STRONG",
+      "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.839,
-        0,
-        0.765
+        0.744,
+        0.693,
+        0.679
       ],
-      "average_latency_seconds": 0.535,
+      "average_latency_seconds": 0.705,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
-        "http_404",
+        "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass"
       ],
       "probe_verified": true,
@@ -27743,11 +27743,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.779,
-        0.023,
-        0.023
+        0.284,
+        0.01,
+        0.01
       ],
-      "average_latency_seconds": 0.275,
+      "average_latency_seconds": 0.101,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -27788,11 +27788,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.607,
-        0.085,
-        0.079
+        0.479,
+        0.017,
+        0.028
       ],
-      "average_latency_seconds": 0.257,
+      "average_latency_seconds": 0.175,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -27878,11 +27878,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.874,
-        0.764,
-        0.77
+        0.773,
+        0.78,
+        0.748
       ],
-      "average_latency_seconds": 0.803,
+      "average_latency_seconds": 0.767,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -28058,11 +28058,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.506,
-        0.489,
-        0.518
+        0.461,
+        0.468,
+        0.477
       ],
-      "average_latency_seconds": 0.504,
+      "average_latency_seconds": 0.469,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -28148,11 +28148,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.642,
-        0.292,
-        0.473
+        0.712,
+        0.202,
+        0.183
       ],
-      "average_latency_seconds": 0.469,
+      "average_latency_seconds": 0.366,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -28463,11 +28463,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.777,
-        0.762,
-        0.762
+        0.669,
+        0.665,
+        0.669
       ],
-      "average_latency_seconds": 0.767,
+      "average_latency_seconds": 0.668,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -28643,11 +28643,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.229,
-        0.197,
-        0.19
+        0.403,
+        0.344,
+        0.188
       ],
-      "average_latency_seconds": 0.205,
+      "average_latency_seconds": 0.312,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -28684,21 +28684,21 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "DEAD",
-      "probe_passes": 0,
+      "tier": "STRONG",
+      "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0,
-        0,
-        0
+        0.416,
+        0.397,
+        0.333
       ],
-      "average_latency_seconds": 0.0,
+      "average_latency_seconds": 0.382,
       "probe_results": [
-        "http_404",
-        "http_404",
-        "http_404"
+        "hls_manifest_and_child_pass",
+        "hls_manifest_and_child_pass",
+        "hls_manifest_and_child_pass"
       ],
-      "probe_verified": false,
+      "probe_verified": true,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
       "regional_checks": {
         "india": "NOT_TESTED_SEPARATELY",
@@ -28710,7 +28710,7 @@
         "uae": "NOT_TESTED_SEPARATELY",
         "japan": "NOT_TESTED_SEPARATELY"
       },
-      "approval_status": "DO_NOT_APPROVE",
+      "approval_status": "PENDING_MANUAL_REVIEW",
       "country_category": "Unclassified",
       "country_confidence": "LOW",
       "country_reason": "insufficient_country_metadata"
@@ -28733,11 +28733,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.835,
-        0.74,
-        0.757
+        0.875,
+        0.847,
+        0.818
       ],
-      "average_latency_seconds": 0.777,
+      "average_latency_seconds": 0.847,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -28778,11 +28778,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.739,
-        1.058,
-        0.753
+        0.834,
+        0.808,
+        0.801
       ],
-      "average_latency_seconds": 0.85,
+      "average_latency_seconds": 0.814,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -28913,11 +28913,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.132,
-        0.04,
-        0.027
+        0.048,
+        0.012,
+        0.01
       ],
-      "average_latency_seconds": 0.066,
+      "average_latency_seconds": 0.023,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -28958,11 +28958,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.052,
-        0.041,
-        0.041
+        0.114,
+        0.075,
+        0.059
       ],
-      "average_latency_seconds": 0.045,
+      "average_latency_seconds": 0.083,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -29003,11 +29003,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.122,
-        0.025,
-        0.029
+        0.136,
+        0.038,
+        0.035
       ],
-      "average_latency_seconds": 0.059,
+      "average_latency_seconds": 0.07,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -29048,11 +29048,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.119,
-        0.067,
-        0.069
+        0.163,
+        0.058,
+        0.058
       ],
-      "average_latency_seconds": 0.085,
+      "average_latency_seconds": 0.093,
       "probe_results": [
         "http_media_response_pass",
         "http_media_response_pass",
@@ -29093,11 +29093,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.169,
-        0.024,
-        0.024
+        0.486,
+        0.041,
+        0.016
       ],
-      "average_latency_seconds": 0.072,
+      "average_latency_seconds": 0.181,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -29138,11 +29138,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.235,
-        0.147,
-        0.147
+        0.291,
+        0.218,
+        0.249
       ],
-      "average_latency_seconds": 0.176,
+      "average_latency_seconds": 0.253,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -29228,11 +29228,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.565,
-        0.092,
-        0.081
+        0.373,
+        0.027,
+        0.017
       ],
-      "average_latency_seconds": 0.246,
+      "average_latency_seconds": 0.139,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -29273,11 +29273,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.303,
-        0.312,
-        0.31
+        0.287,
+        0.297,
+        0.296
       ],
-      "average_latency_seconds": 0.308,
+      "average_latency_seconds": 0.293,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -29318,11 +29318,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.56,
-        0.086,
-        0.079
+        0.482,
+        0.03,
+        0.019
       ],
-      "average_latency_seconds": 0.242,
+      "average_latency_seconds": 0.177,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -29363,11 +29363,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.674,
-        0.663,
-        0.623
+        0.668,
+        0.662,
+        0.512
       ],
-      "average_latency_seconds": 0.653,
+      "average_latency_seconds": 0.614,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -29408,11 +29408,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.742,
-        0.759,
-        0.761
+        0.661,
+        0.752,
+        0.715
       ],
-      "average_latency_seconds": 0.754,
+      "average_latency_seconds": 0.709,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -29453,11 +29453,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.706,
-        0.51,
-        0.521
+        0.866,
+        0.927,
+        0.854
       ],
-      "average_latency_seconds": 0.579,
+      "average_latency_seconds": 0.882,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -29498,11 +29498,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.244,
-        0.381,
-        0.036
+        0.5,
+        0.019,
+        0.015
       ],
-      "average_latency_seconds": 0.22,
+      "average_latency_seconds": 0.178,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -29539,18 +29539,18 @@
       "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
       "repository_license": "UNKNOWN",
       "rights_status": "PENDING_REVIEW",
-      "tier": "WEAK",
-      "probe_passes": 2,
+      "tier": "STRONG",
+      "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.778,
-        0,
-        0.794
+        0.715,
+        0.714,
+        0.715
       ],
-      "average_latency_seconds": 0.524,
+      "average_latency_seconds": 0.715,
       "probe_results": [
         "hls_manifest_and_child_pass",
-        "http_404",
+        "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass"
       ],
       "probe_verified": true,
@@ -29588,11 +29588,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.213,
-        0.576,
-        0.589
+        1.345,
+        0.614,
+        0.618
       ],
-      "average_latency_seconds": 0.793,
+      "average_latency_seconds": 0.859,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -30848,11 +30848,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.259,
-        0.181,
-        0.217
+        0.162,
+        0.151,
+        0.207
       ],
-      "average_latency_seconds": 0.219,
+      "average_latency_seconds": 0.173,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -31433,11 +31433,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.506,
-        0.473,
-        0.19
+        0.513,
+        0.502,
+        0.192
       ],
-      "average_latency_seconds": 0.39,
+      "average_latency_seconds": 0.402,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -31523,11 +31523,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.205,
-        0.026,
-        0.034
+        0.198,
+        0.059,
+        0.028
       ],
-      "average_latency_seconds": 0.088,
+      "average_latency_seconds": 0.095,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -31568,11 +31568,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.998,
-        0.553,
-        0.56
+        2.344,
+        1.784,
+        0.755
       ],
-      "average_latency_seconds": 0.704,
+      "average_latency_seconds": 1.628,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -31703,11 +31703,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.617,
-        1.575,
-        0.56
+        1.756,
+        1.781,
+        0.573
       ],
-      "average_latency_seconds": 0.917,
+      "average_latency_seconds": 1.37,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -31748,11 +31748,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.762,
-        0.586,
-        0.587
+        3.003,
+        0.772,
+        1.782
       ],
-      "average_latency_seconds": 0.645,
+      "average_latency_seconds": 1.852,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -31793,11 +31793,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.587,
-        0.496,
-        0.509
+        0.658,
+        0.462,
+        0.461
       ],
-      "average_latency_seconds": 0.531,
+      "average_latency_seconds": 0.527,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -31844,9 +31844,9 @@
       ],
       "average_latency_seconds": 0.0,
       "probe_results": [
-        "http_429",
-        "http_429",
-        "http_429"
+        "response_too_large",
+        "response_too_large",
+        "response_too_large"
       ],
       "probe_verified": false,
       "global_access_status": "GLOBAL_ACCESS_UNVERIFIED",
@@ -31883,11 +31883,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.917,
-        0.898,
-        0.881
+        1.288,
+        1.238,
+        1.179
       ],
-      "average_latency_seconds": 0.899,
+      "average_latency_seconds": 1.235,
       "probe_results": [
         "http_media_response_pass",
         "http_media_response_pass",
@@ -31928,11 +31928,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.591,
-        0.502,
-        0.514
+        0.491,
+        0.515,
+        0.554
       ],
-      "average_latency_seconds": 0.536,
+      "average_latency_seconds": 0.52,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -31973,11 +31973,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.471,
-        0.447,
-        0.448
+        0.478,
+        0.494,
+        0.546
       ],
-      "average_latency_seconds": 0.455,
+      "average_latency_seconds": 0.506,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -32423,11 +32423,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.456,
-        0.044,
-        0.042
+        0.199,
+        0.017,
+        0.014
       ],
-      "average_latency_seconds": 0.181,
+      "average_latency_seconds": 0.077,
       "probe_results": [
         "http_media_response_pass",
         "http_media_response_pass",
@@ -32513,11 +32513,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.16,
-        0.027,
-        0.029
+        0.411,
+        0.021,
+        0.159
       ],
-      "average_latency_seconds": 0.072,
+      "average_latency_seconds": 0.197,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -32603,11 +32603,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.163,
-        0.027,
-        0.026
+        0.17,
+        0.039,
+        0.018
       ],
-      "average_latency_seconds": 0.072,
+      "average_latency_seconds": 0.076,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -32738,11 +32738,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.391,
-        0.329,
-        0.33
+        1.262,
+        0.981,
+        0.907
       ],
-      "average_latency_seconds": 0.35,
+      "average_latency_seconds": 1.05,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -32783,11 +32783,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.159,
-        0.034,
-        0.029
+        0.172,
+        0.033,
+        0.019
       ],
-      "average_latency_seconds": 0.074,
+      "average_latency_seconds": 0.075,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -32828,11 +32828,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.394,
-        0.038,
-        0.395
+        0.155,
+        0.02,
+        0.042
       ],
-      "average_latency_seconds": 0.276,
+      "average_latency_seconds": 0.072,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -33233,11 +33233,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.404,
-        0.336,
-        0.331
+        1.029,
+        0.989,
+        1.031
       ],
-      "average_latency_seconds": 0.357,
+      "average_latency_seconds": 1.016,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -33278,11 +33278,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.383,
-        0.274,
-        0.076
+        0.282,
+        0.097,
+        0.172
       ],
-      "average_latency_seconds": 0.244,
+      "average_latency_seconds": 0.184,
       "probe_results": [
         "http_media_response_pass",
         "http_media_response_pass",
@@ -33458,11 +33458,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.417,
-        0.026,
-        0.029
+        0.156,
+        0.044,
+        0.02
       ],
-      "average_latency_seconds": 0.157,
+      "average_latency_seconds": 0.073,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -33503,11 +33503,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.219,
-        0.041,
-        0.188
+        0.24,
+        0.066,
+        0.222
       ],
-      "average_latency_seconds": 0.149,
+      "average_latency_seconds": 0.176,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -33638,11 +33638,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.174,
-        0.041,
-        0.024
+        0.159,
+        0.05,
+        0.021
       ],
-      "average_latency_seconds": 0.08,
+      "average_latency_seconds": 0.077,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -33773,11 +33773,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.161,
-        0.032,
-        0.025
+        0.153,
+        0.028,
+        0.019
       ],
-      "average_latency_seconds": 0.073,
+      "average_latency_seconds": 0.067,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -33818,11 +33818,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.235,
-        0.025,
-        0.027
+        0.295,
+        0.034,
+        0.043
       ],
-      "average_latency_seconds": 0.096,
+      "average_latency_seconds": 0.124,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -33863,11 +33863,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.878,
-        0.882,
-        0.885
+        0.852,
+        0.82,
+        0.81
       ],
-      "average_latency_seconds": 0.882,
+      "average_latency_seconds": 0.827,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -33953,11 +33953,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.14,
-        0.077,
-        0.259
+        0.183,
+        0.019,
+        0.021
       ],
-      "average_latency_seconds": 0.159,
+      "average_latency_seconds": 0.074,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -34088,11 +34088,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.638,
-        0.079,
-        0.259
+        0.589,
+        0.234,
+        0.193
       ],
-      "average_latency_seconds": 0.325,
+      "average_latency_seconds": 0.339,
       "probe_results": [
         "http_media_response_pass",
         "http_media_response_pass",
@@ -34133,11 +34133,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.565,
-        0.08,
-        0.234
+        0.508,
+        0.198,
+        0.202
       ],
-      "average_latency_seconds": 0.293,
+      "average_latency_seconds": 0.303,
       "probe_results": [
         "http_media_response_pass",
         "http_media_response_pass",
@@ -34178,11 +34178,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.526,
-        0.526,
-        0.525
+        0.51,
+        0.495,
+        0.532
       ],
-      "average_latency_seconds": 0.526,
+      "average_latency_seconds": 0.512,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -34223,11 +34223,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.42,
-        0.337,
-        0.326
+        0.983,
+        1.023,
+        1.005
       ],
-      "average_latency_seconds": 0.361,
+      "average_latency_seconds": 1.004,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -34268,11 +34268,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.533,
-        0.093,
-        0.267
+        0.488,
+        0.024,
+        0.213
       ],
-      "average_latency_seconds": 0.298,
+      "average_latency_seconds": 0.242,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -34493,11 +34493,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.336,
-        0.248,
-        0.138
+        0.318,
+        0.213,
+        0.222
       ],
-      "average_latency_seconds": 0.241,
+      "average_latency_seconds": 0.251,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -34583,11 +34583,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.556,
-        0.505,
-        0.511
+        0.859,
+        0.455,
+        0.443
       ],
-      "average_latency_seconds": 0.524,
+      "average_latency_seconds": 0.586,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -34673,11 +34673,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.623,
-        0.591,
-        0.589
+        0.589,
+        0.564,
+        0.532
       ],
-      "average_latency_seconds": 0.601,
+      "average_latency_seconds": 0.562,
       "probe_results": [
         "http_media_response_pass",
         "http_media_response_pass",
@@ -34718,11 +34718,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.227,
-        0.082,
-        0.079
+        0.016,
+        0.013,
+        0.015
       ],
-      "average_latency_seconds": 0.129,
+      "average_latency_seconds": 0.015,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -34763,11 +34763,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.319,
-        0.645,
-        0.804
+        1.543,
+        1.002,
+        1.196
       ],
-      "average_latency_seconds": 0.923,
+      "average_latency_seconds": 1.247,
       "probe_results": [
         "http_media_response_pass",
         "http_media_response_pass",
@@ -34808,11 +34808,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.33,
-        0.332,
-        0.502
+        0.999,
+        0.983,
+        0.98
       ],
-      "average_latency_seconds": 0.388,
+      "average_latency_seconds": 0.987,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -34853,11 +34853,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.621,
-        0.095,
-        0.248
+        0.649,
+        0.025,
+        0.204
       ],
-      "average_latency_seconds": 0.321,
+      "average_latency_seconds": 0.293,
       "probe_results": [
         "http_media_response_pass",
         "http_media_response_pass",
@@ -34898,11 +34898,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.229,
-        0.028,
-        0.171
+        0.336,
+        0.235,
+        0.174
       ],
-      "average_latency_seconds": 0.143,
+      "average_latency_seconds": 0.248,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -34943,11 +34943,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.352,
-        0.344,
-        0.332
+        1.022,
+        1.026,
+        0.981
       ],
-      "average_latency_seconds": 0.343,
+      "average_latency_seconds": 1.01,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -34988,11 +34988,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.684,
-        0.025,
-        0.079
+        0.651,
+        0.018,
+        0.211
       ],
-      "average_latency_seconds": 0.263,
+      "average_latency_seconds": 0.293,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -35078,11 +35078,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.491,
-        0.429,
-        0.323
+        0.371,
+        0.258,
+        0.179
       ],
-      "average_latency_seconds": 0.414,
+      "average_latency_seconds": 0.269,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -35123,11 +35123,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.453,
-        0.029,
-        0.04
+        0.473,
+        0.014,
+        0.014
       ],
-      "average_latency_seconds": 0.174,
+      "average_latency_seconds": 0.167,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -35168,11 +35168,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.468,
-        0.475,
-        0.488
+        0.658,
+        0.512,
+        0.499
       ],
-      "average_latency_seconds": 0.477,
+      "average_latency_seconds": 0.556,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -35254,18 +35254,18 @@
       "source_file_url": "https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u",
       "repository_license": "MIT",
       "rights_status": "PENDING_REVIEW",
-      "tier": "STRONG",
-      "probe_passes": 3,
+      "tier": "WEAK",
+      "probe_passes": 2,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.105,
-        1.019,
-        1.023
+        1.121,
+        0,
+        1.033
       ],
-      "average_latency_seconds": 1.049,
+      "average_latency_seconds": 0.718,
       "probe_results": [
         "hls_manifest_and_child_pass",
-        "hls_manifest_and_child_pass",
+        "http_404",
         "hls_manifest_and_child_pass"
       ],
       "probe_verified": true,
@@ -35304,10 +35304,10 @@
       "probe_attempts": 3,
       "latency_samples_seconds": [
         0.474,
-        0.475,
-        0.47
+        0.446,
+        0.445
       ],
-      "average_latency_seconds": 0.473,
+      "average_latency_seconds": 0.455,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -35348,11 +35348,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        1.268,
-        0.111,
-        0.099
+        0.33,
+        0.028,
+        0.014
       ],
-      "average_latency_seconds": 0.493,
+      "average_latency_seconds": 0.124,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -35393,11 +35393,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.49,
-        0.499,
-        0.486
+        0.55,
+        0.512,
+        0.063
       ],
-      "average_latency_seconds": 0.492,
+      "average_latency_seconds": 0.375,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -35438,11 +35438,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.515,
-        0.474,
-        0.029
+        0.555,
+        0.518,
+        0.051
       ],
-      "average_latency_seconds": 0.339,
+      "average_latency_seconds": 0.375,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -35483,11 +35483,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.491,
-        0.481,
-        0.706
+        0.535,
+        0.492,
+        0.015
       ],
-      "average_latency_seconds": 0.559,
+      "average_latency_seconds": 0.347,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -35528,11 +35528,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.716,
-        0.696,
-        0.58
+        0.985,
+        1.086,
+        0.772
       ],
-      "average_latency_seconds": 0.664,
+      "average_latency_seconds": 0.948,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -35573,11 +35573,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.603,
-        0.595,
-        0.577
+        0.773,
+        0.926,
+        0.848
       ],
-      "average_latency_seconds": 0.592,
+      "average_latency_seconds": 0.849,
       "probe_results": [
         "hls_manifest_and_child_pass",
         "hls_manifest_and_child_pass",
@@ -35618,11 +35618,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.513,
-        0.336,
-        0.335
+        1.041,
+        0.922,
+        0.921
       ],
-      "average_latency_seconds": 0.395,
+      "average_latency_seconds": 0.961,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -35663,11 +35663,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.359,
-        0.337,
-        0.328
+        0.923,
+        0.948,
+        0.927
       ],
-      "average_latency_seconds": 0.341,
+      "average_latency_seconds": 0.933,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -35708,11 +35708,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.55,
-        0.256,
-        0.277
+        0.523,
+        0.065,
+        0.188
       ],
-      "average_latency_seconds": 0.361,
+      "average_latency_seconds": 0.259,
       "probe_results": [
         "http_media_response_pass",
         "http_media_response_pass",
@@ -35978,11 +35978,11 @@
       "probe_passes": 3,
       "probe_attempts": 3,
       "latency_samples_seconds": [
-        0.591,
-        0.086,
-        0.249
+        0.627,
+        0.016,
+        0.016
       ],
-      "average_latency_seconds": 0.309,
+      "average_latency_seconds": 0.22,
       "probe_results": [
         "hls_manifest_child_and_segment_pass",
         "hls_manifest_child_and_segment_pass",
@@ -36007,13 +36007,13 @@
     }
   ],
   "quality_counts": {
-    "STRONG": 189,
+    "STRONG": 191,
     "MEDIUM": 4,
-    "WEAK": 11,
-    "UNCERTAIN": 471,
-    "DEAD": 125
+    "WEAK": 6,
+    "UNCERTAIN": 472,
+    "DEAD": 127
   },
-  "probe_verified": 204,
+  "probe_verified": 201,
   "global_access_verified": 0,
   "global_access_unverified": 800,
   "country_categories": [
@@ -36083,7 +36083,7 @@
     {
       "country": "Unclassified",
       "slug": "unclassified",
-      "verified_channels": 165,
+      "verified_channels": 162,
       "playlist_path": "playlists/countries/unclassified.m3u",
       "playlist_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/unclassified.m3u",
       "playlist_status": "READY",
@@ -36117,7 +36117,7 @@
       "verification_note": "Probe-verified from one runner; not proof of access from this country or worldwide."
     }
   ],
-  "country_playlist_channels": 203,
+  "country_playlist_channels": 200,
   "country_confidence_counts": {
     "HIGH": 207,
     "MEDIUM": 26,
