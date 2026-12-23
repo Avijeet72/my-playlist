@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-23T07:23:14.997448+00:00",
+  "checked_at_utc": "2026-12-23T15:05:22.342239+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 918,
-  "unavailable": 133,
+  "active": 912,
+  "unavailable": 139,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -16,6 +16,10 @@
     {
       "channel": "ATN Bangla",
       "reason": "http_403"
+    },
+    {
+      "channel": "ATN Bangla UK",
+      "reason": "http_404"
     },
     {
       "channel": "Bangla TV",
@@ -42,6 +46,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Colors Bangla Cinema",
+      "reason": "http_403"
+    },
+    {
       "channel": "Desh TV",
       "reason": "http_403"
     },
@@ -56,6 +64,10 @@
     {
       "channel": "Maasranga HD",
       "reason": "http_403"
+    },
+    {
+      "channel": "Matribhumi TV",
+      "reason": "http_404"
     },
     {
       "channel": "Mohona TV",
@@ -74,12 +86,16 @@
       "reason": "http_403"
     },
     {
-      "channel": "Thikana Television",
-      "reason": "http_403"
+      "channel": "Sananda TV",
+      "reason": "http_404"
     },
     {
-      "channel": "U Bangla",
+      "channel": "Sun Bangla HD",
       "reason": "http_404"
+    },
+    {
+      "channel": "Thikana Television",
+      "reason": "http_403"
     },
     {
       "channel": "Desh Bangla Tv",
@@ -146,11 +162,19 @@
       "reason": "http_404"
     },
     {
+      "channel": "Star Gold Select HD",
+      "reason": "http_403"
+    },
+    {
       "channel": "& Pictures",
       "reason": "http_403"
     },
     {
       "channel": "Hindi Movie Classic 24",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Pocket Films",
       "reason": "http_403"
     },
     {
@@ -163,23 +187,11 @@
     },
     {
       "channel": "9X Jhakaas",
-      "reason": "http_504"
+      "reason": "http_400"
     },
     {
       "channel": "9X Tashan",
       "reason": "http_403"
-    },
-    {
-      "channel": "ATN Samachar",
-      "reason": "URLError"
-    },
-    {
-      "channel": "ITN National",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Network10",
-      "reason": "http_404"
     },
     {
       "channel": "Discover Pakistan",
@@ -188,6 +200,10 @@
     {
       "channel": "SEE TV",
       "reason": "URLError"
+    },
+    {
+      "channel": "Falak TV",
+      "reason": "http_404"
     },
     {
       "channel": "GNN",
@@ -210,16 +226,16 @@
       "reason": "http_403"
     },
     {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
+      "channel": "Star Movies Select",
       "reason": "http_403"
     },
     {
       "channel": "FX TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Movies Now",
+      "reason": "http_404"
     },
     {
       "channel": "EPIX TV",
@@ -242,6 +258,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Animal Planet",
+      "reason": "http_404"
+    },
+    {
       "channel": "Nat Geo TV",
       "reason": "http_403"
     },
@@ -255,10 +275,6 @@
     },
     {
       "channel": "Discovery Turbo",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Discovery World Brazil",
       "reason": "http_403"
     },
     {
@@ -280,6 +296,14 @@
     {
       "channel": "Trace UK",
       "reason": "http_403"
+    },
+    {
+      "channel": "Music Information Channel",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Vantage Music",
+      "reason": "http_404"
     },
     {
       "channel": "XITE",
@@ -316,10 +340,6 @@
     {
       "channel": "Trace Ayiti",
       "reason": "http_403"
-    },
-    {
-      "channel": "VIP TV",
-      "reason": "http_404"
     },
     {
       "channel": "BIZ Music",
@@ -388,26 +408,6 @@
     {
       "channel": "TVM3",
       "reason": "http_302"
-    },
-    {
-      "channel": "Arabica TV",
-      "reason": "http_500"
-    },
-    {
-      "channel": "Finest TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Trace Naija",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Mziki",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Afrikora",
-      "reason": "http_403"
     }
   ]
 }

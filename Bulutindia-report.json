@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-23T07:25:35.321449+00:00",
+  "checked_at_utc": "2026-12-23T15:08:16.117374+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 706,
-  "unavailable": 66,
+  "active": 710,
+  "unavailable": 62,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -22,10 +22,6 @@
       "reason": "http_502"
     },
     {
-      "channel": "Aastha Bhajan",
-      "reason": "http_404"
-    },
-    {
       "channel": "Anand Wari TV",
       "reason": "http_403"
     },
@@ -34,19 +30,11 @@
       "reason": "http_403"
     },
     {
-      "channel": "Bhakti Dhara",
-      "reason": "URLError"
-    },
-    {
       "channel": "Bollygold",
       "reason": "http_404"
     },
     {
       "channel": "CCV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Daily Post TV",
       "reason": "http_404"
     },
     {
@@ -74,10 +62,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Gujarat First",
-      "reason": "http_404"
-    },
-    {
       "channel": "Hindu Dharmam",
       "reason": "http_404"
     },
@@ -94,15 +78,19 @@
       "reason": "URLError"
     },
     {
+      "channel": "Laxmi TV Gujarati",
+      "reason": "http_404"
+    },
+    {
       "channel": "Mojo TV",
       "reason": "http_403"
     },
     {
-      "channel": "Namdhari TV (360p)",
+      "channel": "Movies Now (360p)",
       "reason": "http_404"
     },
     {
-      "channel": "Network 10",
+      "channel": "Namdhari TV (360p)",
       "reason": "http_404"
     },
     {
@@ -130,20 +118,24 @@
       "reason": "http_403"
     },
     {
-      "channel": "PMC Telugu",
-      "reason": "http_404"
-    },
-    {
       "channel": "Pocket Films",
       "reason": "http_403"
     },
     {
-      "channel": "RDX Goa",
-      "reason": "http_401"
+      "channel": "Raj Digital Plus",
+      "reason": "RemoteDisconnected"
     },
     {
-      "channel": "Rozana Spokesman",
+      "channel": "Raj Musix Tamil",
       "reason": "http_404"
+    },
+    {
+      "channel": "Raj TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "RDX Goa",
+      "reason": "http_401"
     },
     {
       "channel": "Saang",
@@ -182,6 +174,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Suriyan TV",
+      "reason": "http_503"
+    },
+    {
       "channel": "Swadesh News",
       "reason": "http_403"
     },
@@ -190,20 +186,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Thendral TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Times Now",
       "reason": "http_403"
     },
     {
       "channel": "Travelxp",
       "reason": "http_503"
-    },
-    {
-      "channel": "U Bangla",
-      "reason": "http_404"
     },
     {
       "channel": "VCV",
@@ -238,6 +226,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Bhakti Play",
+      "reason": "http_504"
+    },
+    {
       "channel": "Parvasi TV",
       "reason": "http_404"
     },
@@ -250,14 +242,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Kerala Today TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Periyar Vision",
-      "reason": "http_503"
-    },
-    {
       "channel": "Thanima",
       "reason": "http_404"
     },
@@ -267,7 +251,7 @@
     },
     {
       "channel": "Powran Media",
-      "reason": "http_403"
+      "reason": "http_503"
     },
     {
       "channel": "Zee Action",

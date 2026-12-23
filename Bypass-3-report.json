@@ -1,24 +1,44 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-23T07:18:43.578761+00:00",
+  "checked_at_utc": "2026-12-23T15:00:18.191195+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 753,
-  "unavailable": 48,
+  "active": 747,
+  "unavailable": 54,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
+      "channel": "ATN Bangla UK",
+      "reason": "http_404"
+    },
+    {
       "channel": "Balurghat TV",
       "reason": "http_404"
+    },
+    {
+      "channel": "Colors Bangla Cinema",
+      "reason": "http_403"
     },
     {
       "channel": "Jalsha Bangla BD",
       "reason": "http_404"
     },
     {
-      "channel": "U Bangla",
+      "channel": "Jalsha Movies HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Matribhumi TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sananda TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sun Bangla HD",
       "reason": "http_404"
     },
     {
@@ -26,12 +46,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "Onkar News",
+      "reason": "http_404"
+    },
+    {
       "channel": "RCTV Sangbad",
       "reason": "http_404"
     },
     {
-      "channel": "EAC News TV",
-      "reason": "hls_child_http_200"
+      "channel": "Star Gold Select HD",
+      "reason": "http_403"
     },
     {
       "channel": "Pocket Films",
@@ -43,23 +67,27 @@
     },
     {
       "channel": "9X Jhakaas",
-      "reason": "http_504"
+      "reason": "http_400"
     },
     {
-      "channel": "Warner Channel",
+      "channel": "Falak TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Star Movies Select",
       "reason": "http_403"
     },
     {
-      "channel": "Star Channel Latin America",
-      "reason": "http_403"
+      "channel": "Movies Now",
+      "reason": "http_404"
     },
     {
       "channel": "WTVJ NBC 6",
       "reason": "http_403"
     },
     {
-      "channel": "Discovery World Brazil",
-      "reason": "http_403"
+      "channel": "Animal Planet",
+      "reason": "http_404"
     },
     {
       "channel": "Amazing Discoveries TV",
@@ -99,10 +127,6 @@
     },
     {
       "channel": "Union TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "VIP TV",
       "reason": "http_404"
     },
     {

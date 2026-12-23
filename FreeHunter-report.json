@@ -1,18 +1,14 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-23T07:21:04.579500+00:00",
+  "checked_at_utc": "2026-12-23T15:02:52.068924+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 139,
-  "unavailable": 52,
+  "active": 140,
+  "unavailable": 51,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "ADO TV (720p)",
-      "reason": "http_404"
-    },
     {
       "channel": "Afarin Baxcha (1080p)",
       "reason": "URLError"
@@ -38,10 +34,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Cartoon Network Latin America Brazil (720p) [Geo-blocked]",
-      "reason": "http_403"
-    },
-    {
       "channel": "CBeebies (Poland) (576p)",
       "reason": "URLError"
     },
@@ -58,19 +50,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
-      "reason": "http_403"
-    },
-    {
       "channel": "Disney Channel (Germany) (576p)",
       "reason": "http_441"
     },
     {
-      "channel": "Disney Channel Latin America (1080p)",
+      "channel": "Disney Channel Latin America Panregional HD (1080p)",
       "reason": "http_403"
     },
     {
-      "channel": "Disney Channel Latin America Panregional HD (1080p)",
+      "channel": "Duronto TV (1080p)",
       "reason": "http_403"
     },
     {
@@ -202,8 +190,16 @@
       "reason": "URLError"
     },
     {
+      "channel": "TRT Cocuk (1440p)",
+      "reason": "http_403"
+    },
+    {
       "channel": "V gostyakh u skazki (1080p)",
       "reason": "http_404"
+    },
+    {
+      "channel": "Watch it KID! (720p)",
+      "reason": "URLError"
     },
     {
       "channel": "WOW Kidz (720p)",

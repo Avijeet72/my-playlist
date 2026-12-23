@@ -1,11 +1,11 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-23T07:17:08.373054+00:00",
+  "checked_at_utc": "2026-12-23T14:58:30.549761+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 580,
-  "unavailable": 14,
+  "active": 577,
+  "unavailable": 17,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -14,7 +14,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Punjabi Shorts (1080p)",
+      "channel": "Raj Digital Plus (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Raj Musix Tamil (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Raj TV (1080p)",
       "reason": "http_404"
     },
     {
@@ -34,27 +42,19 @@
       "reason": "http_416"
     },
     {
-      "channel": "ETV Telugu USA (720p)",
-      "reason": "http_403"
+      "channel": "ATN Bangla UK (576p)",
+      "reason": "http_404"
     },
     {
       "channel": "Hindu Dharmam (576p)",
       "reason": "http_404"
     },
     {
-      "channel": "MKN Marathi (576p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "OM TV (576p)",
-      "reason": "http_403"
-    },
-    {
       "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Daily Post TV (1080p)",
+      "channel": "Hosanna TV Hindi",
       "reason": "http_404"
     },
     {
@@ -62,7 +62,19 @@
       "reason": "http_502"
     },
     {
-      "channel": "U Bangla (1080p)",
+      "channel": "All Time Movies (576p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "KBP Times (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Rupasi Bangla (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Falak TV",
       "reason": "http_404"
     }
   ]

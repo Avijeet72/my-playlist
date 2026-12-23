@@ -1,24 +1,44 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-23T07:16:01.291795+00:00",
+  "checked_at_utc": "2026-12-23T14:57:06.026229+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 747,
-  "active": 744,
-  "unavailable": 3,
+  "total": 744,
+  "active": 736,
+  "unavailable": 8,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "TV27 News KB",
+      "channel": "Nijam TV KB",
       "reason": "http_404"
     },
     {
-      "channel": "U Bangla KB",
+      "channel": "Raj Digital Plus KB",
       "reason": "http_404"
     },
     {
-      "channel": "Vande Bharat News KB",
+      "channel": "Raj Musix Tamil KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Raj TV KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Matribhumi TV KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Rupasi Bangla KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Laxmi TV Gujarati KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Movies Now HD KB",
       "reason": "http_404"
     }
   ]
