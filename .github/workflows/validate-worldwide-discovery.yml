@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - ".github/scripts/worldwide_source_discovery.py"
+      - ".github/scripts/build_bd_in_fresh_playlist.py"
       - ".github/workflows/validate-worldwide-discovery.yml"
 
 permissions:
@@ -23,8 +24,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Compile discovery script
-        run: python -m py_compile .github/scripts/worldwide_source_discovery.py
+      - name: Compile discovery and BD-IN builder scripts
+        run: python -m py_compile .github/scripts/worldwide_source_discovery.py .github/scripts/build_bd_in_fresh_playlist.py
       - name: Test pure playlist helpers
         run: |
           python - <<'PY'
@@ -57,4 +58,27 @@ jobs:
           })[0] == "Japan"
 
           print("Python syntax and playlist helper tests passed.")
+          PY
+
+      - name: Test BD-IN builder helpers
+        run: |
+          python - <<'PY'
+          import importlib.util
+          from pathlib import Path
+          path = Path(".github/scripts/build_bd_in_fresh_playlist.py")
+          spec = importlib.util.spec_from_file_location("bdin_builder", path)
+          module = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(module)
+          assert module.normalize_name("BBC News HD (2)") == "bbcnews"
+          assert module.identify_country({"tvg_country": "BD", "tvg_id": ""}) == "Bangladesh"
+          assert module.identify_country({"tvg_country": "IN", "tvg_id": ""}) == "India"
+          assert module.identify_country({"tvg_country": "", "tvg_id": "GTVHD.bd"}) == "Bangladesh"
+          assert module.identify_country({"tvg_country": "", "tvg_id": "AajTak.in"}) == "India"
+          assert module.identify_country({"tvg_country": "", "tvg_id": "", "group": "Bangla"}) is None
+          rows = module.parse_playlist("""#EXTM3U
+          #EXTINF:-1 tvg-id="btv.bd" tvg-name="BTV" tvg-country="BD" group-title="News",BTV HD
+          https://example.com/btv.m3u8
+          """, "test-server")
+          assert len(rows) == 1 and rows[0]["name"] == "BTV HD"
+          print("BD-IN builder helper tests passed.")
           PY
