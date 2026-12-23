@@ -1,6 +1,6 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-23T15:02:52.068924+00:00",
+  "checked_at_utc": "2026-12-23T20:46:55.865473+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
@@ -40,6 +40,10 @@
     {
       "channel": "Chinola TV (480p)",
       "reason": "URLError"
+    },
+    {
+      "channel": "Chithiram (576p)",
+      "reason": "http_404"
     },
     {
       "channel": "DeA Kids",
@@ -104,6 +108,10 @@
     {
       "channel": "Mult i muzyka (576p)",
       "reason": "http_403"
+    },
+    {
+      "channel": "Nick Jr. (Italy) (720p)",
+      "reason": "http_404"
     },
     {
       "channel": "Nick Jr. (Poland) (576i)",
@@ -190,16 +198,8 @@
       "reason": "URLError"
     },
     {
-      "channel": "TRT Cocuk (1440p)",
-      "reason": "http_403"
-    },
-    {
       "channel": "V gostyakh u skazki (1080p)",
       "reason": "http_404"
-    },
-    {
-      "channel": "Watch it KID! (720p)",
-      "reason": "URLError"
     },
     {
       "channel": "WOW Kidz (720p)",

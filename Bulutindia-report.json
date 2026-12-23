@@ -1,14 +1,18 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-23T15:08:16.117374+00:00",
+  "checked_at_utc": "2026-12-23T20:51:25.352894+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 710,
-  "unavailable": 62,
+  "active": 702,
+  "unavailable": 70,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "9 Plus News",
+      "reason": "http_404"
+    },
     {
       "channel": "9X Jalwa",
       "reason": "http_502"
@@ -30,11 +34,19 @@
       "reason": "http_403"
     },
     {
+      "channel": "Bharat AtoZ",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bollygold",
       "reason": "http_404"
     },
     {
       "channel": "CCV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Chithiram",
       "reason": "http_404"
     },
     {
@@ -62,7 +74,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Hindu Dharmam",
+      "channel": "GoodNews TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Gujarat First",
       "reason": "http_404"
     },
     {
@@ -82,6 +98,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "MediBizTV",
+      "reason": "TimeoutError"
+    },
+    {
       "channel": "Mojo TV",
       "reason": "http_403"
     },
@@ -94,7 +114,15 @@
       "reason": "http_404"
     },
     {
+      "channel": "News 24",
+      "reason": "http_404"
+    },
+    {
       "channel": "News Hour",
+      "reason": "http_404"
+    },
+    {
+      "channel": "News J",
       "reason": "http_404"
     },
     {
@@ -122,20 +150,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Raj Digital Plus",
-      "reason": "RemoteDisconnected"
-    },
-    {
-      "channel": "Raj Musix Tamil",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Raj TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "RDX Goa",
       "reason": "http_401"
+    },
+    {
+      "channel": "Rozana Spokesman",
+      "reason": "http_404"
     },
     {
       "channel": "Saang",
@@ -170,12 +190,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Sun Surya",
-      "reason": "http_403"
+      "channel": "Steelbird Music",
+      "reason": "http_404"
     },
     {
-      "channel": "Suriyan TV",
-      "reason": "http_503"
+      "channel": "Sun Surya",
+      "reason": "http_403"
     },
     {
       "channel": "Swadesh News",
@@ -200,6 +220,14 @@
     {
       "channel": "Vissa TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Vistaar News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Zainabia Channel",
+      "reason": "http_404"
     },
     {
       "channel": "Zee Cine Classic",
@@ -242,6 +270,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Periyar Vision",
+      "reason": "http_503"
+    },
+    {
       "channel": "Thanima",
       "reason": "http_404"
     },
@@ -251,7 +283,7 @@
     },
     {
       "channel": "Powran Media",
-      "reason": "http_503"
+      "reason": "http_404"
     },
     {
       "channel": "Zee Action",

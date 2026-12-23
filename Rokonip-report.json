@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-23T15:05:22.342239+00:00",
+  "checked_at_utc": "2026-12-23T20:49:01.684346+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 912,
-  "unavailable": 139,
+  "active": 913,
+  "unavailable": 138,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -56,10 +56,6 @@
     {
       "channel": "G-Series",
       "reason": "http_403"
-    },
-    {
-      "channel": "Jalsha Bangla BD",
-      "reason": "http_404"
     },
     {
       "channel": "Maasranga HD",
@@ -146,10 +142,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "100% News",
-      "reason": "http_404"
-    },
-    {
       "channel": "OAN",
       "reason": "http_403"
     },
@@ -171,10 +163,6 @@
     },
     {
       "channel": "Hindi Movie Classic 24",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Pocket Films",
       "reason": "http_403"
     },
     {
@@ -200,10 +188,6 @@
     {
       "channel": "SEE TV",
       "reason": "URLError"
-    },
-    {
-      "channel": "Falak TV",
-      "reason": "http_404"
     },
     {
       "channel": "GNN",
@@ -254,10 +238,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "NACTV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Animal Planet",
       "reason": "http_404"
     },
@@ -298,11 +278,11 @@
       "reason": "http_403"
     },
     {
-      "channel": "Music Information Channel",
-      "reason": "http_404"
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
     },
     {
-      "channel": "Vantage Music",
+      "channel": "Vintage Radio Tv",
       "reason": "http_404"
     },
     {
@@ -324,6 +304,14 @@
     {
       "channel": "Mi Musica Reggaeton",
       "reason": "URLError"
+    },
+    {
+      "channel": "Latin Zone TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Metaleitor TV",
+      "reason": "http_404"
     },
     {
       "channel": "Mi Musica Romantica",
@@ -408,6 +396,18 @@
     {
       "channel": "TVM3",
       "reason": "http_302"
+    },
+    {
+      "channel": "Arabica TV",
+      "reason": "http_500"
+    },
+    {
+      "channel": "Finest TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Number 1 TV",
+      "reason": "http_404"
     }
   ]
 }

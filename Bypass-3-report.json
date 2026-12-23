@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-23T15:00:18.191195+00:00",
+  "checked_at_utc": "2026-12-23T20:44:38.422250+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 747,
-  "unavailable": 54,
+  "active": 743,
+  "unavailable": 58,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -20,10 +20,6 @@
     {
       "channel": "Colors Bangla Cinema",
       "reason": "http_403"
-    },
-    {
-      "channel": "Jalsha Bangla BD",
-      "reason": "http_404"
     },
     {
       "channel": "Jalsha Movies HD",
@@ -43,10 +39,6 @@
     },
     {
       "channel": "Desh Bangla Tv",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Onkar News",
       "reason": "http_404"
     },
     {
@@ -70,7 +62,15 @@
       "reason": "http_400"
     },
     {
-      "channel": "Falak TV",
+      "channel": "Bharat AtoZ",
+      "reason": "http_404"
+    },
+    {
+      "channel": "India Daily Live",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TNP News",
       "reason": "http_404"
     },
     {
@@ -106,6 +106,10 @@
       "reason": "IncompleteRead"
     },
     {
+      "channel": "Vintage Radio Tv",
+      "reason": "http_404"
+    },
+    {
       "channel": "XITE Hits",
       "reason": "http_403"
     },
@@ -116,6 +120,10 @@
     {
       "channel": "Trace Latina",
       "reason": "http_403"
+    },
+    {
+      "channel": "Latin Zone TV",
+      "reason": "http_404"
     },
     {
       "channel": "Teleritmo",
@@ -202,6 +210,10 @@
       "reason": "URLError"
     },
     {
+      "channel": "Number 1 TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Trace Naija",
       "reason": "http_403"
     },
@@ -224,6 +236,10 @@
     {
       "channel": "DBM TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "MediBizTV",
+      "reason": "http_404"
     }
   ]
 }

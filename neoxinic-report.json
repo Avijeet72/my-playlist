@@ -1,14 +1,18 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-23T15:01:53.924913+00:00",
+  "checked_at_utc": "2026-12-23T20:46:01.294373+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 499,
-  "unavailable": 15,
+  "active": 490,
+  "unavailable": 24,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "9 Plus News",
+      "reason": "http_404"
+    },
     {
       "channel": "9X Jalwa",
       "reason": "http_502"
@@ -26,7 +30,23 @@
       "reason": "http_502"
     },
     {
-      "channel": "Dangal 2",
+      "channel": "ABC News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "ABN Andhra Jyoti",
+      "reason": "http_404"
+    },
+    {
+      "channel": "ANB News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Bharat AtoZ",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Channel WIN",
       "reason": "http_404"
     },
     {
@@ -34,11 +54,23 @@
       "reason": "http_404"
     },
     {
+      "channel": "DY 365",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Goldmines",
+      "reason": "http_404"
+    },
+    {
       "channel": "Gujarat First",
       "reason": "http_404"
     },
     {
-      "channel": "Hindu Dharmam",
+      "channel": "India Daily Live",
+      "reason": "http_404"
+    },
+    {
+      "channel": "MediBizTV",
       "reason": "http_404"
     },
     {
@@ -46,19 +78,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Prime News",
+      "channel": "News J",
       "reason": "http_404"
     },
     {
-      "channel": "Raj Digital Plus",
+      "channel": "R Plus Gold",
       "reason": "http_404"
     },
     {
-      "channel": "Raj Musix Tamil",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Raj TV",
+      "channel": "Sadvidya TV",
       "reason": "http_404"
     },
     {
@@ -66,7 +94,15 @@
       "reason": "http_404"
     },
     {
+      "channel": "Steelbird Music",
+      "reason": "http_404"
+    },
+    {
       "channel": "The Movie Club",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Zainabia Channel",
       "reason": "http_404"
     }
   ]
