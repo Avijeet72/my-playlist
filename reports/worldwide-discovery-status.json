@@ -1,37 +1,61 @@
 {
   "status": "success",
-  "generated_at_utc": "2026-12-23T10:32:47.954478+00:00",
-  "repositories_found": 83,
-  "repositories_scanned": 83,
-  "playlist_files_scanned": 116,
+  "generated_at_utc": "2026-12-23T10:44:21.349024+00:00",
+  "repositories_found": 247,
+  "repositories_scanned": 220,
+  "playlist_files_scanned": 500,
+  "github_and_external_playlist_files_scanned": 500,
+  "external_catalog_playlist_files_scanned": 174,
+  "external_catalog_sources": [
+    {
+      "source": "Doubo public channel directory",
+      "page": "https://doubo.tv/en/playlists/",
+      "adapter": "html_country_category_language_playlist_scraper",
+      "playlist_urls_discovered": 420,
+      "status": "DISCOVERED",
+      "note": "M3U candidates are parsed and media-probed independently; directory counts are not treated as verified streams."
+    },
+    {
+      "source": "TVEPG OTT EPG guide",
+      "page": "https://mitthu786.github.io/tvepg/",
+      "adapter": "epg_reference_discovery",
+      "epg_urls": [
+        "https://avkb.short.gy/epg.xml",
+        "https://avkb.short.gy/jioepg.xml",
+        "https://avkb.short.gy/tsepg.xml"
+      ],
+      "status": "METADATA_ONLY",
+      "note": "EPG endpoints provide schedule/channel metadata, not playable stream URLs. No DRM/session examples are harvested."
+    }
+  ],
   "candidates": 800,
   "quality_counts": {
-    "STRONG": 196,
+    "STRONG": 397,
     "MEDIUM": 0,
-    "WEAK": 7,
-    "UNCERTAIN": 473,
-    "DEAD": 124
+    "WEAK": 31,
+    "UNCERTAIN": 247,
+    "DEAD": 125
   },
-  "probe_verified": 203,
+  "probe_verified": 428,
   "global_access_verified": 0,
   "global_access_unverified": 800,
   "country_categories": 9,
-  "country_playlist_channels": 202,
+  "country_playlist_channels": 425,
   "country_confidence_counts": {
-    "HIGH": 207,
-    "MEDIUM": 26,
-    "LOW": 567
+    "HIGH": 136,
+    "MEDIUM": 25,
+    "LOW": 639
   },
   "country_candidate_counts": {
     "Bangladesh": 91,
-    "USA": 2,
+    "USA": 1,
     "UK": 3,
     "Germany": 0,
     "UAE": 0,
-    "Japan": 71,
+    "Japan": 0,
     "India": 3,
     "Italy": 63,
-    "Unclassified": 567
+    "Unclassified": 639
   },
   "regional_checks": "NOT_PERFORMED: GitHub-hosted runner is a single network region"
 }

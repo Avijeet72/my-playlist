@@ -1,18 +1,23 @@
 # PlayON Worldwide Source Discovery
 
-- Generated UTC: 2026-12-23T10:32:47.954478+00:00
-- Repositories found/scanned: 83/83
-- Playlist files scanned: 116
+- Generated UTC: 2026-12-23T10:44:21.349024+00:00
+- Repositories found/scanned: 247/220
+- Playlist files scanned (GitHub + external catalogs): 500
+- External catalog M3U files scanned: 174
 - Unique channel/URL candidates: 800
-- Probe verified (at least 2/3): 203
+- Probe verified (at least 2/3): 428
 - Worldwide access verified: 0 (regional probes not configured)
 
 ## Quality counts
-- STRONG: 196
+- STRONG: 397
 - MEDIUM: 0
-- WEAK: 7
-- UNCERTAIN: 473
-- DEAD: 124
+- WEAK: 31
+- UNCERTAIN: 247
+- DEAD: 125
+
+## External catalog adapters
+- Doubo M3U playlists discovered: 420; scanned: 174.
+- TVEPG is recorded as EPG metadata only; it is not a source of playable stream URLs. DRM/session examples are excluded.
 
 ## Country-wise passed playlists
 Direct M3U links are generated in playlists/countries/ and indexed in playlists/COUNTRY-PLAYLISTS.md.
@@ -31,5574 +36,6 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - UNCERTAIN: fewer than 2/3 pass, or access/response is inconclusive.
 - DEAD: all 3 independent attempts explicitly return HTTP 404 or 410.
 - Probe verified does not mean full playback verified or rights-cleared.
-
-## K+ Cine MyTV
-- EXTINF: #EXTINF:-1 tvg-id="kcinehd" group-title="K+" logo="https://ad.kplus.vn/cdn/content/upload/1/root/logo-kcine-hd.png",K+ Cine MyTV
-- tvg-name: not set
-- tvg-id: kcinehd
-- Logo: not set
-- Group: K+
-- Stream: http://tsht.itvlive.net:8181/2K-CINEMA3/tracks-v1a1/mono.m3u8?token=DKMcut
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## K+ ACTION
-- EXTINF: #EXTINF:-1 group-title="K+" tvg-id="kactionhd" tvg-logo="https://thumb.canalplus.pro/http/unsafe/0x0/smart/filters:quality(100)/warehouse.canal-overseas.com/channel/0001/42/af8c22b708f0c3e467fd9ba59a70a71703b48caf.png",K+ ACTION
-- tvg-name: not set
-- tvg-id: kactionhd
-- Logo: https://thumb.canalplus.pro/http/unsafe/0x0/smart/filters:quality(100)/warehouse.canal-overseas.com/channel/0001/42/af8c22b708f0c3e467fd9ba59a70a71703b48caf.png
-- Group: K+
-- Stream: http://tsht.itvlive.net:8181/2K-LIFE3/tracks-v1a1/mono.m3u8?token=DKMcut
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## K+ SPORT1
-- EXTINF: #EXTINF:-1 tvg-id="ksport1hd" group-title="K+" logo="https://ad.kplus.vn/cdn/content/upload/1/root/logo-k-sport1-hd.png",K+ SPORT1
-- tvg-name: not set
-- tvg-id: ksport1hd
-- Logo: not set
-- Group: K+
-- Stream: http://tsht.itvlive.net:8181/2K-SPORT13/tracks-v1a1/mono.m3u8?token=DKMcut
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## K+ Sport2
-- EXTINF: #EXTINF:-1 tvg-id="ksport2hd" group-title="K+" tvg-logo="https://ad.kplus.vn/cdn/content/upload/1/root/logo-k-sport2-hd.png",K+ Sport2
-- tvg-name: not set
-- tvg-id: ksport2hd
-- Logo: https://ad.kplus.vn/cdn/content/upload/1/root/logo-k-sport2-hd.png
-- Group: K+
-- Stream: http://tsht.itvlive.net:8181/2K-SPORT23/tracks-v1a1/mono.m3u8?token=DKMcut
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## THVL1 HD
-- EXTINF: #EXTINF:-1 tvg-id="vinhlong1hd" tvg-logo="https://mytv.com.vn/upload/channel/24.png" group-title="THVL" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vinhlong1_1500.stream/chunks_dvr_range-${start}-2400.m3u8",THVL1 HD
-- tvg-name: not set
-- tvg-id: vinhlong1hd
-- Logo: https://mytv.com.vn/upload/channel/24.png
-- Group: THVL
-- Stream: https://oipf0znpmnliv.vcdn.cloud/hls/thvl1/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.872s
-- Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## THVL2 HD
-- EXTINF: #EXTINF:-1 tvg-id="vinhlong2hd" tvg-logo="https://mytv.com.vn/upload/channel/28.png" group-title="THVL" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vinhlong2_1000.stream/playlist_dvr_range-${start}-900.m3u8",THVL2 HD
-- tvg-name: not set
-- tvg-id: vinhlong2hd
-- Logo: https://mytv.com.vn/upload/channel/28.png
-- Group: THVL
-- Stream: https://oipf0znpmnliv.vcdn.cloud/hls/thvl2/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 1.228s
-- Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## THVL3 HD
-- EXTINF: #EXTINF:-1 tvg-id="vinhlong3hd" tvg-logo="https://mytv.com.vn/upload/channel/29.png" group-title="THVL" catchup="append" catchup-days="0.3" catchup-source="https://live2.thvli.vn/J26lsLnZSCTthJHGmo96CQ/1639569826/thvli/thvl3-abr/thvl111220/thvl3-720p/chunks-${start}-2699.m3u8",THVL3 HD
-- tvg-name: not set
-- tvg-id: vinhlong3hd
-- Logo: https://mytv.com.vn/upload/channel/29.png
-- Group: THVL
-- Stream: https://thvip.site/360/219/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## THVL4 HD
-- EXTINF: #EXTINF:-1 tvg-id="vinhlong4hd" tvg-logo="https://mytv.com.vn/upload/channel/57.png" group-title="THVL" catchup="append" catchup-days="0.3" catchup-source="https://live2.thvli.vn/SqmJ856hKoKBlFaM-uvTWg/1639569923/thvli/thvl4-abr/thvl111220/thvl4-720p/chunks-${start}-1138.m3u8",THVL4 HD
-- tvg-name: not set
-- tvg-id: vinhlong4hd
-- Logo: https://mytv.com.vn/upload/channel/57.png
-- Group: THVL
-- Stream: https://thvip.site/360/220/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTV1 HD
-- EXTINF: #EXTINF:-1 group-title="VTV" tvg-id="vtv1" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%201.png" catchup="default" catchup-source="https://tshift.fptplay.net/dvr/vtv1hd_1500.stream/chunks_dvr_range-${start}-${offset}.m3u8",VTV1 HD
-- tvg-name: not set
-- tvg-id: vtv1
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%201.png
-- Group: VTV
-- Stream: https://s5.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e4.endpoint.cdn.sctvonline.vn/nginx.s5.edge.cdn.sctvonline.vn/hls/vtv1/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTV2 HD
-- EXTINF: #EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%202.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vtv2_2000.stream/chunks_dvr_range-${start}-10800.m3u8", VTV2 HD
-- tvg-name: not set
-- tvg-id: vtv2hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%202.png
-- Group: VTV
-- Stream: https://s2.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s2.edge.cdn.sctvonline.vn/hls/vtv2/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTV3 HD
-- EXTINF: #EXTINF:-1 group-title="VTV" tvg-id="vtv3" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%203.png" catchup="default" catchup-source="https://tshift.fptplay.net/dvr/vtv3hd_1500.stream/chunks_dvr_range-${start}-10800.m3u8",VTV3 HD
-- tvg-name: not set
-- tvg-id: vtv3
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%203.png
-- Group: VTV
-- Stream: https://s12.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s12.edge.cdn.sctvonline.vn/hls/vtv3/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTV4 HD
-- EXTINF: #EXTINF:-1 tvg-id="vtv4hd" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%204.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vtv4_2000.stream/chunks_dvr_range-${start}-10800.m3u8", VTV4 HD
-- tvg-name: not set
-- tvg-id: vtv4hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%204.png
-- Group: VTV
-- Stream: https://s10.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s10.edge.cdn.sctvonline.vn/hls/vtv4/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTV5 HD
-- EXTINF: #EXTINF:-1 group-title="VTV" tvg-id="vtv5hd" tvg-name="vtv5hd" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%205.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vtv5hd_1500.stream/chunks_dvr_range-${start}-10800.m3u8",VTV5 HD
-- tvg-name: vtv5hd
-- tvg-id: vtv5hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%205.png
-- Group: VTV
-- Stream: https://s4.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s4.edge.cdn.sctvonline.vn/hls/vtv5/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTV5 HD Tây Nam Bộ
-- EXTINF: #EXTINF:-1 tvg-id="vtv5hdtnb" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%205TNB.png" catchup="append" catchup-days="0.3" catchup-source="https://vtvgo-livewebs.vtvdigital.vn/d03ddbe42a1e4443990ba67d569ebab7/1639498340048/vtv5tnb/index-${start}-${offset}.m3u8", VTV5 HD Tây Nam Bộ
-- tvg-name: not set
-- tvg-id: vtv5hdtnb
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%205TNB.png
-- Group: VTV
-- Stream: https://s9.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s9.edge.cdn.sctvonline.vn/hls/vtv5_tnb/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTV5 Tây Nguyên
-- EXTINF: #EXTINF:-1 tvg-id="vtv5hdtn" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%205TN.png" catchup="append" catchup-days="0.3" catchup-source="https://vtvgo-livewebs.vtvdigital.vn/4a20dbc5c64eaf52cea4cf04e4074515/1639498383930/vtv5tn/index-${start}-${offset}.m3u8", VTV5 Tây Nguyên
-- tvg-name: not set
-- tvg-id: vtv5hdtn
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%205TN.png
-- Group: VTV
-- Stream: https://thvip.site/360/207/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTV Cần Thơ HD
-- EXTINF: #EXTINF:-1 tvg-id="vtv6hd" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%206%20CT.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vtv6hd_1500.stream/chunks_dvr_range-${start}-10800.m3u8",VTV Cần Thơ HD
-- tvg-name: not set
-- tvg-id: vtv6hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%206%20CT.png
-- Group: VTV
-- Stream: https://s9.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s9.edge.cdn.sctvonline.vn/hls/vtv6/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTV7 HD
-- EXTINF: #EXTINF:-1 tvg-id="vtv7hd" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%207.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vtv7hd_1500.stream/chunks_dvr_range-${start}-10800.m3u8", VTV7 HD
-- tvg-name: not set
-- tvg-id: vtv7hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%207.png
-- Group: VTV
-- Stream: https://s9.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s9.edge.cdn.sctvonline.vn/hls/vtv7/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTV8 HD
-- EXTINF: #EXTINF:-1 tvg-id="vtv8hd" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%208.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vtv8hd_1500.stream/chunks_dvr_range-${start}-10800.m3u8", VTV8 HD
-- tvg-name: not set
-- tvg-id: vtv8hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%208.png
-- Group: VTV
-- Stream: https://s9.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s9.edge.cdn.sctvonline.vn/hls/vtv8/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTV9 HD
-- EXTINF: #EXTINF:-1 tvg-id="vtv9hd" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%209.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vtv9_1500.stream/chunks_dvr_range-${start}-10800.m3u8", VTV9 HD
-- tvg-name: not set
-- tvg-id: vtv9hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/VTV%209.png
-- Group: VTV
-- Stream: https://s8.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e2.endpoint.cdn.sctvonline.vn/nginx.s8.edge.cdn.sctvonline.vn/hls/vtv9/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC1
-- EXTINF: #EXTINF:-1, tvg-id="vtc1hd" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/VTC1_logo_2018.svg/1200px-VTC1_logo_2018.svg.png" catchup="append" catchup-days="0.3" catchup-source="http://vthanh.me/vieon.m3u8?pass=vienthi&type=dvr&kenh=vtc1-hd&time=${start}&offset=${offset}",VTC1
-- tvg-name: not set
-- tvg-id: vtc1hd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/VTC1_logo_2018.svg/1200px-VTC1_logo_2018.svg.png
-- Group: VTC
-- Stream: https://liveh12.vtvcab.vn/hls/ONVTC1_CL/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC2
-- EXTINF: #EXTINF:-1, tvg-id="vtc2" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/VTC2_logo_2018.svg/1200px-VTC2_logo_2018.svg.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vtc2_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8",VTC2
-- tvg-name: not set
-- tvg-id: vtc2
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/VTC2_logo_2018.svg/1200px-VTC2_logo_2018.svg.png
-- Group: VTC
-- Stream: http://thvip.site/360/196/index.m3u8?vtc2
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC3
-- EXTINF: #EXTINF:-1, tvg-id="vtc3hd" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/VTC3_logo_2018.svg/1024px-VTC3_logo_2018.svg.png" catchup="append" catchup-days="0.3" catchup-source="http://vthanh.me/vieon.m3u8?pass=vienthi&type=dvr&kenh=vtc3-hd&time=${start}&offset=${offset}",VTC3
-- tvg-name: not set
-- tvg-id: vtc3hd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/VTC3_logo_2018.svg/1024px-VTC3_logo_2018.svg.png
-- Group: VTC
-- Stream: http://thvip.site/360/197/index.m3u8?vtc3
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC4
-- EXTINF: #EXTINF:-1, tvg-id="vtc4hd" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/VTC4_logo_4.2020.svg/1024px-VTC4_logo_4.2020.svg.png" catchup="append" catchup-days="0.3" catchup-source="http://vthanh.me/vieon.m3u8?pass=vienthi&type=dvr&kenh=vtc4-yeah1-family-hd&time=${start}&offset=${offset}",VTC4
-- tvg-name: not set
-- tvg-id: vtc4hd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/VTC4_logo_4.2020.svg/1024px-VTC4_logo_4.2020.svg.png
-- Group: VTC
-- Stream: http://thvip.site/360/198/index.m3u8?vtc4
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC5
-- EXTINF: #EXTINF:-1, tvg-id="vtc5hd" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/VTC5_logo_2018.svg/600px-VTC5_logo_2018.svg.png" catchup="append" catchup-days="0.3" catchup-source="http://vthanh.me/vieon.m3u8?pass=vienthi&type=dvr&kenh=vtc5-hd&time=${start}&offset=${offset}",VTC5
-- tvg-name: not set
-- tvg-id: vtc5hd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/VTC5_logo_2018.svg/600px-VTC5_logo_2018.svg.png
-- Group: VTC
-- Stream: http://thvip.site/360/199/index.m3u8?vtc5
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC6
-- EXTINF: #EXTINF:-1, tvg-id="vtc6hd" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/VTC6_logo_2018.svg/1024px-VTC6_logo_2018.svg.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vtc6_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8",VTC6
-- tvg-name: not set
-- tvg-id: vtc6hd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/VTC6_logo_2018.svg/1024px-VTC6_logo_2018.svg.png
-- Group: VTC
-- Stream: http://thvip.site/360/200/index.m3u8?vtc6
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC7 HD - Today TV
-- EXTINF: #EXTINF:-1, tvg-id="vtc7hd" group-title="VTC" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/TodayTV_logo.png" catchup="append" catchup-days="0.3" catchup-source="http://vthanh.me/vieon.m3u8?pass=vienthi&type=dvr&kenh=vtc7-todaytv-hd&time=${start}&offset=${offset}",VTC7 HD - Today TV
-- tvg-name: not set
-- tvg-id: vtc7hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/TodayTV_logo.png
-- Group: VTC
-- Stream: https://oipf0znpmnliv.vcdn.cloud/hls/todaytv/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.826s
-- Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC8
-- EXTINF: #EXTINF:-1, tvg-id="vtc8" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/VTC8_logo_2018.svg/768px-VTC8_logo_2018.svg.png" catchup="append" catchup-days="0.3" catchup-source="http://vthanh.me/vieon.m3u8?pass=vienthi&type=dvr&kenh=vtc8&time=${start}&offset=${offset}",VTC8
-- tvg-name: not set
-- tvg-id: vtc8
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/VTC8_logo_2018.svg/768px-VTC8_logo_2018.svg.png
-- Group: VTC
-- Stream: http://thvip.site/360/202/index.m3u8?vtc8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC9
-- EXTINF: #EXTINF:-1, tvg-id="vtc9hd" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/VTC9_logo_2018.svg/1200px-VTC9_logo_2018.svg.png" catchup="append" catchup-days="0.3" catchup-source="http://vthanh.me/vieon.m3u8?pass=vienthi&type=dvr&kenh=vtc9-hd&time=${start}&offset=${offset}",VTC9
-- tvg-name: not set
-- tvg-id: vtc9hd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/VTC9_logo_2018.svg/1200px-VTC9_logo_2018.svg.png
-- Group: VTC
-- Stream: http://thvip.site/360/203/index.m3u8?vtc9
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC10
-- EXTINF: #EXTINF:-1, tvg-id="vtc10hd" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/VTC10_logo_2018.svg/1200px-VTC10_logo_2018.svg.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vtc10_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8",VTC10
-- tvg-name: not set
-- tvg-id: vtc10hd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/VTC10_logo_2018.svg/1200px-VTC10_logo_2018.svg.png
-- Group: VTC
-- Stream: http://thvip.site/360/204/index.m3u8?vtc10
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC11
-- EXTINF: #EXTINF:-1, tvg-id="vtc11" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/VTC11_logo_2018.svg/1024px-VTC11_logo_2018.svg.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/vtc11_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8",VTC11
-- tvg-name: not set
-- tvg-id: vtc11
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/VTC11_logo_2018.svg/1024px-VTC11_logo_2018.svg.png
-- Group: VTC
-- Stream: http://thvip.site/360/205/index.m3u8?vtc11
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC14
-- EXTINF: #EXTINF:-1, tvg-id="vtc14hd" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/VTC14_logo_2018.svg/1020px-VTC14_logo_2018.svg.png" catchup="append" catchup-days="0.3" catchup-source="http://vthanh.me/vieon.m3u8?pass=vienthi&type=dvr&kenh=vtc14-hd&time=${start}&offset=${offset}",VTC14
-- tvg-name: not set
-- tvg-id: vtc14hd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/VTC14_logo_2018.svg/1020px-VTC14_logo_2018.svg.png
-- Group: VTC
-- Stream: http://thvip.site/360/17/index.m3u8?vtc14
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTC16
-- EXTINF: #EXTINF:-1, tvg-id="vtc16" group-title="VTC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/VTC16_logo_2018.svg/1200px-VTC16_logo_2018.svg.png" catchup="append" catchup-days="0.3" catchup-source="http://vthanh.me/vieon.m3u8?pass=vienthi&type=dvr&kenh=vtc16-hd&time=${start}&offset=${offset}",VTC16
-- tvg-name: not set
-- tvg-id: vtc16
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/VTC16_logo_2018.svg/1200px-VTC16_logo_2018.svg.png
-- Group: VTC
-- Stream: http://thvip.site/360/18/index.m3u8?vtc16
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTV1
-- EXTINF: #EXTINF:0 tvg-id="htv1" group-title="HTV" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/07/16/185783-505482-HTV1.png",HTV1
-- tvg-name: not set
-- tvg-id: htv1
-- Logo: https://img.hplus.com.vn/355x200/poster/2018/07/16/185783-505482-HTV1.png
-- Group: HTV
-- Stream: https://vc.101vn.com/htv/htvcmb.php?id=2631
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTV2 - Vie Channel
-- EXTINF: #EXTINF:-1 tvg-id="htv2hd" group-title="HTV" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/904719-HTV2HD.png" catchup="append" catchup-days="0.3" catchup-source="https://htvc271120.cdn.vnns.io/06b93ec20336126a28dd0872a68932901632397465/htv2.cat.720p.tms/chunks_dvr_range-${start}-3000.m3u8" ,HTV2 - Vie Channel
-- tvg-name: not set
-- tvg-id: htv2hd
-- Logo: https://img.hplus.com.vn/355x200/poster/2018/06/05/904719-HTV2HD.png
-- Group: HTV
-- Stream: https://vc.101vn.com/htv/htvcmb.php?id=2669
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTV3 - DreamTV
-- EXTINF: #EXTINF:0 tvg-id="htv3" group-title="HTV" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/750643-HTV3.png",HTV3 - DreamTV
-- tvg-name: not set
-- tvg-id: htv3
-- Logo: https://img.hplus.com.vn/355x200/poster/2018/06/05/750643-HTV3.png
-- Group: HTV
-- Stream: https://vc.101vn.com/htv/htvcmb.php?id=2535
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTV4 - Key
-- EXTINF: #EXTINF:0 tvg-id="htvkey" group-title="HTV" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/08/14/359584-htv-key-web.png",HTV4 - Key
-- tvg-name: not set
-- tvg-id: htvkey
-- Logo: https://img.hplus.com.vn/355x200/poster/2018/08/14/359584-htv-key-web.png
-- Group: HTV
-- Stream: https://vc.101vn.com/htv/htvcmb.php?id=2528
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTV7
-- EXTINF: #EXTINF:-1 tvg-id="htv7hd" group-title="HTV" tvg-logo="https://img.hplus.com.vn/460x260/poster/2018/07/16/928755-665121-HTV7HD.png" catchup="append" catchup-days="0.3" catchup-source="https://htvc271120.cdn.vnns.io/9e4c1bcff9fbfc9480f7cbbfed485cba1632397465/htv7.cat.720p.tms/chunks_dvr_range-${start}-2400.m3u8",HTV7
-- tvg-name: not set
-- tvg-id: htv7hd
-- Logo: https://img.hplus.com.vn/460x260/poster/2018/07/16/928755-665121-HTV7HD.png
-- Group: HTV
-- Stream: https://vc.101vn.com/htv/htvcmb.php?id=256
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTV9
-- EXTINF: #EXTINF:-1 tvg-id="htv9hd" group-title="HTV" tvg-logo="https://img.hplus.com.vn/460x260/poster/2018/07/16/422430-665121-HTV9HD.png" catchup="append" catchup-days="0.3" catchup-source="https://htvc271120.cdn.vnns.io/cb40af69a22267aa9177c35ee0a30ec81632397465/htv9.cat.720p.tms/chunks_dvr_range-${start}-5400.m3u8",HTV9
-- tvg-name: not set
-- tvg-id: htv9hd
-- Logo: https://img.hplus.com.vn/460x260/poster/2018/07/16/422430-665121-HTV9HD.png
-- Group: HTV
-- Stream: https://vc.101vn.com/htv/htvcmb.php?id=2667
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTV - Thể thao
-- EXTINF: #EXTINF:-1 tvg-id="htvthethaohd" group-title="HTV" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/07/16/546898-111250-HTVTT.png",HTV - Thể thao
-- tvg-name: not set
-- tvg-id: htvthethaohd
-- Logo: https://img.hplus.com.vn/355x200/poster/2018/07/16/546898-111250-HTVTT.png
-- Group: HTV
-- Stream: http://thvip.site/360/195/index.m3u8?htvtt
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTV Co.op
-- EXTINF: #EXTINF:-1 tvg-id="htvccoop" group-title="HTV" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/402721-HTVCoop.png",HTV Co.op
-- tvg-name: not set
-- tvg-id: htvccoop
-- Logo: https://img.hplus.com.vn/355x200/poster/2018/06/05/402721-HTVCoop.png
-- Group: HTV
-- Stream: https://vc.101vn.com/htv/htvcmb.php?id=31973
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTVC - Thuần Việt
-- EXTINF: #EXTINF:-1 tvg-id="htvcthuanviet" group-title="HTV" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/504279-ThuanViet.png",HTVC - Thuần Việt
-- tvg-name: not set
-- tvg-id: htvcthuanviet
-- Logo: https://img.hplus.com.vn/355x200/poster/2018/06/05/504279-ThuanViet.png
-- Group: HTV
-- Stream: http://thvip.site/360/13/index.m3u8?thuanviet
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTVC - Ca nhạc
-- EXTINF: #EXTINF:-1 tvg-id="htvccanhachd" group-title="HTV" tvg-logo="http://htvc.vn/uploads/editor/images/Ca%20nhac-01.png",HTVC - Ca nhạc
-- tvg-name: not set
-- tvg-id: htvccanhachd
-- Logo: http://htvc.vn/uploads/editor/images/Ca%20nhac-01.png
-- Group: HTV
-- Stream: http://thvip.site/360/14/index.m3u8?canhac
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTVC Du Lịch & Cuộc Sống
-- EXTINF: #EXTINF:-1 tvg-id="htvcdulichhd" group-title="HTV" tvg-logo="http://htvc.vn/uploads/channel/2015/02/12/9681507-logo-htvc-dulic.png",HTVC Du Lịch & Cuộc Sống
-- tvg-name: not set
-- tvg-id: htvcdulichhd
-- Logo: http://htvc.vn/uploads/channel/2015/02/12/9681507-logo-htvc-dulic.png
-- Group: HTV
-- Stream: http://thvip.site/360/133/index.m3u8?dulich
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTVC - Gia Đình
-- EXTINF: #EXTINF:-1 tvg-id="htvcgiadinhhd" group-title="HTV" tvg-logo="https://img.hplus.com.vn/460x260/poster/2018/06/05/866192-Gia-Dinh.png",HTVC - Gia Đình
-- tvg-name: not set
-- tvg-id: htvcgiadinhhd
-- Logo: https://img.hplus.com.vn/460x260/poster/2018/06/05/866192-Gia-Dinh.png
-- Group: HTV
-- Stream: http://thvip.site/360/11/index.m3u8?giadinh
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTVC+
-- EXTINF: #EXTINF:-1 tvg-id="htvcplushd" group-title="HTV" tvg-logo="https://htvc.vn/uploads/channel/2017/06/12/2377392-plus.png",HTVC+
-- tvg-name: not set
-- tvg-id: htvcplushd
-- Logo: https://htvc.vn/uploads/channel/2017/06/12/2377392-plus.png
-- Group: HTV
-- Stream: http://thvip.site/360/132/index.m3u8?htvcplus
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTVC - Phụ Nữ
-- EXTINF: #EXTINF:-1 tvg-id="htvcphunuhd" group-title="HTV" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/143922-pn.png",HTVC - Phụ Nữ
-- tvg-name: not set
-- tvg-id: htvcphunuhd
-- Logo: https://img.hplus.com.vn/355x200/poster/2018/06/05/143922-pn.png
-- Group: HTV
-- Stream: http://thvip.site/360/12/index.m3u8?phunu
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HTVC - Phim
-- EXTINF: #EXTINF:-1 tvg-id="htvcphimhd" group-title="HTV" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/591916-pHIM.png",HTVC - Phim
-- tvg-name: not set
-- tvg-id: htvcphimhd
-- Logo: https://img.hplus.com.vn/355x200/poster/2018/06/05/591916-pHIM.png
-- Group: HTV
-- Stream: http://thvip.site/360/15/index.m3u8?phim
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab1 - Giải Trí
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab1hd" group-title="VTVCAB" tvg-logo="https://i.imgur.com/SCw771y.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon/vie-giai-tri-hd/dvr-${start}-${offset}.m3u8",VTVcab1 - Giải Trí
-- tvg-name: not set
-- tvg-id: vtvcab1hd
-- Logo: https://i.imgur.com/SCw771y.png
-- Group: VTVCAB
-- Stream: https://s10.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s10.edge.cdn.sctvonline.vn/hls/vtvcab1/index.m3u8?|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab2 - Phim Việt
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab2hd" group-title="VTVCAB" tvg-logo="https://raw.githubusercontent.com/huynhkhai10/LogoTvVn/main/OnPhimViet.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/ad62967c-f8f2-4bb1-84bc-637282f14799/dvr-${start}-${offset}.m3u8",VTVcab2 - Phim Việt
-- tvg-name: not set
-- tvg-id: vtvcab2hd
-- Logo: https://raw.githubusercontent.com/huynhkhai10/LogoTvVn/main/OnPhimViet.png
-- Group: VTVCAB
-- Stream: https://s10.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s10.edge.cdn.sctvonline.vn/hls/vtvcab2/index.m3u8?|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab3 - OnSport
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab3hd" group-title="VTVCAB" tvg-logo="https://tchiphuong.github.io/iptv/images/on-sports.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/9fb740a5-d1a0-4068-8d02-0a4d428f46db/dvr-${start}-${offset}.m3u8",VTVcab3 - OnSport
-- tvg-name: not set
-- tvg-id: vtvcab3hd
-- Logo: https://tchiphuong.github.io/iptv/images/on-sports.png
-- Group: VTVCAB
-- Stream: https://tth.vn/Khichtv80-cab3-hd
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab4 - Văn Hóa
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab4hd" group-title="VTVCAB" tvg-logo="https://mytv.com.vn/upload/channel/194.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/d49ffe96-d3da-46d6-8e40-6572f2db0645/dvr-${start}-${offset}.m3u8",VTVcab4 - Văn Hóa
-- tvg-name: not set
-- tvg-id: vtvcab4hd
-- Logo: https://mytv.com.vn/upload/channel/194.png
-- Group: VTVCAB
-- Stream: https://s10.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s10.edge.cdn.sctvonline.vn/hls/vtvcab4/index.m3u8?|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab5 - E Channel
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab5hd" group-title="VTVCAB" tvg-logo="https://mytv.com.vn/upload/channel/100.png" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/f5729e7e-bf42-4e7d-988e-6204f94062b4/dvr-${start}-${offset}.m3u8",VTVcab5 - E Channel
-- tvg-name: not set
-- tvg-id: vtvcab5hd
-- Logo: https://mytv.com.vn/upload/channel/100.png
-- Group: VTVCAB
-- Stream: https://s10.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s10.edge.cdn.sctvonline.vn/hls/vtvcab5/index.m3u8?|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab6 - On Sports +
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab6hd" group-title="VTVCAB" tvg-logo="https://mytv.com.vn/upload/channel/phpI5Z2Qu_60d191d31bb2a.png" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/7e6b8c87-e49f-4c5c-b15a-01ae21856286/dvr-${start}-${offset}.m3u8",VTVcab6 - On Sports +
-- tvg-name: not set
-- tvg-id: vtvcab6hd
-- Logo: https://mytv.com.vn/upload/channel/phpI5Z2Qu_60d191d31bb2a.png
-- Group: VTVCAB
-- Stream: https://tth.vn/vtvcab-zbk-vtvcab6.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab7 - O2 TV
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab7hd" group-title="VTVCAB" tvg-logo="https://tchiphuong.github.io/iptv/images/on-o2.png" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/a374ffd7-9910-4dcc-9c58-cd3f0e803226/dvr-${start}-${offset}.m3u8",VTVcab7 - O2 TV
-- tvg-name: not set
-- tvg-id: vtvcab7hd
-- Logo: https://tchiphuong.github.io/iptv/images/on-o2.png
-- Group: VTVCAB
-- Stream: https://s10.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s10.edge.cdn.sctvonline.vn/hls/vtvcab7/index.m3u8?|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab8 - Bibi TV
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab8hd" group-title="VTVCAB" tvg-logo="https://tchiphuong.github.io/iptv/images/on-bibi.png" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/0327f7ef-4c0f-4e66-a240-819452590d40/dvr-${start}-${offset}.m3u8",VTVcab8 - Bibi TV
-- tvg-name: not set
-- tvg-id: vtvcab8hd
-- Logo: https://tchiphuong.github.io/iptv/images/on-bibi.png
-- Group: VTVCAB
-- Stream: http://123.21.223.9:8081/sctv/s1.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s1.edge.cdn.sctvonline.vn/hls/vtvcab8/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab9 - Info TV
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab9hd" group-title="VTVCAB" tvg-logo="https://mytv.com.vn/upload/channel/195.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/6c7701f5-7ea6-4168-a245-3be82065ae58/dvr-${start}-${offset}.m3u8",VTVcab9 - Info TV
-- tvg-name: not set
-- tvg-id: vtvcab9hd
-- Logo: https://mytv.com.vn/upload/channel/195.png
-- Group: VTVCAB
-- Stream: http://27.75.201.200:8889/rtp/239.12.252.42:5000
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab10 - ON CINE
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab10hd" group-title="VTVCAB" tvg-logo="https://tchiphuong.github.io/iptv/images/vtvcab-oncine.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/f7aaa051-d67c-4131-a486-98699d4c9863/dvr-${start}-${offset}.m3u8",VTVcab10 - ON CINE
-- tvg-name: not set
-- tvg-id: vtvcab10hd
-- Logo: https://tchiphuong.github.io/iptv/images/vtvcab-oncine.png
-- Group: VTVCAB
-- Stream: http://123.21.223.9:8081/sctv/s1.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s1.edge.cdn.sctvonline.vn/hls/vtvcab10/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVCab11 - VGS SHOP
-- EXTINF: #EXTINF:-1,  tvg-name="VTVCab11" group-title="VTVCAB" tvg-logo="http://dichvu.vtvcab.vn/content/upload/1/9/image/logo-vgs-shop-8t1.gif",VTVCab11 - VGS SHOP
-- tvg-name: VTVCab11
-- tvg-id: not set
-- Logo: http://dichvu.vtvcab.vn/content/upload/1/9/image/logo-vgs-shop-8t1.gif
-- Group: VTVCAB
-- Stream: https://e3.endpoint.cdn.sctvonline.vn/hls/vtvcab11/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 4.476s
-- Probe results: html_or_json_error_body, html_or_json_error_body, html_or_json_error_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab12 - Style TV
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab12hd" group-title="VTVCAB" tvg-logo="https://mytv.com.vn/upload/channel/103.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/34c161ed-e70e-418d-b7a7-885500f8a355/dvr-${start}-${offset}.m3u8",VTVcab12 - Style TV
-- tvg-name: not set
-- tvg-id: vtvcab12hd
-- Logo: https://mytv.com.vn/upload/channel/103.png
-- Group: VTVCAB
-- Stream: http://123.21.223.9:8081/sctv/s1.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s1.edge.cdn.sctvonline.vn/hls/vtvcab15/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab13 - Hyundai Homeshopping
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab13hd" group-title="VTVCAB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f0/Vtvcab-13-doitac220216.png",VTVcab13 - Hyundai Homeshopping
-- tvg-name: not set
-- tvg-id: vtvcab13hd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/f/f0/Vtvcab-13-doitac220216.png
-- Group: VTVCAB
-- Stream: https://e3.endpoint.cdn.sctvonline.vn/hls/vtvcab13/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 3.841s
-- Probe results: html_or_json_error_body, html_or_json_error_body, html_or_json_error_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab15 - On Music
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab15hd" group-title="VTVCAB" tvg-logo="https://tchiphuong.github.io/iptv/images/on-music.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/5aea9637-1080-4f0b-a1b4-a8c9d4c3a536/dvr-${start}-${offset}.m3u8",VTVcab15 - On Music
-- tvg-name: not set
-- tvg-id: vtvcab15hd
-- Logo: https://tchiphuong.github.io/iptv/images/on-music.png
-- Group: VTVCAB
-- Stream: http://27.75.201.200:8889/rtp/239.12.251.195:5000
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab16 - ON FOOTBALL
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab16hd" group-title="VTVCAB" tvg-logo="https://tchiphuong.github.io/iptv/images/on-football-hd.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/a30dfe11-536f-4a6e-abca-3df04ca7363a/dvr-${start}-${offset}.m3u8",VTVcab16 - ON FOOTBALL
-- tvg-name: not set
-- tvg-id: vtvcab16hd
-- Logo: https://tchiphuong.github.io/iptv/images/on-football-hd.png
-- Group: VTVCAB
-- Stream: https://tth.vn/Cab16-hd
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab17 - Trending TV
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab17hd" group-title="VTVCAB" tvg-logo="https://mytv.com.vn/upload/channel/104.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/1b029a49-b0fe-4ac5-b1cf-a9cb782ed0ec/dvr-${start}-${offset}.m3u8",VTVcab17 - Trending TV
-- tvg-name: not set
-- tvg-id: vtvcab17hd
-- Logo: https://mytv.com.vn/upload/channel/104.png
-- Group: VTVCAB
-- Stream: https://s10.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s10.edge.cdn.sctvonline.vn/hls/vtvcab17/index.m3u8?|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab18 - ON SPORTS NEWS HD
-- EXTINF: #EXTINF:-1, tvg-id="vtvcab18hd" group-title="VTVCAB" tvg-logo="https://tchiphuong.github.io/iptv/images/on-sports-new-hd.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/987374ca-de49-4612-a159-b71f7880d134/dvr-${start}-${offset}.m3u8",VTVcab18 - ON SPORTS NEWS HD
-- tvg-name: not set
-- tvg-id: vtvcab18hd
-- Logo: https://tchiphuong.github.io/iptv/images/on-sports-new-hd.png
-- Group: VTVCAB
-- Stream: https://2576277975.global.cdnfastest.com/live/TONGGIANG/index.m3u8?expire=1861716660&sign=214edd9fdbd3ee8eecb2fdbe61e1cd69
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab19 - Vie Dramas
-- EXTINF: #EXTINF:-1 tvg-id="vtvcab19hd" group-title="VTVCAB" tvg-logo="https://tchiphuong.github.io/iptv/images/vtvcab19.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon/vie-dramas-hd/dvr-${start}-${offset}.m3u8",VTVcab19 - Vie Dramas
-- tvg-name: not set
-- tvg-id: vtvcab19hd
-- Logo: https://tchiphuong.github.io/iptv/images/vtvcab19.png
-- Group: VTVCAB
-- Stream: https://s10.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s10.edge.cdn.sctvonline.vn/hls/vtvcab19/index.m3u8?|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab20 - V Family
-- EXTINF: #EXTINF:-1 tvg-id="vtvcab20hd" group-title="VTVCAB" tvg-logo="https://mytv.com.vn/upload/channel/132.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/2eb37e8d-2abf-4bce-aa44-b3b9a4460469/dvr-${start}-${offset}.m3u8",VTVcab20 - V Family
-- tvg-name: not set
-- tvg-id: vtvcab20hd
-- Logo: https://mytv.com.vn/upload/channel/132.png
-- Group: VTVCAB
-- Stream: https://s10.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e3.endpoint.cdn.sctvonline.vn/nginx.s10.edge.cdn.sctvonline.vn/hls/vtvcab20/index.m3u8?|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVCab21 - CARTOON KIDS HD
-- EXTINF: #EXTINF:-1 tvg-id="vtvcab21hd" group-title="VTVCAB" tvg-id="vtvcab21hd" tvg-logo="https://tchiphuong.github.io/iptv/images/vtvcab21.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/005a05b2-14d6-4b94-9318-9e3bb78f6311/dvr-${start}-${offset}.m3u8",VTVCab21 - CARTOON KIDS HD
-- tvg-name: not set
-- tvg-id: vtvcab21hd
-- Logo: https://tchiphuong.github.io/iptv/images/vtvcab21.png
-- Group: VTVCAB
-- Stream: http://thvip.site/360/179/index.m3u8?cab21
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVCab22 - LIFE TV HD
-- EXTINF: #EXTINF:-1 tvg-id="vtvcab22hd" group-title="VTVCAB" tvg-id="vtvcab22hd" tvg-logo="https://tchiphuong.github.io/iptv/images/on-life.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/d65f1df2-54fd-46d8-a958-ae9d6ec2b868/dvr-${start}-${offset}.m3u8",VTVCab22 - LIFE TV HD
-- tvg-name: not set
-- tvg-id: vtvcab22hd
-- Logo: https://tchiphuong.github.io/iptv/images/on-life.png
-- Group: VTVCAB
-- Stream: http://thvip.site/360/188/index.m3u8?cab22
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VTVcab23 - ON GOLF HD
-- EXTINF: #EXTINF:-1 tvg-id="vtvcab23hd" group-title="VTVCAB" tvg-logo="https://tchiphuong.github.io/iptv/images/on-goft-hd.png" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/vieon2/93fa8edc-c081-43a5-8aad-dd5d4527ccd6/dvr-${start}-${offset}.m3u8",VTVcab23 - ON GOLF HD
-- tvg-name: not set
-- tvg-id: vtvcab23hd
-- Logo: https://tchiphuong.github.io/iptv/images/on-goft-hd.png
-- Group: VTVCAB
-- Stream: http://thvip.site/360/169/index.m3u8?cab23
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Music Box
-- EXTINF: #EXTINF:-1, tvg-id="musicbox" group-title="VTVCAB" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/LOGO-MUSICBOX.png", Music Box
-- tvg-name: not set
-- tvg-id: musicbox
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/LOGO-MUSICBOX.png
-- Group: VTVCAB
-- Stream: https://oipf0znpmnliv.vcdn.cloud/hls/boxmusic/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.725s
-- Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV1 - HÀI KỊCH
-- EXTINF: #EXTINF:-1 tvg-id="sctv1hd" group-title="SCTV" tvg-logo="https://i.ibb.co/DYVGW60/sctv1-hd-BEARTV.png" catchup="append" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv1/sd2/index-${start}-${offset}.m3u8",SCTV1 - HÀI KỊCH
-- tvg-name: not set
-- tvg-id: sctv1hd
-- Logo: https://i.ibb.co/DYVGW60/sctv1-hd-BEARTV.png
-- Group: SCTV
-- Stream: https://s1.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s5.edge.cdn.sctvonline.vn/hls/sctv1/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV2 - NET STAR
-- EXTINF: #EXTINF:-1 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/sctv2-NetStars_logo.png" catchup="append" catchup-days="0.3" catchup-source="https://8387100975.vws.vegacdn.vn/live/netstars/chunklist_2_${start}.m3u8",SCTV2 - NET STAR
-- tvg-name: not set
-- tvg-id: sctv2hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/sctv2-NetStars_logo.png
-- Group: SCTV
-- Stream: https://s5.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s5.edge.cdn.sctvonline.vn/hls/sctv2/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV3 - SEE TV
-- EXTINF: #EXTINF:-1 tvg-id="sctv3hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV3%20-%20SeeTV.png" catchup="append" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv3/sd2/index-${start}-${offset}.m3u8",SCTV3 - SEE TV
-- tvg-name: not set
-- tvg-id: sctv3hd
-- Logo: https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV3%20-%20SeeTV.png
-- Group: SCTV
-- Stream: https://s7.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s7.edge.cdn.sctvonline.vn/hls/sctv3/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV4 - Giải Trí Tổng Hợp
-- EXTINF: #EXTINF:-1 tvg-id="sctv4hd" group-title="SCTV" tvg-logo="https://i.ibb.co/QJBsYn6/sctv4.png",SCTV4 - Giải Trí Tổng Hợp
-- tvg-name: not set
-- tvg-id: sctv4hd
-- Logo: https://i.ibb.co/QJBsYn6/sctv4.png
-- Group: SCTV
-- Stream: https://s8.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s8.edge.cdn.sctvonline.vn/hls/sctv4/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV5 - SCJ SHOPPING
-- EXTINF: #EXTINF:-1 tvg-id="sctv5hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV5%20-%20SCJ%20Life%20on.png" catchup="append" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv5/sd2/index-${start}-${offset}.m3u8",SCTV5 - SCJ SHOPPING
-- tvg-name: not set
-- tvg-id: sctv5hd
-- Logo: https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV5%20-%20SCJ%20Life%20on.png
-- Group: SCTV
-- Stream: https://s7.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s7.edge.cdn.sctvonline.vn/hls/sctv5/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV6 - FLIM 360
-- EXTINF: #EXTINF:-1 tvg-id="sctv6hd" group-title="SCTV" tvg-logo="https://i.ibb.co/rZTRD44/FIM360-BEARTV.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/film360_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8", SCTV6 - FLIM 360
-- tvg-name: not set
-- tvg-id: sctv6hd
-- Logo: https://i.ibb.co/rZTRD44/FIM360-BEARTV.png
-- Group: SCTV
-- Stream: https://s8.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s8.edge.cdn.sctvonline.vn/hls/sctv6/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV7 - ShowTV
-- EXTINF: #EXTINF:-1 tvg-id="sctv7hd" group-title="SCTV" tvg-logo="https://i.ibb.co/wzXcZvW/sctv7.png" catchup="append" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv6/sd2/index-${start}-${offset}.m3u8",SCTV7 - ShowTV
-- tvg-name: not set
-- tvg-id: sctv7hd
-- Logo: https://i.ibb.co/wzXcZvW/sctv7.png
-- Group: SCTV
-- Stream: https://s1.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s1.edge.cdn.sctvonline.vn/hls/sctv7/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV8 - ViTV
-- EXTINF: #EXTINF:-1 tvg-id="sctv8hd" group-title="SCTV" tvg-logo="https://i.ibb.co/3Mps2Cw/SCTV8-BEARTV.png" catchup="append" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv8/sd2/index-${start}-${offset}.m3u8",SCTV8 - ViTV
-- tvg-name: not set
-- tvg-id: sctv8hd
-- Logo: https://i.ibb.co/3Mps2Cw/SCTV8-BEARTV.png
-- Group: SCTV
-- Stream: https://s1.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s1.edge.cdn.sctvonline.vn/hls/sctv8/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV9 - Phim TVB
-- EXTINF: #EXTINF:-1 tvg-id="sctv9hd" group-title="SCTV" tvg-logo="https://i.ibb.co/VLJrprr/sctv9-hd-BEARTV.png",SCTV9 - Phim TVB
-- tvg-name: not set
-- tvg-id: sctv9hd
-- Logo: https://i.ibb.co/VLJrprr/sctv9-hd-BEARTV.png
-- Group: SCTV
-- Stream: https://s11.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s11.edge.cdn.sctvonline.vn/channel/sctv9/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## TVB VIỆT NAM
-- EXTINF: #EXTINF:-1 group-title="SCTV"tvg-logo="https://tvbaw-na.s3.us-west-1.amazonaws.com/hb/TVB%20Vietnam%20Banner_Side.jpg",TVB VIỆT NAM
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://tvbaw-na.s3.us-west-1.amazonaws.com/hb/TVB%20Vietnam%20Banner_Side.jpg
-- Group: SCTV
-- Stream: https://bcovlive-a.akamaihd.net/07d9c30456d94f3dbbcd39af064fdefa/us-west-2/6314468039001/0914b33308e3498da3b00fe2c050764e/playlist_ssaiM.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_400, http_400, http_400
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV10 - Hyundai Home Shopping
-- EXTINF: #EXTINF:-1 tvg-id="sctv10hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/logo-hp.png" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv10/index-${start}-${offset}.m3u8",SCTV10 - Hyundai Home Shopping
-- tvg-name: not set
-- tvg-id: sctv10hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/logo-hp.png
-- Group: SCTV
-- Stream: https://s3.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s3.edge.cdn.sctvonline.vn/hls/sctv10/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV11 - TV Star
-- EXTINF: #EXTINF:-1 tvg-id="sctv11hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV11%20-%20TV%20STAR%20HD.png" catchup="append" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv11/sd2/index-${start}-${offset}.m3u8",SCTV11 - TV Star
-- tvg-name: not set
-- tvg-id: sctv11hd
-- Logo: https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV11%20-%20TV%20STAR%20HD.png
-- Group: SCTV
-- Stream: https://s5.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s5.edge.cdn.sctvonline.vn/channel/sctv11/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV12 - Du Lịch & Khám Phá
-- EXTINF: #EXTINF:-1 tvg-id="sctv12hd" group-title="SCTV" tvg-logo="https://i.ibb.co/SKG7SMb/SCTV12-BEARTV.png" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv12/sd2/index-${start}-${offset}.m3u8",SCTV12 - Du Lịch & Khám Phá
-- tvg-name: not set
-- tvg-id: sctv12hd
-- Logo: https://i.ibb.co/SKG7SMb/SCTV12-BEARTV.png
-- Group: SCTV
-- Stream: https://s7.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s7.edge.cdn.sctvonline.vn/hls/sctv12/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV13 - Phụ Nữ
-- EXTINF: #EXTINF:-1 tvg-id="sctv13hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV13%20-%20Lady%20TV%20HD.png" catchup="append" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv13/sd2/index-${start}-${offset}.m3u8",SCTV13 - Phụ Nữ
-- tvg-name: not set
-- tvg-id: sctv13hd
-- Logo: https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV13%20-%20Lady%20TV%20HD.png
-- Group: SCTV
-- Stream: https://s10.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s10.edge.cdn.sctvonline.vn/hls/sctv13/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV14 - Phim Việt
-- EXTINF: #EXTINF:-1 tvg-id="sctv14hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV14%20-%20K%C3%AAnh%20Phim%20Vi%E1%BB%87t%20HD.png",SCTV14 - Phim Việt
-- tvg-name: not set
-- tvg-id: sctv14hd
-- Logo: https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV14%20-%20K%C3%AAnh%20Phim%20Vi%E1%BB%87t%20HD.png
-- Group: SCTV
-- Stream: https://s8.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e7.endpoint.cdn.sctvonline.vn/nginx.s8.edge.cdn.sctvonline.vn/live/smil:SCTV14.smil/chunklist.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV15 - S Sport2
-- EXTINF: #EXTINF:-1 tvg-id="sctv15hd" group-title="" tvg-logo="https://i.ibb.co/q1PkQkp/sctv15-hd-BEARTV.png" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv15/sd2/index-${start}-${offset}.m3u8",SCTV15 - S Sport2
-- tvg-name: not set
-- tvg-id: sctv15hd
-- Logo: https://i.ibb.co/q1PkQkp/sctv15-hd-BEARTV.png
-- Group: not set
-- Stream: https://s1.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s1.edge.cdn.sctvonline.vn/hls/sctv15/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV16 - Phim Nước Ngoài Đặc Sắc
-- EXTINF: #EXTINF:-1 tvg-id="sctv16hd" group-title="" tvg-logo="https://i.ibb.co/CMr9xN0/sctv16-hd-BEARTV.png",SCTV16 - Phim Nước Ngoài Đặc Sắc
-- tvg-name: not set
-- tvg-id: sctv16hd
-- Logo: https://i.ibb.co/CMr9xN0/sctv16-hd-BEARTV.png
-- Group: not set
-- Stream: https://s1.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s1.edge.cdn.sctvonline.vn/channel/sctv16/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV17 - S Sport
-- EXTINF: #EXTINF:-1 tvg-id="sctv17hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV17%20HD.png",SCTV17 - S Sport
-- tvg-name: not set
-- tvg-id: sctv17hd
-- Logo: https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/SCTV17%20HD.png
-- Group: SCTV
-- Stream: https://s13.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s13.edge.cdn.sctvonline.vn/hls/sctv17/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV18
-- EXTINF: #EXTINF:-1 tvg-id="sctv18hd" group-title="SCTV" tvg-logo="https://i.ibb.co/72PK5Nr/sctv18-hd-BEARTV.png" catchup="append" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv18/sd2/index-${start}-${offset}.m3u8",SCTV18
-- tvg-name: not set
-- tvg-id: sctv18hd
-- Logo: https://i.ibb.co/72PK5Nr/sctv18-hd-BEARTV.png
-- Group: SCTV
-- Stream: https://s8.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s8.edge.cdn.sctvonline.vn/hls/sctv18/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV19 - T Channel
-- EXTINF: #EXTINF:-1 tvg-id="sctv19hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/sctv19-Channel_T.png" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv19/sd2/index-${start}-${offset}.m3u8",SCTV19 - T Channel
-- tvg-name: not set
-- tvg-id: sctv19hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/sctv19-Channel_T.png
-- Group: SCTV
-- Stream: https://s13.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s13.edge.cdn.sctvonline.vn/hls/sctv19/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV20 - Ca Nhạc Tổng Hợp
-- EXTINF: #EXTINF:-1 tvg-id="sctv20hd" group-title="SCTV" tvg-logo="http://i.imgur.com/QroDOsk.png" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv20/sd2/index.m3u8-${start}-${offset}.m3u8",SCTV20 - Ca Nhạc Tổng Hợp
-- tvg-name: not set
-- tvg-id: sctv20hd
-- Logo: http://i.imgur.com/QroDOsk.png
-- Group: SCTV
-- Stream: https://s9.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s9.edge.cdn.sctvonline.vn/channel/sctv20/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV21 - Việt Nam Ký Ức
-- EXTINF: #EXTINF:-1 tvg-id="ssctv21hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/Vi%E1%BB%87t_Nam_k%C3%BD_%E1%BB%A9c_(SCTV21)_logo.png" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv21/sd2/index-${start}-${offset}.m3u8",SCTV21 - Việt Nam Ký Ức
-- tvg-name: not set
-- tvg-id: ssctv21hd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/Vi%E1%BB%87t_Nam_k%C3%BD_%E1%BB%A9c_(SCTV21)_logo.png
-- Group: SCTV
-- Stream: https://s13.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s13.edge.cdn.sctvonline.vn/channel/sctv21/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV22 - S Sport1
-- EXTINF: #EXTINF:-1 tvg-id="sctv22hd" group-title="SCTV" tvg-logo="https://vthanh.xyz/ic/88.png" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctv22/sd2/index-${start}-${offset}.m3u8",SCTV22 - S Sport1
-- tvg-name: not set
-- tvg-id: sctv22hd
-- Logo: https://vthanh.xyz/ic/88.png
-- Group: SCTV
-- Stream: https://s13.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e1.endpoint.cdn.sctvonline.vn/nginx.s13.edge.cdn.sctvonline.vn/channel/sctv22/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## SCTV Phim Tổng Hợp
-- EXTINF: #EXTINF:-1 tvg-id="sctvhdpth" group-title="SCTV" tvg-logo="tvg-logo="tvg-logo="https://i.imgur.com/m8DT4Zn.png" catchup-days="0.3" catchup-source="https://e1.endpoint.cdn.sctvonline.vn/hls/sctvphimtonghop/sd2/index-${start}-${offset}.m3u8",SCTV Phim Tổng Hợp
-- tvg-name: not set
-- tvg-id: sctvhdpth
-- Logo: https://i.imgur.com/m8DT4Zn.png
-- Group: SCTV
-- Stream: https://s11.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s11.edge.cdn.sctvonline.vn/hls/sctvphimtonghop/index.m3u8|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## BTV5 - S Sport3
-- EXTINF: #EXTINF:-1 tvg-id="btv5hd" group-title="SCTV" tvg-logo="https://i.ibb.co/3sDGdJh/BTV5.png",BTV5 - S Sport3
-- tvg-name: not set
-- tvg-id: btv5hd
-- Logo: https://i.ibb.co/3sDGdJh/BTV5.png
-- Group: SCTV
-- Stream: https://liveh12.vtvcab.vn/hls/ONBTV5/04.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Happy Kids
-- EXTINF: #EXTINF:0 tvg-id="happykids"  group-title="KID" tvg-logo="https://i.ibb.co/4Y4yxZq/Happy-Kids.png",Happy Kids
-- tvg-name: not set
-- tvg-id: happykids
-- Logo: https://i.ibb.co/4Y4yxZq/Happy-Kids.png
-- Group: KID
-- Stream: https://oipf0znpmnliv.vcdn.cloud/hls/happykid/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 1.179s
-- Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Cartoon Network
-- EXTINF: #EXTINF:0 tvg-id="cartoonhd" group-title="KID" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/1200px-Cartoon_Network_2010_logo.svg.png",Cartoon Network
-- tvg-name: not set
-- tvg-id: cartoonhd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/1200px-Cartoon_Network_2010_logo.svg.png
-- Group: KID
-- Stream: https://cdn1.skygo.mn/live/disk1/Cartoon_Network/HLS-FTA/Cartoon_Network.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## DreamWorks
-- EXTINF: #EXTINF:0 tvg-id="dreamworks" group-title="KID" tvg-logo="https://static.wikia.nocookie.net/dreamworks/images/4/4b/DreamWorks_Animation_SKG_logo_with_fishing_boy.svg_%282016%29.png/revision/latest/top-crop/width/360/height/360?cb=20171127143327",DreamWorks
-- tvg-name: not set
-- tvg-id: dreamworks
-- Logo: https://static.wikia.nocookie.net/dreamworks/images/4/4b/DreamWorks_Animation_SKG_logo_with_fishing_boy.svg_%282016%29.png/revision/latest/top-crop/width/360/height/360?cb=20171127143327
-- Group: KID
-- Stream: http://antm.dynu.net:14285/rtp/232.84.3.59:11698
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 2.038s
-- Probe results: http_status_or_empty_body, response_too_large, response_too_large
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Kids TV
-- EXTINF: #EXTINF:0 type="stream" group-title="KID" tvg-id="pbskids" tvg-logo="https://i.ibb.co/r09Gfwy/cckidstv.png",Kids TV
-- tvg-name: not set
-- tvg-id: pbskids
-- Logo: https://i.ibb.co/r09Gfwy/cckidstv.png
-- Group: KID
-- Stream: https://d35j504z0x2vu2.cloudfront.net/v1/manifest/0bc8e8376bd8417a1b6761138aa41c26c7309312/kids-tv/8bdab347-30fe-4eea-a9bd-4b89b8ea462e/2.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## PBS Kids
-- EXTINF: #EXTINF:0 type="stream" group-title="KID" tvg-id="pbskids" tvg-logo="https://i.ibb.co/71h2JvS/ccpbskids.webp",PBS Kids
-- tvg-name: not set
-- tvg-id: pbskids
-- Logo: https://i.ibb.co/71h2JvS/ccpbskids.webp
-- Group: KID
-- Stream: https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/chunklist_b600000.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: USA / MEDIUM / curated_exact_channel_identity
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## AXN
-- EXTINF: #EXTINF:0 tvg-id="axnhd" group-title="MOVIE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/1200px-AXN_logo_%282015%29.svg.png",AXN
-- tvg-name: not set
-- tvg-id: axnhd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/1200px-AXN_logo_%282015%29.svg.png
-- Group: MOVIE
-- Stream: http://s4.nihontv.net:21585/axn/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Box Hits
-- EXTINF: #EXTINF:-1 tvg-id="boxhits" group-title="MOVIE"  tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/box_hits.png", Box Hits
-- tvg-name: not set
-- tvg-id: boxhits
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/box_hits.png
-- Group: MOVIE
-- Stream: https://hqth.me/hIPQ
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## BOX Movie
-- EXTINF: #EXTINF:0 tvg-id="boxmovie1" group-title="MOVIE"  tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/Box-Movie1-BEARTV.png ",BOX Movie
-- tvg-name: not set
-- tvg-id: boxmovie1
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/Box-Movie1-BEARTV.png 
-- Group: MOVIE
-- Stream: https://oipf0znpmnliv.vcdn.cloud/hls/boxmovie1/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.902s
-- Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Cinema World
-- EXTINF: #EXTINF:0  tvg-id="cinemaworldhd" group-title="MOVIE" tvg-logo="https://cinemaworld.asia/wp-content/uploads/2019/11/CMW-gold-logo-for-website-loading.png",Cinema World
-- tvg-name: not set
-- tvg-id: cinemaworldhd
-- Logo: https://cinemaworld.asia/wp-content/uploads/2019/11/CMW-gold-logo-for-website-loading.png
-- Group: MOVIE
-- Stream: https://cdn08jtedge.indihometv.com/dassdvr/134/cinemaworld/manifest.mpd
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Cinemax
-- EXTINF: #EXTINF:0 tvg-id="cinemaxhd" group-title="MOVIE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f0/611-cinemax.png" catchup="append" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/cinemax_1500.stream/playlist_dvr_range-${start}-9000.m3u8",Cinemax
-- tvg-name: not set
-- tvg-id: cinemaxhd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/f/f0/611-cinemax.png
-- Group: MOVIE
-- Stream: http://gg.gg/HaNoiIPTV-Cinemax_HD
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.444s
-- Probe results: html_or_json_error_body, html_or_json_error_body, html_or_json_error_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## In The Box
-- EXTINF: #EXTINF:-1 tvg-id="inthebox" group-title="MOVIE" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/InTheBox%20Channel.png" catchup="append" catchup-days="0.3" catchup-source="https://pprex49o5aliv.vcdn.cloud/live/box-channel/chunklist_2_${start}.m3u8", In The Box
-- tvg-name: not set
-- tvg-id: inthebox
-- Logo: https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/InTheBox%20Channel.png
-- Group: MOVIE
-- Stream: http://gg.gg/HaNoiIPTV-In_The_Box_Channel
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.401s
-- Probe results: html_or_json_error_body, html_or_json_error_body, html_or_json_error_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## HBO
-- EXTINF: #EXTINF:0 tvg-id="hbohd" group-title="MOVIE" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/30/HBO_%28Metallic%29.png/revision/latest/scale-to-width-down/250?cb=20190715122142" catchup-days="0.3" catchup-source="https://tshift.fptplay.net/dvr/hbo_1500.stream/chunks_dvr_range-${start}-3600.m3u8",HBO
-- tvg-name: not set
-- tvg-id: hbohd
-- Logo: https://static.wikia.nocookie.net/logopedia/images/3/30/HBO_%28Metallic%29.png/revision/latest/scale-to-width-down/250?cb=20190715122142
-- Group: MOVIE
-- Stream: http://s4.nihontv.net:21585/hbo/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Hollywood Classics
-- EXTINF: #EXTINF:-1  tvg-id="hollywood" group-title="MOVIE" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/Hollywood_Classics_Home_of_Timeless_Stories.png",Hollywood Classics
-- tvg-name: not set
-- tvg-id: hollywood
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/Hollywood_Classics_Home_of_Timeless_Stories.png
-- Group: MOVIE
-- Stream: http://123.21.223.9:8081/sctv/s1.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e4.endpoint.cdn.sctvonline.vn/nginx.s1.edge.cdn.sctvonline.vn/hls/hollywood/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Warner Bros
-- EXTINF: #EXTINF:0  tvg-id="warnertvhd" group-title="MOVIE" tvg-logo="https://i.pinimg.com/originals/79/42/27/7942275bccc3ba8a635b9d88d34efdd1.png",Warner Bros
-- tvg-name: not set
-- tvg-id: warnertvhd
-- Logo: https://i.pinimg.com/originals/79/42/27/7942275bccc3ba8a635b9d88d34efdd1.png
-- Group: MOVIE
-- Stream: http://gg.gg/HaNoiIPTV-Warner_TV_HD
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.335s
-- Probe results: html_or_json_error_body, html_or_json_error_body, html_or_json_error_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Animal Planet
-- EXTINF: #EXTINF:-1 tvg-id="animalhd" group-title="Khá Phá" tvg-logo="https://vthanh.xyz/ic/222.png" catchup="append" catchup-days="2" catchup-source="http://tshift.fptplay.net/dvr/animalplanet_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8", Animal Planet
-- tvg-name: not set
-- tvg-id: animalhd
-- Logo: https://vthanh.xyz/ic/222.png
-- Group: Khá Phá
-- Stream: https://cdn08jtedge.indihometv.com/dassdvr/194/animalplanet/manifest.mpd
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Asian Food Channel HD - FPT
-- EXTINF: #EXTINF:-1 tvg-id="afnhd" group-title="Khá Phá" tvg-logo="http://mod.cht.com.tw/img/channel/channelpic/276.png",Asian Food Channel HD - FPT
-- tvg-name: not set
-- tvg-id: afnhd
-- Logo: http://mod.cht.com.tw/img/channel/channelpic/276.png
-- Group: Khá Phá
-- Stream: http://cdn-cf.vthanhtivi.pw/fptplay/asian-food-channel/bitrate_5000.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## ABC AUSTRALIA
-- EXTINF: #EXTINF:-1 tvg-id="ABCAUSTRALIA" group-title="Khá Phá" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/ABC%20AUSTRALIA.png",ABC AUSTRALIA
-- tvg-name: not set
-- tvg-id: ABCAUSTRALIA
-- Logo: https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/ABC%20AUSTRALIA.png
-- Group: Khá Phá
-- Stream: https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/6e1cc6d25ec0480ea099a5399d73bc4b/index_45.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## BBC Earth
-- EXTINF: #EXTINF:-1 tvg-id="bbcearth" group-title="Khá Phá" tvg-logo="http://mod.cht.com.tw/img/channel/channelpic/252.png" catchup="append" catchup-days="2" catchup-source="http://tshift.fptplay.net/dvr/bbcearth_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8",BBC Earth
-- tvg-name: not set
-- tvg-id: bbcearth
-- Logo: http://mod.cht.com.tw/img/channel/channelpic/252.png
-- Group: Khá Phá
-- Stream: https://d14kv1o37h8tfu.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lnty50u34issh/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## BBC Lifestyle
-- EXTINF: #EXTINF:-1 tvg-id="bbclifestyle" group-title="Khá Phá" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/1280px-BBC_Lifestyle2.svg.png",BBC Lifestyle
-- tvg-name: not set
-- tvg-id: bbclifestyle
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/1280px-BBC_Lifestyle2.svg.png
-- Group: Khá Phá
-- Stream: http://cdn-cf.vthanhtivi.pw/fptplay/bbc-lifestyle/bitrate_5000.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## BBC World News HD
-- EXTINF: #EXTINF:-1 tvg-id="bbcworldnews" group-title="Khá Phá" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/ff/BBC_News.svg/640px-BBC_News.svg.png",BBC World News HD
-- tvg-name: not set
-- tvg-id: bbcworldnews
-- Logo: https://upload.wikimedia.org/wikipedia/en/thumb/f/ff/BBC_News.svg/640px-BBC_News.svg.png
-- Group: Khá Phá
-- Stream: http://s4.nihontv.net:21585/cartoon/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bloomberg TV
-- EXTINF: #EXTINF:-1, tvg-id="bloomberg" group-title="Khá Phá", tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Bloomberg.png",Bloomberg TV
-- tvg-name: not set
-- tvg-id: bloomberg
-- Logo: https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Bloomberg.png
-- Group: Khá Phá
-- Stream: https://htv-drm-live-cdn.fptplay.net/CDN-FPT02/BLOOMBERG-SD-720p/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## CNBC
-- EXTINF: #EXTINF:-1 tvg-id="cnbc" group-title="Khá Phá" tvg-logo="https://cdn.hqth.me/logo/thumbs/217.png", CNBC
-- tvg-name: not set
-- tvg-id: cnbc
-- Logo: https://cdn.hqth.me/logo/thumbs/217.png
-- Group: Khá Phá
-- Stream: https://z88.ubtvfans.com/live/rx3/1414/02e8be704b6fea1a0b884dc17d982500/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_520, http_520, http_520
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## CNN
-- EXTINF: #EXTINF:-1 tvg-id="cnn" group-title="Khá Phá" tvg-logo="https://cdn.hqth.me/logo/thumbs/218.png", CNN
-- tvg-name: not set
-- tvg-id: cnn
-- Logo: https://cdn.hqth.me/logo/thumbs/218.png
-- Group: Khá Phá
-- Stream: https://i.mjh.nz/SamsungTVPlus/GBBD8000016N.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## CNA
-- EXTINF: #EXTINF:-1 tvg-id="cna" group-title="Khá Phá" tvg-logo="https://cdn.hqth.me/logo/thumbs/219.png", CNA
-- tvg-name: not set
-- tvg-id: cna
-- Logo: https://cdn.hqth.me/logo/thumbs/219.png
-- Group: Khá Phá
-- Stream: https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.17s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## CGTN
-- EXTINF: #EXTINF:-1 tvg-id="" group-title="Khá Phá" tvg-logo="https://cdn.hqth.me/logo/thumbs/220.png", CGTN
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://cdn.hqth.me/logo/thumbs/220.png
-- Group: Khá Phá
-- Stream: http://103.130.141.67:81/live/3/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## CGTN Documentary
-- EXTINF: #EXTINF:-1 tvg-id="" group-title="Khá Phá" tvg-logo="https://cdn.hqth.me/logo/thumbs/220.png", CGTN Documentary
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://cdn.hqth.me/logo/thumbs/220.png
-- Group: Khá Phá
-- Stream: http://103.130.141.67:81/live/4/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## DW
-- EXTINF: #EXTINF:-1 tvg-id="dw" group-title="Khá Phá" tvg-logo="https://cdn.hqth.me/logo/thumbs/221.png", DW
-- tvg-name: not set
-- tvg-id: dw
-- Logo: https://cdn.hqth.me/logo/thumbs/221.png
-- Group: Khá Phá
-- Stream: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.114s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## France 24
-- EXTINF: #EXTINF:-1 tvg-id="france24eng" group-title="Khá Phá" tvg-logo="https://cdn.hqth.me/logo/thumbs/222.png", France 24
-- tvg-name: not set
-- tvg-id: france24eng
-- Logo: https://cdn.hqth.me/logo/thumbs/222.png
-- Group: Khá Phá
-- Stream: https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV38.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: response_too_large, response_too_large, response_too_large
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## France 24 French
-- EXTINF: #EXTINF:-1 tvg-id="france24eng" group-title="Khá Phá" tvg-logo="https://cdn.hqth.me/logo/thumbs/222.png", France 24 French
-- tvg-name: not set
-- tvg-id: france24eng
-- Logo: https://cdn.hqth.me/logo/thumbs/222.png
-- Group: Khá Phá
-- Stream: https://ythls.armelin.one/channel/UCCCPCZNChQdGa9EkATeye4g.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Discovery
-- EXTINF: #EXTINF:-1 tvg-id="discoveryhd" group-title="Khá Phá" tvg-logo="https://vthanh.xyz/ic/223.png" catchup="append" catchup-days="2" catchup-source="http://tshift.fptplay.net/dvr/discoveryasia_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8", Discovery
-- tvg-name: not set
-- tvg-id: discoveryhd
-- Logo: https://vthanh.xyz/ic/223.png
-- Group: Khá Phá
-- Stream: http://s4.nihontv.net:21585/discovery/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Discovery Asia
-- EXTINF: #EXTINF:-1 tvg-id="discoveryasiahd" group-title="Khá Phá" tvg-logo="https://vthanh.xyz/ic/224.png"  catchup="append" catchup-days="2" catchup-source="http://tshift.fptplay.net/dvr/discoveryasia_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8", Discovery Asia
-- tvg-name: not set
-- tvg-id: discoveryasiahd
-- Logo: https://vthanh.xyz/ic/224.png
-- Group: Khá Phá
-- Stream: https://cdn1.skygo.mn/live/disk1/Discovery_Asia/HLS-FTA/Discovery_Asia.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Discovery Science Asia
-- EXTINF: #EXTINF:-1 group-title="Khá Phá" tvg-logo="https://github.com/inspirationlinks/m3u/raw/live/Logos/Discovery%20Science.png",Discovery Science Asia
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://github.com/inspirationlinks/m3u/raw/live/Logos/Discovery%20Science.png
-- Group: Khá Phá
-- Stream: https://denver1769.pages.dev/Discovery/discovery_science_english.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Discovery Turbo Asia
-- EXTINF: #EXTINF:-1 group-title="Khá Phá" tvg-logo="https://github.com/inspirationlinks/m3u/raw/live/Logos/Discovery%20Turbo.png",Discovery Turbo Asia
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://github.com/inspirationlinks/m3u/raw/live/Logos/Discovery%20Turbo.png
-- Group: Khá Phá
-- Stream: https://denver1769.pages.dev/Discovery/discovery_turbo.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Da Vinci
-- EXTINF: #EXTINF:-1, tvg-id="davinci" group-title="Khá Phá" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/Da_Vinci_.png",Da Vinci
-- tvg-name: not set
-- tvg-id: davinci
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/Da_Vinci_.png
-- Group: Khá Phá
-- Stream: https://bkm.beetv.kz/btv/live/hls/000000333.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Dr. Fit
-- EXTINF: #EXTINF:-1, tvg-id="drfithd" group-title="Khá Phá" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/Dr._Fit_logo.png",Dr. Fit
-- tvg-name: not set
-- tvg-id: drfithd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/Dr._Fit_logo.png
-- Group: Khá Phá
-- Stream: https://oipf0znpmnliv.vcdn.cloud/hls/drfit/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.764s
-- Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## DW HD
-- EXTINF: #EXTINF: -1 tvg-id="dw" group-title="Khá Phá" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/Deutsche_Welle_2012.png", DW HD
-- tvg-name: not set
-- tvg-id: dw
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/Deutsche_Welle_2012.png
-- Group: Khá Phá
-- Stream: http://cdn-cf.vthanhtivi.pw/fptplay/dw/bitrate_5000.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## France 24
-- EXTINF: #EXTINF:-1 tvg-id="france24eng" group-title="Khá Phá" tvg-logo="https://cdn.hqth.me/logo/thumbs/222.png", France 24
-- tvg-name: not set
-- tvg-id: france24eng
-- Logo: https://cdn.hqth.me/logo/thumbs/222.png
-- Group: Khá Phá
-- Stream: https://code.vthanhtivi.pw/getlink/vieon/france-24-english-hd/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Fashion TV HD
-- EXTINF: #EXTINF:-1 tvg-id="fashionhd" group-title="Khá Phá" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/Fashion_TV_HD_2009.png",Fashion TV HD
-- tvg-name: not set
-- tvg-id: fashionhd
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/Fashion_TV_HD_2009.png
-- Group: Khá Phá
-- Stream: http://cdn-cf.vthanhtivi.pw/fptplay/fashion-tv/bitrate_5000.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## History HD
-- EXTINF: #EXTINF:-1 tvg-id="historyhd" group-title="Khá Phá" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/1952px-History_Logo.svg.png", History HD
-- tvg-name: not set
-- tvg-id: historyhd
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/1952px-History_Logo.svg.png
-- Group: Khá Phá
-- Stream: http://thvip.site/360/9856/index.m3u8?history
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## KIX HD
-- EXTINF: #EXTINF:-1 tvg-id="kix" group-title="Khá Phá"  tvg-logo="https://cdn.hqth.me/logo/thumbs/235.png", KIX HD
-- tvg-name: not set
-- tvg-id: kix
-- Logo: https://cdn.hqth.me/logo/thumbs/235.png
-- Group: Khá Phá
-- Stream: http://cdn-cf.vthanhtivi.pw/fptplay/kix/bitrate_5000.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## KBS World
-- EXTINF: #EXTINF:-1 tvg-id="kbsworld" group-title="Khá Phá" tvg-logo="https://cdn.hqth.me/logo/thumbs/223.png", KBS World
-- tvg-name: not set
-- tvg-id: kbsworld
-- Logo: https://cdn.hqth.me/logo/thumbs/223.png
-- Group: Khá Phá
-- Stream: https://code.vthanhtivi.pw/getlink/vieon/kbs-world/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## MAN
-- EXTINF: #EXTINF:-1  tvg-id="manhd" group-title="Khá Phá" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/MAN.png" catchup="append" catchup-days="0.3" catchup-source="https://8387100975.vws.vegacdn.vn/live/man-tv/chunklist_2_${start}.m3u8",MAN
-- tvg-name: not set
-- tvg-id: manhd
-- Logo: https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/MAN.png
-- Group: Khá Phá
-- Stream: https://code.vthanhtivi.pw/getlink/tv360/237/2.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## NHK World
-- EXTINF: #EXTINF:-1 tvg-id="" group-title="Khá Phá" tvg-logo="https://cdn.hqth.me/logo/thumbs/224.png", NHK World
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://cdn.hqth.me/logo/thumbs/224.png
-- Group: Khá Phá
-- Stream: http://cdn-cf.vthanhtivi.pw/fptplay/nhk-world-hd/bitrate_5000.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## National Geographic
-- EXTINF: #EXTINF:-1  tvg-id="ngchd" group-title="Khá Phá", tvg-logo="https://i.natgeofe.com/n/e76f5368-6797-4794-b7f6-8d757c79ea5c/ng-logo-2fl.png",National Geographic
-- tvg-name: not set
-- tvg-id: ngchd
-- Logo: https://i.natgeofe.com/n/e76f5368-6797-4794-b7f6-8d757c79ea5c/ng-logo-2fl.png
-- Group: Khá Phá
-- Stream: http://cdn-cf.vthanhtivi.pw/fptplay/national-geographic-hd/bitrate_5000.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Nat Geo Wild HD
-- EXTINF: #EXTINF:-1 tvg-id="ngwhd" group-title="Khá Phá" tvg-logo="https://vthanh.xyz/ic/226.png", Nat Geo Wild HD
-- tvg-name: not set
-- tvg-id: ngwhd
-- Logo: https://vthanh.xyz/ic/226.png
-- Group: Khá Phá
-- Stream: http://htv-drm-live-cdn.fptplay.net/CDN-FPT02/NATGEOWILD-HD-1080p/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Planet Earth HD
-- EXTINF: #EXTINF:-1 tvg-id="PlanetEarth" group-title="Khá Phá" tvg-logo="https://lis7vmcv2kobj.vcdn.cloud/Media/files/channels/poster_1623743369c_Planet%20Earth-205.png", Planet Earth HD
-- tvg-name: not set
-- tvg-id: PlanetEarth
-- Logo: https://lis7vmcv2kobj.vcdn.cloud/Media/files/channels/poster_1623743369c_Planet%20Earth-205.png
-- Group: Khá Phá
-- Stream: https://s12.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e4.endpoint.cdn.sctvonline.vn/nginx.s12.edge.cdn.sctvonline.vn/hls/planetearth/index.m3u8?|Referer=http://sctvonline.vn/
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## TV5MONDE
-- EXTINF: #EXTINF: -1 tvg-id="tv5monde" group-title="Khá Phá" tvg-logo="https://raw.githubusercontent.com/Hannstcott/logo/main/TV5Monde_2021.png", TV5MONDE
-- tvg-name: not set
-- tvg-id: tv5monde
-- Logo: https://raw.githubusercontent.com/Hannstcott/logo/main/TV5Monde_2021.png
-- Group: Khá Phá
-- Stream: http://cdn-cf.vthanhtivi.pw/fptplay/tv5-monde/bitrate_2500.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## TLC HD - The Learning Channel
-- EXTINF: #EXTINF:-1 tvg-id="tlchd" group-title="Khá Phá" tvg-logo="https://www.tlc-tw.com/images/logo.png",TLC HD - The Learning Channel
-- tvg-name: not set
-- tvg-id: tlchd
-- Logo: https://www.tlc-tw.com/images/logo.png
-- Group: Khá Phá
-- Stream: http://cdn-cf.vthanhtivi.pw/fptplay/travel-living/bitrate_5000.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## WOMAN HD
-- EXTINF: #EXTINF:-1  tvg-id="womanhd" group-title="Khá Phá" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/WOMAN%20HD.png" catchup="append" catchup-days="0.3" catchup-source="https://8387100975.vws.vegacdn.vn/live/woman/chunklist_2_${start}.m3u8",WOMAN HD
-- tvg-name: not set
-- tvg-id: womanhd
-- Logo: https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/WOMAN%20HD.png
-- Group: Khá Phá
-- Stream: https://oipf0znpmnliv.vcdn.cloud/hls/woman/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 1.015s
-- Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## An Giang HD
-- EXTINF: #EXTINF:-1 tvg-id="angiang" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_An_Giang_-_ATV.svg/330px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_An_Giang_-_ATV.svg.png", An Giang HD
-- tvg-name: not set
-- tvg-id: angiang
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_An_Giang_-_ATV.svg/330px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_An_Giang_-_ATV.svg.png
-- Group: Địa Phương
-- Stream: https://oipf0znpmnliv.vcdn.cloud/hls/thangiang/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.676s
-- Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bà Rịa Vũng Tàu HD
-- EXTINF: #EXTINF:-1 tvg-id="baria" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/BRT_HD.png/225px-BRT_HD.png", Bà Rịa Vũng Tàu HD
-- tvg-name: not set
-- tvg-id: baria
-- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/BRT_HD.png/225px-BRT_HD.png
-- Group: Địa Phương
-- Stream: https://1011154949.vnns.net/CDN-FPT02/BRVT-SD-ABR/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bắc Giang HD
-- EXTINF: #EXTINF:-1 tvg-id="bacgiang" group-title="Địa Phương" tvg-logo="https://bacgiangtv.vn/templates/frontend/bgtv/Assets/img/logo.png", Bắc Giang HD
-- tvg-name: not set
-- tvg-id: bacgiang
-- Logo: https://bacgiangtv.vn/templates/frontend/bgtv/Assets/img/logo.png
-- Group: Địa Phương
-- Stream: https://live.mediatech.vn/live/285f5f227e988ab4445a2138091d3d62e8d/chunklist.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.85s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## Bắc Ninh HD
-- EXTINF: #EXTINF:-1 tvg-id="bacninh" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/c/c2/BTV_Bac_Ninh_2023.png/revision/latest/scale-to-width-down/1000?cb=20240414012049&path-prefix=vi", Bắc Ninh HD
-- tvg-name: not set
-- tvg-id: bacninh
-- Logo: https://static.wikia.nocookie.net/logos/images/c/c2/BTV_Bac_Ninh_2023.png/revision/latest/scale-to-width-down/1000?cb=20240414012049&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://stream.thingnet.vn/live/smil:BTV.smil/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: TimeoutError, TimeoutError, TimeoutError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bắc Kạn
-- EXTINF: #EXTINF:-1 tvg-id="baccan" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/9/99/TBK_HD_logo_2023.png/revision/latest/scale-to-width-down/1000?cb=20231007063829&path-prefix=vi", Bắc Kạn
-- tvg-name: not set
-- tvg-id: baccan
-- Logo: https://static.wikia.nocookie.net/logos/images/9/99/TBK_HD_logo_2023.png/revision/latest/scale-to-width-down/1000?cb=20231007063829&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv360&q=high&pkg=pkg11.hni
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bạc Liêu HD
-- EXTINF: #EXTINF:-1 tvg-id="baclieu" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/8/85/Logo_%C4%90%C3%A0i_PT-TH_B%E1%BA%A1c_Li%C3%AAu.png", Bạc Liêu HD
-- tvg-name: not set
-- tvg-id: baclieu
-- Logo: https://upload.wikimedia.org/wikipedia/vi/8/85/Logo_%C4%90%C3%A0i_PT-TH_B%E1%BA%A1c_Li%C3%AAu.png
-- Group: Địa Phương
-- Stream: https://ott3.nethubtv.vn/live/baclieutv/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bến Tre
-- EXTINF: #EXTINF:-1 tvg-id="bentre" group-title="Địa Phương" tvg-logo="https://thbt.vn/public/Home/images/THBT_logo2021.png", Bến Tre
-- tvg-name: not set
-- tvg-id: bentre
-- Logo: https://thbt.vn/public/Home/images/THBT_logo2021.png
-- Group: Địa Phương
-- Stream: https://ott3.nethubtv.vn/live/bentretv/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bình Phước 1 HD
-- EXTINF: #EXTINF:-1 tvg-id="binhphuoc1" group-title="Địa Phương" tvg-logo="https://media.baobinhphuoc.com.vn/upload/files/logo/bptv1.png", Bình Phước 1 HD
-- tvg-name: not set
-- tvg-id: binhphuoc1
-- Logo: https://media.baobinhphuoc.com.vn/upload/files/logo/bptv1.png
-- Group: Địa Phương
-- Stream: http://live.baobinhphuoc.com.vn/bptvlive/tv1live.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bình Phước 2 HD
-- EXTINF: #EXTINF:-1 tvg-id="hometvbptv2" group-title="Địa Phương" tvg-logo="https://media.baobinhphuoc.com.vn/upload/files/logo/bptv2.png", Bình Phước 2 HD
-- tvg-name: not set
-- tvg-id: hometvbptv2
-- Logo: https://media.baobinhphuoc.com.vn/upload/files/logo/bptv2.png
-- Group: Địa Phương
-- Stream: https://cdn.baobinhphuoc.com.vn/live/28550d6213460634105b0bae21016f68bce/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## BTV1 - Tin Tức & Thời Sự
-- EXTINF: #EXTINF:-1, tvg-id="binhduong1"  group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f0/BTV1.png",BTV1 - Tin Tức & Thời Sự
-- tvg-name: not set
-- tvg-id: binhduong1
-- Logo: https://upload.wikimedia.org/wikipedia/commons/f/f0/BTV1.png
-- Group: Địa Phương
-- Stream: https://oipf0znpmnliv.vcdn.cloud/hls/btv1/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 1.375s
-- Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## BTV2 - Thể Thao & Giải Trí
-- EXTINF: #EXTINF:-1, tvg-id="binhduong2"  group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/6f/BTV2_2019.png/revision/latest/scale-to-width-down/1000?cb=20230920104632&path-prefix=vi",BTV2 - Thể Thao & Giải Trí
-- tvg-name: not set
-- tvg-id: binhduong2
-- Logo: https://static.wikia.nocookie.net/logos/images/6/6f/BTV2_2019.png/revision/latest/scale-to-width-down/1000?cb=20230920104632&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://oipf0znpmnliv.vcdn.cloud/hls/btv2/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.714s
-- Probe results: http_status_or_empty_body, http_status_or_empty_body, http_status_or_empty_body
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bình Thuận HD
-- EXTINF: #EXTINF:-1 tvg-id="binhthuan" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/Logo_BTV_-_B%C3%ACnh_Thu%E1%BA%ADn.png", Bình Thuận HD
-- tvg-name: not set
-- tvg-id: binhthuan
-- Logo: https://upload.wikimedia.org/wikipedia/commons/f/f6/Logo_BTV_-_B%C3%ACnh_Thu%E1%BA%ADn.png
-- Group: Địa Phương
-- Stream: https://64d0d74b76158.streamlock.net/BTVTV/binhthuantv/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Cà Mau HD
-- EXTINF: #EXTINF:-1 tvg-id="camau" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/f/f7/Logo_CTV_HD_C%C3%A0_Mau_logo_2021.png/revision/latest/scale-to-width-down/1000?cb=20221231230249&path-prefix=vi", Cà Mau HD
-- tvg-name: not set
-- tvg-id: camau
-- Logo: https://static.wikia.nocookie.net/logos/images/f/f7/Logo_CTV_HD_C%C3%A0_Mau_logo_2021.png/revision/latest/scale-to-width-down/1000?cb=20221231230249&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://ott3.nethubtv.vn/live/camautv/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Cần Thơ HD
-- EXTINF: #EXTINF:-1 tvg-id="cantho" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/Logo_THTPCT.png", Cần Thơ HD
-- tvg-name: not set
-- tvg-id: cantho
-- Logo: https://upload.wikimedia.org/wikipedia/commons/7/73/Logo_THTPCT.png
-- Group: Địa Phương
-- Stream: https://live.canthotv.vn/live/tv_web/playlist.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Cao Bằng HD
-- EXTINF: #EXTINF:-1 tvg-id="caobang" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/7/79/CRTV_logo_1997.png/revision/latest/scale-to-width-down/1200?cb=20220427114001&path-prefix=vi", Cao Bằng HD
-- tvg-name: not set
-- tvg-id: caobang
-- Logo: https://static.wikia.nocookie.net/logos/images/7/79/CRTV_logo_1997.png/revision/latest/scale-to-width-down/1200?cb=20220427114001&path-prefix=vi
-- Group: Địa Phương
-- Stream: http://118.107.85.4:1935/live/smil:CRTV.smil/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: TimeoutError, TimeoutError, TimeoutError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Đà Nẵng 1 HD
-- EXTINF: #EXTINF:-1 tvg-id="danang1" group-title="Địa Phương" tvg-logo="https://img.hplus.com.vn/728x409/banner/2018/06/05/492034-DN1.png", Đà Nẵng 1 HD
-- tvg-name: not set
-- tvg-id: danang1
-- Logo: https://img.hplus.com.vn/728x409/banner/2018/06/05/492034-DN1.png
-- Group: Địa Phương
-- Stream: https://live.danangtv.vn/livedrt1/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Đà Nẵng 2 HD
-- EXTINF: #EXTINF:-1 tvg-id="danang2" group-title="Địa Phương" tvg-logo="https://img.hplus.com.vn/728x409/banner/2018/06/05/788942-DN2.png", Đà Nẵng 2 HD
-- tvg-name: not set
-- tvg-id: danang2
-- Logo: https://img.hplus.com.vn/728x409/banner/2018/06/05/788942-DN2.png
-- Group: Địa Phương
-- Stream: https://live.danangtv.vn/livestream/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Đắk Lắk
-- EXTINF: #EXTINF:-1 tvg-id="daklak" group-title="Địa Phương" tvg-logo="https://media.drt.vn/upload/files/image/LOGO_DRT_HD_2023-2.png", Đắk Lắk
-- tvg-name: not set
-- tvg-id: daklak
-- Logo: https://media.drt.vn/upload/files/image/LOGO_DRT_HD_2023-2.png
-- Group: Địa Phương
-- Stream: https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Đắk Nông
-- EXTINF: #EXTINF:-1 tvg-id="daknong" group-title="Địa Phương" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGYuW4jrcWliL7Wv9HLyh6V8-hRHX7QQMph3972Kl55w&s", Đắk Nông
-- tvg-name: not set
-- tvg-id: daknong
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGYuW4jrcWliL7Wv9HLyh6V8-hRHX7QQMph3972Kl55w&s
-- Group: Địa Phương
-- Stream: https://cloudstreamthdn.tek4tv.vn/live/smil:daknong.smil/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Điện Biên
-- EXTINF: #EXTINF:-1 tvg-id="dienbien" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1c/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_%C4%90i%E1%BB%87n_Bi%C3%AAn_-_%C4%90TV_from_2019.svg", Điện Biên
-- tvg-name: not set
-- tvg-id: dienbien
-- Logo: https://upload.wikimedia.org/wikipedia/commons/1/1c/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_%C4%90i%E1%BB%87n_Bi%C3%AAn_-_%C4%90TV_from_2019.svg
-- Group: Địa Phương
-- Stream: https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv362&q=high&pkg=pkg11.hni
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Đồng Nai 1 HD
-- EXTINF: #EXTINF:-1 tvg-id="dongnai1" group-title="Địa Phương" tvg-logo="https://img.hplus.com.vn/728x409/banner/2022/08/23/343651-DN1-LOGO.png", Đồng Nai 1 HD
-- tvg-name: not set
-- tvg-id: dongnai1
-- Logo: https://img.hplus.com.vn/728x409/banner/2022/08/23/343651-DN1-LOGO.png
-- Group: Địa Phương
-- Stream: http://118.107.85.4:1935/live/smil:DNTV1.smil/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: TimeoutError, TimeoutError, TimeoutError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Đồng Nai 2 HD
-- EXTINF: #EXTINF:-1 tvg-id="dongnai2" group-title="Địa Phương" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyAVhbrrVmvnypPtXgyWVExqWgr85Ck52bU2EihMWvpQ&s", Đồng Nai 2 HD
-- tvg-name: not set
-- tvg-id: dongnai2
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyAVhbrrVmvnypPtXgyWVExqWgr85Ck52bU2EihMWvpQ&s
-- Group: Địa Phương
-- Stream: http://118.107.85.4:1935/live/smil:DNTV2.smil/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: TimeoutError, TimeoutError, TimeoutError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Đồng Tháp 1 HD
-- EXTINF: #EXTINF:-1 tvg-id="dongthap" group-title="Địa Phương" tvg-logo="https://img.hplus.com.vn/728x409/banner/2018/06/04/422858-Dong-Thap.png", Đồng Tháp 1 HD
-- tvg-name: not set
-- tvg-id: dongthap
-- Logo: https://img.hplus.com.vn/728x409/banner/2018/06/04/422858-Dong-Thap.png
-- Group: Địa Phương
-- Stream: https://1011154949.vnns.net/CDN-FPT02/DONGTHAP-SD-ABR/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Đồng Tháp 2
-- EXTINF: #EXTINF:-1 tvg-id="dongthap2" group-title="Địa Phương" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_I_eZVNNZQesOdKtBSWhPVOB3Y_UW72Hg_VjR-QaLpw&s", Đồng Tháp 2
-- tvg-name: not set
-- tvg-id: dongthap2
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_I_eZVNNZQesOdKtBSWhPVOB3Y_UW72Hg_VjR-QaLpw&s
-- Group: Địa Phương
-- Stream: http://123.21.223.9:8081/sctv/s5.edge.cdn.sctvonline.vn/cdn-cgi/edge/v2/e8.endpoint.cdn.sctvonline.vn/nginx.s7.edge.cdn.sctvonline.vn/hls/thdt2/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Gia Lai
-- EXTINF: #EXTINF:-1 tvg-id="gialai" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/f/f9/THGL_Gia_Lai-0.png/revision/latest/scale-to-width-down/1200?cb=20211020031618&path-prefix=vi", Gia Lai
-- tvg-name: not set
-- tvg-id: gialai
-- Logo: https://static.wikia.nocookie.net/logos/images/f/f9/THGL_Gia_Lai-0.png/revision/latest/scale-to-width-down/1200?cb=20211020031618&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://tv.gialaitv.vn:8134/hls/gialaitv/gialaitv.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Hà Giang
-- EXTINF: #EXTINF:-1 tvg-id="hagiang" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/8/85/Logo_HGTV_H%C3%A0_Giang_%282023%2C_b%E1%BA%A3n_2%29.png/revision/latest/scale-to-width-down/1200?cb=20231203105850&path-prefix=vi", Hà Giang
-- tvg-name: not set
-- tvg-id: hagiang
-- Logo: https://static.wikia.nocookie.net/logos/images/8/85/Logo_HGTV_H%C3%A0_Giang_%282023%2C_b%E1%BA%A3n_2%29.png/revision/latest/scale-to-width-down/1200?cb=20231203105850&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv365&q=high&pkg=pkg11.hni
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Hà Nam HD
-- EXTINF: #EXTINF:-1 tvg-id="hanam" group-title="Địa Phương" tvg-logo="https://media.hanamtv.vn/upload/files/logo/logo.png", Hà Nam HD
-- tvg-name: not set
-- tvg-id: hanam
-- Logo: https://media.hanamtv.vn/upload/files/logo/logo.png
-- Group: Địa Phương
-- Stream: https://cdn.hanamtv.vn/live/285361fcafcd0ec47bba2fa3f5870f8dc72/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Hà Nội 1 HD
-- EXTINF: #EXTINF:-1 tvg-id="hanoi1" group-title="Địa Phương" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5Nd2MJCxV2V3-MPVVYJXrLJrOnMiOdpQs09C_i-oliw&s", Hà Nội 1 HD
-- tvg-name: not set
-- tvg-id: hanoi1
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5Nd2MJCxV2V3-MPVVYJXrLJrOnMiOdpQs09C_i-oliw&s
-- Group: Địa Phương
-- Stream: https://cloudstreamhntv.tek4tv.vn/capture/smil:HN1.smil/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Hà Nội 2 HD
-- EXTINF: #EXTINF:-1 tvg-id="hanoi2" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/8/83/HanoiTV2_HD_logo_2024.png/revision/latest?cb=20240411102013&path-prefix=vi", Hà Nội 2 HD
-- tvg-name: not set
-- tvg-id: hanoi2
-- Logo: https://static.wikia.nocookie.net/logos/images/8/83/HanoiTV2_HD_logo_2024.png/revision/latest?cb=20240411102013&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://cloudstreamhntv.tek4tv.vn/live/smil:HN2.smil/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Hà Tĩnh HD
-- EXTINF: #EXTINF:-1 tvg-id="hatinh" group-title="Địa Phương" tvg-logo="https://img.hplus.com.vn/728x409/banner/2018/06/04/666883-hatinh.png", Hà Tĩnh HD
-- tvg-name: not set
-- tvg-id: hatinh
-- Logo: https://img.hplus.com.vn/728x409/banner/2018/06/04/666883-hatinh.png
-- Group: Địa Phương
-- Stream: https://wse.hatinhtv.net/live/httv1/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Hải Dương HD
-- EXTINF: #EXTINF:-1 tvg-id="haiduong" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/67/THD_20-03-2023.png/revision/latest/scale-to-width-down/1000?cb=20230925062834&path-prefix=vi", Hải Dương HD
-- tvg-name: not set
-- tvg-id: haiduong
-- Logo: https://static.wikia.nocookie.net/logos/images/6/67/THD_20-03-2023.png/revision/latest/scale-to-width-down/1000?cb=20230925062834&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv369&q=high&pkg=pkg11.hni
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Hải Phòng HD
-- EXTINF: #EXTINF:-1 tvg-id="haiphong" group-title="Địa Phương" tvg-logo="https://media.thhp.vn/upload/files/avatar/NewFolder/Logo_THP.png", Hải Phòng HD
-- tvg-name: not set
-- tvg-id: haiphong
-- Logo: https://media.thhp.vn/upload/files/avatar/NewFolder/Logo_THP.png
-- Group: Địa Phương
-- Stream: https://live.mediatech.vn/live/285a4c99665fdf84e94956c66bc7dc7eb5d/playlist.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.377s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## Hải Phòng Plus HD
-- EXTINF: #EXTINF:-1 tvg-id="haiphongplus" group-title="Địa Phương" tvg-logo="https://thp.org.vn/wp-content/uploads/2019/12/THP-Logo.png", Hải Phòng Plus HD
-- tvg-name: not set
-- tvg-id: haiphongplus
-- Logo: https://thp.org.vn/wp-content/uploads/2019/12/THP-Logo.png
-- Group: Địa Phương
-- Stream: https://live.mediatech.vn/live/28548ca35823d41426d8b3da7ed82bdab13/playlist.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.633s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## Hậu Giang HD
-- EXTINF: #EXTINF:-1 tvg-id="TH Hậu Giang" group-title="Địa Phương" tvg-logo="https://img.hplus.com.vn/728x409/banner/2018/06/05/547833-hau-giang.png", Hậu Giang HD
-- tvg-name: not set
-- tvg-id: TH Hậu Giang
-- Logo: https://img.hplus.com.vn/728x409/banner/2018/06/05/547833-hau-giang.png
-- Group: Địa Phương
-- Stream: https://60acee235f4d5.streamlock.net/HGTV/d1/playlist.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Hòa Bình
-- EXTINF: #EXTINF:-1 tvg-id="hoabinh" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/HBTV_logo_2023.png/revision/latest/scale-to-width-down/1000?cb=20230415120226&path-prefix=vi", Hòa Bình
-- tvg-name: not set
-- tvg-id: hoabinh
-- Logo: https://static.wikia.nocookie.net/logos/images/a/af/HBTV_logo_2023.png/revision/latest/scale-to-width-down/1000?cb=20230415120226&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://hbtvlive.3ssoft.vn/hoabinhtv/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Hưng Yên HD
-- EXTINF: #EXTINF:-1 tvg-id="hungyen" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/e/eb/HY_logo_2023%2C_2024.png/revision/latest/scale-to-width-down/1000?cb=20240210021358&path-prefix=vi", Hưng Yên HD
-- tvg-name: not set
-- tvg-id: hungyen
-- Logo: https://static.wikia.nocookie.net/logos/images/e/eb/HY_logo_2023%2C_2024.png/revision/latest/scale-to-width-down/1000?cb=20240210021358&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://live.mediatech.vn/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/playlist.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.507s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## Khánh Hòa HD
-- EXTINF: #EXTINF:-1 tvg-id="khanhhoa" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3e/KTV_-_Kh%C3%A1nh_Ho%C3%A0.png", Khánh Hòa HD
-- tvg-name: not set
-- tvg-id: khanhhoa
-- Logo: https://upload.wikimedia.org/wikipedia/commons/3/3e/KTV_-_Kh%C3%A1nh_Ho%C3%A0.png
-- Group: Địa Phương
-- Stream: https://ott4.nethubtv.vn/live/khanhhoatv/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Kiên Giang HD
-- EXTINF: #EXTINF:-1 tvg-id="kiengiang" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/f/f1/KG-PTTH_2024.png/revision/latest/scale-to-width-down/1000?cb=20240208024620&path-prefix=vi", Kiên Giang HD
-- tvg-name: not set
-- tvg-id: kiengiang
-- Logo: https://static.wikia.nocookie.net/logos/images/f/f1/KG-PTTH_2024.png/revision/latest/scale-to-width-down/1000?cb=20240208024620&path-prefix=vi
-- Group: Địa Phương
-- Stream: http://tv.kgtv.vn/live/kgtv/kgtv.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Kiên Giang 1 HD
-- EXTINF: #EXTINF:-1 tvg-id="kiengiang1" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/4/4c/KG1-PTTH_2024.png/revision/latest/scale-to-width-down/1000?cb=20240208025104&path-prefix=vi", Kiên Giang 1 HD
-- tvg-name: not set
-- tvg-id: kiengiang1
-- Logo: https://static.wikia.nocookie.net/logos/images/4/4c/KG1-PTTH_2024.png/revision/latest/scale-to-width-down/1000?cb=20240208025104&path-prefix=vi
-- Group: Địa Phương
-- Stream: http://tv.kgtv.vn/live/kgtv1/kgtv1.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Kon Tum HD
-- EXTINF: #EXTINF:-1 tvg-id="kontum" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/b/be/LogoKRTKonTum.png", Kon Tum HD
-- tvg-name: not set
-- tvg-id: kontum
-- Logo: https://upload.wikimedia.org/wikipedia/vi/b/be/LogoKRTKonTum.png
-- Group: Địa Phương
-- Stream: http://tv.kontumtv.vn/live/kontumtv/kontumtv.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Lai Châu
-- EXTINF: #EXTINF:-1 tvg-id="laichau" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/a1/LTV_HD_Lai_Ch%C3%A2u_06-06-2022.png/revision/latest/scale-to-width-down/1000?cb=20240501091940&path-prefix=vi", Lai Châu
-- tvg-name: not set
-- tvg-id: laichau
-- Logo: https://static.wikia.nocookie.net/logos/images/a/a1/LTV_HD_Lai_Ch%C3%A2u_06-06-2022.png/revision/latest/scale-to-width-down/1000?cb=20240501091940&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://cloudstreamhntv.tek4tv.vn/events/laichau_radio/chunklist_w1759131563.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Lâm Đồng HD
-- EXTINF: #EXTINF:-1 tvg-id="lamdong" group-title="Địa Phương" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600822048131/6809a132f691_640_360.png", Lâm Đồng HD
-- tvg-name: not set
-- tvg-id: lamdong
-- Logo: https://img-zlr1.tv360.vn/image1/2020_09_23/1600822048131/6809a132f691_640_360.png
-- Group: Địa Phương
-- Stream: http://118.107.85.5:1935/live/smil:LTV.smil/chunklist_b1384000.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Lạng Sơn HD
-- EXTINF: #EXTINF:-1 tvg-id="langson" group-title="Địa Phương" tvg-logo="https://img.hplus.com.vn/728x409/banner/2018/06/05/554116-Lang-Son.png", Lạng Sơn HD
-- tvg-name: not set
-- tvg-id: langson
-- Logo: https://img.hplus.com.vn/728x409/banner/2018/06/05/554116-Lang-Son.png
-- Group: Địa Phương
-- Stream: https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.612s
-- Probe results: dns_resolution_failed:gaierror, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## Lào Cai HD
-- EXTINF: #EXTINF:-1 tvg-id="laocai" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/b/bc/THLC_2016-2017.png/revision/latest?cb=20230715010515&path-prefix=vi", Lào Cai HD
-- tvg-name: not set
-- tvg-id: laocai
-- Logo: https://static.wikia.nocookie.net/logos/images/b/bc/THLC_2016-2017.png/revision/latest?cb=20230715010515&path-prefix=vi
-- Group: Địa Phương
-- Stream: http://cdn.3ssoft.vn/livetv/laocaitv/laocaitv/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Long An HD
-- EXTINF: #EXTINF:-1 tvg-id="" group-title="Địa Phương" tvg-logo="https://media.la34.com.vn/upload/files/logo/Logo_LA34.svg.png", Long An HD
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://media.la34.com.vn/upload/files/logo/Logo_LA34.svg.png
-- Group: Địa Phương
-- Stream: https://cdn.la34.com.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Nam Định
-- EXTINF: #EXTINF:-1 tvg-id="" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Namdinhtvlogo.png", Nam Định
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://upload.wikimedia.org/wikipedia/commons/3/30/Namdinhtvlogo.png
-- Group: Địa Phương
-- Stream: https://1011154949.vnns.net/htvc/namdinh.480p.fpt.tms/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Nghệ An HD
-- EXTINF: #EXTINF:-1 tvg-id="" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/Logo_NTV_Ngh%E1%BB%87_An_2013.png", Nghệ An HD
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://upload.wikimedia.org/wikipedia/commons/9/9b/Logo_NTV_Ngh%E1%BB%87_An_2013.png
-- Group: Địa Phương
-- Stream: https://live.truyenhinhnghean.vn/hls/na1/index.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Ninh Bình HD
-- EXTINF: #EXTINF:-1 tvg-id="TH Ninh Bình" group-title="Địa Phương" tvg-logo="https://nbtv.vn/templates/frontend/nbtv/Assets/img/logo.png", Ninh Bình HD
-- tvg-name: not set
-- tvg-id: TH Ninh Bình
-- Logo: https://nbtv.vn/templates/frontend/nbtv/Assets/img/logo.png
-- Group: Địa Phương
-- Stream: https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.19s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## Ninh Thuận
-- EXTINF: #EXTINF:-1 tvg-id="Th Ninh Thuận" group-title="Địa Phương" tvg-logo="https://play-lh.googleusercontent.com/wAKE00D3w3NygnNE2DTSHCmM_kJZ7D7A-IKFYIUMP_XsmoXNqy1HXMKbSAcNOVHq4gQ=w240-h480-rw", Ninh Thuận
-- tvg-name: not set
-- tvg-id: Th Ninh Thuận
-- Logo: https://play-lh.googleusercontent.com/wAKE00D3w3NygnNE2DTSHCmM_kJZ7D7A-IKFYIUMP_XsmoXNqy1HXMKbSAcNOVHq4gQ=w240-h480-rw
-- Group: Địa Phương
-- Stream: https://60acee235f4d5.streamlock.net/live/mystream/playlist.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Phú Thọ HD
-- EXTINF: #EXTINF:-1 tvg-id="phuthi" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/93/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_Ph%C3%BA_Th%E1%BB%8D_-_PTV.svg", Phú Thọ HD
-- tvg-name: not set
-- tvg-id: phuthi
-- Logo: https://upload.wikimedia.org/wikipedia/commons/9/93/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_Ph%C3%BA_Th%E1%BB%8D_-_PTV.svg
-- Group: Địa Phương
-- Stream: http://cdn.3ssoft.vn/livetv/phuthotv/phuthotv/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Phú Yên HD
-- EXTINF: #EXTINF:-1 tvg-id="phuyen" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/44/Phuyen.png", Phú Yên HD
-- tvg-name: not set
-- tvg-id: phuyen
-- Logo: https://upload.wikimedia.org/wikipedia/commons/4/44/Phuyen.png
-- Group: Địa Phương
-- Stream: http://113.161.4.48:8080/phuyen/tv/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Quảng Bình
-- EXTINF: #EXTINF:-1 tvg-id="quangbinh" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/7/75/QBTV_logo_2023.png/revision/latest/scale-to-width-down/1000?cb=20230403102805&path-prefix=vi", Quảng Bình
-- tvg-name: not set
-- tvg-id: quangbinh
-- Logo: https://static.wikia.nocookie.net/logos/images/7/75/QBTV_logo_2023.png/revision/latest/scale-to-width-down/1000?cb=20230403102805&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://ott4.nethubtv.vn/live/quangbinhtv/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Quảng Nam
-- EXTINF: #EXTINF:-1 tvg-id="quangnam" group-title="Địa Phương" tvg-logo="https://img.hplus.com.vn/728x409/banner/2018/06/05/443495-QRT.png", Quảng Nam
-- tvg-name: not set
-- tvg-id: quangnam
-- Logo: https://img.hplus.com.vn/728x409/banner/2018/06/05/443495-QRT.png
-- Group: Địa Phương
-- Stream: https://beta.qrt.vn/hls-live/livepkgr/_definst_/liveevent/livestream.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Quảng Ngãi HD
-- EXTINF: #EXTINF:-1 tvg-id="quangngai" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/6/61/PTQ_Qu%E1%BA%A3ng_Ng%C3%A3i_%282021%2C_c%C3%B3_website%29.png/revision/latest?cb=20230316044204&path-prefix=vi", Quảng Ngãi HD
-- tvg-name: not set
-- tvg-id: quangngai
-- Logo: https://static.wikia.nocookie.net/logos/images/6/61/PTQ_Qu%E1%BA%A3ng_Ng%C3%A3i_%282021%2C_c%C3%B3_website%29.png/revision/latest?cb=20230316044204&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://stream.thingnet.vn/live/smil:PTQ.smil/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: TimeoutError, TimeoutError, TimeoutError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Quảng Ninh 1 HD
-- EXTINF: #EXTINF:-1 tvg-id="quangninh1" group-title="Địa Phương" tvg-logo="https://media.baoquangninh.vn/upload/files/logo/logotrangchu1.png", Quảng Ninh 1 HD
-- tvg-name: not set
-- tvg-id: quangninh1
-- Logo: https://media.baoquangninh.vn/upload/files/logo/logotrangchu1.png
-- Group: Địa Phương
-- Stream: http://103.90.220.236/qtvlive/tv1live.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Quảng Ninh 3 HD
-- EXTINF: #EXTINF:-1 tvg-id="quangninh3" group-title="Địa Phương" tvg-logo="https://webapi.mytv.vn/static/channel/457.png?ver=9", Quảng Ninh 3 HD
-- tvg-name: not set
-- tvg-id: quangninh3
-- Logo: https://webapi.mytv.vn/static/channel/457.png?ver=9
-- Group: Địa Phương
-- Stream: http://103.90.220.236/qtvlive/tv3live.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.399s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## Quảng Trị HD
-- EXTINF: #EXTINF:-1 tvg-id="quangtri" group-title="Địa Phương" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-BaHOxjqXmIVbecKEYZTcOxbXPKEjORVykMomOzMsrQ&s", Quảng Trị HD
-- tvg-name: not set
-- tvg-id: quangtri
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-BaHOxjqXmIVbecKEYZTcOxbXPKEjORVykMomOzMsrQ&s
-- Group: Địa Phương
-- Stream: http://mediatech.vncdn.vn/qrtvlive/tv1live.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Sóc Trăng 1
-- EXTINF: #EXTINF:-1 tvg-id="soctrang" group-title="Địa Phương" tvg-logo="https://soctrangtv.vn/Content/images/stv1.png", Sóc Trăng 1
-- tvg-name: not set
-- tvg-id: soctrang
-- Logo: https://soctrangtv.vn/Content/images/stv1.png
-- Group: Địa Phương
-- Stream: https://pa.thst.vn/hls-live/livepkgr/_definst_/liveevent/livestream.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Sóc Trăng 2
-- EXTINF: #EXTINF:-1 tvg-id="soctrang" group-title="Địa Phương" tvg-logo="https://soctrangtv.vn/Content/images/stv2.png", Sóc Trăng 2
-- tvg-name: not set
-- tvg-id: soctrang
-- Logo: https://soctrangtv.vn/Content/images/stv2.png
-- Group: Địa Phương
-- Stream: https://pa.thst.vn/hls-live/livepkgr/_definst_/liveevent/livestreamstv2.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Sơn La HD
-- EXTINF: #EXTINF:-1 tvg-id="sonla" group-title="Địa Phương" tvg-logo="https://media.sonlatv.vn/upload/files/logo/logo_footer.png", Sơn La HD
-- tvg-name: not set
-- tvg-id: sonla
-- Logo: https://media.sonlatv.vn/upload/files/logo/logo_footer.png
-- Group: Địa Phương
-- Stream: https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.673s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## Tây Ninh HD
-- EXTINF: #EXTINF:-1 tvg-id="tayninh" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_TTV11_Tay_Ninh_TV_25-02-2020.png", Tây Ninh HD
-- tvg-name: not set
-- tvg-id: tayninh
-- Logo: https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_TTV11_Tay_Ninh_TV_25-02-2020.png
-- Group: Địa Phương
-- Stream: http://202.43.109.142:1935/ttv11/tntv/chunklist_w563759063.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Thái Bình HD
-- EXTINF: #EXTINF:-1 tvg-id="thaibinh" group-title="Địa Phương" tvg-logo="https://thaibinhtv.vn/upload/files/image/logo.png", Thái Bình HD
-- tvg-name: not set
-- tvg-id: thaibinh
-- Logo: https://thaibinhtv.vn/upload/files/image/logo.png
-- Group: Địa Phương
-- Stream: https://live.mediatech.vn/live/285fe61ba73072f428d8a626d764222e744/playlist.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Thái Nguyên HD
-- EXTINF: #EXTINF:-1 tvg-id="thainguyen" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Thainguyentv.png", Thái Nguyên HD
-- tvg-name: not set
-- tvg-id: thainguyen
-- Logo: https://upload.wikimedia.org/wikipedia/commons/7/71/Thainguyentv.png
-- Group: Địa Phương
-- Stream: http://103.90.220.236/tntvlive/tv1live.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Thanh Hóa HD
-- EXTINF: #EXTINF:-1 tvg-id="thanhhoa" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/thanhhoa/images/6/6f/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_Thanh_H%C3%B3a_-_TTV.png/revision/latest?cb=20220716191054&path-prefix=vi", Thanh Hóa HD
-- tvg-name: not set
-- tvg-id: thanhhoa
-- Logo: https://static.wikia.nocookie.net/thanhhoa/images/6/6f/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_Thanh_H%C3%B3a_-_TTV.png/revision/latest?cb=20220716191054&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv525&q=sd&pkg=pkg12.hni
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Thừa Thiên Huế
-- EXTINF: #EXTINF:-1 tvg-id="hue" group-title="Địa Phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/e/e1/TRT_logo_2023.png/revision/latest/scale-to-width-down/1000?cb=20231019075920&path-prefix=vi", Thừa Thiên Huế
-- tvg-name: not set
-- tvg-id: hue
-- Logo: https://static.wikia.nocookie.net/logos/images/e/e1/TRT_logo_2023.png/revision/latest/scale-to-width-down/1000?cb=20231019075920&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://live.trt.com.vn/TRT-Online/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Tiền Giang HD
-- EXTINF: #EXTINF:-1 tvg-id="tiengiang" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/2/27/THTG-Logo-2.png", Tiền Giang HD
-- tvg-name: not set
-- tvg-id: tiengiang
-- Logo: https://upload.wikimedia.org/wikipedia/vi/2/27/THTG-Logo-2.png
-- Group: Địa Phương
-- Stream: http://123.25.238.45:1935/live/thtg/playlist.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Trà Vinh HD
-- EXTINF: #EXTINF:-1 tvg-id="travinh" group-title="Địa Phương" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/49/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_Tr%C3%A0_Vinh_-_THTV.svg", Trà Vinh HD
-- tvg-name: not set
-- tvg-id: travinh
-- Logo: https://upload.wikimedia.org/wikipedia/commons/4/49/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_Tr%C3%A0_Vinh_-_THTV.svg
-- Group: Địa Phương
-- Stream: https://60acee235f4d5.streamlock.net/THTV/travinhtv/playlist.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Trà Vinh 2
-- EXTINF: #EXTINF:-1 tvg-id="travinh2"group-title="Địa Phương"tvg-logo="https://static.wikia.nocookie.net/logos/images/3/3e/THTV2_logo_01-09-2022.png/revision/latest/scale-to-width-down/1000?cb=20221017022248&path-prefix=vi", Trà Vinh 2
-- tvg-name: not set
-- tvg-id: travinh2
-- Logo: https://static.wikia.nocookie.net/logos/images/3/3e/THTV2_logo_01-09-2022.png/revision/latest/scale-to-width-down/1000?cb=20221017022248&path-prefix=vi
-- Group: Địa Phương
-- Stream: https://618b88f69e53b.streamlock.net/THTV2/travinhtv2/playlist.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Tuyên Quang HD
-- EXTINF: #EXTINF:-1 tvg-id="tuyenquang" group-title="Địa Phương" tvg-logo="https://tuyenquangtv.vn/file/fb9e3a036ab59c2c016ac3618a0d3aec/fb9e3a036ab59c2c016b2c08c1835d52/062019/TTVchantrang_20190620104114.png", Tuyên Quang HD
-- tvg-name: not set
-- tvg-id: tuyenquang
-- Logo: https://tuyenquangtv.vn/file/fb9e3a036ab59c2c016ac3618a0d3aec/fb9e3a036ab59c2c016b2c08c1835d52/062019/TTVchantrang_20190620104114.png
-- Group: Địa Phương
-- Stream: https://live.tuyenquangtv.vn/hls/ttv.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Vĩnh Phúc HD
-- EXTINF: #EXTINF:-1 tvg-id="vinhphuc" group-title="Địa Phương" tvg-logo="https://img.hplus.com.vn/728x409/banner/2018/06/04/336263-VinhPhuc.png", Vĩnh Phúc HD
-- tvg-name: not set
-- tvg-id: vinhphuc
-- Logo: https://img.hplus.com.vn/728x409/banner/2018/06/04/336263-VinhPhuc.png
-- Group: Địa Phương
-- Stream: http://vinhphuctv.vn:8090/vinhphuclive/web.stream/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Yên Bái HD
-- EXTINF: #EXTINF:-1 tvg-id="yenbai" group-title="Địa Phương" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnKPWpB_nzZRNcVAZIi4Iywl-gnAY5DJ-qgJz5Tzg5Sg&s", Yên Bái HD
-- tvg-name: not set
-- tvg-id: yenbai
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnKPWpB_nzZRNcVAZIi4Iywl-gnAY5DJ-qgJz5Tzg5Sg&s
-- Group: Địa Phương
-- Stream: https://live.yenbaitv.org.vn/hls/livestream.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Japan / HIGH / explicit_country_in_group_title
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VOV TV | Đài Tiếng nói Việt Nam
-- EXTINF: #EXTINF:-1 tvg-id="vovtv" group-title="TRUNG ƯƠNG" tvg-logo="https://i.imgur.com/133s2Sc.png",VOV TV | Đài Tiếng nói Việt Nam
-- tvg-name: not set
-- tvg-id: vovtv
-- Logo: https://i.imgur.com/133s2Sc.png
-- Group: TRUNG ƯƠNG
-- Stream: https://live.mediatech.vn/live/285fbc845578c6641d5a4c40534a0d1864b/playlist.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## ANTV | Truyền hình Công an Nhân Dân
-- EXTINF: #EXTINF:-1 tvg-id="antvhd" group-title="TRUNG ƯƠNG" tvg-logo="https://i.imgur.com/kHZtzZw.png",ANTV | Truyền hình Công an Nhân Dân
-- tvg-name: not set
-- tvg-id: antvhd
-- Logo: https://i.imgur.com/kHZtzZw.png
-- Group: TRUNG ƯƠNG
-- Stream: https://liveh34.vtvcab.vn/hls/ONANTV_CL/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Truyền hình Quốc Hội
-- EXTINF: #EXTINF:-1 tvg-id="quochoi" group-title="TRUNG ƯƠNG" tvg-logo="https://i.imgur.com/G154n6j.png",Truyền hình Quốc Hội
-- tvg-name: not set
-- tvg-id: quochoi
-- Logo: https://i.imgur.com/G154n6j.png
-- Group: TRUNG ƯƠNG
-- Stream: https://liveh12.vtvcab.vn/hls/ONQUOCHOI_CL/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## QPVN HD | Quốc Phòng Việt Nam
-- EXTINF: #EXTINF:-1 tvg-id="qpvnhd" group-title="TRUNG ƯƠNG" tvg-logo="https://i.imgur.com/xtA4AlV.png",QPVN HD | Quốc Phòng Việt Nam
-- tvg-name: not set
-- tvg-id: qpvnhd
-- Logo: https://i.imgur.com/xtA4AlV.png
-- Group: TRUNG ƯƠNG
-- Stream: https://liveh34.vtvcab.vn/hls/ONQUOCPHONG_CL/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## VNews | Thông Tấn Xã Việt Nam
-- EXTINF: #EXTINF:-1 tvg-id="ttxvnhd" group-title="TRUNG ƯƠNG" tvg-logo="https://i.imgur.com/AAWIPHz.png",VNews | Thông Tấn Xã Việt Nam
-- tvg-name: not set
-- tvg-id: ttxvnhd
-- Logo: https://i.imgur.com/AAWIPHz.png
-- Group: TRUNG ƯƠNG
-- Stream: https://liveh34.vtvcab.vn/hls/TTXVN_VNEWS/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Nhân Dân TV
-- EXTINF: #EXTINF:-1 tvg-id="nhandan" group-title="TRUNG ƯƠNG" tvg-logo="https://vthanh.xyz/ic/91.png",Nhân Dân TV
-- tvg-name: not set
-- tvg-id: nhandan
-- Logo: https://vthanh.xyz/ic/91.png
-- Group: TRUNG ƯƠNG
-- Stream: https://liveh34.vtvcab.vn/hls/ONNHANDAN_CL/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: Hannstcott/SunshineTr / UNKNOWN
-- Playlist: https://github.com/Hannstcott/SunshineTr/blob/main/sunshinetv.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## TVRI Sports
-- EXTINF: #EXTINF:-1 tvg-logo="https://2.bp.blogspot.com/-tZGbgfwqWTI/W0__9ckxzLI/AAAAAAAAl24/LHbrC6AHZlkxao2fL8XYssDfvDb8OW0iwCLcBGAs/s1600/tv-sport-channel-logo.png" group-title="Sports", TVRI Sports
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://2.bp.blogspot.com/-tZGbgfwqWTI/W0__9ckxzLI/AAAAAAAAl24/LHbrC6AHZlkxao2fL8XYssDfvDb8OW0iwCLcBGAs/s1600/tv-sport-channel-logo.png
-- Group: Sports
-- Stream: http://wpc.d1627.nucdn.net:80/80D1627/o-tvri/Content/HLS/Live/Channel(TVRI4)/Stream(03)/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: dns_resolution_failed:gaierror, dns_resolution_failed:gaierror, dns_resolution_failed:gaierror
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Mola TV
-- EXTINF: #EXTINF:-1 tvg-logo="https://mola01.koicdn.com/assets-global/images/mola_logo_horizontal.png" group-title="Sports", Mola TV
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://mola01.koicdn.com/assets-global/images/mola_logo_horizontal.png
-- Group: Sports
-- Stream: https://cdn-mxs-01.akamaized.net/Content/HLS/Live/channel(02d97239-cf8c-abac-8549-afd56a0b3924)/06.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## FOX SPORTS 1
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/03/foxsporthd.jpg" group-title="Sports",FOX SPORTS 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/03/foxsporthd.jpg
-- Group: Sports
-- Stream: http://62.210.127.217:8080/WdJsemMHzV/vuSWRd5Vjx/28675?play_token=pC1Dfx6rU7&token=QhVcUhcJRggXUFQABARVBFUEUgBUUQYFVFIBBV9aWlcMDwNWVABTAgFGGURBEkJRAFtpWgVEXlBWVgBUSkAXElxFa1oAQ14QB1EGXgBVEhhDQl9eBEReUlBdAFlVW1NXCRsWQw0FRghbEVkKHkRVTBVTRF0ACjsHABJcAgNAWA9MW1gfRg4KbVEBWAdcAhIOQwcUH0MPFxNHXlsUCg5OQ1teQEEFFQEQDwpACl5KElcOQ1hHEx9GWUcpbENKQAcZTVJaQA0OChAPRkEVEEoSXRJpRFYSEhYGBAlQE0RYQFEbGxZeBRk7UVoKWwNREllbD0UUCUNXRk9HCVoPDxYNE2ZHXVdGWwpHWQhI
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## FOX SPORTS 2
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/03/foxsport2.jpg" group-title="Sports",FOX SPORTS 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/03/foxsport2.jpg
-- Group: Sports
-- Stream: http://62.210.127.217:8080/WdJsemMHzV/vuSWRd5Vjx/28674?play_token=pC1Dfx6rU7&token=QhVcUhcJRggXUFQABARVBFUEUgBUUQYFVFIBBV9aWlcMDwNWVABTAgFGGURBEkJRAFtpWgVEXlBWVgBUSkAXElxFa1oAQ14QB1EGXgBVEhhDQl9eBEReUlBdAFlVW1NXCRsWQw0FRghbEVkKHkRVTBVTRF0ACjsHABJcAgNAWA9MW1gfRg4KbVEBWAdcAhIOQwcUH0MPFxNHXlsUCg5OQ1teQEEFFQEQDwpACl5KElcOQ1hHEx9GWUcpbENKQAcZTVJaQA0OChAPRkEVEEoSXRJpRFYSEhYGBAlQE0RYQFEbGxZeBRk7UVoKWwNREllbD0UUCUNXRk9HCVoPDxYNE2ZHXVdGWwpHWQhI
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## FOX SPORTS 3
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/03/foxsport3.jpg" group-title="Sports",FOX SPORTS 3
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/03/foxsport3.jpg
-- Group: Sports
-- Stream: http://62.210.127.217:8080/WdJsemMHzV/vuSWRd5Vjx/28673?play_token=pC1Dfx6rU7&token=QhVcUhcJRggXUFQABARVBFUEUgBUUQYFVFIBBV9aWlcMDwNWVABTAgFGGURBEkJRAFtpWgVEXlBWVgBUSkAXElxFa1oAQ14QB1EGXgBVEhhDQl9eBEReUlBdAFlVW1NXCRsWQw0FRghbEVkKHkRVTBVTRF0ACjsHABJcAgNAWA9MW1gfRg4KbVEBWAdcAhIOQwcUH0MPFxNHXlsUCg5OQ1teQEEFFQEQDwpACl5KElcOQ1hHEx9GWUcpbENKQAcZTVJaQA0OChAPRkEVEEoSXRJpRFYSEhYGBAlQE0RYQFEbGxZeBRk7UVoKWwNREllbD0UUCUNXRk9HCVoPDxYNE2ZHXVdGWwpHWQhI
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 1
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/48
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 2
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/44
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 3
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 3
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/40
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 4
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 4
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/36
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 5
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 5
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/32
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 6
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 6
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/28
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 7
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 7
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/24
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 8
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 8
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/20
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 9
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 9
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/15
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 10
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 10
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/12
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 11
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 11
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/9
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## beINSport 12
-- EXTINF: #EXTINF:0 tvg-logo="https://macan.live/img/beinar.png" group-title="Sports", beINSport 12
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://macan.live/img/beinar.png
-- Group: Sports
-- Stream: http://195.154.156.28:80/wXQcdtDuYt/zQFbKU48fL/6
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 1
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 1" tvg-name="Bein Sports 1" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/13734_bein1.jpg" group-title="Sports",Bein Sports 1
-- tvg-name: Bein Sports 1
-- tvg-id: Bein Sports 1
-- Logo: http://swiftstreamz.com/SwiftPanel/images/13734_bein1.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport1
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.174s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 2
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 2" tvg-name="Bein Sports 2" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/80440_bein2.jpg" group-title="Sports",Bein Sports 2
-- tvg-name: Bein Sports 2
-- tvg-id: Bein Sports 2
-- Logo: http://swiftstreamz.com/SwiftPanel/images/80440_bein2.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport2
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.149s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 3
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 3" tvg-name="Bein Sports 3" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/63775_bein3.jpg" group-title="Sports",Bein Sports 3
-- tvg-name: Bein Sports 3
-- tvg-id: Bein Sports 3
-- Logo: http://swiftstreamz.com/SwiftPanel/images/63775_bein3.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport3
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.149s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 4
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 4" tvg-name="Bein Sports 4" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/7327_bein4.jpg" group-title="Sports",Bein Sports 4
-- tvg-name: Bein Sports 4
-- tvg-id: Bein Sports 4
-- Logo: http://swiftstreamz.com/SwiftPanel/images/7327_bein4.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport4
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.136s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 5
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 5" tvg-name="Bein Sports 5" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/3620_bein5.jpg" group-title="Sports",Bein Sports 5
-- tvg-name: Bein Sports 5
-- tvg-id: Bein Sports 5
-- Logo: http://swiftstreamz.com/SwiftPanel/images/3620_bein5.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport5
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.148s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 6
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 6" tvg-name="Bein Sports 6" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/99479_bein6.jpg" group-title="Sports",Bein Sports 6
-- tvg-name: Bein Sports 6
-- tvg-id: Bein Sports 6
-- Logo: http://swiftstreamz.com/SwiftPanel/images/99479_bein6.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport6
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.143s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 7
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 7" tvg-name="Bein Sports 7" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/86845_bein7.jpg" group-title="Sports",Bein Sports 7
-- tvg-name: Bein Sports 7
-- tvg-id: Bein Sports 7
-- Logo: http://swiftstreamz.com/SwiftPanel/images/86845_bein7.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport7
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.142s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 8
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 8" tvg-name="Bein Sports 8" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/35475_bein8.jpg" group-title="Sports",Bein Sports 8
-- tvg-name: Bein Sports 8
-- tvg-id: Bein Sports 8
-- Logo: http://swiftstreamz.com/SwiftPanel/images/35475_bein8.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.139s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 9
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 9" tvg-name="Bein Sports 9" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/6184_bein9.jpg" group-title="Sports",Bein Sports 9
-- tvg-name: Bein Sports 9
-- tvg-id: Bein Sports 9
-- Logo: http://swiftstreamz.com/SwiftPanel/images/6184_bein9.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport9
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.138s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 10
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 10" tvg-name="Bein Sports 10" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/12693_bein10.jpg" group-title="Sports",Bein Sports 10
-- tvg-name: Bein Sports 10
-- tvg-id: Bein Sports 10
-- Logo: http://swiftstreamz.com/SwiftPanel/images/12693_bein10.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport10
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.137s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 11
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 11" tvg-name="Bein Sports 11" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/55939_bein11.jpg" group-title="Sports",Bein Sports 11
-- tvg-name: Bein Sports 11
-- tvg-id: Bein Sports 11
-- Logo: http://swiftstreamz.com/SwiftPanel/images/55939_bein11.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport11
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.133s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 12
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 12" tvg-name="Bein Sports 12" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/75926_bein12.jpg" group-title="Sports",Bein Sports 12
-- tvg-name: Bein Sports 12
-- tvg-id: Bein Sports 12
-- Logo: http://swiftstreamz.com/SwiftPanel/images/75926_bein12.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport12
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.148s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 13
-- EXTINF: #EXTINF:-1 tvg-id="Bein Sports 13" tvg-name="Bein Sports 13" tvg-logo="http://swiftstreamz.com/SwiftPanel/images/13951_bein13.jpg" group-title="Sports",Bein Sports 13
-- tvg-name: Bein Sports 13
-- tvg-id: Bein Sports 13
-- Logo: http://swiftstreamz.com/SwiftPanel/images/13951_bein13.jpg
-- Group: Sports
-- Stream: http://livetv.grabdeal.xyz/beinsport13
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.144s
-- Probe results: unexpected_text_content_type, unexpected_text_content_type, unexpected_text_content_type
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## EUROSPORTS 1
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://s32.postimg.cc/5coedna8l/EUROSPOPRT.png",EUROSPORTS 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://s32.postimg.cc/5coedna8l/EUROSPOPRT.png
-- Group: Sports
-- Stream: http://cdn1.stbconnect.com:25461/SFRa5oBeKo/l34i9fX1MI/871
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## EUROSPORTS 2
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://s32.postimg.cc/5coedna8l/EUROSPOPRT.png",EUROSPORTS 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://s32.postimg.cc/5coedna8l/EUROSPOPRT.png
-- Group: Sports
-- Stream: http://cdn1.stbconnect.com:25461/SFRa5oBeKo/l34i9fX1MI/870
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Arena Sport 1
-- EXTINF: #EXTINF:-1 tvg-logo=" " group-title="Sports", Arena Sport 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo:  
-- Group: Sports
-- Stream: http://cdn1.stbconnect.com:25461/live/SFRa5oBeKo/l34i9fX1MI/898.m3u8?checkedby
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Arena Sport 2
-- EXTINF: #EXTINF:-1 tvg-logo=" " group-title="Sports", Arena Sport 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo:  
-- Group: Sports
-- Stream: http://cdn1.stbconnect.com:25461/live/SFRa5oBeKo/l34i9fX1MI/897.m3u8?checkedby
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Arena Sport 3
-- EXTINF: #EXTINF:-1 tvg-logo=" " group-title="Sports", Arena Sport 3
-- tvg-name: not set
-- tvg-id: not set
-- Logo:  
-- Group: Sports
-- Stream: http://cdn1.stbconnect.com:25461/live/SFRa5oBeKo/l34i9fX1MI/896.m3u8?checkedby
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Arena Sport 4
-- EXTINF: #EXTINF:-1 tvg-logo=" " group-title="Sports", Arena Sport 4
-- tvg-name: not set
-- tvg-id: not set
-- Logo:  
-- Group: Sports
-- Stream: http://cdn1.stbconnect.com:25461/live/SFRa5oBeKo/l34i9fX1MI/895.m3u8?checkedby
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein 1
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.useetv.com/assets/images/channel/logo_bein1_big1.png" group-title="SPORTS (USEETV)", Bein 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.useetv.com/assets/images/channel/logo_bein1_big1.png
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_epl1_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein 2
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.useetv.com/assets/images/channel/logo_bein2_big1.png" group-title="SPORTS (USEETV)", Bein 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.useetv.com/assets/images/channel/logo_bein2_big1.png
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Fox Sport 1
-- EXTINF: #EXTINF: -1 tvg-logo="https://ms-f7-sites-01-cdn.azureedge.net/docs/stories/fox-sports/resources/d6b9eb9c-6edd-479f-9f47-a45eec3a5e37/1108212332004208271" group-title="SPORTS (USEETV)", Fox Sport 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://ms-f7-sites-01-cdn.azureedge.net/docs/stories/fox-sports/resources/d6b9eb9c-6edd-479f-9f47-a45eec3a5e37/1108212332004208271
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_foxsport_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Fox Sport 2
-- EXTINF: #EXTINF: -1 tvg-logo="https://ms-f7-sites-01-cdn.azureedge.net/docs/stories/fox-sports/resources/d6b9eb9c-6edd-479f-9f47-a45eec3a5e37/1108212332004208271" group-title="SPORTS (USEETV)", Fox Sport 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://ms-f7-sites-01-cdn.azureedge.net/docs/stories/fox-sports/resources/d6b9eb9c-6edd-479f-9f47-a45eec3a5e37/1108212332004208271
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_FoxSport2_TH_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Fox Sport 3
-- EXTINF: #EXTINF: -1 tvg-logo="https://ms-f7-sites-01-cdn.azureedge.net/docs/stories/fox-sports/resources/d6b9eb9c-6edd-479f-9f47-a45eec3a5e37/1108212332004208271" group-title="SPORTS (USEETV)", Fox Sport 3
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://ms-f7-sites-01-cdn.azureedge.net/docs/stories/fox-sports/resources/d6b9eb9c-6edd-479f-9f47-a45eec3a5e37/1108212332004208271
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_FoxSport3_TH_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Premier 1
-- EXTINF: #EXTINF: -1 tvg-logo="https://cms.dmpcdn.com/livetv/2019/07/31/31682adb-c504-409d-b2ea-d43245491a9a_320.png" group-title="SPORTS (USEETV)", True Premier 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://cms.dmpcdn.com/livetv/2019/07/31/31682adb-c504-409d-b2ea-d43245491a9a_320.png
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_PremierHD1_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Premier 2
-- EXTINF: #EXTINF: -1 tvg-logo="https://cms.dmpcdn.com/livetv/2019/07/31/afc53720-a686-4376-8ab3-a910f1821c0e_original.png" group-title="SPORTS (USEETV)", True Premier 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://cms.dmpcdn.com/livetv/2019/07/31/afc53720-a686-4376-8ab3-a910f1821c0e_original.png
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_PremierHD2_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Premier 3
-- EXTINF: #EXTINF: -1 tvg-logo="https://cms.dmpcdn.com/livetv/2019/07/31/d777c947-a608-4d84-b61a-3d1d04d05ba0_320.png" group-title="SPORTS (USEETV)", True Premier 3
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://cms.dmpcdn.com/livetv/2019/07/31/d777c947-a608-4d84-b61a-3d1d04d05ba0_320.png
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_PremierHD3_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Premier 4
-- EXTINF: #EXTINF: -1 tvg-logo="https://cms.dmpcdn.com/livetv/2019/07/31/75919016-2ada-45ac-8ed5-5ba134c439a9_320.png" group-title="SPORTS (USEETV)", True Premier 4
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://cms.dmpcdn.com/livetv/2019/07/31/75919016-2ada-45ac-8ed5-5ba134c439a9_320.png
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_PremierHD4_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## BT Sport 1
-- EXTINF: #EXTINF: -1 tvg-logo="https://png.pngitem.com/pimgs/s/396-3960747_bt-sport-broadcasts-42-premie-bt-sport-tv.png" group-title="SPORTS (USEETV)", BT Sport 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://png.pngitem.com/pimgs/s/396-3960747_bt-sport-broadcasts-42-premie-bt-sport-tv.png
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_BTSPORTHD_1_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## BT Sport 2
-- EXTINF: #EXTINF: -1 tvg-logo="https://png.pngitem.com/pimgs/s/396-3960747_bt-sport-broadcasts-42-premie-bt-sport-tv.png" group-title="SPORTS (USEETV)", BT Sport 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://png.pngitem.com/pimgs/s/396-3960747_bt-sport-broadcasts-42-premie-bt-sport-tv.png
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_BTSPORTHD_2_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## NBA
-- EXTINF: #EXTINF: -1 tvg-logo="https://seeklogo.com/images/N/nba-tv-logo-585DF08BF0-seeklogo.com.png" group-title="SPORTS (USEETV)", NBA
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://seeklogo.com/images/N/nba-tv-logo-585DF08BF0-seeklogo.com.png
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_nbahd_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Sport TV 1
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/hd-sporttv1.jpg" group-title="SPORTS (USEETV)", Sport TV 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/hd-sporttv1.jpg
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_SPORTTV_1_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Sport TV 2
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/hd-sporttv2.jpg" group-title="SPORTS (USEETV)", Sport TV 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/hd-sporttv2.jpg
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_SPORTTV_2_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Sport TV 3
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/hd-sporttv3.jpg" group-title="SPORTS (USEETV)", Sport TV 3
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/hd-sporttv3.jpg
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_SPORTTV_3_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Sport TV 4
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/hd-sporttv4.jpg" group-title="SPORTS (USEETV)", Sport TV 4
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/hd-sporttv4.jpg
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_SPORTTV_4_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Sport TV 5
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/hd-sporttv5.jpg" group-title="SPORTS (USEETV)", Sport TV 5
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/hd-sporttv5.jpg
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_SPORTTV_5_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Golf Channel
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/hd-golf.png" group-title="SPORTS (USEETV)", Golf Channel
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/hd-golf.png
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_golfhd_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Tennis HD
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/hd-tennis.png" group-title="SPORTS (USEETV)", True Tennis HD
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/hd-tennis.png
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_TennisHD_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Sport 1
-- EXTINF: #EXTINF: -1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU" group-title="SPORTS (USEETV)", True Sport 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_2sporthd1_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Sport 2
-- EXTINF: #EXTINF: -1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU" group-title="SPORTS (USEETV)", True Sport 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_2sporthd2_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Sport 3
-- EXTINF: #EXTINF: -1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU" group-title="SPORTS (USEETV)", True Sport 3
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_2sporthd3_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Sport 4
-- EXTINF: #EXTINF: -1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU" group-title="SPORTS (USEETV)", True Sport 4
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_2sporthd4_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Sport 5
-- EXTINF: #EXTINF: -1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU" group-title="SPORTS (USEETV)", True Sport 5
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_sport5_480p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Sport 6
-- EXTINF: #EXTINF: -1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU" group-title="SPORTS (USEETV)", True Sport 6
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_sport6_480p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## True Sport 7
-- EXTINF: #EXTINF: -1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU" group-title="SPORTS (USEETV)", True Sport 7
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7ec3pQoteZTGuErqYKzauAv1Or9QhudDgYw&usqp=CAU
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_sport7_480p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Chelsea TV
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/uk-chelseatv.jpg" group-title="SPORTS (USEETV)", Chelsea TV
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/uk-chelseatv.jpg
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_ChelseaTV_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## MU TV
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/uk-mutv.jpg" group-title="SPORTS (USEETV)", MU TV
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/uk-mutv.jpg
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_MUTV_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## LFC TV
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/uk-liverpool.jpg" group-title="SPORTS (USEETV)", LFC TV
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/uk-liverpool.jpg
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_lfctv_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## WWE TV
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/hd-wwe.jpg" group-title="SPORTS (USEETV)", WWE TV
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/hd-wwe.jpg
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_WWE_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## EURO Sports 1
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/uk-eurosport1.jpg" group-title="SPORTS (USEETV)", EURO Sports 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/uk-eurosport1.jpg
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_EUROHD1_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## EURO Sports 2
-- EXTINF: #EXTINF: -1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/uk-eurosport2.jpg" group-title="SPORTS (USEETV)", EURO Sports 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/uk-eurosport2.jpg
-- Group: SPORTS (USEETV)
-- Stream: https://www.livedoomovies.com/02_EUROHD2_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## EUROSPORT 4K-1
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-3600&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.532s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-2
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-7200&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.664s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-3
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-3
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-10800&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.519s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-4
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-4
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-14400&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.57s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-5
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-5
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-18000&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.485s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-6
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-6
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-21600&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.179s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-7
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-7
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-25200&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.235s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-8
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-8
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-28800&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.189s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-9
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-9
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-32400&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.235s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-10
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-10
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-36000&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.255s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-11
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-11
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-39600&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.093s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-12
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-12
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-43200&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.158s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-13
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-13
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-46800&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.196s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-14
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-14
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-50400&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.219s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-15
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-15
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-54000&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.202s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-16
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-16
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-57600&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.134s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-17
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-17
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-61200&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.248s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-18
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-18
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-64800&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.145s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-19
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-19
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-68400&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.119s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-20
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-20
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-72000&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.18s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-21
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-21
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-75600&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.127s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-22
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-22
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-79200&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.157s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-23
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-23
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-82800&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.14s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-24
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-24
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-86400&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.13s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-25
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-25
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-90000&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.225s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-26
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-26
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-93600&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.213s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-27
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-27
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-97200&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.147s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-28
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-28
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-100800&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.3s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-29
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-29
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-104400&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.191s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-30
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-30
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-108000&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.154s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-31
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-31
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-111600&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.123s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-32
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-32
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-115200&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.209s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-33
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-33
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-118800&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.196s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-34
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-34
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-122400&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.165s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-35
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-35
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-126000&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.181s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-36
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-36
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-129600&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.218s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-37
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-37
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-133200&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.194s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-38
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-38
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-136800&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.196s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-39
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-39
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-140400&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.205s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-40
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-40
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-144000&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.19s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## EUROSPORT 4K-41
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg" group-title="Sports",EUROSPORT 4K-41
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.infosat.de/sites/default/files/styles/580x390/adaptive-image/public/news/Eurosport4K_655440_0.jpg
-- Group: Sports
-- Stream: http://zabava-htlive.cdn.ngenix.net/hls/CH_EUROSPORT4K_HLS/bw6000000/variant.m3u8?version=2&offset=-147600&checkedby
-- Tier: STRONG (3/3 passed)
-- Average latency: 1.201s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## Premier Football HD 1
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/07/true-epl-1.jpg" group-title="Sports",Premier Football HD 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/07/true-epl-1.jpg
-- Group: Sports
-- Stream: http://203.150.107.30:8081/tested2iptv/core101/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Premier Football HD 2
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/07/true-epl-2.jpg" group-title="Sports",Premier Football HD 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/07/true-epl-2.jpg
-- Group: Sports
-- Stream: http://203.150.107.30:8081/tested2iptv/core102/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Premier Football HD 3
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/07/true-epl-3.jpg" group-title="Sports",Premier Football HD 3
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/07/true-epl-3.jpg
-- Group: Sports
-- Stream: http://203.150.107.30:8081/tested2iptv/core103/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Premier Football HD 4
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/07/true-epl-4.jpg" group-title="Sports",Premier Football HD 4
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/07/true-epl-4.jpg
-- Group: Sports
-- Stream: http://203.150.107.30:8081/tested2iptv/core104/playlist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## TrueSport HD 1
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/03/truesportshd.jpg" group-title="Sports",TrueSport HD 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/03/truesportshd.jpg
-- Group: Sports
-- Stream: https://www.livedoomovies.com/02_2sporthd1_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## TrueSport HD 2
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/03/truesportshd2.jpg" group-title="Sports",TrueSport HD 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/03/truesportshd2.jpg
-- Group: Sports
-- Stream: https://www.livedoomovies.com/02_2sporthd2_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## TrueSport HD 3
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/03/truesportshd3.jpg" group-title="Sports",TrueSport HD 3
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/03/truesportshd3.jpg
-- Group: Sports
-- Stream: https://www.livedoomovies.com/02_2sporthd3_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## TrueSport HD 4
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.doomovie-hd.com/assets/img/ch_logo/hd-tsport4.png" group-title="Sports",TrueSport HD 4
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.doomovie-hd.com/assets/img/ch_logo/hd-tsport4.png
-- Group: Sports
-- Stream: https://www.livedoomovies.com/02_2sporthd4_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## TrueSport 2
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/03/truesports2.jpg" group-title="Sports",TrueSport 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/03/truesports2.jpg
-- Group: Sports
-- Stream: https://www.livedoomovies.com/02_sport2_480p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## TrueSport 5
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/03/truesports5.jpg" group-title="Sports",TrueSport 5
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/03/truesports5.jpg
-- Group: Sports
-- Stream: https://www.livedoomovies.com//02_sport5_480p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 1
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/08/ar-bein1.jpg" group-title="Sports",Bein Sports 1
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/08/ar-bein1.jpg
-- Group: Sports
-- Stream: https://www.livedoomovies.com/02_epl1_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Bein Sports 2
-- EXTINF: #EXTINF:-1 tvg-logo="https://www.we-play.tv/wp-content/uploads/2019/08/ar-bein2.jpg" group-title="Sports",Bein Sports 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://www.we-play.tv/wp-content/uploads/2019/08/ar-bein2.jpg
-- Group: Sports
-- Stream: https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## BT SPORT 1 HD
-- EXTINF: #EXTINF:-1 tvg-logo="https://d11p0alxbet5ud.cloudfront.net/Pictures/480xany/9/0/4/1296904_btsportimage2_13474.jpg" group-title="Sports",BT SPORT 1 HD
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://d11p0alxbet5ud.cloudfront.net/Pictures/480xany/9/0/4/1296904_btsportimage2_13474.jpg
-- Group: Sports
-- Stream: https://www.livedoomovies.com/02_BTSPORTHD_1_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## BT SPORT 2 HD
-- EXTINF: #EXTINF:-1 tvg-logo="https://d11p0alxbet5ud.cloudfront.net/Pictures/480xany/9/0/4/1296904_btsportimage2_13474.jpg" group-title="Sports",BT SPORT 2 HD
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://d11p0alxbet5ud.cloudfront.net/Pictures/480xany/9/0/4/1296904_btsportimage2_13474.jpg
-- Group: Sports
-- Stream: https://www.livedoomovies.com/02_BTSPORTHD_2_720p/chunklist.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Varzesh TV
-- EXTINF: #EXTINF:-1  tvg-logo="1" group-title="Sports",Varzesh TV
-- tvg-name: not set
-- tvg-id: not set
-- Logo: 1
-- Group: Sports
-- Stream: http://51.158.66.44/hls/stream.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Varzesh TV 2
-- EXTINF: #EXTINF:-1  tvg-logo="1" group-title="Sports",Varzesh TV 2
-- tvg-name: not set
-- tvg-id: not set
-- Logo: 1
-- Group: Sports
-- Stream: http://51.158.176.190/hls/stream.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Varzesh TV 3
-- EXTINF: #EXTINF:-1  tvg-logo="1" group-title="Sports",Varzesh TV 3
-- tvg-name: not set
-- tvg-id: not set
-- Logo: 1
-- Group: Sports
-- Stream: http://51.15.236.137/hls/stream.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## Varzesh TV 4
-- EXTINF: #EXTINF:-1  tvg-logo="1" group-title="Sports",Varzesh TV 4
-- tvg-name: not set
-- tvg-id: not set
-- Logo: 1
-- Group: Sports
-- Stream: http://163.172.138.186/hls/stream.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Unclassified / LOW / insufficient_country_metadata
-- Repository/license: ajonx/Ambyar-TV / UNKNOWN
-- Playlist: https://github.com/ajonx/Ambyar-TV/blob/master/Sports.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## Welcome to PlayZ TV
 - EXTINF: #EXTINF:-1 tvg-name="Welcome to PlayZ TV" group-title="Welcome to PlayZ TV | New App" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyniKyW9pUz1OKx5bgzLASwGVSuP0e7hX9FxVMTJMHxhu8X0tpucgSplBZgM8pCYrJJH0P2_dTC1-wzp4mMUU4sKnOzghGPCwWdbYOOa4jTyhpr7ydNj-UK-bc56IMsk2H3WZJ-SzSZIk0dTpyABCFR2_zjC2_c86W1pv7odFBT_Y-hyJs62g-3zCJkPGd/s1024/1000398131.png",Welcome to PlayZ TV
@@ -5656,7 +93,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: BANGLA
 - Stream: https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.409s
+- Average latency: 0.353s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -5832,7 +269,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.207s
+- Average latency: 0.217s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6712,7 +1149,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.295s
+- Average latency: 0.282s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6792,7 +1229,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.067s
+- Average latency: 0.05s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6808,7 +1245,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.08s
+- Average latency: 0.042s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6840,7 +1277,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://tvsen6.aynaott.com/SportsGrid/index.m3u8?e=1784102516&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=805223f37eb8e43994f002e68e736eea
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.657s
+- Average latency: 0.757s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6856,7 +1293,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.14s
+- Average latency: 0.178s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6920,7 +1357,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.225s
+- Average latency: 0.215s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -6952,7 +1389,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.495s
+- Average latency: 0.262s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7032,7 +1469,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.564s
+- Average latency: 0.978s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7064,7 +1501,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.626s
+- Average latency: 0.556s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7080,8 +1517,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.204s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Average latency: 0.14s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_and_child_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -7096,7 +1533,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.204s
+- Average latency: 0.157s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7112,7 +1549,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.253s
+- Average latency: 0.207s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7160,7 +1597,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8?e=1784102529&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ae32567acc583949116a1ea5f4410044
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.643s
+- Average latency: 0.763s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7352,7 +1789,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.294s
+- Average latency: 0.499s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7384,7 +1821,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://tvsen6.aynaott.com/bloombergtv/index.m3u8?e=1784102539&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=f3fc3aaf7592e99b0e130d2c47373099
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.64s
+- Average latency: 0.777s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7448,7 +1885,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://tvsen6.aynaott.com/AbcNews/index.m3u8?e=1784102541&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=52b8ba78cc6aa66f187f91e92fe8f52c
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.647s
+- Average latency: 0.769s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7480,7 +1917,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://tvsen5.aynaott.com/skynews/index.m3u8?e=1784102543&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=adcd9273f21cb19a982ad314a5367a29
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.655s
+- Average latency: 0.772s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: UK / MEDIUM / curated_exact_channel_identity
@@ -7527,9 +1964,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/d969a37a7e1bbd49449ae092d34f0549
 - Group: News
 - Stream: https://tvsen6.aynaott.com/xfJ3PuYS/index.m3u8?e=1784102545&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=dbc117649b51bf27bb2048647c01a038
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.435s
-- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.775s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -7576,7 +2013,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://247wlive.foxweather.com/stream/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.285s
+- Average latency: 0.381s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7593,7 +2030,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Stream: https://tv-trtworld.medya.trt.com.tr/master.m3u8
 - Tier: UNCERTAIN (0/3 passed)
 - Average latency: 0.0s
-- Probe results: InvalidURL, InvalidURL, InvalidURL
+- Probe results: response_too_large, response_too_large, response_too_large
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -7624,7 +2061,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.057s
+- Average latency: 0.274s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7656,7 +2093,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.327s
+- Average latency: 0.188s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7672,7 +2109,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.125s
+- Average latency: 0.096s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7688,7 +2125,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.134s
+- Average latency: 0.058s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7736,7 +2173,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.658s
+- Average latency: 0.545s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7751,14 +2188,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/947715e0a22f16ac21805073ce6eb0b6
 - Group: News
 - Stream: https://tvsen6.aynaott.com/faGd3tuq/index.m3u8?e=1784102553&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=8133079644fb0609090a409e519aaa73
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.518s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Hindi Khabar
 - EXTINF: #EXTINF:-1 tvg-id="963a3050-6e3b-4de0-a945-bf075677b685" tvg-name="Hindi Khabar" tvg-logo="https://s3.aynaott.com/storage/d3943796d7fe5962ca5385b656682b1a" group-title="News",Hindi Khabar
@@ -7784,7 +2221,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://feeds.intoday.in/hltapps/api/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.235s
+- Average latency: 0.286s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7800,7 +2237,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://tvsen6.aynaott.com/TaVfw58T/index.m3u8?e=1784102555&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=48799eef4dce6bc5c63337d0e5a2312c
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.645s
+- Average latency: 0.767s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7832,7 +2269,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: News
 - Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.226s
+- Average latency: 0.119s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -7863,14 +2300,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/4ec06dcab54cbbf5b204f797555e6b31
 - Group: News
 - Stream: https://tvsen6.aynaott.com/H5aeGVSj/index.m3u8?e=1784102558&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d854e648379933601524b35077263247
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.509s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Channel I
 - EXTINF: #EXTINF:-1 tvg-id="20714fd4-dc3c-46d6-924f-3038d61f027c" tvg-name="Channel I" tvg-logo="https://s3.aynaott.com/storage/8e998f20a9cc52cb8eb1f52a5bf38204" group-title="Bangla",Channel I
@@ -7991,9 +2428,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/76717b7a598a30815a1bdb16ecd3af6c
 - Group: Bangla
 - Stream: https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=89a6bfdee0a7ecb358080b2c44f18b41
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.655s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.513s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -8104,7 +2541,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Bangla
 - Stream: https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.648s
+- Average latency: 0.777s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8344,7 +2781,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Bangla
 - Stream: https://vods2.aynaott.com/gseriesDrama/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.673s
+- Average latency: 0.771s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8359,9 +2796,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/342b1a51814ed9946fe36ac4999d82a2
 - Group: Bangla
 - Stream: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.252s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.228s
+- Probe results: hls_manifest_child_and_segment_pass, http_500, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -8391,14 +2828,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/6d1aaa03b84a69992940873fc11af8fc
 - Group: Bangla
 - Stream: https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
-- Tier: UNCERTAIN (1/3 passed)
-- Average latency: 0.424s
-- Probe results: URLError, hls_manifest_child_and_segment_pass, URLError
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.23s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Cartoon Network
 - EXTINF: #EXTINF:-1 tvg-id="e73ffada-f80a-4c23-9bd8-76142e41c389" tvg-name="Cartoon Network" tvg-logo="https://s3.aynaott.com/storage/a89142109d049ae325fd1681b50bfffb" group-title="Kids",Cartoon Network
@@ -8439,9 +2876,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/a130687320f6b07db4bc3729b9d5e96e
 - Group: Kids
 - Stream: https://tvsen5.aynaott.com/nicktoons/index.m3u8?e=1784102580&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=8eaa14af29c832e9b2b22399a5dfd762
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.655s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.523s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -8456,7 +2893,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://tvsen5.aynaott.com/nickjr/index.m3u8?e=1784102581&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=1a9cf0bc5e79f08de29d345545216d31
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.659s
+- Average latency: 0.775s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8568,7 +3005,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.351s
+- Average latency: 0.182s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8600,7 +3037,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://s.emisoras.tv:8081/diostevekids/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.359s
+- Average latency: 0.272s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8616,7 +3053,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://tvsen6.aynaott.com/MoonbugKids/index.m3u8?e=1784102587&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=bb483e4de44847e04d2d1fbbf8098cd7
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.645s
+- Average latency: 0.753s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8632,7 +3069,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://tvsen6.aynaott.com/3abnkids/index.m3u8?e=1784102588&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=3a88dd05abf3d2a88da7c3754b99c5e6
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.641s
+- Average latency: 0.771s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8648,7 +3085,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Kids
 - Stream: https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
 - Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.203s
+- Average latency: 0.107s
 - Probe results: hls_playlist_has_no_child, hls_playlist_has_no_child, hls_playlist_has_no_child
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: USA / MEDIUM / curated_exact_channel_identity
@@ -8712,8 +3149,8 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8?e=1784102591&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=6ff3e5a92d4d71f3fc281780d3831c05
 - Tier: WEAK (2/3 passed)
-- Average latency: 0.435s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Average latency: 0.504s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -8743,9 +3180,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/9d0cda929d2a459842a85cce47442776
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/hKrngve2/index.m3u8?e=1784102592&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=c2995b4981869497cd8659e3a739f2d1
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.649s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.517s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -8760,7 +3197,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/FsD43fcG/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=5da1770fba3540984206a834fafb382a
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.646s
+- Average latency: 0.772s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8775,9 +3212,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/e92e9e2fb70909f3dd30a8d89e644119
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/55xNrLdf/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=bdf9e0d52656d2f220337254a719a208
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.43s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.764s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -8792,7 +3229,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/U8SSRsqP/index.m3u8?e=1784102594&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e51e1a1419a8e13a78b319b915184125
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.664s
+- Average latency: 0.764s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8839,9 +3276,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/5e07d993dda4763f4c35125fb9734e72
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/3PjZZahm/index.m3u8?e=1784102596&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=92ddc6a5821e135aef133dbd8b8b6fc7
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.654s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.514s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -8872,7 +3309,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8?e=1784102597&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=18f202477e23fba0f1d6d5e94ac5c4f3
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.642s
+- Average latency: 0.769s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8887,9 +3324,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084
 - Group: Hindi
 - Stream: https://vods2.aynaott.com/hindimovies/index.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.439s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.775s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -8904,7 +3341,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Hindi
 - Stream: https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8?e=1784102598&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a7992b8a768b673dd9befef8df89c6e8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.649s
+- Average latency: 0.773s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8920,7 +3357,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.552s
+- Average latency: 0.752s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8936,7 +3373,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.355s
+- Average latency: 0.168s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8952,7 +3389,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.094s
+- Average latency: 0.097s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -8967,14 +3404,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/14a329b450239b9a4beaa4953c33367b
 - Group: English
 - Stream: https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.156s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## CGTN Docu
 - EXTINF: #EXTINF:-1 tvg-id="8077a601-7b7f-4e58-88bd-7370c25d7001" tvg-name="CGTN Docu" tvg-logo="https://s3.aynaott.com/storage/319020b844885cbabcd34e3f2f84d283" group-title="English",CGTN Docu
@@ -9000,7 +3437,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://korhls.persiana.live/hls/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.634s
+- Average latency: 0.481s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9016,7 +3453,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.458s
+- Average latency: 0.32s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9032,7 +3469,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://tvsen6.aynaott.com/axs/index.m3u8?e=1784102603&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=5b48c4a7bd1890ccb2bba27e4471f1db
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.641s
+- Average latency: 0.769s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9048,7 +3485,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.214s
+- Average latency: 0.034s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9064,7 +3501,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 2.128s
+- Average latency: 1.041s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9080,7 +3517,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.207s
+- Average latency: 0.38s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9096,7 +3533,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.132s
+- Average latency: 0.37s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9112,7 +3549,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://ptravelhls.persiana.live/hls/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.498s
+- Average latency: 0.476s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9128,7 +3565,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.3s
+- Average latency: 0.199s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9160,7 +3597,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.804s
+- Average latency: 0.542s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9176,7 +3613,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.166s
+- Average latency: 0.039s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9192,7 +3629,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://tvsen6.aynaott.com/mtv/index.m3u8?e=1784102610&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=b99f4b905260714794250d1410a936a2
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.644s
+- Average latency: 0.762s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9239,9 +3676,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/2dce8297266bbc9c235c27119f914e1b
 - Group: English
 - Stream: https://tvsen6.aynaott.com/natgeo/index.m3u8?e=1784102611&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=be23b688e0d8482e77b3a038a220a900
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.651s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.508s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -9416,7 +3853,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://tvsen6.aynaott.com/ytv/index.m3u8?e=1784102618&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=984e9148885e8c2f8cc1fbbf456eaa27
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.647s
+- Average latency: 0.761s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9544,7 +3981,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: English
 - Stream: https://tvsen6.aynaott.com/RDSSocialTV/index.m3u8?e=1784102624&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=1ac300264468f2f6fe391b1cac109e95
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.652s
+- Average latency: 0.761s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9559,14 +3996,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/73820738ff3902737f987eb34612b26d
 - Group: English
 - Stream: https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.135s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, InvalidURL
+- Tier: UNCERTAIN (1/3 passed)
+- Average latency: 0.067s
+- Probe results: hls_manifest_child_and_segment_pass, InvalidURL, InvalidURL
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## TAQBEER
 - EXTINF: #EXTINF:-1 tvg-id="8846b2aa-7f7f-4d5e-965e-42bed0fdf092" tvg-name="TAQBEER" tvg-logo="https://s3.aynaott.com/storage/5b8848e0ec2d5cd133fadef42317dec5" group-title="Religious",TAQBEER
@@ -9688,7 +4125,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Weather
 - Stream: https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.507s
+- Average latency: 0.474s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9703,14 +4140,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/80424ce0682e14e7d51e28de33d5f380
 - Group: Music
 - Stream: https://tvsen6.aynaott.com/hT5jHczt/index.m3u8?e=1784102630&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36c90e8e5a1cee8374378d93fb7c4971
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.759s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## Geo ENT
 - EXTINF: #EXTINF:-1 tvg-id="edc93090-78ee-4af8-9d81-8c4a70ae632d" tvg-name="Geo ENT" tvg-logo="https://s3.aynaott.com/storage/e0d54d73e6b9cf211cd760650467e596" group-title="Urdhu",Geo ENT
@@ -9736,7 +4173,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Indian Bangla
 - Stream: https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8?e=1784102631&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=98108f8c82a0dc91e30e52fe77713a09
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.648s
+- Average latency: 0.781s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9768,7 +4205,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Indian Bangla
 - Stream: https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.639s
+- Average latency: 0.578s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9800,7 +4237,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Indian Bangla
 - Stream: https://tvsen6.aynaott.com/kolkatatv/index.m3u8?e=1784102634&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7dd61eff112afc871fa5ff030faacde9
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.644s
+- Average latency: 0.764s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9831,14 +4268,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1
 - Group: Indian Bangla
 - Stream: https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.2s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
 ## R Plus Gold
 - EXTINF: #EXTINF:-1 tvg-id="28d6e51f-2e35-4c83-9f18-3cf2b8ad1b77" tvg-name="R Plus Gold" tvg-logo="https://s3.aynaott.com/storage/5a7f80e9417b452051a0e75db768e796" group-title="Indian Bangla",R Plus Gold
@@ -9880,7 +4317,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Indian Bangla
 - Stream: https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.688s
+- Average latency: 0.785s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9896,7 +4333,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Indian Bangla
 - Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.149s
+- Average latency: 0.225s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9912,7 +4349,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Indian Bangla
 - Stream: https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.316s
+- Average latency: 0.257s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -9944,7 +4381,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Radio
 - Stream: https://stream.spicefmbd.com/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.754s
+- Average latency: 0.789s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10008,7 +4445,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Radio
 - Stream: http://stream.spicefmbd.com/stream.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.462s
+- Average latency: 0.516s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10040,7 +4477,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Radio
 - Stream: https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.916s
+- Average latency: 0.434s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10151,9 +4588,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://s3.aynaott.com/storage/7d20b575edc4e4b5276faa8c246e72a4
 - Group: Cricket
 - Stream: https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8?e=1784102657&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=46102f1b8150e3d7fda5eb1ee9ffd94e
-- Tier: WEAK (2/3 passed)
-- Average latency: 0.433s
-- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.765s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -10216,7 +4653,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Unknown
 - Stream: https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.309s
+- Average latency: 0.322s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10232,7 +4669,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Unknown
 - Stream: https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.39s
+- Average latency: 0.338s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10248,7 +4685,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Unknown
 - Stream: https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.865s
+- Average latency: 0.764s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10264,7 +4701,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Unknown
 - Stream: https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.798s
+- Average latency: 0.993s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10312,7 +4749,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.103s
+- Average latency: 0.06s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10328,7 +4765,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.151s
+- Average latency: 0.044s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10344,7 +4781,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://hncfree-samsungau.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.171s
+- Average latency: 0.062s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10360,7 +4797,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: India
 - Stream: http://premimum.online:80/live/jen12345/jen54321/98854.ts
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.118s
+- Average latency: 0.12s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: India / HIGH / explicit_country_in_group_title
@@ -10376,7 +4813,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Sports
 - Stream: https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.352s
+- Average latency: 0.155s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10392,7 +4829,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: India
 - Stream: http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.274s
+- Average latency: 0.177s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: India / HIGH / explicit_country_in_group_title
@@ -10424,7 +4861,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Others
 - Stream: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.103s
+- Average latency: 0.175s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10440,7 +4877,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Music
 - Stream: http://146.59.253.52:8080/hindihitshd/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.295s
+- Average latency: 0.304s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10456,7 +4893,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: India
 - Stream: https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.307s
+- Average latency: 0.338s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: India / HIGH / explicit_country_in_group_title
@@ -10472,7 +4909,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Music
 - Stream: http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.62s
+- Average latency: 0.633s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10487,9 +4924,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: not set
 - Group: Sports
 - Stream: https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.649s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.515s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -10504,7 +4941,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Music
 - Stream: https://30a-tv.com/music.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.734s
+- Average latency: 0.581s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10520,7 +4957,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Radio
 - Stream: https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.15s
+- Average latency: 1.167s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -10535,9 +4972,9 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: not set
 - Group: Kids
 - Stream: https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.694s
-- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.528s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, http_404
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
@@ -10552,13 +4989,205 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: Music
 - Stream: https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.869s
+- Average latency: 0.758s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: abusaeeidx/Mrgify-BDIX-IPTV / UNKNOWN
 - Playlist: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u
 - Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## 3rd ODI - 23 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
+- EXTINF: #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="Live Event",3rd ODI - 23 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg
+- Group: Live Event
+- Stream: https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798031439~acl=/*~id=08415701433249563363534529244919~hmac=5e54aa0068ce29b1a4543ab913692b6cf360816fa9e176495428ec6e7c1407fa
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## T Sports (1080p)
+- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports (1080p)
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
+- Group: Sports
+- Stream: https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## T Sports
+- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
+- Group: Sports
+- Stream: https://tvsen5.aynaott.com/TnMn5kZz8aLm/tracks-v1a1/mono.ts.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## T Sports HD
+- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
+- Group: Sports
+- Stream: http://103.135.253.32:8080/T-SPORTS-FULL-HD/tracks-v1a1/mono.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: URLError, URLError, URLError
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## T Sports HD
+- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
+- Group: Sports
+- Stream: http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## T Sports 7
+- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports 7
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
+- Group: Sports
+- Stream: https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.205s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## T Sports HD
+- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
+- Group: Sports
+- Stream: https://s1.itcnbd.live/T-Sports-HD/tracks-v1a1/mono.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## T Sports HD
+- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
+- Group: Sports
+- Stream: https://tvsen5.aynaott.com/TnMn5kZz8aLmjklkk/index.m3u8#skym3u.dev
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## T Sports HD
+- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
+- Group: Sports
+- Stream: http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## T Sports (720p)
+- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports (720p)
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
+- Group: Sports
+- Stream: https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_451, http_451, http_451
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## T Sports HD
+- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
+- Group: Sports
+- Stream: https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## TNT Sport 1
+- EXTINF: #EXTINF:-1 tvg-id="a57241fe-02b1-4a39-a602-84a57622be6c" tvg-name="TNT Sport 1" tvg-logo="https://s3.aynaott.com/storage/a3d1a4112bc7c6ee337871b58449542c" group-title="Sports",TNT Sport 1
+- tvg-name: TNT Sport 1
+- tvg-id: a57241fe-02b1-4a39-a602-84a57622be6c
+- Logo: https://s3.aynaott.com/storage/a3d1a4112bc7c6ee337871b58449542c
+- Group: Sports
+- Stream: http://103.205.133.70/TntSports1HD/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Bangladesh / MEDIUM / country_named_source_file
+- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
+- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## NTV
 - EXTINF: #EXTINF:-1 group-title="Bangladesh",NTV
@@ -10912,198 +5541,6 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Playlist: https://github.com/bdlivetv24/Bangladesh-BDIX-IPTV-M3U/blob/main/live_tv.m3u
 - Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
-## 3rd ODI - 23 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-- EXTINF: #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="Live Event",3rd ODI - 23 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg
-- Group: Live Event
-- Stream: https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798031439~acl=/*~id=08415701433249563363534529244919~hmac=5e54aa0068ce29b1a4543ab913692b6cf360816fa9e176495428ec6e7c1407fa
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## T Sports (1080p)
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports (1080p)
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
-- Group: Sports
-- Stream: https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## T Sports
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
-- Group: Sports
-- Stream: https://tvsen5.aynaott.com/TnMn5kZz8aLm/tracks-v1a1/mono.ts.m3u8
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## T Sports HD
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
-- Group: Sports
-- Stream: http://103.135.253.32:8080/T-SPORTS-FULL-HD/tracks-v1a1/mono.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: URLError, URLError, URLError
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## T Sports HD
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
-- Group: Sports
-- Stream: http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: response_too_large, response_too_large, response_too_large
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## T Sports 7
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports 7
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
-- Group: Sports
-- Stream: https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.204s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
-
-## T Sports HD
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
-- Group: Sports
-- Stream: https://s1.itcnbd.live/T-Sports-HD/tracks-v1a1/mono.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## T Sports HD
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
-- Group: Sports
-- Stream: https://tvsen5.aynaott.com/TnMn5kZz8aLmjklkk/index.m3u8#skym3u.dev
-- Tier: DEAD (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_404, http_404, http_404
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## T Sports HD
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
-- Group: Sports
-- Stream: http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: response_too_large, response_too_large, response_too_large
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## T Sports (720p)
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports (720p)
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
-- Group: Sports
-- Stream: https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_451, http_451, http_451
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## T Sports HD
-- EXTINF: #EXTINF:-1 group-title="Sports" tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",T Sports HD
-- tvg-name: not set
-- tvg-id: not set
-- Logo: https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg
-- Group: Sports
-- Stream: https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
-## TNT Sport 1
-- EXTINF: #EXTINF:-1 tvg-id="a57241fe-02b1-4a39-a602-84a57622be6c" tvg-name="TNT Sport 1" tvg-logo="https://s3.aynaott.com/storage/a3d1a4112bc7c6ee337871b58449542c" group-title="Sports",TNT Sport 1
-- tvg-name: TNT Sport 1
-- tvg-id: a57241fe-02b1-4a39-a602-84a57622be6c
-- Logo: https://s3.aynaott.com/storage/a3d1a4112bc7c6ee337871b58449542c
-- Group: Sports
-- Stream: http://103.205.133.70/TntSports1HD/index.m3u8
-- Tier: UNCERTAIN (0/3 passed)
-- Average latency: 0.0s
-- Probe results: http_403, http_403, http_403
-- Global access: GLOBAL_ACCESS_UNVERIFIED
-- Country classification: Bangladesh / MEDIUM / country_named_source_file
-- Repository/license: tunnabri-ops/BDIX-IPTV / MIT
-- Playlist: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
-- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
-
 ## Rai 1
 - EXTINF: #EXTINF:-1 tvg-chno="1" tvg-id="Rai.1.HD..101.it" tvg-name="Rai 1" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/1-rai1.png", Rai 1
 - tvg-name: Rai 1
@@ -11207,14 +5644,14 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/7-la7hd.png
 - Group: not set
 - Stream: https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
-- Tier: STRONG (3/3 passed)
-- Average latency: 0.525s
-- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Tier: UNCERTAIN (1/3 passed)
+- Average latency: 0.064s
+- Probe results: http_404, http_404, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
 - Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
-- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
 
 ## TV8 HD
 - EXTINF: #EXTINF:-1 tvg-chno="8" tvg-id="TV8.HD.it" tvg-name="TV8 HD" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/8-tv8hd.png", TV8 HD
@@ -11240,7 +5677,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.313s
+- Average latency: 0.169s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -11256,7 +5693,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 2.131s
+- Average latency: 0.693s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11304,7 +5741,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/tgnorba/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.998s
+- Average latency: 0.565s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -11320,7 +5757,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/antennasud/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.311s
+- Average latency: 0.67s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11336,7 +5773,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://str03.fluid.stream/TeleRama/livestream/chunklist_w863351056.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.493s
+- Average latency: 0.518s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11368,7 +5805,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://w1.mediastreaming.it/telebari/livestream/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.169s
+- Average latency: 0.854s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11384,7 +5821,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live2.telesveva.com/hls/svevahd.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.547s
+- Average latency: 0.54s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11400,7 +5837,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://64b16f23efbee.streamlock.net/teledehonapp/ngrp:teledehonapp_all/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.516s
+- Average latency: 0.449s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11560,7 +5997,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: http://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7D/DASH/Live.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.207s
+- Average latency: 0.172s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -11592,7 +6029,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.091s
+- Average latency: 0.157s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -11624,7 +6061,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.207s
+- Average latency: 0.081s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -11672,7 +6109,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.332s
+- Average latency: 0.334s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -11688,7 +6125,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.094s
+- Average latency: 0.079s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -11704,7 +6141,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.09s
+- Average latency: 0.075s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -11848,7 +6285,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.248s
+- Average latency: 0.356s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -11864,7 +6301,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://rainews1-dash-live.akamaized.net/dash/live/663981/rainews1/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.213s
+- Average latency: 0.251s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -11928,7 +6365,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.092s
+- Average latency: 0.155s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -11944,7 +6381,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://liveac115b.b-cdn.net/canale3.smil/chunklist_b1100000.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.325s
+- Average latency: 0.097s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -11992,7 +6429,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.298s
+- Average latency: 0.124s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12040,7 +6477,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.174s
+- Average latency: 0.194s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12056,7 +6493,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.219s
+- Average latency: 0.104s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12072,7 +6509,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://5a1178b42cc03.streamlock.net/travel/travel/chunklist_w2126077193.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.901s
+- Average latency: 0.877s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12104,7 +6541,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master-3500.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.274s
+- Average latency: 0.162s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12152,7 +6589,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-col.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.578s
+- Average latency: 0.329s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12168,7 +6605,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-col.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.552s
+- Average latency: 0.33s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12184,7 +6621,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.546s
+- Average latency: 0.519s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12200,7 +6637,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.061s
+- Average latency: 0.35s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12216,7 +6653,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.22s
+- Average latency: 0.212s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12296,7 +6733,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.235s
+- Average latency: 0.26s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12328,7 +6765,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.482s
+- Average latency: 0.507s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12360,7 +6797,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://streamcdnr9-c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/manifest.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.607s
+- Average latency: 0.597s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12376,7 +6813,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.462s
+- Average latency: 0.086s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12392,7 +6829,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://smplu.link/xN1ckuz-GamberoRosso.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.38s
+- Average latency: 1.043s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12408,7 +6845,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.069s
+- Average latency: 0.332s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12424,7 +6861,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-seg.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/manifest_hr.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.531s
+- Average latency: 0.318s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12440,7 +6877,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://stream.rdstv.radio/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.539s
+- Average latency: 0.089s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12456,7 +6893,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.078s
+- Average latency: 0.33s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12472,7 +6909,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/euronews-it.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.284s
+- Average latency: 0.234s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12504,7 +6941,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tinyurl.com/xN1ckuzTopGear
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.455s
+- Average latency: 0.305s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12520,7 +6957,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://amg00654-itv-amg00654c20-rakuten-it-3615.playouts.now.amagi.tv/1080p-cc/index.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.279s
+- Average latency: 0.304s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12536,7 +6973,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://origin-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.513s
+- Average latency: 0.489s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12568,7 +7005,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://fms.premio.link/fishingtv/tracks-v2a1/mono.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.089s
+- Average latency: 1.061s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12584,7 +7021,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://57068da1deb21.streamlock.net/radiocarina/radiocarina/chunklist_w1834980759.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.516s
+- Average latency: 0.473s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12600,7 +7037,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.127s
+- Average latency: 0.158s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12616,7 +7053,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://d2d70kuzq4qhmm.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nwqkjgrx3umyk/17bac9a9-e349-47ea-bfa3-2444bf4776bf/0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.519s
+- Average latency: 0.383s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12632,7 +7069,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://d130mn8b66zi0y.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bqqljpzcglggs/de575183-fdb0-40b2-a28a-57394239e22c/0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.432s
+- Average latency: 0.405s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12648,7 +7085,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://dv1e2nq0r4g7p.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n8rallqdrsy49/cd1d84f8-1ec7-4b5b-9573-1179500ce4fa/0.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.627s
+- Average latency: 0.34s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12664,7 +7101,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://smplu.link/traceurban
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.974s
+- Average latency: 0.635s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12680,7 +7117,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://smplu.link/tracelatina
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.0s
+- Average latency: 0.591s
 - Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12696,7 +7133,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.044s
+- Average latency: 0.333s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12712,7 +7149,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 1.033s
+- Average latency: 0.341s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
@@ -12728,7 +7165,7 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://live03-seg.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/manifest_hr.mpd
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.518s
+- Average latency: 0.32s
 - Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Italy / HIGH / country_code_suffix_in_tvg_id
@@ -12824,11 +7261,5579 @@ This runner is single-region. Do not interpret a successful probe as worldwide a
 - Group: not set
 - Stream: https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
 - Tier: STRONG (3/3 passed)
-- Average latency: 0.374s
+- Average latency: 0.334s
 - Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
 - Global access: GLOBAL_ACCESS_UNVERIFIED
 - Country classification: Unclassified / LOW / insufficient_country_metadata
 - Repository/license: xN1ckuz/OpenIPTVItaly / MIT
 - Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Rai 3 TGR Trento
+- EXTINF: #EXTINF:-1 tvg-chno="807" tvg-name="Rai 3 TGR Trento" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/807-rai3tgrtrento.png", Rai 3 TGR Trento
+- tvg-name: Rai 3 TGR Trento
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/807-rai3tgrtrento.png
+- Group: not set
+- Stream: https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.291s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Rai 3 TGR Südtirol HD
+- EXTINF: #EXTINF:-1 tvg-chno="808" tvg-name="Rai 3 TGR Südtirol HD" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/808-rai3tgrsudtirolhd.png", Rai 3 TGR Südtirol HD
+- tvg-name: Rai 3 TGR Südtirol HD
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/808-rai3tgrsudtirolhd.png
+- Group: not set
+- Stream: https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.649s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Rai 3 TGR Friuli Venezia Giulia
+- EXTINF: #EXTINF:-1 tvg-chno="809" tvg-name="Rai 3 TGR Friuli Venezia Giulia" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/809-rai3tgrfriulivenetogiulia.png", Rai 3 TGR Friuli Venezia Giulia
+- tvg-name: Rai 3 TGR Friuli Venezia Giulia
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/809-rai3tgrfriulivenetogiulia.png
+- Group: not set
+- Stream: https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.288s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Rai 3 TGR Furlanija Krajina
+- EXTINF: #EXTINF:-1 tvg-chno="810" tvg-name="Rai 3 TGR Furlanija Krajina" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/810-rai3tgrfurlanijakrajina.png", Rai 3 TGR Furlanija Krajina
+- tvg-name: Rai 3 TGR Furlanija Krajina
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/810-rai3tgrfurlanijakrajina.png
+- Group: not set
+- Stream: https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.248s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Rai 3 TGR Emilia-Romagna
+- EXTINF: #EXTINF:-1 tvg-chno="811" tvg-name="Rai 3 TGR Emilia-Romagna" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/811-rai3tgremliaromagna.png", Rai 3 TGR Emilia-Romagna
+- tvg-name: Rai 3 TGR Emilia-Romagna
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/811-rai3tgremliaromagna.png
+- Group: not set
+- Stream: https://tgremiliaromagna-live.akamaized.net/hls/live/2025563/tgremiliaromagna/tgremiliaromagna/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Toscana
+- EXTINF: #EXTINF:-1 tvg-chno="812" tvg-name="Rai 3 TGR Toscana" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/812-rai3tgrtoscana.png", Rai 3 TGR Toscana
+- tvg-name: Rai 3 TGR Toscana
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/812-rai3tgrtoscana.png
+- Group: not set
+- Stream: https://tgrtoscana-live.akamaized.net/hls/live/2025574/tgrtoscana/tgrtoscana/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Marche
+- EXTINF: #EXTINF:-1 tvg-chno="813" tvg-name="Rai 3 TGR Marche" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/813-rai3tgrmarche.png", Rai 3 TGR Marche
+- tvg-name: Rai 3 TGR Marche
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/813-rai3tgrmarche.png
+- Group: not set
+- Stream: https://tgrmarche-live.akamaized.net/hls/live/2025567/tgrmarche/tgrmarche/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Umbria
+- EXTINF: #EXTINF:-1 tvg-chno="814" tvg-name="Rai 3 TGR Umbria" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/814-rai3tgrumbria.png", Rai 3 TGR Umbria
+- tvg-name: Rai 3 TGR Umbria
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/814-rai3tgrumbria.png
+- Group: not set
+- Stream: https://tgrumbria-live.akamaized.net/hls/live/2025576/tgrumbria/tgrumbria/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Lazio
+- EXTINF: #EXTINF:-1 tvg-chno="815" tvg-name="Rai 3 TGR Lazio" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/815-rai3tgrlazio.png", Rai 3 TGR Lazio
+- tvg-name: Rai 3 TGR Lazio
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/815-rai3tgrlazio.png
+- Group: not set
+- Stream: https://tgrlazio-live.akamaized.net/hls/live/2025147/tgrlazio/tgrlazio/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Abruzzo
+- EXTINF: #EXTINF:-1 tvg-chno="816" tvg-name="Rai 3 TGR Abruzzo" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/816-rai3tgrabruzzo.png", Rai 3 TGR Abruzzo
+- tvg-name: Rai 3 TGR Abruzzo
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/816-rai3tgrabruzzo.png
+- Group: not set
+- Stream: https://tgrabruzzo-live.akamaized.net/hls/live/2025558/tgrabruzzo/tgrabruzzo/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Molise
+- EXTINF: #EXTINF:-1 tvg-chno="817" tvg-name="Rai 3 TGR Molise" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/817-rai3tgrmolise.png", Rai 3 TGR Molise
+- tvg-name: Rai 3 TGR Molise
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/817-rai3tgrmolise.png
+- Group: not set
+- Stream: https://tgrmolise-live.akamaized.net/hls/live/2025568/tgrmolise/tgrmolise/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Campania
+- EXTINF: #EXTINF:-1 tvg-chno="818" tvg-name="Rai 3 TGR Campania" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/818-rai3tgrcampania.png", Rai 3 TGR Campania
+- tvg-name: Rai 3 TGR Campania
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/818-rai3tgrcampania.png
+- Group: not set
+- Stream: https://tgrcampania-live.akamaized.net/hls/live/2025562/tgrcampania/tgrcampania/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Puglia
+- EXTINF: #EXTINF:-1 tvg-chno="819" tvg-name="Rai 3 TGR Puglia" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/819-rai3tgrpuglia.png", Rai 3 TGR Puglia
+- tvg-name: Rai 3 TGR Puglia
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/819-rai3tgrpuglia.png
+- Group: not set
+- Stream: https://tgrpuglia-live.akamaized.net/hls/live/2025570/tgrpuglia/tgrpuglia/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Basilicata
+- EXTINF: #EXTINF:-1 tvg-chno="820" tvg-name="Rai 3 TGR Basilicata" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/820-rai3tgrbasilicata.png", Rai 3 TGR Basilicata
+- tvg-name: Rai 3 TGR Basilicata
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/820-rai3tgrbasilicata.png
+- Group: not set
+- Stream: https://tgrbasilicata-live.akamaized.net/hls/live/2025559/tgrbasilicata/tgrbasilicata/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Calabria
+- EXTINF: #EXTINF:-1 tvg-chno="821" tvg-name="Rai 3 TGR Calabria" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/821-rai3tgrcalabria.png", Rai 3 TGR Calabria
+- tvg-name: Rai 3 TGR Calabria
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/821-rai3tgrcalabria.png
+- Group: not set
+- Stream: https://tgrcalabria-live.akamaized.net/hls/live/2025561/tgrcalabria/tgrcalabria/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Sardegna
+- EXTINF: #EXTINF:-1 tvg-chno="822" tvg-name="Rai 3 TGR Sardegna" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/822-rai3tgrsardegna.png", Rai 3 TGR Sardegna
+- tvg-name: Rai 3 TGR Sardegna
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/822-rai3tgrsardegna.png
+- Group: not set
+- Stream: https://tgrsardegna-live.akamaized.net/hls/live/2025572/tgrsardegna/tgrsardegna/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 TGR Sicilia
+- EXTINF: #EXTINF:-1 tvg-chno="823" tvg-name="Rai 3 TGR Sicilia" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/823-rai3tgrsicilia.png", Rai 3 TGR Sicilia
+- tvg-name: Rai 3 TGR Sicilia
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/823-rai3tgrsicilia.png
+- Group: not set
+- Stream: https://tgrsicilia-live.akamaized.net/hls/live/2025573/tgrsicilia/tgrsicilia/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 1 HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/1-rai1hd.png", Rai 1 HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/1-rai1hd.png
+- Group: not set
+- Stream: https://raiuno3-live.akamaized.net/hls/live/2017910/raiuno3/raiuno3/playlist.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 2 HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/2-rai2hd.png", Rai 2 HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/2-rai2hd.png
+- Group: not set
+- Stream: https://raidue3-live.akamaized.net/hls/live/2017983/raidue3/raidue3/playlist.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 3 HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/3-rai3hd.png", Rai 3 HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/3-rai3hd.png
+- Group: not set
+- Stream: https://raitre3-live.akamaized.net/hls/live/2018002/raitre3/raitre3/playlist.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 4 HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/21-rai4hd.png", Rai 4 HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/21-rai4hd.png
+- Group: not set
+- Stream: https://raiquattro3-live.akamaized.net/hls/live/2018003/raiquattro3/raiquattro3/playlist.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai 5 HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/23-rai5hd.png", Rai 5 HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/23-rai5hd.png
+- Group: not set
+- Stream: http://raicinque3-live.akamaized.net/hls/live/2018007/raicinque3/raicinque3/playlist.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai Movie HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/24-raimoviehd.png", Rai Movie HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/24-raimoviehd.png
+- Group: not set
+- Stream: https://raimovie3-live.akamaized.net/hls/live/2018010/raimovie3/raimovie3/playlist.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai Premium HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/25-raipremiumhd.png", Rai Premium HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/25-raipremiumhd.png
+- Group: not set
+- Stream: https://raipremium1-dash-live.akamaized.net/dash/live/663979/raipremium1/manifest.mpd
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai Gulp HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/42-raigulphd.png", Rai Gulp HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/42-raigulphd.png
+- Group: not set
+- Stream: https://raigulp3-live.akamaized.net/hls/live/2018015/raigulp3/raigulp3/playlist.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai Yoyo HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/43-raiyoyohd.png", Rai Yoyo HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/43-raiyoyohd.png
+- Group: not set
+- Stream: https://raiyoyo1-dash-live.akamaized.net/dash/live/663949/raiyoyo1/manifest.mpd
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai News 24 HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/48-rainews24hd.png", Rai News 24 HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/48-rainews24hd.png
+- Group: not set
+- Stream: https://rainews1-dash-live.akamaized.net/dash/live/663981/rainews1/manifest.mpd
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.37s
+- Probe results: http_media_response_pass, http_media_response_pass, http_media_response_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Rai Scuola HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/57-raiscuolahd.png", Rai Scuola HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/57-raiscuolahd.png
+- Group: not set
+- Stream: https://raiscuola1-dash-live.akamaized.net/dash/live/663975/raiscuola1/manifest.mpd
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rai Sport HD
+- EXTINF: #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/58-raisporthd.png", Rai Sport HD
+- tvg-name: not set
+- tvg-id: not set
+- Logo: https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/58-raisporthd.png
+- Group: not set
+- Stream: https://raisportuno3-live.akamaized.net/hls/live/2018008/raisportuno3/raisportuno3/playlist.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_403, http_403, http_403
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: xN1ckuz/OpenIPTVItaly / MIT
+- Playlist: https://github.com/xN1ckuz/OpenIPTVItaly/blob/main/OpenIPTVItaly_No_EPG.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Ekushey TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="EkusheyTV.bd@SD" tvg-name="Ekushey TV KBCT" tvg-logo="https://i.imgur.com/lRpkGHj.png" group-title="BD | News",Ekushey TV KBCT
+- tvg-name: Ekushey TV KBCT
+- tvg-id: EkusheyTV.bd@SD
+- Logo: https://i.imgur.com/lRpkGHj.png
+- Group: BD | News
+- Stream: https://ekusheyserver.com/etvlivesn.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## News 21 Bangla TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News21BanglaTV.bd@SD" tvg-name="News 21 Bangla TV KBCT" tvg-logo="https://i.imgur.com/ijuJfmd.png" group-title="BD | News",News 21 Bangla TV KBCT
+- tvg-name: News 21 Bangla TV KBCT
+- tvg-id: News21BanglaTV.bd@SD
+- Logo: https://i.imgur.com/ijuJfmd.png
+- Group: BD | News
+- Stream: http://103.190.133.68:1935/news21live/live/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.011s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## RTV (Bangladesh) KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RTV.bd@SD" tvg-name="RTV (Bangladesh) KBCT" tvg-logo="https://i.imgur.com/yu8ugqt.png" group-title="BD | Entertainment",RTV (Bangladesh) KBCT
+- tvg-name: RTV (Bangladesh) KBCT
+- tvg-id: RTV.bd@SD
+- Logo: https://i.imgur.com/yu8ugqt.png
+- Group: BD | Entertainment
+- Stream: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.512s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Boishakhi TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BoishakhiTV.bd@SD" tvg-name="Boishakhi TV KBCT" tvg-logo="https://i.imgur.com/gxL05Y4.png" group-title="BD | Entertainment",Boishakhi TV KBCT
+- tvg-name: Boishakhi TV KBCT
+- tvg-id: BoishakhiTV.bd@SD
+- Logo: https://i.imgur.com/gxL05Y4.png
+- Group: BD | Entertainment
+- Stream: https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## My TV (Bangladesh) KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MyTV.bd@SD" tvg-name="My TV (Bangladesh) KBCT" tvg-logo="https://i.imgur.com/475qK5T.png" group-title="BD | Entertainment",My TV (Bangladesh) KBCT
+- tvg-name: My TV (Bangladesh) KBCT
+- tvg-id: MyTV.bd@SD
+- Logo: https://i.imgur.com/475qK5T.png
+- Group: BD | Entertainment
+- Stream: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.144s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_500
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Ananda TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AnandaTV.bd@SD" tvg-name="Ananda TV KBCT" tvg-logo="https://i.imgur.com/jkbo7Qe.png" group-title="BD | Entertainment",Ananda TV KBCT
+- tvg-name: Ananda TV KBCT
+- tvg-id: AnandaTV.bd@SD
+- Logo: https://i.imgur.com/jkbo7Qe.png
+- Group: BD | Entertainment
+- Stream: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.278s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Movie Bangla KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MovieBangla.bd@SD" tvg-name="Movie Bangla KBCT" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681" group-title="BD | Movies",Movie Bangla KBCT
+- tvg-name: Movie Bangla KBCT
+- tvg-id: MovieBangla.bd@SD
+- Logo: https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681
+- Group: BD | Movies
+- Stream: http://alvetv.com/moviebanglatv/8080/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.568s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Madani Channel Bangla KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MadaniChannelBangla.bd@SD" tvg-name="Madani Channel Bangla KBCT" tvg-logo="https://i.imgur.com/vIJTVia.png" group-title="BD | Religious",Madani Channel Bangla KBCT
+- tvg-name: Madani Channel Bangla KBCT
+- tvg-id: MadaniChannelBangla.bd@SD
+- Logo: https://i.imgur.com/vIJTVia.png
+- Group: BD | Religious
+- Stream: https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.474s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Channel S (Bangladesh) KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ChannelS.bd@SD" tvg-name="Channel S (Bangladesh) KBCT" tvg-logo="https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png" group-title="BD | Culture",Channel S (Bangladesh) KBCT
+- tvg-name: Channel S (Bangladesh) KBCT
+- tvg-id: ChannelS.bd@SD
+- Logo: https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png
+- Group: BD | Culture
+- Stream: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.217s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Matribhumi TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MatribhumiTV.bd@HD" tvg-name="Matribhumi TV KBCT" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg" group-title="BD | General",Matribhumi TV KBCT
+- tvg-name: Matribhumi TV KBCT
+- tvg-id: MatribhumiTV.bd@HD
+- Logo: https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg
+- Group: BD | General
+- Stream: http://live.playmax.live/matribhumi/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: InvalidURL, InvalidURL, InvalidURL
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Rajdhani TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RajdhaniTV.bd@HD" tvg-name="Rajdhani TV KBCT" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" group-title="BD | General",Rajdhani TV KBCT
+- tvg-name: Rajdhani TV KBCT
+- tvg-id: RajdhaniTV.bd@HD
+- Logo: https://i.imgur.com/MBm2gPz.jpeg
+- Group: BD | General
+- Stream: https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.779s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TV13 Gujarati KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV13Gujarati.in@SD" tvg-name="TV13 Gujarati KBCT" tvg-logo="https://www.tv13gujarati.com/assets/front/img/footer-logo.jpg" group-title="IN | News",TV13 Gujarati KBCT
+- tvg-name: TV13 Gujarati KBCT
+- tvg-id: TV13Gujarati.in@SD
+- Logo: https://www.tv13gujarati.com/assets/front/img/footer-logo.jpg
+- Group: IN | News
+- Stream: https://live.wrencdn.in/wrencdn/hls/tv13_web/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## TV27 News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV27News.in@SD" tvg-name="TV27 News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV27_News.png" group-title="IN | News",TV27 News KBCT
+- tvg-name: TV27 News KBCT
+- tvg-id: TV27News.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/TV27_News.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/tv27/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## TV30 India KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV30India.in@SD" tvg-name="TV30 India KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV30India.png" group-title="IN | News",TV30 India KBCT
+- tvg-name: TV30 India KBCT
+- tvg-id: TV30India.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/TV30India.png
+- Group: IN | News
+- Stream: https://stream.tv30bharat.com/hls/shree/bhattji.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.89s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TV45 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV45.in@SD" tvg-name="TV45 KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV45.png" group-title="IN | News",TV45 KBCT
+- tvg-name: TV45 KBCT
+- tvg-id: TV45.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/TV45.png
+- Group: IN | News
+- Stream: https://server.livelegitpro.in/bnews24/bnews24/video.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.8s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TV5 News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV5News.in@SD" tvg-name="TV5 News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV5_TELUGU/images/LOGO_HD/image.png" group-title="IN | News",TV5 News KBCT
+- tvg-name: TV5 News KBCT
+- tvg-id: TV5News.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV5_TELUGU/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/387/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.723s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TV7 Bharat KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV7Bharat.in@SD" tvg-name="TV7 Bharat KBCT" tvg-logo="https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg" group-title="IN | News",TV7 Bharat KBCT
+- tvg-name: TV7 Bharat KBCT
+- tvg-id: TV7Bharat.in@SD
+- Logo: https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg
+- Group: IN | News
+- Stream: https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.925s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TV7 National KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV7National.in@SD" tvg-name="TV7 National KBCT" tvg-logo="https://d3jnkp3lrs2hd5.cloudfront.net/images/100x100/52ac91e7-2c9d-415b-a63f-fb41413105ff.jpg" group-title="IN | News",TV7 National KBCT
+- tvg-name: TV7 National KBCT
+- tvg-id: TV7National.in@SD
+- Logo: https://d3jnkp3lrs2hd5.cloudfront.net/images/100x100/52ac91e7-2c9d-415b-a63f-fb41413105ff.jpg
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/tv7national/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## TV9 Bangla KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV9Bangla.in@SD" tvg-name="TV9 Bangla KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BANGLA/images/LOGO_HD/image.png" group-title="IN | News",TV9 Bangla KBCT
+- tvg-name: TV9 Bangla KBCT
+- tvg-id: TV9Bangla.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BANGLA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.061s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TV9 Bharatvarsh KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV9Bharatvarsh.in@SD" tvg-name="TV9 Bharatvarsh KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BHARATVARSH/images/LOGO_HD/image.png" group-title="IN | News",TV9 Bharatvarsh KBCT
+- tvg-name: TV9 Bharatvarsh KBCT
+- tvg-id: TV9Bharatvarsh.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BHARATVARSH/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.06s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TV9 Gujarati KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV9Gujarati.in@SD" tvg-name="TV9 Gujarati KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_GUJARATI/images/LOGO_HD/image.png" group-title="IN | News",TV9 Gujarati KBCT
+- tvg-name: TV9 Gujarati KBCT
+- tvg-id: TV9Gujarati.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_GUJARATI/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv/amg01106c6/hls.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.064s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TV9 Kannada KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV9Kannada.in@SD" tvg-name="TV9 Kannada KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_KANNADA/images/LOGO_HD/image.png" group-title="IN | News",TV9 Kannada KBCT
+- tvg-name: TV9 Kannada KBCT
+- tvg-id: TV9Kannada.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_KANNADA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv/amg01106c5/hls.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.054s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TV9 Marathi KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV9Marathi.in@SD" tvg-name="TV9 Marathi KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_MARATHI/images/LOGO_HD/image.png" group-title="IN | News",TV9 Marathi KBCT
+- tvg-name: TV9 Marathi KBCT
+- tvg-id: TV9Marathi.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_MARATHI/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv/amg01106c7/hls.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.054s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TV9 Telugu KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TV9Telugu.in@SD" tvg-name="TV9 Telugu KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_TELUGU_NEWS/images/LOGO_HD/image.png" group-title="IN | News",TV9 Telugu KBCT
+- tvg-name: TV9 Telugu KBCT
+- tvg-id: TV9Telugu.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_TELUGU_NEWS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.059s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TVN News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TVNNews.in@SD" tvg-name="TVN News KBCT" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-800x450-FFFFFF.jpg" group-title="IN | News",TVN News KBCT
+- tvg-name: TVN News KBCT
+- tvg-id: TVNNews.in@SD
+- Logo: https://www.vivalivetv.com/public/files/shows/0/1/4037-800x450-FFFFFF.jpg
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/10010/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.708s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Aaj Tak HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AajTak.in@HD" tvg-name="Aaj Tak HD KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png" group-title="IN | News",Aaj Tak HD KBCT
+- tvg-name: Aaj Tak HD KBCT
+- tvg-id: AajTak.in@HD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.103s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## ABP Ananda KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ABPAnanda.in@SD" tvg-name="ABP Ananda KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png?lock=720x540" group-title="IN | News",ABP Ananda KBCT
+- tvg-name: ABP Ananda KBCT
+- tvg-id: ABPAnanda.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.27s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## ABP Asmita KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ABPAsmita.in@SD" tvg-name="ABP Asmita KBCT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/ABP_Asmita_logo.svg/500px-ABP_Asmita_logo.svg.png" group-title="IN | News",ABP Asmita KBCT
+- tvg-name: ABP Asmita KBCT
+- tvg-id: ABPAsmita.in@SD
+- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/ABP_Asmita_logo.svg/500px-ABP_Asmita_logo.svg.png
+- Group: IN | News
+- Stream: https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.515s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## ABP Ganga KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ABPGanga.in@SD" tvg-name="ABP Ganga KBCT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/ABP_Ganga.svg/500px-ABP_Ganga.svg.png" group-title="IN | News",ABP Ganga KBCT
+- tvg-name: ABP Ganga KBCT
+- tvg-id: ABPGanga.in@SD
+- Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/ABP_Ganga.svg/500px-ABP_Ganga.svg.png
+- Group: IN | News
+- Stream: https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.108s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## ABP Majha KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ABPMajha.in@SD" tvg-name="ABP Majha KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s142521_ld_h15_aa.png?lock=720x540" group-title="IN | News",ABP Majha KBCT
+- tvg-name: ABP Majha KBCT
+- tvg-id: ABPMajha.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s142521_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/471/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.729s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## ABP News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ABPNews.in@SD" tvg-name="ABP News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540" group-title="IN | News",ABP News KBCT
+- tvg-name: ABP News KBCT
+- tvg-id: ABPNews.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.203s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## ABP Sanjha KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ABPSanjha.in@SD" tvg-name="ABP Sanjha KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABP_Sanjha.png" group-title="IN | News",ABP Sanjha KBCT
+- tvg-name: ABP Sanjha KBCT
+- tvg-id: ABPSanjha.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/ABP_Sanjha.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/641/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.866s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NDTV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NDTV.in@SD" tvg-name="NDTV KBCT" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ndtv-logo-new.svg/1280px-Ndtv-logo-new.svg.png" group-title="IN | News",NDTV KBCT
+- tvg-name: NDTV KBCT
+- tvg-id: NDTV.in@SD
+- Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ndtv-logo-new.svg/1280px-Ndtv-logo-new.svg.png
+- Group: IN | News
+- Stream: https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.455s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NDTV 24x7 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NDTV24x7.in@SD" tvg-name="NDTV 24x7 KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540" group-title="IN | News",NDTV 24x7 KBCT
+- tvg-name: NDTV 24x7 KBCT
+- tvg-id: NDTV24x7.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.074s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NDTV India KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NDTVIndia.in@SD" tvg-name="NDTV India KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png" group-title="IN | News",NDTV India KBCT
+- tvg-name: NDTV India KBCT
+- tvg-id: NDTVIndia.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.278s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NDTV Madhya Pradesh Chhattisgarh KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NDTVMadhyaPradeshChhattisgarh.in@SD" tvg-name="NDTV Madhya Pradesh Chhattisgarh KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MPCG/images/LOGO_HD/image.png" group-title="IN | News",NDTV Madhya Pradesh Chhattisgarh KBCT
+- tvg-name: NDTV Madhya Pradesh Chhattisgarh KBCT
+- tvg-id: NDTVMadhyaPradeshChhattisgarh.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MPCG/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.159s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NDTV Marathi KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NDTVMarathi.in@SD" tvg-name="NDTV Marathi KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MARATHI/images/LOGO_HD/image.png" group-title="IN | News",NDTV Marathi KBCT
+- tvg-name: NDTV Marathi KBCT
+- tvg-id: NDTVMarathi.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MARATHI/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.164s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NDTV Profit KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NDTVProfit.in@SD" tvg-name="NDTV Profit KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_PROFIT_PRIME/images/LOGO_HD/image.png" group-title="IN | News",NDTV Profit KBCT
+- tvg-name: NDTV Profit KBCT
+- tvg-id: NDTVProfit.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_PROFIT_PRIME/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.092s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NDTV Rajasthan KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NDTVRajasthan.in@SD" tvg-name="NDTV Rajasthan KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_RAJASTHAN/images/LOGO_HD/image.png" group-title="IN | News",NDTV Rajasthan KBCT
+- tvg-name: NDTV Rajasthan KBCT
+- tvg-id: NDTVRajasthan.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_RAJASTHAN/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.264s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Republic Bangla KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RepublicBangla.in@SD" tvg-name="Republic Bangla KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RSYMDOT_BANGLA/images/LOGO_HD/image.png" group-title="IN | News",Republic Bangla KBCT
+- tvg-name: Republic Bangla KBCT
+- tvg-id: RepublicBangla.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RSYMDOT_BANGLA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/270/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.72s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Republic Bharat KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RepublicBharat.in@SD" tvg-name="Republic Bharat KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540" group-title="IN | News",Republic Bharat KBCT
+- tvg-name: Republic Bharat KBCT
+- tvg-id: RepublicBharat.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1053/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.728s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Republic Kannada KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RepublicKannada.in@SD" tvg-name="Republic Kannada KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RSYMDOTKANNADA/images/LOGO_HD/image.png" group-title="IN | News",Republic Kannada KBCT
+- tvg-name: Republic Kannada KBCT
+- tvg-id: RepublicKannada.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RSYMDOTKANNADA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.019s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Republic TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RepublicTV.in@SD" tvg-name="Republic TV KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143723_ld_h15_aa.png?lock=720x540" group-title="IN | News",Republic TV KBCT
+- tvg-name: Republic TV KBCT
+- tvg-id: RepublicTV.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143723_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.353s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India Today KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaToday.in@SD" tvg-name="India Today KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TODAY/images/LOGO_HD/image.png" group-title="IN | News",India Today KBCT
+- tvg-name: India Today KBCT
+- tvg-id: IndiaToday.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TODAY/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.372s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Assam North-East KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18AssamNorthEast.in@SD" tvg-name="News18 Assam North-East KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_ASSAM_NORTHSYMHYPEAST/images/LOGO_HD/image.png" group-title="IN | News",News18 Assam North-East KBCT
+- tvg-name: News18 Assam North-East KBCT
+- tvg-id: News18AssamNorthEast.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_ASSAM_NORTHSYMHYPEAST/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.329s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Bangla KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18Bangla.in@SD" tvg-name="News18 Bangla KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_BANGLA/images/LOGO_HD/image.png" group-title="IN | News",News18 Bangla KBCT
+- tvg-name: News18 Bangla KBCT
+- tvg-id: News18Bangla.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_BANGLA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.217s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Bihar Jharkhand KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18BiharJharkhand.in@SD" tvg-name="News18 Bihar Jharkhand KBCT" tvg-logo="https://i.imgur.com/FQ3zDZE.png" group-title="IN | News",News18 Bihar Jharkhand KBCT
+- tvg-name: News18 Bihar Jharkhand KBCT
+- tvg-id: News18BiharJharkhand.in@SD
+- Logo: https://i.imgur.com/FQ3zDZE.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.125s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Delhi NCR JK KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18DelhiNCRJK.in@SD" tvg-name="News18 Delhi NCR JK KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18JKLH.png" group-title="IN | News",News18 Delhi NCR JK KBCT
+- tvg-name: News18 Delhi NCR JK KBCT
+- tvg-id: News18DelhiNCRJK.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/News18JKLH.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_JKLH_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.354s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Gujarati KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18Gujarati.in@SD" tvg-name="News18 Gujarati KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_GUJARATI/images/LOGO_HD/image.png" group-title="IN | News",News18 Gujarati KBCT
+- tvg-name: News18 Gujarati KBCT
+- tvg-id: News18Gujarati.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_GUJARATI/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Gujarati_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.267s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 India KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18India.in@SD" tvg-name="News18 India KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_INDIA/images/LOGO_HD/image.png" group-title="IN | News",News18 India KBCT
+- tvg-name: News18 India KBCT
+- tvg-id: News18India.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_INDIA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.478s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Kannada KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18Kannada.in@SD" tvg-name="News18 Kannada KBCT" tvg-logo="https://i.imgur.com/3XVFxdO.png" group-title="IN | News",News18 Kannada KBCT
+- tvg-name: News18 Kannada KBCT
+- tvg-id: News18Kannada.in@SD
+- Logo: https://i.imgur.com/3XVFxdO.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.472s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Kerala KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18Kerala.in@SD" tvg-name="News18 Kerala KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_KERALA/images/LOGO_HD/image.png" group-title="IN | News",News18 Kerala KBCT
+- tvg-name: News18 Kerala KBCT
+- tvg-id: News18Kerala.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_KERALA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.389s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Madhya Pradesh/Chhattisgarh KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18MadhyaPradeshChhattisgarh.in@SD" tvg-name="News18 Madhya Pradesh/Chhattisgarh KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/image.png" group-title="IN | News",News18 Madhya Pradesh/Chhattisgarh KBCT
+- tvg-name: News18 Madhya Pradesh/Chhattisgarh KBCT
+- tvg-id: News18MadhyaPradeshChhattisgarh.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.203s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Marathi KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18Marathi.in@SD" tvg-name="News18 Marathi KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_LOKMAT/images/LOGO_HD/image.png" group-title="IN | News",News18 Marathi KBCT
+- tvg-name: News18 Marathi KBCT
+- tvg-id: News18Marathi.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_LOKMAT/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.399s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Odia KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18Odia.in@SD" tvg-name="News18 Odia KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_ODIA/images/LOGO_HD/image.png" group-title="IN | News",News18 Odia KBCT
+- tvg-name: News18 Odia KBCT
+- tvg-id: News18Odia.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_ODIA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Odia_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.401s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Punjab/Haryana/Himachal KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18PunjabHaryanaHimachal.in@SD" tvg-name="News18 Punjab/Haryana/Himachal KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_PUNJAB_HARYANA/images/LOGO_HD/image.png" group-title="IN | News",News18 Punjab/Haryana/Himachal KBCT
+- tvg-name: News18 Punjab/Haryana/Himachal KBCT
+- tvg-id: News18PunjabHaryanaHimachal.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_PUNJAB_HARYANA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.322s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Rajasthan KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18Rajasthan.in@SD" tvg-name="News18 Rajasthan KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_RAJASTHAN/images/LOGO_HD/image.png" group-title="IN | News",News18 Rajasthan KBCT
+- tvg-name: News18 Rajasthan KBCT
+- tvg-id: News18Rajasthan.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_RAJASTHAN/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Rajasthan_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.407s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Tamil Nadu KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18TamilNadu.in@SD" tvg-name="News18 Tamil Nadu KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_TAMIL_NADU/images/LOGO_HD/image.png" group-title="IN | News",News18 Tamil Nadu KBCT
+- tvg-name: News18 Tamil Nadu KBCT
+- tvg-id: News18TamilNadu.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_TAMIL_NADU/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.388s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Urdu KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18Urdu.in@SD" tvg-name="News18 Urdu KBCT" tvg-logo="https://i.imgur.com/8xnwMRR.png" group-title="IN | News",News18 Urdu KBCT
+- tvg-name: News18 Urdu KBCT
+- tvg-id: News18Urdu.in@SD
+- Logo: https://i.imgur.com/8xnwMRR.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_Urdu_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.124s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News18 Uttar Pradesh Uttarakhand KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News18UttarPradeshUttarakhand.in@SD" tvg-name="News18 Uttar Pradesh Uttarakhand KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_UTTAR_PRADESH_UTTARAKHAND/images/LOGO_HD/image.png" group-title="IN | News",News18 Uttar Pradesh Uttarakhand KBCT
+- tvg-name: News18 Uttar Pradesh Uttarakhand KBCT
+- tvg-id: News18UttarPradeshUttarakhand.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_UTTAR_PRADESH_UTTARAKHAND/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.149s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeeNews.in@SD" tvg-name="Zee News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png?lock=720x540" group-title="IN | News",Zee News KBCT
+- tvg-name: Zee News KBCT
+- tvg-id: ZeeNews.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG0023VWYC.png?lock=720x540
+- Group: IN | News
+- Stream: https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.351s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## 10 TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="10TV.in@SD" tvg-name="10 TV KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_10TV/images/LOGO_HD/image.png" group-title="IN | News",10 TV KBCT
+- tvg-name: 10 TV KBCT
+- tvg-id: 10TV.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_10TV/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.664s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## 4TV News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="4TVNews.in@SD" tvg-name="4TV News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png" group-title="IN | News",4TV News KBCT
+- tvg-name: 4TV News KBCT
+- tvg-id: 4TVNews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1007/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.731s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## 9 Plus News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="9PlusNews.in@SD" tvg-name="9 Plus News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/9plusnews.png" group-title="IN | News",9 Plus News KBCT
+- tvg-name: 9 Plus News KBCT
+- tvg-id: 9PlusNews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/9plusnews.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/9plusnews/index.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## 99TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="99TV.in@SD" tvg-name="99TV KBCT" tvg-logo="https://i.imgur.com/dZA4gel.png" group-title="IN | News",99TV KBCT
+- tvg-name: 99TV KBCT
+- tvg-id: 99TV.in@SD
+- Logo: https://i.imgur.com/dZA4gel.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1211/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.703s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Aaj Ki Khabar KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AajKiKhabar.in@SD" tvg-name="Aaj Ki Khabar KBCT" tvg-logo="https://m.media-amazon.com/images/I/71q8sOMPwHL.png" group-title="IN | News",Aaj Ki Khabar KBCT
+- tvg-name: Aaj Ki Khabar KBCT
+- tvg-id: AajKiKhabar.in@SD
+- Logo: https://m.media-amazon.com/images/I/71q8sOMPwHL.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/aajkikhabar/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## ABC News (India) KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ABCNews.in@SD" tvg-name="ABC News (India) KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png" group-title="IN | News",ABC News (India) KBCT
+- tvg-name: ABC News (India) KBCT
+- tvg-id: ABCNews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/abcnews/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## ABN Andhra Jyoti KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ABNAndhraJyoti.in@SD" tvg-name="ABN Andhra Jyoti KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s142517_ld_h15_aa.png?lock=720x540" group-title="IN | News",ABN Andhra Jyoti KBCT
+- tvg-name: ABN Andhra Jyoti KBCT
+- tvg-id: ABNAndhraJyoti.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s142517_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## AKD Calcutta News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AKDCalcuttaNews.in@SD" tvg-name="AKD Calcutta News KBCT" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png" group-title="IN | News",AKD Calcutta News KBCT
+- tvg-name: AKD Calcutta News KBCT
+- tvg-id: AKDCalcuttaNews.in@SD
+- Logo: https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png
+- Group: IN | News
+- Stream: https://live.legitpro.co.in/cnnnews/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.804s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Akhon Kolkata KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AkhonKolkata.in@SD" tvg-name="Akhon Kolkata KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png" group-title="IN | News",Akhon Kolkata KBCT
+- tvg-name: Akhon Kolkata KBCT
+- tvg-id: AkhonKolkata.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png
+- Group: IN | News
+- Stream: https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.19s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Ananda Barta KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AnandaBarta.in@SD" tvg-name="Ananda Barta KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_Barta.png" group-title="IN | News",Ananda Barta KBCT
+- tvg-name: Ananda Barta KBCT
+- tvg-id: AnandaBarta.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Anand_Barta.png
+- Group: IN | News
+- Stream: https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.091s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## ANB News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ANBNews.in@SD" tvg-name="ANB News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANB_NEWS/images/LOGO_HD/image.png" group-title="IN | News",ANB News KBCT
+- tvg-name: ANB News KBCT
+- tvg-id: ANBNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANB_NEWS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/anb/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Anjali TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AnjaliTV.in@SD" tvg-name="Anjali TV KBCT" tvg-logo="https://play-lh.googleusercontent.com/VWNeFRQ9uppvZmcO_qVulTHYC8hXd92d3D9Yqbx_UrlTl4trL9AxwmqCrsXmGfN8VS9A_T185BwdVY5O-TTQly4=w1200" group-title="IN | News",Anjali TV KBCT
+- tvg-name: Anjali TV KBCT
+- tvg-id: AnjaliTV.in@SD
+- Logo: https://play-lh.googleusercontent.com/VWNeFRQ9uppvZmcO_qVulTHYC8hXd92d3D9Yqbx_UrlTl4trL9AxwmqCrsXmGfN8VS9A_T185BwdVY5O-TTQly4=w1200
+- Group: IN | News
+- Stream: https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.007s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## APN KBCT
+- EXTINF: #EXTINF:-1 tvg-id="APN.in@SD" tvg-name="APN KBCT" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/APN.png" group-title="IN | News",APN KBCT
+- tvg-name: APN KBCT
+- tvg-id: APN.in@SD
+- Logo: https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/APN.png
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.031s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Argus News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ArgusNews.in@SD" tvg-name="Argus News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ARGUS/images/LOGO_HD/image.png" group-title="IN | News",Argus News KBCT
+- tvg-name: Argus News KBCT
+- tvg-id: ArgusNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ARGUS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.028s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Asian News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AsianNews.in@SD" tvg-name="Asian News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Asian_News.png" group-title="IN | News",Asian News KBCT
+- tvg-name: Asian News KBCT
+- tvg-id: AsianNews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Asian_News.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/asiannews/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Asianet News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AsianetNews.in@SD" tvg-name="Asianet News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASIANET_NEWS/images/LOGO_HD/image.png" group-title="IN | News",Asianet News KBCT
+- tvg-name: Asianet News KBCT
+- tvg-id: AsianetNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASIANET_NEWS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.217s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Asianet Suvarna News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AsianetSuvarnaNews.in@SD" tvg-name="Asianet Suvarna News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s142682_ld_h15_aa.png?lock=720x540" group-title="IN | News",Asianet Suvarna News KBCT
+- tvg-name: Asianet Suvarna News KBCT
+- tvg-id: AsianetSuvarnaNews.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s142682_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.248s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Assam Talks KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AssamTalks.in@SD" tvg-name="Assam Talks KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s142683_ld_h15_aa.png?lock=720x540" group-title="IN | News",Assam Talks KBCT
+- tvg-name: Assam Talks KBCT
+- tvg-id: AssamTalks.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s142683_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/258/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.738s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Awaaz India TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AwaazIndiaTV.in@SD" tvg-name="Awaaz India TV KBCT" tvg-logo="https://i.imgur.com/eKQs51V.png" group-title="IN | News",Awaaz India TV KBCT
+- tvg-name: Awaaz India TV KBCT
+- tvg-id: AwaazIndiaTV.in@SD
+- Logo: https://i.imgur.com/eKQs51V.png
+- Group: IN | News
+- Stream: https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.054s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Bangla Jago KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BanglaJago.in@SD" tvg-name="Bangla Jago KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png" group-title="IN | News",Bangla Jago KBCT
+- tvg-name: Bangla Jago KBCT
+- tvg-id: BanglaJago.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png
+- Group: IN | News
+- Stream: https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.787s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Bansal News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BansalNews.in@SD" tvg-name="Bansal News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BANSAL_NEWS/images/LOGO_HD/image.png" group-title="IN | News",Bansal News KBCT
+- tvg-name: Bansal News KBCT
+- tvg-id: BansalNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BANSAL_NEWS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f8d92312b9a4783bbd706cf7ed86085/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.211s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Bharat AtoZ KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BharatAtoZ.in@SD" tvg-name="Bharat AtoZ KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_AtoZ.png" group-title="IN | News",Bharat AtoZ KBCT
+- tvg-name: Bharat AtoZ KBCT
+- tvg-id: BharatAtoZ.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_AtoZ.png
+- Group: IN | News
+- Stream: https://live.ekamraott.com/4tv/bharata2z/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.051s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Bharat Express KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BharatExpress.in@SD" tvg-name="Bharat Express KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHARAT_EXPRESS/images/LOGO_HD/image.png" group-title="IN | News",Bharat Express KBCT
+- tvg-name: Bharat Express KBCT
+- tvg-id: BharatExpress.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHARAT_EXPRESS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/bharatexpress/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Bharat24 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Bharat24.in@SD" tvg-name="Bharat24 KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s142710_ld_h15_aa.png?lock=720x540" group-title="IN | News",Bharat24 KBCT
+- tvg-name: Bharat24 KBCT
+- tvg-id: Bharat24.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s142710_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.223s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## BHI Channel KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BHIChannel.in@SD" tvg-name="BHI Channel KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BHI.png" group-title="IN | News",BHI Channel KBCT
+- tvg-name: BHI Channel KBCT
+- tvg-id: BHIChannel.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/BHI.png
+- Group: IN | News
+- Stream: https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.175s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## BIG TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BIGTV.in@SD" tvg-name="BIG TV KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Big_TV.png" group-title="IN | News",BIG TV KBCT
+- tvg-name: BIG TV KBCT
+- tvg-id: BIGTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Big_TV.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/bigtv/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Big TV 24x7 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BigTV24x7.in@SD" tvg-name="Big TV 24x7 KBCT" tvg-logo="https://i.postimg.cc/rpHrRxR5/big_tv_malayalam.png" group-title="IN | News",Big TV 24x7 KBCT
+- tvg-name: Big TV 24x7 KBCT
+- tvg-id: BigTV24x7.in@SD
+- Logo: https://i.postimg.cc/rpHrRxR5/big_tv_malayalam.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## BSTV (India) KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BSTV.in@SD" tvg-name="BSTV (India) KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BSTV.png" group-title="IN | News",BSTV (India) KBCT
+- tvg-name: BSTV (India) KBCT
+- tvg-id: BSTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/BSTV.png
+- Group: IN | News
+- Stream: https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.097s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## BT TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BTTV.in@SD" tvg-name="BT TV KBCT" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/resource/img/best-bank-new.png" group-title="IN | News",BT TV KBCT
+- tvg-name: BT TV KBCT
+- tvg-id: BTTV.in@SD
+- Logo: https://akm-img-a-in.tosshub.com/businesstoday/resource/img/best-bank-new.png
+- Group: IN | News
+- Stream: https://feeds.intoday.in/bttv/itgd.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.596s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## C-10 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="C10.in@SD" tvg-name="C-10 KBCT" tvg-logo="https://papaji.freetvindia.com/media/channels/C-10.png" group-title="IN | News",C-10 KBCT
+- tvg-name: C-10 KBCT
+- tvg-id: C10.in@SD
+- Logo: https://papaji.freetvindia.com/media/channels/C-10.png
+- Group: IN | News
+- Stream: https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.08s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Chardikla Gurbaani TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ChardiklaGurbaaniTV.in@SD" tvg-name="Chardikla Gurbaani TV KBCT" tvg-logo="https://i.imgur.com/NXD8CPq.png" group-title="IN | News",Chardikla Gurbaani TV KBCT
+- tvg-name: Chardikla Gurbaani TV KBCT
+- tvg-id: ChardiklaGurbaaniTV.in@SD
+- Logo: https://i.imgur.com/NXD8CPq.png
+- Group: IN | News
+- Stream: https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.273s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Chardikla Time TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ChardiklaTimeTV.in@SD" tvg-name="Chardikla Time TV KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CHARDIKLA_TIME_TV/images/LOGO_HD/image.png" group-title="IN | News",Chardikla Time TV KBCT
+- tvg-name: Chardikla Time TV KBCT
+- tvg-id: ChardiklaTimeTV.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CHARDIKLA_TIME_TV/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.358s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Chardikla Time TV North America KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ChardiklaTimeTVNorthAmerica.in@SD" tvg-name="Chardikla Time TV North America KBCT" tvg-logo="https://i.imgur.com/IUeMFey.jpg" group-title="IN | News",Chardikla Time TV North America KBCT
+- tvg-name: Chardikla Time TV North America KBCT
+- tvg-id: ChardiklaTimeTVNorthAmerica.in@SD
+- Logo: https://i.imgur.com/IUeMFey.jpg
+- Group: IN | News
+- Stream: https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.331s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## CNBC Awaaz KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CNBCAwaaz.in@SD" tvg-name="CNBC Awaaz KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png" group-title="IN | News",CNBC Awaaz KBCT
+- tvg-name: CNBC Awaaz KBCT
+- tvg-id: CNBCAwaaz.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.118s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## CNBC Bajar KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CNBCBajar.in@SD" tvg-name="CNBC Bajar KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCBajar.png" group-title="IN | News",CNBC Bajar KBCT
+- tvg-name: CNBC Bajar KBCT
+- tvg-id: CNBCBajar.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/CNBCBajar.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.144s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## CNBC TV18 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CNBCTV18.in@SD" tvg-name="CNBC TV18 KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18.png" group-title="IN | News",CNBC TV18 KBCT
+- tvg-name: CNBC TV18 KBCT
+- tvg-id: CNBCTV18.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.381s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## CNBC TV18 Prime HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CNBCTV18PrimeHD.in@SD" tvg-name="CNBC TV18 Prime HD KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18Prime.png" group-title="IN | News",CNBC TV18 Prime HD KBCT
+- tvg-name: CNBC TV18 Prime HD KBCT
+- tvg-id: CNBCTV18PrimeHD.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18Prime.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.133s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Cnews Bharat KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CnewsBharat.in@SD" tvg-name="Cnews Bharat KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/C_News_Bharat.png" group-title="IN | News",Cnews Bharat KBCT
+- tvg-name: Cnews Bharat KBCT
+- tvg-id: CnewsBharat.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/C_News_Bharat.png
+- Group: IN | News
+- Stream: https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.803s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## CNN News 18 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CNNNews18.in@SD" tvg-name="CNN News 18 KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540" group-title="IN | News",CNN News 18 KBCT
+- tvg-name: CNN News 18 KBCT
+- tvg-id: CNNNews18.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.398s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## CTVN AKD Plus KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CTVNAKDPlus.in@SD" tvg-name="CTVN AKD Plus KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540" group-title="IN | News",CTVN AKD Plus KBCT
+- tvg-name: CTVN AKD Plus KBCT
+- tvg-id: CTVNAKDPlus.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://live.legitpro.co.in/ctvnakdplus/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.172s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## CVR English KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CVREnglish.in@SD" tvg-name="CVR English KBCT" tvg-logo="https://i.imgur.com/k0WTQKi.png" group-title="IN | News",CVR English KBCT
+- tvg-name: CVR English KBCT
+- tvg-id: CVREnglish.in@SD
+- Logo: https://i.imgur.com/k0WTQKi.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/425/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.725s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## CVR News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CVRNews.in@SD" tvg-name="CVR News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CVR_NEWS/images/LOGO_HD/LOGO_HD_image.png" group-title="IN | News",CVR News KBCT
+- tvg-name: CVR News KBCT
+- tvg-id: CVRNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CVR_NEWS/images/LOGO_HD/LOGO_HD_image.png
+- Group: IN | News
+- Stream: https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.998s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## D5 Channel Punjabi KBCT
+- EXTINF: #EXTINF:-1 tvg-id="D5ChannelPunjabi.in@SD" tvg-name="D5 Channel Punjabi KBCT" tvg-logo="https://play-lh.googleusercontent.com/8zcsR5HWFk84RwYkA6r-OXvYzFtVBOmgnicCYMGXPAmMKEozaRQ9Idw4g2dljsIvZ5ES6r8G_lxs19IU9h-ADg" group-title="IN | News",D5 Channel Punjabi KBCT
+- tvg-name: D5 Channel Punjabi KBCT
+- tvg-id: D5ChannelPunjabi.in@SD
+- Logo: https://play-lh.googleusercontent.com/8zcsR5HWFk84RwYkA6r-OXvYzFtVBOmgnicCYMGXPAmMKEozaRQ9Idw4g2dljsIvZ5ES6r8G_lxs19IU9h-ADg
+- Group: IN | News
+- Stream: https://d5.tv360.ca:3453/live/cd5live.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.714s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Daily Post TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="DailyPostTV.in@SD" tvg-name="Daily Post TV KBCT" tvg-logo="https://papaji.freetvindia.com/media/Daily_post.png" group-title="IN | News",Daily Post TV KBCT
+- tvg-name: Daily Post TV KBCT
+- tvg-id: DailyPostTV.in@SD
+- Logo: https://papaji.freetvindia.com/media/Daily_post.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/dailypost/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## DD News HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="DDNews.in@HD" tvg-name="DD News HD KBCT" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20News%20HD.png" group-title="IN | News",DD News HD KBCT
+- tvg-name: DD News HD KBCT
+- tvg-id: DDNews.in@HD
+- Logo: https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20News%20HD.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/117/117_0.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.841s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## DNN KBCT
+- EXTINF: #EXTINF:-1 tvg-id="DNN.in@SD" tvg-name="DNN KBCT" tvg-logo="https://i.imgur.com/H5Kd0k6.png" group-title="IN | News",DNN KBCT
+- tvg-name: DNN KBCT
+- tvg-id: DNN.in@SD
+- Logo: https://i.imgur.com/H5Kd0k6.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/592/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.842s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## DY 365 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="DY365.in@SD" tvg-name="DY 365 KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143015_ld_h15_aa.png?lock=720x540" group-title="IN | News",DY 365 KBCT
+- tvg-name: DY 365 KBCT
+- tvg-id: DY365.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143015_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Ekamra Bharat Odia KBCT
+- EXTINF: #EXTINF:-1 tvg-id="EkamraBharatOdia.in@SD" tvg-name="Ekamra Bharat Odia KBCT" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" group-title="IN | News",Ekamra Bharat Odia KBCT
+- tvg-name: Ekamra Bharat Odia KBCT
+- tvg-id: EkamraBharatOdia.in@SD
+- Logo: https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png
+- Group: IN | News
+- Stream: https://live.ekamraott.com/bharat/bharat/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.036s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## ETV Andhra Pradesh KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ETVAndhraPradesh.in@SD" tvg-name="ETV Andhra Pradesh KBCT" tvg-logo="https://i.imgur.com/pFNCRnf.png" group-title="IN | News",ETV Andhra Pradesh KBCT
+- tvg-name: ETV Andhra Pradesh KBCT
+- tvg-id: ETVAndhraPradesh.in@SD
+- Logo: https://i.imgur.com/pFNCRnf.png
+- Group: IN | News
+- Stream: https://dydgqt7gwzwgp.cloudfront.net/v1/fbb2721f72d04c66a545fee9ca8c728c/airtFED4D.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.755s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## ETV News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ETVNews.in@HD" tvg-name="ETV News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_News.png" group-title="IN | News",ETV News KBCT
+- tvg-name: ETV News KBCT
+- tvg-id: ETVNews.in@HD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/ETV_News.png
+- Group: IN | News
+- Stream: https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.176s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## ETV Telangana KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ETVTelangana.in@SD" tvg-name="ETV Telangana KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143032_ld_h15_aa.png?lock=720x540" group-title="IN | News",ETV Telangana KBCT
+- tvg-name: ETV Telangana KBCT
+- tvg-id: ETVTelangana.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143032_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://d2iclbsmm559pr.cloudfront.net/7dda7e8e5e4a49ff9ac6e6e78a5e6ae0/etv0NXKE.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.209s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## First India News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="FirstIndiaNews.in@SD" tvg-name="First India News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN/images/LOGO_HD/image.png" group-title="IN | News",First India News KBCT
+- tvg-name: First India News KBCT
+- tvg-id: FirstIndiaNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/596/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.849s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Gem TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="GemTV.in@SD" tvg-name="Gem TV KBCT" tvg-logo="https://gemlive.tv/wp-content/uploads/2024/01/final-logo.png" group-title="IN | News",Gem TV KBCT
+- tvg-name: Gem TV KBCT
+- tvg-id: GemTV.in@SD
+- Logo: https://gemlive.tv/wp-content/uploads/2024/01/final-logo.png
+- Group: IN | News
+- Stream: https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.763s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Global India KBCT
+- EXTINF: #EXTINF:-1 tvg-id="GlobalIndia.in@SD" tvg-name="Global India KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Global_India.png" group-title="IN | News",Global India KBCT
+- tvg-name: Global India KBCT
+- tvg-id: GlobalIndia.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Global_India.png
+- Group: IN | News
+- Stream: https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.78s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Global Punjab KBCT
+- EXTINF: #EXTINF:-1 tvg-id="GlobalPunjab.in@SD" tvg-name="Global Punjab KBCT" tvg-logo="https://i.imgur.com/WDLqcWW.png" group-title="IN | News",Global Punjab KBCT
+- tvg-name: Global Punjab KBCT
+- tvg-id: GlobalPunjab.in@SD
+- Logo: https://i.imgur.com/WDLqcWW.png
+- Group: IN | News
+- Stream: https://server.livelegitpro.in/globalpunjab/globalpunjab/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.184s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Globe TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="GlobeTV.in@SD" tvg-name="Globe TV KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Globe_TV.png" group-title="IN | News",Globe TV KBCT
+- tvg-name: Globe TV KBCT
+- tvg-id: GlobeTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Globe_TV.png
+- Group: IN | News
+- Stream: https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.002s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Good News Today KBCT
+- EXTINF: #EXTINF:-1 tvg-id="GoodNewsToday.in@SD" tvg-name="Good News Today KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_NEWS_TODAY/images/LOGO_HD/image.png" group-title="IN | News",Good News Today KBCT
+- tvg-name: Good News Today KBCT
+- tvg-id: GoodNewsToday.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_NEWS_TODAY/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.362s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## GS TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="GSTV.in@SD" tvg-name="GS TV KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/GS_TV.png" group-title="IN | News",GS TV KBCT
+- tvg-name: GS TV KBCT
+- tvg-id: GSTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/GS_TV.png
+- Group: IN | News
+- Stream: https://cdnplay.peanutsquare.com/560828843292539228453915.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.76s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## GTC News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="GTCNews.in@SD" tvg-name="GTC News KBCT" tvg-logo="https://www.thegtcnetwork.com/gtc-news.png" group-title="IN | News",GTC News KBCT
+- tvg-name: GTC News KBCT
+- tvg-id: GTCNews.in@SD
+- Logo: https://www.thegtcnetwork.com/gtc-news.png
+- Group: IN | News
+- Stream: https://gtc.ottlive.co.in/gtcnews/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Guarantee News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="GuaranteeNews.in@SD" tvg-name="Guarantee News KBCT" tvg-logo="https://media.licdn.com/dms/image/v2/D560BAQHYZzbGJ7ViZA/company-logo_200_200/company-logo_200_200/0/1728031377890?e=2147483647&v=beta&t=bIsZgNUCcg0M_-Zqeu5wKYgBt_1-pI798X9lP5CxhTM" group-title="IN | News",Guarantee News KBCT
+- tvg-name: Guarantee News KBCT
+- tvg-id: GuaranteeNews.in@SD
+- Logo: https://media.licdn.com/dms/image/v2/D560BAQHYZzbGJ7ViZA/company-logo_200_200/company-logo_200_200/0/1728031377890?e=2147483647&v=beta&t=bIsZgNUCcg0M_-Zqeu5wKYgBt_1-pI798X9lP5CxhTM
+- Group: IN | News
+- Stream: https://guaranteenews.in:8443/live/gnews/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.776s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Gujarat First KBCT
+- EXTINF: #EXTINF:-1 tvg-id="GujaratFirst.in@SD" tvg-name="Gujarat First KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png" group-title="IN | News",Gujarat First KBCT
+- tvg-name: Gujarat First KBCT
+- tvg-id: GujaratFirst.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png
+- Group: IN | News
+- Stream: https://live1.ottlive.co.in/gujaratfirst/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.788s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Gulistan News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="GulistanNews.in@SD" tvg-name="Gulistan News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143097_ld_h15_aa.png?lock=720x540" group-title="IN | News",Gulistan News KBCT
+- tvg-name: Gulistan News KBCT
+- tvg-id: GulistanNews.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143097_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.205s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Har Khabar KBCT
+- EXTINF: #EXTINF:-1 tvg-id="HarKhabar.in@SD" tvg-name="Har Khabar KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARKHABAR/images/LOGO_HD/LOGO_HD_image.png" group-title="IN | News",Har Khabar KBCT
+- tvg-name: Har Khabar KBCT
+- tvg-id: HarKhabar.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARKHABAR/images/LOGO_HD/LOGO_HD_image.png
+- Group: IN | News
+- Stream: https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.075s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Headlines Tripura KBCT
+- EXTINF: #EXTINF:-1 tvg-id="HeadlinesTripura.in@SD" tvg-name="Headlines Tripura KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Headlines_Tripura.png" group-title="IN | News",Headlines Tripura KBCT
+- tvg-name: Headlines Tripura KBCT
+- tvg-id: HeadlinesTripura.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Headlines_Tripura.png
+- Group: IN | News
+- Stream: https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.789s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## High News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="HighNews.in@SD" tvg-name="High News KBCT" tvg-logo="https://pbs.twimg.com/profile_images/1104268476858937351/USUT4ykS_400x400.png" group-title="IN | News",High News KBCT
+- tvg-name: High News KBCT
+- tvg-id: HighNews.in@SD
+- Logo: https://pbs.twimg.com/profile_images/1104268476858937351/USUT4ykS_400x400.png
+- Group: IN | News
+- Stream: https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.699s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Hindi Khabar KBCT
+- EXTINF: #EXTINF:-1 tvg-id="HindiKhabar.in@SD" tvg-name="Hindi Khabar KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HINDI_KHABAR/images/LOGO_HD/image.png" group-title="IN | News",Hindi Khabar KBCT
+- tvg-name: Hindi Khabar KBCT
+- tvg-id: HindiKhabar.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HINDI_KHABAR/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://livingindiaottlive.akamaized.net/hindikhabar/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.732s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## HMTV (India) KBCT
+- EXTINF: #EXTINF:-1 tvg-id="HMTV.in@SD" tvg-name="HMTV (India) KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143136_ld_h15_aa.png?lock=720x540" group-title="IN | News",HMTV (India) KBCT
+- tvg-name: HMTV (India) KBCT
+- tvg-id: HMTV.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143136_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/280/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.004s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Hornbill TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="HornbillTV.in@SD" tvg-name="Hornbill TV KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HORNBILL/images/LOGO_HD/image.png" group-title="IN | News",Hornbill TV KBCT
+- tvg-name: Hornbill TV KBCT
+- tvg-id: HornbillTV.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HORNBILL/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/710/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.839s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## IBC 24 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IBC24.in@SD" tvg-name="IBC 24 KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_IBC24/images/LOGO_HD/image.png" group-title="IN | News",IBC 24 KBCT
+- tvg-name: IBC 24 KBCT
+- tvg-id: IBC24.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_IBC24/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.117s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## IN 24 News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IN24News.in@SD" tvg-name="IN 24 News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/in24news.png" group-title="IN | News",IN 24 News KBCT
+- tvg-name: IN 24 News KBCT
+- tvg-id: IN24News.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/in24news.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/in24news/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Ind 24 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Ind24.in@SD" tvg-name="Ind 24 KBCT" tvg-logo="https://i.imgur.com/exRpVmL.png" group-title="IN | News",Ind 24 KBCT
+- tvg-name: Ind 24 KBCT
+- tvg-id: Ind24.in@SD
+- Logo: https://i.imgur.com/exRpVmL.png
+- Group: IN | News
+- Stream: https://livestream.jswk.online/ind24/live/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.2s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India Ahead KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaAhead.in@SD" tvg-name="India Ahead KBCT" tvg-logo="https://i.imgur.com/hBkTmf9.png" group-title="IN | News",India Ahead KBCT
+- tvg-name: India Ahead KBCT
+- tvg-id: IndiaAhead.in@SD
+- Logo: https://i.imgur.com/hBkTmf9.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/269/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.207s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India Daily Live KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaDailyLive.in@SD" tvg-name="India Daily Live KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_Daily_24x7.png" group-title="IN | News",India Daily Live KBCT
+- tvg-name: India Daily Live KBCT
+- tvg-id: IndiaDailyLive.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/India_Daily_24x7.png
+- Group: IN | News
+- Stream: https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## India News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaNews.in@SD" tvg-name="India News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143190_ld_h15_aa.png?lock=720x540" group-title="IN | News",India News KBCT
+- tvg-name: India News KBCT
+- tvg-id: IndiaNews.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143190_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/297/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.842s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India News Gujarati KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaNewsGujarati.in@SD" tvg-name="India News Gujarati KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_Gujarat.png" group-title="IN | News",India News Gujarati KBCT
+- tvg-name: India News Gujarati KBCT
+- tvg-id: IndiaNewsGujarati.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/India_News_Gujarat.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/339/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.727s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India News Haryana KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaNewsHaryana.in@SD" tvg-name="India News Haryana KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143192_ld_h15_aa.png?lock=720x540" group-title="IN | News",India News Haryana KBCT
+- tvg-name: India News Haryana KBCT
+- tvg-id: IndiaNewsHaryana.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143192_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/590/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.838s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India News Madhya Pradesh/Chhattisgarh KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaNewsMadhyaPradeshChhattisgarh.in@SD" tvg-name="India News Madhya Pradesh/Chhattisgarh KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_MP.png" group-title="IN | News",India News Madhya Pradesh/Chhattisgarh KBCT
+- tvg-name: India News Madhya Pradesh/Chhattisgarh KBCT
+- tvg-id: IndiaNewsMadhyaPradeshChhattisgarh.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/India_News_MP.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/600/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.834s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India News Punjab/Himachal KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaNewsPunjabHimachal.in@SD" tvg-name="India News Punjab/Himachal KBCT" tvg-logo="https://i.imgur.com/Mu1MPvt.png" group-title="IN | News",India News Punjab/Himachal KBCT
+- tvg-name: India News Punjab/Himachal KBCT
+- tvg-id: IndiaNewsPunjabHimachal.in@SD
+- Logo: https://i.imgur.com/Mu1MPvt.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/642/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.834s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India News Rajasthan KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaNewsRajasthan.in@SD" tvg-name="India News Rajasthan KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_Rajasthan.png" group-title="IN | News",India News Rajasthan KBCT
+- tvg-name: India News Rajasthan KBCT
+- tvg-id: IndiaNewsRajasthan.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/India_News_Rajasthan.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/601/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.836s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India News Uttar Pradesh KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaNewsUttarPradesh.in@SD" tvg-name="India News Uttar Pradesh KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_UP.png" group-title="IN | News",India News Uttar Pradesh KBCT
+- tvg-name: India News Uttar Pradesh KBCT
+- tvg-id: IndiaNewsUttarPradesh.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/India_News_UP.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/304/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.835s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaTV.in@SD" tvg-name="India TV KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV/images/LOGO_HD/image.png" group-title="IN | News",India TV KBCT
+- tvg-name: India TV KBCT
+- tvg-id: IndiaTV.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.39s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India TV Speed News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaTVSpeedNews.in@HD" tvg-name="India TV Speed News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV_SPEED_NEWS/images/LOGO_HD/image.png" group-title="IN | News",India TV Speed News KBCT
+- tvg-name: India TV Speed News KBCT
+- tvg-id: IndiaTVSpeedNews.in@HD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV_SPEED_NEWS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.55s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## India Voice KBCT
+- EXTINF: #EXTINF:-1 tvg-id="IndiaVoice.in@SD" tvg-name="India Voice KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_Voice.png" group-title="IN | News",India Voice KBCT
+- tvg-name: India Voice KBCT
+- tvg-id: IndiaVoice.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/India_Voice.png
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/indiavoice/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.024s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## INews KBCT
+- EXTINF: #EXTINF:-1 tvg-id="INews.in@SD" tvg-name="INews KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/I_News.png" group-title="IN | News",INews KBCT
+- tvg-name: INews KBCT
+- tvg-id: INews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/I_News.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/411/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.72s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## INH 24x7 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="INH24x7.in@SD" tvg-name="INH 24x7 KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INH_24X7/images/LOGO_HD/image.png" group-title="IN | News",INH 24x7 KBCT
+- tvg-name: INH 24x7 KBCT
+- tvg-id: INH24x7.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INH_24X7/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/99/99_0.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.836s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Jai Maharashtra KBCT
+- EXTINF: #EXTINF:-1 tvg-id="JaiMaharashtra.in@SD" tvg-name="Jai Maharashtra KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jai_Maharashtra.png" group-title="IN | News",Jai Maharashtra KBCT
+- tvg-name: Jai Maharashtra KBCT
+- tvg-id: JaiMaharashtra.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Jai_Maharashtra.png
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.023s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Janta TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="JantaTV.in@SD" tvg-name="Janta TV KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JANTA_TV/images/LOGO_HD/image.png" group-title="IN | News",Janta TV KBCT
+- tvg-name: Janta TV KBCT
+- tvg-id: JantaTV.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JANTA_TV/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/106/106_0.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.846s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Jantantra TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="JantantraTV.in@SD" tvg-name="Jantantra TV KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jantantra.png" group-title="IN | News",Jantantra TV KBCT
+- tvg-name: Jantantra TV KBCT
+- tvg-id: JantantraTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Jantantra.png
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.023s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## JK 24x7 News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="JK24x7News.in@SD" tvg-name="JK 24x7 News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143237_ld_h9_aa.png?lock=720x540" group-title="IN | News",JK 24x7 News KBCT
+- tvg-name: JK 24x7 News KBCT
+- tvg-id: JK24x7News.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143237_ld_h9_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.11s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## K News India KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KNewsIndia.in@SD" tvg-name="K News India KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/K_News_India.png" group-title="IN | News",K News India KBCT
+- tvg-name: K News India KBCT
+- tvg-id: KNewsIndia.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/K_News_India.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/100/100_0.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.852s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Kadak KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Kadak.in@SD" tvg-name="Kadak KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kadak.png" group-title="IN | News",Kadak KBCT
+- tvg-name: Kadak KBCT
+- tvg-id: Kadak.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Kadak.png
+- Group: IN | News
+- Stream: https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.566s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Kairali News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KairaliNews.in@SD" tvg-name="Kairali News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143246_ld_h15_aa.png?lock=720x540" group-title="IN | News",Kairali News KBCT
+- tvg-name: Kairali News KBCT
+- tvg-id: KairaliNews.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143246_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1469/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.724s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Kalaignar Seithigal KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KalaignarSeithigal.in@SD" tvg-name="Kalaignar Seithigal KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143769_ld_h15_aa.png?lock=720x540" group-title="IN | News",Kalaignar Seithigal KBCT
+- tvg-name: Kalaignar Seithigal KBCT
+- tvg-id: KalaignarSeithigal.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143769_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.063s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Kalinga TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KalingaTV.in@SD" tvg-name="Kalinga TV KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KALINGA_TV/images/LOGO_HD/image.png" group-title="IN | News",Kalinga TV KBCT
+- tvg-name: Kalinga TV KBCT
+- tvg-id: KalingaTV.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KALINGA_TV/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.787s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Kanak News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KanakNews.in@SD" tvg-name="Kanak News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KANAK_NEWS/images/LOGO_HD/image.png" group-title="IN | News",Kanak News KBCT
+- tvg-name: Kanak News KBCT
+- tvg-id: KanakNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KANAK_NEWS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.023s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Kannur Vision KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KannurVision.in@SD" tvg-name="Kannur Vision KBCT" tvg-logo="https://i.imgur.com/FCXqPer.png" group-title="IN | News",Kannur Vision KBCT
+- tvg-name: Kannur Vision KBCT
+- tvg-id: KannurVision.in@SD
+- Logo: https://i.imgur.com/FCXqPer.png
+- Group: IN | News
+- Stream: https://stream.logichost.in/kannurvision/live/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.979s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Karnataka News Beat KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KarnatakaNewsBeat.in@SD" tvg-name="Karnataka News Beat KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/newsbeatkarnataka.png" group-title="IN | News",Karnataka News Beat KBCT
+- tvg-name: Karnataka News Beat KBCT
+- tvg-id: KarnatakaNewsBeat.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/newsbeatkarnataka.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Kashish News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KashishNews.in@SD" tvg-name="Kashish News KBCT" tvg-logo="https://i.imgur.com/qfINs2r.png" group-title="IN | News",Kashish News KBCT
+- tvg-name: Kashish News KBCT
+- tvg-id: KashishNews.in@SD
+- Logo: https://i.imgur.com/qfINs2r.png
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.031s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## KBP Times KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KBPTimes.in@SD" tvg-name="KBP Times KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png" group-title="IN | News",KBP Times KBCT
+- tvg-name: KBP Times KBCT
+- tvg-id: KBPTimes.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png
+- Group: IN | News
+- Stream: https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.072s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Khabar Fast KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KhabarFast.in@SD" tvg-name="Khabar Fast KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Khabar_Fast.png" group-title="IN | News",Khabar Fast KBCT
+- tvg-name: Khabar Fast KBCT
+- tvg-id: KhabarFast.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Khabar_Fast.png
+- Group: IN | News
+- Stream: https://d2gvyg6lvauoko.cloudfront.net/230226/khabarfast/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.289s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Khabrain Abhi Tak KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KhabrainAbhiTak.in@SD" tvg-name="Khabrain Abhi Tak KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143262_ld_h15_aa.png?lock=720x540" group-title="IN | News",Khabrain Abhi Tak KBCT
+- tvg-name: Khabrain Abhi Tak KBCT
+- tvg-id: KhabrainAbhiTak.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143262_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/308/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.83s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Kolkata TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="KolkataTV.in@SD" tvg-name="Kolkata TV KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540" group-title="IN | News",Kolkata TV KBCT
+- tvg-name: Kolkata TV KBCT
+- tvg-id: KolkataTV.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.ottlive.co.in/kolkatatv/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Live Times KBCT
+- EXTINF: #EXTINF:-1 tvg-id="LiveTimes.in@SD" tvg-name="Live Times KBCT" tvg-logo="https://www.livetimes.news/wp-content/uploads/2021/11/LT-logoConverted-01.png" group-title="IN | News",Live Times KBCT
+- tvg-name: Live Times KBCT
+- tvg-id: LiveTimes.in@SD
+- Logo: https://www.livetimes.news/wp-content/uploads/2021/11/LT-logoConverted-01.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/livetimetv/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Living India News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="LivingIndiaNews.in@SD" tvg-name="Living India News KBCT" tvg-logo="https://i.imgur.com/YikaJvd.png" group-title="IN | News",Living India News KBCT
+- tvg-name: Living India News KBCT
+- tvg-id: LivingIndiaNews.in@SD
+- Logo: https://i.imgur.com/YikaJvd.png
+- Group: IN | News
+- Stream: https://livingindia.ottlive.co.in/livingindia/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Lokmat Bharat KBCT
+- EXTINF: #EXTINF:-1 tvg-id="LokmatBharat.in@SD" tvg-name="Lokmat Bharat KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/lokmatbharat.png" group-title="IN | News",Lokmat Bharat KBCT
+- tvg-name: Lokmat Bharat KBCT
+- tvg-id: LokmatBharat.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/lokmatbharat.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/lokmatbharat/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Lokshahi News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="LokshahiNews.in@SD" tvg-name="Lokshahi News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_LOKSHAHI/images/LOGO_HD/image.png" group-title="IN | News",Lokshahi News KBCT
+- tvg-name: Lokshahi News KBCT
+- tvg-id: LokshahiNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_LOKSHAHI/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.109s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## M Nadu TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MNaduTV.in@SD" tvg-name="M Nadu TV KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/M_Nadu.png" group-title="IN | News",M Nadu TV KBCT
+- tvg-name: M Nadu TV KBCT
+- tvg-id: MNaduTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/M_Nadu.png
+- Group: IN | News
+- Stream: https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.511s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Madhimugam TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MadhimugamTV.in@SD" tvg-name="Madhimugam TV KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Madhimugam_TV.png" group-title="IN | News",Madhimugam TV KBCT
+- tvg-name: Madhimugam TV KBCT
+- tvg-id: MadhimugamTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Madhimugam_TV.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/711/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.837s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Mahaa News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MahaaNews.in@SD" tvg-name="Mahaa News KBCT" tvg-logo="https://i.imgur.com/buT76vR.png" group-title="IN | News",Mahaa News KBCT
+- tvg-name: Mahaa News KBCT
+- tvg-id: MahaaNews.in@SD
+- Logo: https://i.imgur.com/buT76vR.png
+- Group: IN | News
+- Stream: https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.991s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Mahua Khabar KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MahuaKhabar.in@SD" tvg-name="Mahua Khabar KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mahuakhabar.png" group-title="IN | News",Mahua Khabar KBCT
+- tvg-name: Mahua Khabar KBCT
+- tvg-id: MahuaKhabar.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/mahuakhabar.png
+- Group: IN | News
+- Stream: https://cdn.ottlive.co.in/mahuakhabar/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Malai Murasu TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MalaiMurasuTV.in@SD" tvg-name="Malai Murasu TV KBCT" tvg-logo="https://i.imgur.com/OC5TQxp.png" group-title="IN | News",Malai Murasu TV KBCT
+- tvg-name: Malai Murasu TV KBCT
+- tvg-id: MalaiMurasuTV.in@SD
+- Logo: https://i.imgur.com/OC5TQxp.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/690/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.836s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Manorama News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ManoramaNews.in@SD" tvg-name="Manorama News KBCT" tvg-logo="https://i.imgur.com/adjRrVx.png" group-title="IN | News",Manorama News KBCT
+- tvg-name: Manorama News KBCT
+- tvg-id: ManoramaNews.in@SD
+- Logo: https://i.imgur.com/adjRrVx.png
+- Group: IN | News
+- Stream: https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.566s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Mantavya News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MantavyaNews.in@SD" tvg-name="Mantavya News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mantavya_News.png" group-title="IN | News",Mantavya News KBCT
+- tvg-name: Mantavya News KBCT
+- tvg-id: MantavyaNews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Mantavya_News.png
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.032s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Mathrubhumi News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MathrubhumiNews.in@SD" tvg-name="Mathrubhumi News KBCT" tvg-logo="https://i.imgur.com/diQftzP.png" group-title="IN | News",Mathrubhumi News KBCT
+- tvg-name: Mathrubhumi News KBCT
+- tvg-id: MathrubhumiNews.in@SD
+- Logo: https://i.imgur.com/diQftzP.png
+- Group: IN | News
+- Stream: https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.765s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Media One KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MediaOne.in@SD" tvg-name="Media One KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MEDIA_ONE/images/LOGO_HD/image.png" group-title="IN | News",Media One KBCT
+- tvg-name: Media One KBCT
+- tvg-id: MediaOne.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MEDIA_ONE/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1481/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.814s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Media Vision Live TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MediaVisionLiveTV.in@SD" tvg-name="Media Vision Live TV KBCT" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif" group-title="IN | News",Media Vision Live TV KBCT
+- tvg-name: Media Vision Live TV KBCT
+- tvg-id: MediaVisionLiveTV.in@SD
+- Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif
+- Group: IN | News
+- Stream: https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Media9 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Media9.in@SD" tvg-name="Media9 KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png" group-title="IN | News",Media9 KBCT
+- tvg-name: Media9 KBCT
+- tvg-id: Media9.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png
+- Group: IN | News
+- Stream: https://media9news.akamaized.net/media9/hls/media9tv.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.433s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Mh 1 News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Mh1News.in@SD" tvg-name="Mh 1 News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143540_ld_h15_aa.png?lock=720x540" group-title="IN | News",Mh 1 News KBCT
+- tvg-name: Mh 1 News KBCT
+- tvg-id: Mh1News.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143540_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/643/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.839s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Mirror Now KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MirrorNow.in@SD" tvg-name="Mirror Now KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MIRROR_NOW/images/LOGO_HD/image.png" group-title="IN | News",Mirror Now KBCT
+- tvg-name: Mirror Now KBCT
+- tvg-id: MirrorNow.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MIRROR_NOW/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.724s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Moon TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MoonTV.in@SD" tvg-name="Moon TV KBCT" tvg-logo="https://i.imgur.com/3l25EZI.png" group-title="IN | News",Moon TV KBCT
+- tvg-name: Moon TV KBCT
+- tvg-id: MoonTV.in@SD
+- Logo: https://i.imgur.com/3l25EZI.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1121/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.723s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Munsif TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="MunsifTV.in@SD" tvg-name="Munsif TV KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Munsif_TV.png" group-title="IN | News",Munsif TV KBCT
+- tvg-name: Munsif TV KBCT
+- tvg-id: MunsifTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Munsif_TV.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/munsiftv/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Nation News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NationNews.in@SD" tvg-name="Nation News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nationnews.png" group-title="IN | News",Nation News KBCT
+- tvg-name: Nation News KBCT
+- tvg-id: NationNews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/nationnews.png
+- Group: IN | News
+- Stream: https://server.playontv.in/nationnews/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.768s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Naxatra News Hindi KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NaxatraNewsHindi.in@SD" tvg-name="Naxatra News Hindi KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Naxatra_News_Hindi.png" group-title="IN | News",Naxatra News Hindi KBCT
+- tvg-name: Naxatra News Hindi KBCT
+- tvg-id: NaxatraNewsHindi.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Naxatra_News_Hindi.png
+- Group: IN | News
+- Stream: https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.27s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NE Bharat24 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NEBharat24.in@SD" tvg-name="NE Bharat24 KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NE_Bharat24.png" group-title="IN | News",NE Bharat24 KBCT
+- tvg-name: NE Bharat24 KBCT
+- tvg-id: NEBharat24.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/NE_Bharat24.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/nebharat24/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## NE News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NENews.in@SD" tvg-name="NE News KBCT" tvg-logo="https://i.imgur.com/L5GeJFb.png" group-title="IN | News",NE News KBCT
+- tvg-name: NE News KBCT
+- tvg-id: NENews.in@SD
+- Logo: https://i.imgur.com/L5GeJFb.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/681/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.847s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News 1 India KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News1India.in@SD" tvg-name="News 1 India KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_1_INDIA/images/LOGO_HD/image.png" group-title="IN | News",News 1 India KBCT
+- tvg-name: News 1 India KBCT
+- tvg-id: News1India.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_1_INDIA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/102/102_0.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.845s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News 11 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News11.in@SD" tvg-name="News 11 KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News11.png" group-title="IN | News",News 11 KBCT
+- tvg-name: News 11 KBCT
+- tvg-id: News11.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/News11.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/307/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.827s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News 1st KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News1st.in@SD" tvg-name="News 1st KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143587_ld_h15_aa.png?lock=720x540" group-title="IN | News",News 1st KBCT
+- tvg-name: News 1st KBCT
+- tvg-id: News1st.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143587_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.03s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News 21 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News21.in@SD" tvg-name="News 21 KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_21.png" group-title="IN | News",News 21 KBCT
+- tvg-name: News 21 KBCT
+- tvg-id: News21.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/News_21.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/news21/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## News 24 (India) KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News24.in@SD" tvg-name="News 24 (India) KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s90009_ld_h15_aa.png?lock=720x540" group-title="IN | News",News 24 (India) KBCT
+- tvg-name: News 24 (India) KBCT
+- tvg-id: News24.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s90009_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/news24/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## News 24 MP & Chhattisgarh KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News24MPChhattisgarh.in@SD" tvg-name="News 24 MP & Chhattisgarh KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS24_MPCG/images/LOGO_HD/image.png" group-title="IN | News",News 24 MP & Chhattisgarh KBCT
+- tvg-name: News 24 MP & Chhattisgarh KBCT
+- tvg-id: News24MPChhattisgarh.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS24_MPCG/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/303/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.846s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News 7 Tamil KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News7Tamil.in@SD" tvg-name="News 7 Tamil KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News7_Tamil.png" group-title="IN | News",News 7 Tamil KBCT
+- tvg-name: News 7 Tamil KBCT
+- tvg-id: News7Tamil.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/News7_Tamil.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1498/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.08s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News Capital Gujarat KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsCapitalGujarat.in@SD" tvg-name="News Capital Gujarat KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapital_Gujarat.png" group-title="IN | News",News Capital Gujarat KBCT
+- tvg-name: News Capital Gujarat KBCT
+- tvg-id: NewsCapitalGujarat.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapital_Gujarat.png
+- Group: IN | News
+- Stream: https://newscapital.com/hls/main4/stream.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.198s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News Daily 24 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsDaily24.in@SD" tvg-name="News Daily 24 KBCT" tvg-logo="https://i.imgur.com/lT8rihP.png" group-title="IN | News",News Daily 24 KBCT
+- tvg-name: News Daily 24 KBCT
+- tvg-id: NewsDaily24.in@SD
+- Logo: https://i.imgur.com/lT8rihP.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/316/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.84s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News India 24x7 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsIndia24x7.in@SD" tvg-name="News India 24x7 KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002N1TXH.png?lock=720x540" group-title="IN | News",News India 24x7 KBCT
+- tvg-name: News India 24x7 KBCT
+- tvg-id: NewsIndia24x7.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG002N1TXH.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/273/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.155s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News J KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsJ.in@SD" tvg-name="News J KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_J.png" group-title="IN | News",News J KBCT
+- tvg-name: News J KBCT
+- tvg-id: NewsJ.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/News_J.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1279/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.896s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News Leader KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsLeader.in@SD" tvg-name="News Leader KBCT" tvg-logo="https://img-cdn.publive.online/fit-in/360x280/filters:format(webp)/newsleaderlive/media/agency_attachments/2026/04/15/2026-04-15t100517555z-news-leader-640-480-1-sarvajeet-singh-chauhan-2026-04-15-15-35-17.png" group-title="IN | News",News Leader KBCT
+- tvg-name: News Leader KBCT
+- tvg-id: NewsLeader.in@SD
+- Logo: https://img-cdn.publive.online/fit-in/360x280/filters:format(webp)/newsleaderlive/media/agency_attachments/2026/04/15/2026-04-15t100517555z-news-leader-640-480-1-sarvajeet-singh-chauhan-2026-04-15-15-35-17.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/newsleader/index.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## News Live KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsLive.in@SD" tvg-name="News Live KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_LIVE/images/LOGO_HD/image.png" group-title="IN | News",News Live KBCT
+- tvg-name: News Live KBCT
+- tvg-id: NewsLive.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_LIVE/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://mumt01.tangotv.in/O5aw8Zn3NEWSLIVE24X7/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.127s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News Live Bangla KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsLiveBangla.in@SD" tvg-name="News Live Bangla KBCT" tvg-logo="https://papaji.freetvindia.com/media/News_Live_Bangla.png" group-title="IN | News",News Live Bangla KBCT
+- tvg-name: News Live Bangla KBCT
+- tvg-id: NewsLiveBangla.in@SD
+- Logo: https://papaji.freetvindia.com/media/News_Live_Bangla.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/10003/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.759s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News Malayalam 24x7 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsMalayalam24x7.in@SD" tvg-name="News Malayalam 24x7 KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_MALAYALAM_24X7/images/LOGO_HD/image.png" group-title="IN | News",News Malayalam 24x7 KBCT
+- tvg-name: News Malayalam 24x7 KBCT
+- tvg-id: NewsMalayalam24x7.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_MALAYALAM_24X7/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## News Marathi 24x7 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsMarathi24x7.in@SD" tvg-name="News Marathi 24x7 KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/cb84d7f7e19bcbfb9b6d664e7fb2adee.png" group-title="IN | News",News Marathi 24x7 KBCT
+- tvg-name: News Marathi 24x7 KBCT
+- tvg-id: NewsMarathi24x7.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/channel/cb84d7f7e19bcbfb9b6d664e7fb2adee.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/newsmarathi/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## News Nation KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsNation.in@SD" tvg-name="News Nation KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143596_ld_h15_aa.png?lock=720x540" group-title="IN | News",News Nation KBCT
+- tvg-name: News Nation KBCT
+- tvg-id: NewsNation.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143596_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cc-52950m0v2qv0p.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-52950m0v2qv0p/nntv/national/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.528s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News Nation 81 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsNation81.in@SD" tvg-name="News Nation 81 KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation_81.png" group-title="IN | News",News Nation 81 KBCT
+- tvg-name: News Nation 81 KBCT
+- tvg-id: NewsNation81.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation_81.png
+- Group: IN | News
+- Stream: https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.096s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News Only KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsOnly.in@SD" tvg-name="News Only KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_Only.png" group-title="IN | News",News Only KBCT
+- tvg-name: News Only KBCT
+- tvg-id: NewsOnly.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/News_Only.png
+- Group: IN | News
+- Stream: https://newsonly.kableone.com/newsonly/master.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_400, http_400, http_400
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## News State Maharashtra Goa KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsStateMaharashtraGoa.in@SD" tvg-name="News State Maharashtra Goa KBCT" tvg-logo="https://i.imgur.com/Wl8WMq1.jpg" group-title="IN | News",News State Maharashtra Goa KBCT
+- tvg-name: News State Maharashtra Goa KBCT
+- tvg-id: NewsStateMaharashtraGoa.in@SD
+- Logo: https://i.imgur.com/Wl8WMq1.jpg
+- Group: IN | News
+- Stream: https://prasarbharti-nn.vidgyor.com/nntv/nnbrjh/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.767s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News State MP & CHG KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsStateMPCHG.in@SD" tvg-name="News State MP & CHG KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_STATE_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/image.png" group-title="IN | News",News State MP & CHG KBCT
+- tvg-name: News State MP & CHG KBCT
+- tvg-id: NewsStateMPCHG.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_STATE_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://jmp2.uk/stvp-IN4000012ML
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## News State Punjab Haryana Himachal KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsStatePunjabHaryanaHimachal.in@SD" tvg-name="News State Punjab Haryana Himachal KBCT" tvg-logo="" group-title="IN | News",News State Punjab Haryana Himachal KBCT
+- tvg-name: News State Punjab Haryana Himachal KBCT
+- tvg-id: NewsStatePunjabHaryanaHimachal.in@SD
+- Logo: not set
+- Group: IN | News
+- Stream: https://jmp2.uk/stvp-IN300083R1
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## News State UP & UK KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsStateUPUK.in@SD" tvg-name="News State UP & UK KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_STATE_UP_UK/images/LOGO_HD/image.png" group-title="IN | News",News State UP & UK KBCT
+- tvg-name: News State UP & UK KBCT
+- tvg-id: NewsStateUPUK.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_STATE_UP_UK/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://jmp2.uk/stvp-IN3000846P
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## News Tamil 24x7 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsTamil24x7.in@SD" tvg-name="News Tamil 24x7 KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_TAMIL_24X7/images/LOGO_HD/image.png" group-title="IN | News",News Tamil 24x7 KBCT
+- tvg-name: News Tamil 24x7 KBCT
+- tvg-id: NewsTamil24x7.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_TAMIL_24X7/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/newstamil/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## News TV India KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsTVIndia.in@SD" tvg-name="News TV India KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_TV_India.png" group-title="IN | News",News TV India KBCT
+- tvg-name: News TV India KBCT
+- tvg-id: NewsTVIndia.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/News_TV_India.png
+- Group: IN | News
+- Stream: https://streamlive.livebox.co.in/NewsTVIndiahls/live.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.687s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## News9Live KBCT
+- EXTINF: #EXTINF:-1 tvg-id="News9Live.in@SD" tvg-name="News9Live KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News9.png" group-title="IN | News",News9Live KBCT
+- tvg-name: News9Live KBCT
+- tvg-id: News9Live.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/News9.png
+- Group: IN | News
+- Stream: https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.061s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NewsX KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsX.in@SD" tvg-name="NewsX KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143624_ld_h15_aa.png?lock=720x540" group-title="IN | News",NewsX KBCT
+- tvg-name: NewsX KBCT
+- tvg-id: NewsX.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143624_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1765/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.702s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NewsX World KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NewsXWorld.in@HD" tvg-name="NewsX World KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_X_World.png" group-title="IN | News",NewsX World KBCT
+- tvg-name: NewsX World KBCT
+- tvg-id: NewsXWorld.in@HD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/News_X_World.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1049/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.709s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NK TV 24x7 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NKTV24x7.in@SD" tvg-name="NK TV 24x7 KBCT" tvg-logo="https://www.nktv.in/wp-content/uploads/2023/01/NEW-LOGO-NEW.png" group-title="IN | News",NK TV 24x7 KBCT
+- tvg-name: NK TV 24x7 KBCT
+- tvg-id: NKTV24x7.in@SD
+- Logo: https://www.nktv.in/wp-content/uploads/2023/01/NEW-LOGO-NEW.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/nktv/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## NK TV Bangla KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NKTVBangla.in@SD" tvg-name="NK TV Bangla KBCT" tvg-logo="https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg" group-title="IN | News",NK TV Bangla KBCT
+- tvg-name: NK TV Bangla KBCT
+- tvg-id: NKTVBangla.in@SD
+- Logo: https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg
+- Group: IN | News
+- Stream: https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.752s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Northeast Live KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NortheastLive.in@HD" tvg-name="Northeast Live KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE/images/LOGO_HD/image.png" group-title="IN | News",Northeast Live KBCT
+- tvg-name: Northeast Live KBCT
+- tvg-id: NortheastLive.in@HD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.521s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NSC9 News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NSC9News.in@SD" tvg-name="NSC9 News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nsc9.png" group-title="IN | News",NSC9 News KBCT
+- tvg-name: NSC9 News KBCT
+- tvg-id: NSC9News.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/nsc9.png
+- Group: IN | News
+- Stream: https://legitpro.co.in/nsc9/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.182s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## NTV Telugu KBCT
+- EXTINF: #EXTINF:-1 tvg-id="NTVTelugu.in@SD" tvg-name="NTV Telugu KBCT" tvg-logo="https://i.imgur.com/WqTIoWS.png" group-title="IN | News",NTV Telugu KBCT
+- tvg-name: NTV Telugu KBCT
+- tvg-id: NTVTelugu.in@SD
+- Logo: https://i.imgur.com/WqTIoWS.png
+- Group: IN | News
+- Stream: https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.984s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Onkar News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="OnkarNews.in@SD" tvg-name="Onkar News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/onkarnews.png" group-title="IN | News",Onkar News KBCT
+- tvg-name: Onkar News KBCT
+- tvg-id: OnkarNews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/onkarnews.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/onkarnews/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Polimer News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PolimerNews.in@SD" tvg-name="Polimer News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143664_ld_h9_aa.png?lock=720x540" group-title="IN | News",Polimer News KBCT
+- tvg-name: Polimer News KBCT
+- tvg-id: PolimerNews.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143664_ld_h9_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1245/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.944s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Power TV (India) KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PowerTV.in@SD" tvg-name="Power TV (India) KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_POWER_TV/images/LOGO_HD/image.png" group-title="IN | News",Power TV (India) KBCT
+- tvg-name: Power TV (India) KBCT
+- tvg-id: PowerTV.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_POWER_TV/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/247/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.711s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Prag News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PragNews.in@SD" tvg-name="Prag News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143671_ld_h15_aa.png?lock=720x540" group-title="IN | News",Prag News KBCT
+- tvg-name: Prag News KBCT
+- tvg-id: PragNews.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143671_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/pragnews/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.028s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Prameya News7 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PrameyaNews7.in@SD" tvg-name="Prameya News7 KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143578_ld_h15_aa.png?lock=720x540" group-title="IN | News",Prameya News7 KBCT
+- tvg-name: Prameya News7 KBCT
+- tvg-id: PrameyaNews7.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143578_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7c8ab820-a4ad-4c48-b326-2d7bc6639cef/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.543s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Pratham Khabar 24x7 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PrathamKhabar24x7.in@SD" tvg-name="Pratham Khabar 24x7 KBCT" tvg-logo="https://i.imgur.com/HNsg5Px.png" group-title="IN | News",Pratham Khabar 24x7 KBCT
+- tvg-name: Pratham Khabar 24x7 KBCT
+- tvg-id: PrathamKhabar24x7.in@SD
+- Logo: https://i.imgur.com/HNsg5Px.png
+- Group: IN | News
+- Stream: https://livelegitpro.in/hls2/newstime/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.792s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Pratidin Time KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PratidinTime.in@SD" tvg-name="Pratidin Time KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PRATIDIN_TIME/images/LOGO_HD/image.png" group-title="IN | News",Pratidin Time KBCT
+- tvg-name: Pratidin Time KBCT
+- tvg-id: PratidinTime.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PRATIDIN_TIME/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1437/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.959s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Prime News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PrimeNews.in@SD" tvg-name="Prime News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_News.png" group-title="IN | News",Prime News KBCT
+- tvg-name: Prime News KBCT
+- tvg-id: PrimeNews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Prime_News.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/primenews/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Prime9 News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Prime9News.in@SD" tvg-name="Prime9 News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_9_News.png" group-title="IN | News",Prime9 News KBCT
+- tvg-name: Prime9 News KBCT
+- tvg-id: Prime9News.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Prime_9_News.png
+- Group: IN | News
+- Stream: https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.988s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Prudent Media KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PrudentMedia.in@SD" tvg-name="Prudent Media KBCT" tvg-logo="https://i.imgur.com/DG0x4UD.png" group-title="IN | News",Prudent Media KBCT
+- tvg-name: Prudent Media KBCT
+- tvg-id: PrudentMedia.in@SD
+- Logo: https://i.imgur.com/DG0x4UD.png
+- Group: IN | News
+- Stream: https://prudentmcdn.rixcast.com/prudentm.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.208s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## PTC News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PTCNews.in@SD" tvg-name="PTC News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_NEWS/images/LOGO_HD/image.png" group-title="IN | News",PTC News KBCT
+- tvg-name: PTC News KBCT
+- tvg-id: PTCNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_NEWS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/182/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.855s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Public First KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PublicFirst.in@SD" tvg-name="Public First KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Public_First.png" group-title="IN | News",Public First KBCT
+- tvg-name: Public First KBCT
+- tvg-id: PublicFirst.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Public_First.png
+- Group: IN | News
+- Stream: http://103.175.73.12:8080/live/237/237_0.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.561s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Public TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PublicTV.in@SD" tvg-name="Public TV KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_TV/images/LOGO_HD/image.png" group-title="IN | News",Public TV KBCT
+- tvg-name: Public TV KBCT
+- tvg-id: PublicTV.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_TV/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/439/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.717s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Pudhari News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PudhariNews.in@SD" tvg-name="Pudhari News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUDHARI_NEWS/images/LOGO_HD/image.png" group-title="IN | News",Pudhari News KBCT
+- tvg-name: Pudhari News KBCT
+- tvg-id: PudhariNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUDHARI_NEWS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.982s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Pulse 24 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Pulse24.in@SD" tvg-name="Pulse 24 KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pulse_24.png" group-title="IN | News",Pulse 24 KBCT
+- tvg-name: Pulse 24 KBCT
+- tvg-id: Pulse24.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Pulse_24.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/pulse24news/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Puthiya Thalaimurai KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PuthiyaThalaimurai.in@SD" tvg-name="Puthiya Thalaimurai KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143692_ld_h15_aa.png?lock=720x540" group-title="IN | News",Puthiya Thalaimurai KBCT
+- tvg-name: Puthiya Thalaimurai KBCT
+- tvg-id: PuthiyaThalaimurai.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143692_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1261/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.256s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Puthiya Thalaimurai Express KBCT
+- EXTINF: #EXTINF:-1 tvg-id="PuthiyaThalaimuraiExpress.in@SD" tvg-name="Puthiya Thalaimurai Express KBCT" tvg-logo="https://www.lyngsat.com/logo/tv/pp/puthiya-thalaimurai-express-in.png" group-title="IN | News",Puthiya Thalaimurai Express KBCT
+- tvg-name: Puthiya Thalaimurai Express KBCT
+- tvg-id: PuthiyaThalaimuraiExpress.in@SD
+- Logo: https://www.lyngsat.com/logo/tv/pp/puthiya-thalaimurai-express-in.png
+- Group: IN | News
+- Stream: https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.072s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Raatdin Bangla KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RaatdinBangla.in@SD" tvg-name="Raatdin Bangla KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/raatdinbangla.png" group-title="IN | News",Raatdin Bangla KBCT
+- tvg-name: Raatdin Bangla KBCT
+- tvg-id: RaatdinBangla.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/raatdinbangla.png
+- Group: IN | News
+- Stream: https://server.playontv.in/raatdinbangla/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.78s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Raj News Kannada KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RajNewsKannada.in@SD" tvg-name="Raj News Kannada KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_NEWS_KANNADA/images/LOGO_HD/image.png" group-title="IN | News",Raj News Kannada KBCT
+- tvg-name: Raj News Kannada KBCT
+- tvg-id: RajNewsKannada.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_NEWS_KANNADA/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1507/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.724s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Raj News Malayalam KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RajNewsMalayalam.in@SD" tvg-name="Raj News Malayalam KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_NEWS_MALAYALAM/images/LOGO_HD/image.png" group-title="IN | News",Raj News Malayalam KBCT
+- tvg-name: Raj News Malayalam KBCT
+- tvg-id: RajNewsMalayalam.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_NEWS_MALAYALAM/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.112s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Raj News Telugu KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RajNewsTelugu.in@SD" tvg-name="Raj News Telugu KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_NEWS_TELUGU/images/LOGO_HD/image.png" group-title="IN | News",Raj News Telugu KBCT
+- tvg-name: Raj News Telugu KBCT
+- tvg-id: RajNewsTelugu.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_NEWS_TELUGU/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/279/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.729s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Real News Kerala KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RealNewsKerala.in@SD" tvg-name="Real News Kerala KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Real_News_Kerala.png" group-title="IN | News",Real News Kerala KBCT
+- tvg-name: Real News Kerala KBCT
+- tvg-id: RealNewsKerala.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Real_News_Kerala.png
+- Group: IN | News
+- Stream: https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Reporter TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ReporterTV.in@SD" tvg-name="Reporter TV KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s85096_ld_h15_aa.png?lock=720x540" group-title="IN | News",Reporter TV KBCT
+- tvg-name: Reporter TV KBCT
+- tvg-id: ReporterTV.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s85096_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/1510/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.719s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Rozana Spokesman KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RozanaSpokesman.in@SD" tvg-name="Rozana Spokesman KBCT" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png" group-title="IN | News",Rozana Spokesman KBCT
+- tvg-name: Rozana Spokesman KBCT
+- tvg-id: RozanaSpokesman.in@SD
+- Logo: https://www.rozanaspokesman.in/images/logospokesman.png
+- Group: IN | News
+- Stream: https://live1.ottlive.co.in/spokesman/spokesman/index.m3u8
+- Tier: UNCERTAIN (1/3 passed)
+- Average latency: 0.388s
+- Probe results: http_404, http_404, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## RT India KBCT
+- EXTINF: #EXTINF:-1 tvg-id="RTIndia.in@HD" tvg-name="RT India KBCT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg" group-title="IN | News",RT India KBCT
+- tvg-name: RT India KBCT
+- tvg-id: RTIndia.in@HD
+- Logo: https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg
+- Group: IN | News
+- Stream: https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.652s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Sach Bedhadak KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SachBedhadak.in@SD" tvg-name="Sach Bedhadak KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s158864_ld_h15_aa.png?lock=720x540" group-title="IN | News",Sach Bedhadak KBCT
+- tvg-name: Sach Bedhadak KBCT
+- tvg-id: SachBedhadak.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s158864_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://sbnews.nexcdn.online/sbnews/live/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.947s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Sadhna News Madhya Pradesh/Chhattisgarh KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SadhnaNewsMadhyaPradeshChhattisgarh.in@SD" tvg-name="Sadhna News Madhya Pradesh/Chhattisgarh KBCT" tvg-logo="https://i.imgur.com/799WMit.png" group-title="IN | News",Sadhna News Madhya Pradesh/Chhattisgarh KBCT
+- tvg-name: Sadhna News Madhya Pradesh/Chhattisgarh KBCT
+- tvg-id: SadhnaNewsMadhyaPradeshChhattisgarh.in@SD
+- Logo: https://i.imgur.com/799WMit.png
+- Group: IN | News
+- Stream: https://mumt04.tangotv.in/m18aqlK4SADHNEWSPMRAJ/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.105s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Sakshi TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SakshiTV.in@SD" tvg-name="Sakshi TV KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAKSHI_TV/images/LOGO_HD/image.png" group-title="IN | News",Sakshi TV KBCT
+- tvg-name: Sakshi TV KBCT
+- tvg-id: SakshiTV.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAKSHI_TV/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/sakshitv/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Salaam TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SalaamTV.in@SD" tvg-name="Salaam TV KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s144466_ld_h15_aa.png?lock=720x540" group-title="IN | News",Salaam TV KBCT
+- tvg-name: Salaam TV KBCT
+- tvg-id: SalaamTV.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s144466_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.117s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Samachar Plus 24x7 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SamacharPlus24x7.in@SD" tvg-name="Samachar Plus 24x7 KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Samachar_Plus.png" group-title="IN | News",Samachar Plus 24x7 KBCT
+- tvg-name: Samachar Plus 24x7 KBCT
+- tvg-id: SamacharPlus24x7.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Samachar_Plus.png
+- Group: IN | News
+- Stream: https://fta.ektv.in/live/589/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.834s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Sandesh News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SandeshNews.in@SD" tvg-name="Sandesh News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143755_ld_h15_aa.png?lock=720x540" group-title="IN | News",Sandesh News KBCT
+- tvg-name: Sandesh News KBCT
+- tvg-id: SandeshNews.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143755_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/sandeshnews/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## Sanjha TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SanjhaTV.in@SD" tvg-name="Sanjha TV KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fb64ab576dd7ed93942eaf11c3282afc.jpg" group-title="IN | News",Sanjha TV KBCT
+- tvg-name: Sanjha TV KBCT
+- tvg-id: SanjhaTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fb64ab576dd7ed93942eaf11c3282afc.jpg
+- Group: IN | News
+- Stream: https://livestream.unlimitedcdn.com/sanjhatv/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.687s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Sansad TV 1 HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SansadTV1.in@HD" tvg-name="Sansad TV 1 HD KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD/images/LOGO_HD/LOGO_HD_image.png" group-title="IN | News",Sansad TV 1 HD KBCT
+- tvg-name: Sansad TV 1 HD KBCT
+- tvg-id: SansadTV1.in@HD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD/images/LOGO_HD/LOGO_HD_image.png
+- Group: IN | News
+- Stream: https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.196s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Sansad TV 2 HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SansadTV2.in@HD" tvg-name="Sansad TV 2 HD KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" group-title="IN | News",Sansad TV 2 HD KBCT
+- tvg-name: Sansad TV 2 HD KBCT
+- tvg-id: SansadTV2.in@HD
+- Logo: https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.207s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## STV Haryana News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="STVHaryanaNews.in@SD" tvg-name="STV Haryana News KBCT" tvg-logo="https://i.imgur.com/TJRZo9e.png" group-title="IN | News",STV Haryana News KBCT
+- tvg-name: STV Haryana News KBCT
+- tvg-id: STVHaryanaNews.in@SD
+- Logo: https://i.imgur.com/TJRZo9e.png
+- Group: IN | News
+- Stream: http://103.175.73.12:8080/live/607/607_0.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.564s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Sudarshan News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SudarshanNews.in@SD" tvg-name="Sudarshan News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SUDARSHAN_NEWS/images/LOGO_HD/image.png" group-title="IN | News",Sudarshan News KBCT
+- tvg-name: Sudarshan News KBCT
+- tvg-id: SudarshanNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SUDARSHAN_NEWS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.803s
+- Probe results: hls_manifest_and_child_pass, http_404, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Surya Samachar KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SuryaSamachar.in@SD" tvg-name="Surya Samachar KBCT" tvg-logo="https://i.imgur.com/vxs1kRB.png" group-title="IN | News",Surya Samachar KBCT
+- tvg-name: Surya Samachar KBCT
+- tvg-id: SuryaSamachar.in@SD
+- Logo: https://i.imgur.com/vxs1kRB.png
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.033s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Suvarna News SD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SuvarnaNews.in@SD" tvg-name="Suvarna News SD KBCT" tvg-logo="https://i.imgur.com/0H1HObK.png" group-title="IN | News",Suvarna News SD KBCT
+- tvg-name: Suvarna News SD KBCT
+- tvg-id: SuvarnaNews.in@SD
+- Logo: https://i.imgur.com/0H1HObK.png
+- Group: IN | News
+- Stream: https://streams.tangotv.in/SUVARNANEWS/ORIGIN/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.968s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Swadesh News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SwadeshNews.in@SD" tvg-name="Swadesh News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swadesh_News.png" group-title="IN | News",Swadesh News KBCT
+- tvg-name: Swadesh News KBCT
+- tvg-id: SwadeshNews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Swadesh_News.png
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/465/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.719s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Swaraj Express SMBC KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SwarajExpressSMBC.in@SD" tvg-name="Swaraj Express SMBC KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SMBC_TV.png" group-title="IN | News",Swaraj Express SMBC KBCT
+- tvg-name: Swaraj Express SMBC KBCT
+- tvg-id: SwarajExpressSMBC.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/SMBC_TV.png
+- Group: IN | News
+- Stream: https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.112s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## T News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TNews.in@SD" tvg-name="T News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s143919_ld_h15_aa.png?lock=720x540" group-title="IN | News",T News KBCT
+- tvg-name: T News KBCT
+- tvg-id: TNews.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s143919_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://cdn.pishow.tv/ott/live/385/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.712s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Tamil Janam KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TamilJanam.in@SD" tvg-name="Tamil Janam KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Janam_Tamil.png" group-title="IN | News",Tamil Janam KBCT
+- tvg-name: Tamil Janam KBCT
+- tvg-id: TamilJanam.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Janam_Tamil.png
+- Group: IN | News
+- Stream: https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.109s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Tara TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TaraTV.in@SD" tvg-name="Tara TV KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tara_TV.png" group-title="IN | News",Tara TV KBCT
+- tvg-name: Tara TV KBCT
+- tvg-id: TaraTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Tara_TV.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/taratv/index.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## The Bonus KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TheBonus.in@SD" tvg-name="The Bonus KBCT" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg" group-title="IN | News",The Bonus KBCT
+- tvg-name: The Bonus KBCT
+- tvg-id: TheBonus.in@SD
+- Logo: https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/thebonus/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## The Unmute KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TheUnmute.in@SD" tvg-name="The Unmute KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/unmute.png" group-title="IN | News",The Unmute KBCT
+- tvg-name: The Unmute KBCT
+- tvg-id: TheUnmute.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/unmute.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/unmute/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## The Voice TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TheVoiceTV.in@SD" tvg-name="The Voice TV KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/thevoicetv.png" group-title="IN | News",The Voice TV KBCT
+- tvg-name: The Voice TV KBCT
+- tvg-id: TheVoiceTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/thevoicetv.png
+- Group: IN | News
+- Stream: https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.185s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Times Now Navbharat KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TimesNowNavbharat.in@SD" tvg-name="Times Now Navbharat KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT_HD/images/LOGO_HD/image.png" group-title="IN | News",Times Now Navbharat KBCT
+- tvg-name: Times Now Navbharat KBCT
+- tvg-id: TimesNowNavbharat.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT_HD/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.214s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## TOI Global KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TOIGlobal.in@SD" tvg-name="TOI Global KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/npnhm84gz9.png" group-title="IN | News",TOI Global KBCT
+- tvg-name: TOI Global KBCT
+- tvg-id: TOIGlobal.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/npnhm84gz9.png
+- Group: IN | News
+- Stream: https://live.sli.ke/live/npnhm84gz9/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.414s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Top News Marathi KBCT
+- EXTINF: #EXTINF:-1 tvg-id="TopNewsMarathi.in@SD" tvg-name="Top News Marathi KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/topnewsmarathi.png" group-title="IN | News",Top News Marathi KBCT
+- tvg-name: Top News Marathi KBCT
+- tvg-id: TopNewsMarathi.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/topnewsmarathi.png
+- Group: IN | News
+- Stream: https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.181s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## UP NOW KBCT
+- EXTINF: #EXTINF:-1 tvg-id="UPNOW.in@SD" tvg-name="UP NOW KBCT" tvg-logo="https://papaji.freetvindia.com/media/channels/Upnow.png" group-title="IN | News",UP NOW KBCT
+- tvg-name: UP NOW KBCT
+- tvg-id: UPNOW.in@SD
+- Logo: https://papaji.freetvindia.com/media/channels/Upnow.png
+- Group: IN | News
+- Stream: http://45.122.122.61:8080/UPNOW/video.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.587s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## V6 News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="V6News.in@SD" tvg-name="V6 News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png?lock=720x540" group-title="IN | News",V6 News KBCT
+- tvg-name: V6 News KBCT
+- tvg-id: V6News.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png?lock=720x540
+- Group: IN | News
+- Stream: https://d1rc86nwwc9fag.cloudfront.net/140622/v6newsdev/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.091s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Vande Bharat News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="VandeBharatNews.in@SD" tvg-name="Vande Bharat News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Bharat.png" group-title="IN | News",Vande Bharat News KBCT
+- tvg-name: Vande Bharat News KBCT
+- tvg-id: VandeBharatNews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Bharat.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/vandebharatnews/index.m3u8
+- Tier: DEAD (0/3 passed)
+- Average latency: 0.0s
+- Probe results: http_404, http_404, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## VBC News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="VBCNews.in@SD" tvg-name="VBC News KBCT" tvg-logo="https://i.imgur.com/SvXCjha.png" group-title="IN | News",VBC News KBCT
+- tvg-name: VBC News KBCT
+- tvg-id: VBCNews.in@SD
+- Logo: https://i.imgur.com/SvXCjha.png
+- Group: IN | News
+- Stream: https://live.skystream.in/live/vbcthdpza/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.343s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Velicham TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="VelichamTV.in@SD" tvg-name="Velicham TV KBCT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/Logo_of_Velicham_TV.png" group-title="IN | News",Velicham TV KBCT
+- tvg-name: Velicham TV KBCT
+- tvg-id: VelichamTV.in@SD
+- Logo: https://upload.wikimedia.org/wikipedia/en/e/e4/Logo_of_Velicham_TV.png
+- Group: IN | News
+- Stream: https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.667s
+- Probe results: http_404, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Vistaar News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="VistaarNews.in@SD" tvg-name="Vistaar News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VISTAAR_NEWS/images/LOGO_HD/image.png" group-title="IN | News",Vistaar News KBCT
+- tvg-name: Vistaar News KBCT
+- tvg-id: VistaarNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VISTAAR_NEWS/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://stream.ottlive.co.in/vistaartv/index.m3u8
+- Tier: UNCERTAIN (0/3 passed)
+- Average latency: 0.0s
+- Probe results: response_too_large, response_too_large, response_too_large
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / DO_NOT_APPROVE
+
+## VTV News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="VTVNews.in@SD" tvg-name="VTV News KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VTV_GUJARATI/images/LOGO_HD/image.png" group-title="IN | News",VTV News KBCT
+- tvg-name: VTV News KBCT
+- tvg-id: VTVNews.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VTV_GUJARATI/images/LOGO_HD/image.png
+- Group: IN | News
+- Stream: https://d2lk5u59tns74c.cloudfront.net/out/v1/bbbd0954bad143e783c4bd3ab6ed05bc/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.205s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## WeatherSpy (India) KBCT
+- EXTINF: #EXTINF:-1 tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India) KBCT" tvg-logo="https://i.imgur.com/KIEKOt1.png" group-title="IN | News",WeatherSpy (India) KBCT
+- tvg-name: WeatherSpy (India) KBCT
+- tvg-id: WeatherSpy.in@SD
+- Logo: https://i.imgur.com/KIEKOt1.png
+- Group: IN | News
+- Stream: https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.065s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## WION KBCT
+- EXTINF: #EXTINF:-1 tvg-id="WION.in@SD" tvg-name="WION KBCT" tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="IN | News",WION KBCT
+- tvg-name: WION KBCT
+- tvg-id: WION.in@SD
+- Logo: https://i.imgur.com/Wc5Z3iS.png
+- Group: IN | News
+- Stream: http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.428s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## World Punjabi TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="WorldPunjabiTV.in@SD" tvg-name="World Punjabi TV KBCT" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png" group-title="IN | News",World Punjabi TV KBCT
+- tvg-name: World Punjabi TV KBCT
+- tvg-id: WorldPunjabiTV.in@SD
+- Logo: https://papaji.freetvindia.com/media/World_Punjabi_TV.png
+- Group: IN | News
+- Stream: https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 1.176s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee 24 Ghanta KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Zee24Ghanta.in@SD" tvg-name="Zee 24 Ghanta KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022KGXP.png?lock=720x540" group-title="IN | News",Zee 24 Ghanta KBCT
+- tvg-name: Zee 24 Ghanta KBCT
+- tvg-id: Zee24Ghanta.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG0022KGXP.png?lock=720x540
+- Group: IN | News
+- Stream: https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.195s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee 24 Kalak KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Zee24Kalak.in@SD" tvg-name="Zee 24 Kalak KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230P1R.png?lock=720x540" group-title="IN | News",Zee 24 Kalak KBCT
+- tvg-name: Zee 24 Kalak KBCT
+- tvg-id: Zee24Kalak.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG00230P1R.png?lock=720x540
+- Group: IN | News
+- Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.449s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee 24 Taas KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Zee24Taas.in@SD" tvg-name="Zee 24 Taas KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230LKE.png?lock=720x540" group-title="IN | News",Zee 24 Taas KBCT
+- tvg-name: Zee 24 Taas KBCT
+- tvg-id: Zee24Taas.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG00230LKE.png?lock=720x540
+- Group: IN | News
+- Stream: https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.355s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee Bharat KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeeBharat.in@SD" tvg-name="Zee Bharat KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230QBL.png?lock=720x540" group-title="IN | News",Zee Bharat KBCT
+- tvg-name: Zee Bharat KBCT
+- tvg-id: ZeeBharat.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG00230QBL.png?lock=720x540
+- Group: IN | News
+- Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.497s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee Bihar Jharkhand KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeeBiharJharkhand.in@SD" tvg-name="Zee Bihar Jharkhand KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230Y44.png?lock=720x540" group-title="IN | News",Zee Bihar Jharkhand KBCT
+- tvg-name: Zee Bihar Jharkhand KBCT
+- tvg-id: ZeeBiharJharkhand.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG00230Y44.png?lock=720x540
+- Group: IN | News
+- Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.072s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee Business KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeeBusiness.in@SD" tvg-name="Zee Business KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230YYJ.png?lock=720x540" group-title="IN | News",Zee Business KBCT
+- tvg-name: Zee Business KBCT
+- tvg-id: ZeeBusiness.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG00230YYJ.png?lock=720x540
+- Group: IN | News
+- Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.373s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee Delhi NCR Haryana KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeeDelhiNCRHaryana.in@SD" tvg-name="Zee Delhi NCR Haryana KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0023166M.png?lock=720x540" group-title="IN | News",Zee Delhi NCR Haryana KBCT
+- tvg-name: Zee Delhi NCR Haryana KBCT
+- tvg-id: ZeeDelhiNCRHaryana.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG0023166M.png?lock=720x540
+- Group: IN | News
+- Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.491s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee Kannada News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeeKannadaNews.in@SD" tvg-name="Zee Kannada News KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Kannada_News.png" group-title="IN | News",Zee Kannada News KBCT
+- tvg-name: Zee Kannada News KBCT
+- tvg-id: ZeeKannadaNews.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Kannada_News.png
+- Group: IN | News
+- Stream: https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.119s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee Madhya Pradesh Chhattisgarh KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeeMadhyaPradeshChhattisgarh.in@SD" tvg-name="Zee Madhya Pradesh Chhattisgarh KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002316X5.png?lock=720x540" group-title="IN | News",Zee Madhya Pradesh Chhattisgarh KBCT
+- tvg-name: Zee Madhya Pradesh Chhattisgarh KBCT
+- tvg-id: ZeeMadhyaPradeshChhattisgarh.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG002316X5.png?lock=720x540
+- Group: IN | News
+- Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.377s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee Punjab Haryana Himachal KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeePunjabHaryanaHimachal.in@SD" tvg-name="Zee Punjab Haryana Himachal KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022KHKS.png?lock=720x540" group-title="IN | News",Zee Punjab Haryana Himachal KBCT
+- tvg-name: Zee Punjab Haryana Himachal KBCT
+- tvg-id: ZeePunjabHaryanaHimachal.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG0022KHKS.png?lock=720x540
+- Group: IN | News
+- Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.486s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee Rajasthan KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeeRajasthan.in@SD" tvg-name="Zee Rajasthan KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00231732.png?lock=720x540" group-title="IN | News",Zee Rajasthan KBCT
+- tvg-name: Zee Rajasthan KBCT
+- tvg-id: ZeeRajasthan.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG00231732.png?lock=720x540
+- Group: IN | News
+- Stream: https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.475s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee Telugu News KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeeTeluguNews.in@SD" tvg-name="Zee Telugu News KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0023178R.png?lock=720x540" group-title="IN | News",Zee Telugu News KBCT
+- tvg-name: Zee Telugu News KBCT
+- tvg-id: ZeeTeluguNews.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG0023178R.png?lock=720x540
+- Group: IN | News
+- Stream: https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjcxOTc5NzJ9.O4qmdMPbHwKrCg6hFXvD70vjSPWKQd0a7NrjmFdeMB8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.365s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee Uttar Pradesh/Uttarakhand KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeeUttarPradeshUttarakhand.in@SD" tvg-name="Zee Uttar Pradesh/Uttarakhand KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002317GQ.png?lock=720x540" group-title="IN | News",Zee Uttar Pradesh/Uttarakhand KBCT
+- tvg-name: Zee Uttar Pradesh/Uttarakhand KBCT
+- tvg-id: ZeeUttarPradeshUttarakhand.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG002317GQ.png?lock=720x540
+- Group: IN | News
+- Stream: https://duw35ict5q7th.cloudfront.net/index_3.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.27s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Colors KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Colors.in@SD" tvg-name="Colors KBCT" tvg-logo="https://i.imgur.com/M8uCJ0D.png" group-title="IN | Entertainment",Colors KBCT
+- tvg-name: Colors KBCT
+- tvg-id: Colors.in@SD
+- Logo: https://i.imgur.com/M8uCJ0D.png
+- Group: IN | Entertainment
+- Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.067s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Colors Gujarati KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ColorsGujarati.in@SD" tvg-name="Colors Gujarati KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_GUJARATI/images/LOGO_HD/image.png" group-title="IN | Entertainment",Colors Gujarati KBCT
+- tvg-name: Colors Gujarati KBCT
+- tvg-id: ColorsGujarati.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_GUJARATI/images/LOGO_HD/image.png
+- Group: IN | Entertainment
+- Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ColorsGujarati.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.063s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Colors Kannada HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ColorsKannada.in@HD" tvg-name="Colors Kannada HD KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_KANNADA_HD/images/LOGO_HD/image.png" group-title="IN | Entertainment",Colors Kannada HD KBCT
+- tvg-name: Colors Kannada HD KBCT
+- tvg-id: ColorsKannada.in@HD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_KANNADA_HD/images/LOGO_HD/image.png
+- Group: IN | Entertainment
+- Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.03s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Colors Marathi HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ColorsMarathi.in@HD" tvg-name="Colors Marathi HD KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_MARATHI/images/LOGO_HD/image.png" group-title="IN | Entertainment",Colors Marathi HD KBCT
+- tvg-name: Colors Marathi HD KBCT
+- tvg-id: ColorsMarathi.in@HD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_MARATHI/images/LOGO_HD/image.png
+- Group: IN | Entertainment
+- Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.035s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Colors MENA HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ColorsMENA.in@HD" tvg-name="Colors MENA HD KBCT" tvg-logo="https://i.imgur.com/LjNFTdC.png" group-title="IN | Entertainment",Colors MENA HD KBCT
+- tvg-name: Colors MENA HD KBCT
+- tvg-id: ColorsMENA.in@HD
+- Logo: https://i.imgur.com/LjNFTdC.png
+- Group: IN | Entertainment
+- Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.029s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Colors Rishtey Americas KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ColorsRishteyAmericas.in@SD" tvg-name="Colors Rishtey Americas KBCT" tvg-logo="https://i.imgur.com/xkOunuW.png" group-title="IN | Entertainment",Colors Rishtey Americas KBCT
+- tvg-name: Colors Rishtey Americas KBCT
+- tvg-id: ColorsRishteyAmericas.in@SD
+- Logo: https://i.imgur.com/xkOunuW.png
+- Group: IN | Entertainment
+- Stream: https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.173s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Colors Super KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ColorsSuper.in@SD" tvg-name="Colors Super KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_SUPER/images/LOGO_HD/image.png" group-title="IN | Entertainment",Colors Super KBCT
+- tvg-name: Colors Super KBCT
+- tvg-id: ColorsSuper.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_SUPER/images/LOGO_HD/image.png
+- Group: IN | Entertainment
+- Stream: https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.094s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Colors Tamil HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ColorsTamil.in@HD" tvg-name="Colors Tamil HD KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_TAMIL/images/LOGO_HD/image.png" group-title="IN | Entertainment",Colors Tamil HD KBCT
+- tvg-name: Colors Tamil HD KBCT
+- tvg-id: ColorsTamil.in@HD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_TAMIL/images/LOGO_HD/image.png
+- Group: IN | Entertainment
+- Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.026s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Sony Entertainment Television HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="SonyEntertainmentTelevision.in@HD" tvg-name="Sony Entertainment Television HD KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540" group-title="IN | Entertainment",Sony Entertainment Television HD KBCT
+- tvg-name: Sony Entertainment Television HD KBCT
+- tvg-id: SonyEntertainmentTelevision.in@HD
+- Logo: https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540
+- Group: IN | Entertainment
+- Stream: http://38.96.178.205/SONYHD/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.171s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Dangal 2 KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Dangal2.in@SD" tvg-name="Dangal 2 KBCT" tvg-logo="https://i.imgur.com/BEr1r7L.png" group-title="IN | Entertainment",Dangal 2 KBCT
+- tvg-name: Dangal 2 KBCT
+- tvg-id: Dangal2.in@SD
+- Logo: https://i.imgur.com/BEr1r7L.png
+- Group: IN | Entertainment
+- Stream: https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.245s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Dangal TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="DangalTV.in@SD" tvg-name="Dangal TV KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL/images/LOGO_HD/image.png" group-title="IN | Entertainment",Dangal TV KBCT
+- tvg-name: Dangal TV KBCT
+- tvg-id: DangalTV.in@SD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL/images/LOGO_HD/image.png
+- Group: IN | Entertainment
+- Stream: https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.244s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Star Jalsha HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-name="Star Jalsha HD KBCT" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="IN | Entertainment",Star Jalsha HD KBCT
+- tvg-name: Star Jalsha HD KBCT
+- tvg-id: StarJalsha.in@HD
+- Logo: https://i.imgur.com/IlufzR5.png
+- Group: IN | Entertainment
+- Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.074s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Zee Bangla HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-name="Zee Bangla HD KBCT" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png" group-title="IN | Entertainment",Zee Bangla HD KBCT
+- tvg-name: Zee Bangla HD KBCT
+- tvg-id: ZeeBangla.in@HD
+- Logo: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png
+- Group: IN | Entertainment
+- Stream: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.066s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## DD National HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="DDNational.in@HD" tvg-name="DD National HD KBCT" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20National.png" group-title="IN | Entertainment",DD National HD KBCT
+- tvg-name: DD National HD KBCT
+- tvg-id: DDNational.in@HD
+- Logo: https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20National.png
+- Group: IN | Entertainment
+- Stream: https://fta.ektv.in/live/15/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.828s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Aakaash Aath KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png?lock=720x540" group-title="IN | Entertainment",Aakaash Aath KBCT
+- tvg-name: Aakaash Aath KBCT
+- tvg-id: AakaashAath.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png?lock=720x540
+- Group: IN | Entertainment
+- Stream: https://cdn.pishow.tv/ott/live/969/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.719s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Alright! TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AlrightTV.in@SD" tvg-name="Alright! TV KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/alrght.png" group-title="IN | Entertainment",Alright! TV KBCT
+- tvg-name: Alright! TV KBCT
+- tvg-id: AlrightTV.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/alrght.png
+- Group: IN | Entertainment
+- Stream: https://d3c7vdfq3tyeyw.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/v1/channel/ruskmedia/germane.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.732s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Amrita TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AmritaTV.in@SD" tvg-name="Amrita TV KBCT" tvg-logo="https://i.imgur.com/WdSjlPl.png" group-title="IN | Entertainment",Amrita TV KBCT
+- tvg-name: Amrita TV KBCT
+- tvg-id: AmritaTV.in@SD
+- Logo: https://i.imgur.com/WdSjlPl.png
+- Group: IN | Entertainment
+- Stream: https://ddash74r36xqp.cloudfront.net/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.129s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Anjan TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AnjanTV.in@SD" tvg-name="Anjan TV KBCT" tvg-logo="https://i.imgur.com/sh0yFSf.png" group-title="IN | Entertainment",Anjan TV KBCT
+- tvg-name: Anjan TV KBCT
+- tvg-id: AnjanTV.in@SD
+- Logo: https://i.imgur.com/sh0yFSf.png
+- Group: IN | Entertainment
+- Stream: https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.69s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Asianet HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="Asianet.in@HD" tvg-name="Asianet HD KBCT" tvg-logo="https://i.imgur.com/Wv7MOzg.png" group-title="IN | Entertainment",Asianet HD KBCT
+- tvg-name: Asianet HD KBCT
+- tvg-id: Asianet.in@HD
+- Logo: https://i.imgur.com/Wv7MOzg.png
+- Group: IN | Entertainment
+- Stream: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.071s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Asianet Middle East KBCT
+- EXTINF: #EXTINF:-1 tvg-id="AsianetMiddleEast.in@SD" tvg-name="Asianet Middle East KBCT" tvg-logo="https://i.imgur.com/du9iZ0s.png" group-title="IN | Entertainment",Asianet Middle East KBCT
+- tvg-name: Asianet Middle East KBCT
+- tvg-id: AsianetMiddleEast.in@SD
+- Logo: https://i.imgur.com/du9iZ0s.png
+- Group: IN | Entertainment
+- Stream: https://fta.ektv.in/live/697/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.829s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Big Magic KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BigMagic.in@SD" tvg-name="Big Magic KBCT" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002YJ850.png?lock=720x540" group-title="IN | Entertainment",Big Magic KBCT
+- tvg-name: Big Magic KBCT
+- tvg-id: BigMagic.in@SD
+- Logo: https://dtil.tmsimg.com/assets/GNLZZGG002YJ850.png?lock=720x540
+- Group: IN | Entertainment
+- Stream: http://103.175.73.12:8080/live/13/13_0.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.558s
+- Probe results: hls_manifest_and_child_pass, hls_manifest_and_child_pass, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Bollywood Masala KBCT
+- EXTINF: #EXTINF:-1 tvg-id="BollywoodMasala.in@SD" tvg-name="Bollywood Masala KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/bollywoodmasala.png" group-title="IN | Entertainment",Bollywood Masala KBCT
+- tvg-name: Bollywood Masala KBCT
+- tvg-id: BollywoodMasala.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/bollywoodmasala.png
+- Group: IN | Entertainment
+- Stream: https://lamhas.net/bollywoodmasala/index.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.699s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## CCTV Kunnamkulam KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CCTVKunnamkulam.in@SD" tvg-name="CCTV Kunnamkulam KBCT" tvg-logo="https://i.ibb.co/ndPywxZ/cctv-logo.jpg" group-title="IN | Entertainment",CCTV Kunnamkulam KBCT
+- tvg-name: CCTV Kunnamkulam KBCT
+- tvg-id: CCTVKunnamkulam.in@SD
+- Logo: https://i.ibb.co/ndPywxZ/cctv-logo.jpg
+- Group: IN | Entertainment
+- Stream: https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.536s
+- Probe results: hls_manifest_and_child_pass, TimeoutError, hls_manifest_and_child_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Cine Jomjomat KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CineJomjomat.in@SD" tvg-name="Cine Jomjomat KBCT" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Cine_Jomjomat.png" group-title="IN | Entertainment",Cine Jomjomat KBCT
+- tvg-name: Cine Jomjomat KBCT
+- tvg-id: CineJomjomat.in@SD
+- Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Cine_Jomjomat.png
+- Group: IN | Entertainment
+- Stream: https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.213s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## City Channel HD KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CityChannelHD.in@SD" tvg-name="City Channel HD KBCT" tvg-logo="https://play-lh.googleusercontent.com/i1oMnqeHg0lx5Dz-cndC9KWlDiwcY12_fif6YIVRYWZbw2CgpuGzabrWTPeh2aAa61PYXxSvWPtYlbSOLPbYmDs" group-title="IN | Entertainment",City Channel HD KBCT
+- tvg-name: City Channel HD KBCT
+- tvg-id: CityChannelHD.in@SD
+- Logo: https://play-lh.googleusercontent.com/i1oMnqeHg0lx5Dz-cndC9KWlDiwcY12_fif6YIVRYWZbw2CgpuGzabrWTPeh2aAa61PYXxSvWPtYlbSOLPbYmDs
+- Group: IN | Entertainment
+- Stream: https://live.skystream.in/live/citytv2924/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.332s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, http_404
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## City Vision Kannur KBCT
+- EXTINF: #EXTINF:-1 tvg-id="CityVisionKannur.in@SD" tvg-name="City Vision Kannur KBCT" tvg-logo="https://play-lh.googleusercontent.com/eO1Si1pAb0f-4E5ZTHqOCvIrcVEtNBOgex-Y6lRQTYaV04mbjQpm4oJKmv42CIM5L12bdbmH6Voh7dXZk6ZW=w240-h480" group-title="IN | Entertainment",City Vision Kannur KBCT
+- tvg-name: City Vision Kannur KBCT
+- tvg-id: CityVisionKannur.in@SD
+- Logo: https://play-lh.googleusercontent.com/eO1Si1pAb0f-4E5ZTHqOCvIrcVEtNBOgex-Y6lRQTYaV04mbjQpm4oJKmv42CIM5L12bdbmH6Voh7dXZk6ZW=w240-h480
+- Group: IN | Entertainment
+- Stream: https://live.skystream.in/live/citykannurcity/index.m3u8
+- Tier: WEAK (2/3 passed)
+- Average latency: 0.333s
+- Probe results: hls_manifest_child_and_segment_pass, http_404, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## Darshana TV KBCT
+- EXTINF: #EXTINF:-1 tvg-id="DarshanaTV.in@SD" tvg-name="Darshana TV KBCT" tvg-logo="https://dtil.tmsimg.com/assets/s142774_ld_h15_aa.png?lock=720x540" group-title="IN | Entertainment",Darshana TV KBCT
+- tvg-name: Darshana TV KBCT
+- tvg-id: DarshanaTV.in@SD
+- Logo: https://dtil.tmsimg.com/assets/s142774_ld_h15_aa.png?lock=720x540
+- Group: IN | Entertainment
+- Stream: https://cdn.pishow.tv/ott/live/1453/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.723s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
+- Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
+
+## DD Malayalam KBCT
+- EXTINF: #EXTINF:-1 tvg-id="DDMalayalam.in@SD" tvg-name="DD Malayalam KBCT" tvg-logo="https://i.postimg.cc/BZjmjJJs/DD-Malayalam.png" group-title="IN | Entertainment",DD Malayalam KBCT
+- tvg-name: DD Malayalam KBCT
+- tvg-id: DDMalayalam.in@SD
+- Logo: https://i.postimg.cc/BZjmjJJs/DD-Malayalam.png
+- Group: IN | Entertainment
+- Stream: https://fta.ektv.in/live/680/master.m3u8
+- Tier: STRONG (3/3 passed)
+- Average latency: 0.846s
+- Probe results: hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass, hls_manifest_child_and_segment_pass
+- Global access: GLOBAL_ACCESS_UNVERIFIED
+- Country classification: Unclassified / LOW / insufficient_country_metadata
+- Repository/license: Mrbotrx/BDXI_KB / MIT
+- Playlist: https://github.com/Mrbotrx/BDXI_KB/blob/main/KBC/KBC_playlist.m3u
 - Rights/review: PENDING_REVIEW / PENDING_MANUAL_REVIEW
 
