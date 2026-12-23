@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": "2026-12-23T06:40:33.316330+00:00",
+  "generated_at_utc": "2026-12-23T07:55:39.648515+00:00",
   "target_note": "Compared temporay-current-backup-20261223.m3u against all configured active server playlists.",
   "discovery_scope": [
     "Bangladesh",
     "India"
   ],
   "discovery_method": "GitHub public repository search sorted by most recently updated; results are leads, not verified or endorsed sources.",
-  "missing_channels_detected": 1,
+  "missing_channels_detected": 4,
   "repositories_discovered": 336,
   "target_server_playlists": [
     {
       "server": "PlayON",
       "file": "Active-PlayON.m3u",
-      "channels": 749
+      "channels": 744
     },
     {
       "server": "TV Chit",
@@ -22,32 +22,32 @@
     {
       "server": "Bypass 3",
       "file": "Bypass-3-active.m3u",
-      "channels": 741
+      "channels": 753
     },
     {
       "server": "Neoxinic",
       "file": "neoxinic-active.m3u",
-      "channels": 492
+      "channels": 502
     },
     {
       "server": "FreeHunter",
       "file": "FreeHunter-active.m3u",
-      "channels": 141
+      "channels": 139
     },
     {
       "server": "Rokonip",
       "file": "Rokonip-active.m3u",
-      "channels": 913
+      "channels": 918
     },
     {
       "server": "Bulutindia",
       "file": "Bulutindia-active.m3u",
-      "channels": 705
+      "channels": 706
     },
     {
       "server": "Temporary current playlist",
       "file": "temporay.m3u",
-      "channels": 1254
+      "channels": 1246
     }
   ],
   "target_server_playlist_errors": [],
@@ -2096,21 +2096,101 @@
     }
   ],
   "playlist_files_scanned": 500,
-  "candidate_count": 1,
+  "candidate_count": 7,
   "probe_passed_count": 1,
   "candidates": [
     {
-      "channel": "Pradesh24 Gujarati (1080p)",
-      "candidate_channel": "Pradesh24 Gujarati (1080p)",
-      "candidate_tvg_id": "Pradesh24Gujarati.in@SD",
-      "stream_url": "https://stream2.livebox.co.in/pradesh24hls/live.m3u8",
+      "channel": "U Bangla (1080p)",
+      "candidate_channel": "U Bangla (1080p)",
+      "candidate_tvg_id": "UBangla.in@SD",
+      "stream_url": "https://stream.ottlive.co.in/ubangla/index.m3u8",
       "source_repository": "gnaidu05/Iptv",
       "source_countries": [],
       "source_file": "playlists/aura.m3u",
       "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Hindu Dharmam (576p)",
+      "candidate_channel": "Hindu Dharmam (576p)",
+      "candidate_tvg_id": "HinduDharmam.in@SD",
+      "stream_url": "https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8",
+      "source_repository": "gnaidu05/Iptv",
+      "source_countries": [],
+      "source_file": "playlists/aura.m3u",
+      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Hindu Dharmam (576p)",
+      "candidate_channel": "Hindu Dharmam (576p)",
+      "candidate_tvg_id": "HinduDharmam.in@SD",
+      "stream_url": "https://cdn-1.pishow.tv/live/959/master.m3u8",
+      "source_repository": "gnaidu05/Iptv",
+      "source_countries": [],
+      "source_file": "playlists/india.m3u",
+      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Hindu Dharmam (576p)",
+      "candidate_channel": "Hindu Dharmam (1080p)",
+      "candidate_tvg_id": "HinduDharmam.in@SD",
+      "stream_url": "https://mumbai-edge.smartplaytv.in/Hindudharmam/index.m3u8",
+      "source_repository": "gnaidu05/Iptv",
+      "source_countries": [],
+      "source_file": "playlists/india.m3u",
+      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Hindu Dharmam (576p)",
+      "candidate_channel": "Hindu Dharmam (576p)",
+      "candidate_tvg_id": "hindu.dharmam.(576p)",
+      "stream_url": "https://cdn.pishow.tv/ott/live/959/master.m3u8",
+      "source_repository": "Mrbotrx/VIP-m3u-playlist",
+      "source_countries": [
+        "India"
+      ],
+      "source_file": "Vip playlists/vip_kbpro.m3u8",
+      "source_file_url": "https://github.com/Mrbotrx/VIP-m3u-playlist/blob/main/Vip playlists/vip_kbpro.m3u8",
       "probe_passed": true,
       "probe_result": "manifest_and_child_responded",
       "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "Jalsha Bangla",
+      "candidate_channel": "Jalsha Bangla",
+      "candidate_tvg_id": "",
+      "stream_url": "https://dish.porosh.com.bd/hls/jalshabangla.m3u8",
+      "source_repository": "sarsx3/aladin430",
+      "source_countries": [],
+      "source_file": "playlists/eamin-tv.m3u",
+      "source_file_url": "https://github.com/sarsx3/aladin430/blob/main/playlists/eamin-tv.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Jalsha Bangla",
+      "candidate_channel": "JALSHA Bangla",
+      "candidate_tvg_id": "",
+      "stream_url": "https://noisy-frost-934b.hksarverhksarver.workers.dev/stream?url=https%3A%2F%2Fdish.porosh.com.bd%2Fhls%2Fjalshabangla.m3u8&exp=1793687332&sig=d214afcafd43b119",
+      "source_repository": "sarsx3/aladin430",
+      "source_countries": [],
+      "source_file": "playlists/hk-tv.m3u",
+      "source_file_url": "https://github.com/sarsx3/aladin430/blob/main/playlists/hk-tv.m3u",
+      "probe_passed": false,
+      "probe_result": "http_403",
+      "approval_status": "DO_NOT_APPROVE"
     }
   ],
   "skipped_sources": [

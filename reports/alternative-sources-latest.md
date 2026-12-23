@@ -1,14 +1,14 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-23T06:40:33.316330+00:00
-- Target channels across configured servers: 1
+- Generated: 2026-12-23T07:55:39.648515+00:00
+- Target channels across configured servers: 4
 - Repositories discovered: 336
 - Repositories selected for scan: 220
 - Playlist-file scan limit: 500
 - Candidate probe limit: 300
 - Configured target playlists loaded: 8
 - Playlist files scanned: 500
-- Candidate URLs: 1
+- Candidate URLs: 7
 - Passed initial HTTP/HLS probe: 1
 
 Target identification: Compared temporay-current-backup-20261223.m3u against all configured active server playlists.
@@ -1068,13 +1068,61 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Description: This is a repo, that fetch from all the playlists and creates one perfect playlist for you, but only Indian.
 - Repository: https://github.com/vkrml/IPTV-Filters
 
-## Pradesh24 Gujarati (1080p)
-- Candidate channel: Pradesh24 Gujarati (1080p)
+## U Bangla (1080p)
+- Candidate channel: U Bangla (1080p)
 - Repository: gnaidu05/Iptv
 - Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
-- Stream URL: https://stream2.livebox.co.in/pradesh24hls/live.m3u8
+- Stream URL: https://stream.ottlive.co.in/ubangla/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Hindu Dharmam (576p)
+- Candidate channel: Hindu Dharmam (576p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Hindu Dharmam (576p)
+- Candidate channel: Hindu Dharmam (576p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://cdn-1.pishow.tv/live/959/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Hindu Dharmam (576p)
+- Candidate channel: Hindu Dharmam (1080p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://mumbai-edge.smartplaytv.in/Hindudharmam/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Hindu Dharmam (576p)
+- Candidate channel: Hindu Dharmam (576p)
+- Repository: Mrbotrx/VIP-m3u-playlist
+- Playlist file: https://github.com/Mrbotrx/VIP-m3u-playlist/blob/main/Vip playlists/vip_kbpro.m3u8
+- Stream URL: https://cdn.pishow.tv/ott/live/959/master.m3u8
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
+
+## Jalsha Bangla
+- Candidate channel: Jalsha Bangla
+- Repository: sarsx3/aladin430
+- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/eamin-tv.m3u
+- Stream URL: https://dish.porosh.com.bd/hls/jalshabangla.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Jalsha Bangla
+- Candidate channel: JALSHA Bangla
+- Repository: sarsx3/aladin430
+- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/hk-tv.m3u
+- Stream URL: https://noisy-frost-934b.hksarverhksarver.workers.dev/stream?url=https%3A%2F%2Fdish.porosh.com.bd%2Fhls%2Fjalshabangla.m3u8&exp=1793687332&sig=d214afcafd43b119
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
 
 ## Sources requiring manual endpoint review
 - https://doubo.tv/en/playlists/: website_or_topic_requires_manual_playlist_endpoint_review
