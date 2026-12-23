@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-23T02:25:52.612508+00:00
+- Generated UTC: 2026-12-23T03:02:19.964396+00:00
 - Configured sources: 8
-- Source entries: 5834
+- Source entries: 5827
 - Bangladesh/India discovery candidates loaded: 252
-- Unique URLs found: 2563
-- URLs tested: 2563
+- Unique URLs found: 2562
+- URLs tested: 2562
 - URLs over test cap: 0
-- Passed initial HTTP/HLS probe: 2185
-- Failed: 151
-- Uncertain: 227
+- Passed initial HTTP/HLS probe: 2172
+- Failed: 152
+- Uncertain: 238
 - Skipped private/local: 0
-- Grouped channels: 2021
-- Channels with multiple sources: 127
-- Sources retained in grouped output: 2185
+- Grouped channels: 2013
+- Channels with multiple sources: 124
+- Sources retained in grouped output: 2172
 
 ## Per-server scan
 - **PlayON** (Active-PlayON.m3u): LOADED; entries: 749
@@ -23,7 +23,7 @@
 - **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 141
 - **Rokonip** (Rokonip-active.m3u): LOADED; entries: 913
 - **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 705
-- **Temporary current playlist** (temporay.m3u): LOADED; entries: 1261
+- **Temporary current playlist** (temporay.m3u): LOADED; entries: 1254
 - **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 252
 
 ## Output files
