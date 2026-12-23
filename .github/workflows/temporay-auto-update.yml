@@ -7,7 +7,7 @@ on:
       - "scripts/temporay_playlist_ranker.py"
       - "temporay.m3u"
   schedule:
-    - cron: "17 * * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -39,7 +39,7 @@ jobs:
       - name: Commit ranked playlist, backups and reports
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+users.noreply.github.com"
           git add temporay.m3u backups/ reports/temporay-latest.json reports/temporay-latest.md
           if git diff --cached --quiet; then
             echo "No playlist or report changes."
