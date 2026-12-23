@@ -13,10 +13,6 @@ A playlist being listed under a country does not mean it was tested from that co
 - Passed channels: 0
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/germany.m3u
 
-## Italy
-- Passed channels: 25
-- Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/italy.m3u
-
 ## Japan
 - Passed channels: 0
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/japan.m3u
@@ -26,26 +22,10 @@ A playlist being listed under a country does not mean it was tested from that co
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/uae.m3u
 
 ## UK
-- Passed channels: 1
+- Passed channels: 0
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/uk.m3u
 
 ## USA
 - Passed channels: 0
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/usa.m3u
-
-## Unclassified
-- Passed channels: 162
-- Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/unclassified.m3u
-
-## bangladesh
-- Passed channels: 1
-- Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/bangladesh.m3u
-
-## india
-- Passed channels: 3
-- Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/india.m3u
-
-## japan
-- Passed channels: 8
-- Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/japan.m3u
 

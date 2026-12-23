@@ -1,37 +1,37 @@
 {
   "status": "success",
-  "generated_at_utc": "2026-12-23T10:03:39.391993+00:00",
-  "repositories_found": 83,
-  "repositories_scanned": 83,
-  "playlist_files_scanned": 116,
-  "candidates": 800,
+  "generated_at_utc": "2026-12-23T10:16:52.511406+00:00",
+  "repositories_found": 0,
+  "repositories_scanned": 0,
+  "playlist_files_scanned": 0,
+  "candidates": 0,
   "quality_counts": {
-    "STRONG": 191,
-    "MEDIUM": 4,
-    "WEAK": 6,
-    "UNCERTAIN": 472,
-    "DEAD": 127
+    "STRONG": 0,
+    "MEDIUM": 0,
+    "WEAK": 0,
+    "UNCERTAIN": 0,
+    "DEAD": 0
   },
-  "probe_verified": 201,
+  "probe_verified": 0,
   "global_access_verified": 0,
-  "global_access_unverified": 800,
-  "country_categories": 11,
-  "country_playlist_channels": 200,
+  "global_access_unverified": 0,
+  "country_categories": 6,
+  "country_playlist_channels": 0,
   "country_confidence_counts": {
-    "HIGH": 207,
-    "MEDIUM": 26,
-    "LOW": 567
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
   },
   "country_candidate_counts": {
-    "Bangladesh": 11,
-    "USA": 2,
-    "UK": 3,
+    "Bangladesh": 0,
+    "USA": 0,
+    "UK": 0,
     "Germany": 0,
     "UAE": 0,
     "Japan": 0,
     "India": 0,
-    "Italy": 63,
-    "Unclassified": 567
+    "Italy": 0,
+    "Unclassified": 0
   },
   "regional_checks": "NOT_PERFORMED: GitHub-hosted runner is a single network region"
 }
