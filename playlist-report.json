@@ -1,20 +1,24 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-23T06:38:11.910037+00:00",
+  "checked_at_utc": "2026-12-23T07:16:01.291795+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 749,
-  "active": 747,
-  "unavailable": 2,
+  "total": 747,
+  "active": 744,
+  "unavailable": 3,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "IN 24 News KB",
+      "channel": "TV27 News KB",
       "reason": "http_404"
     },
     {
-      "channel": "Hindu Dharmam KB",
+      "channel": "U Bangla KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Vande Bharat News KB",
       "reason": "http_404"
     }
   ]

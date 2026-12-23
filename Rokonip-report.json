@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-23T06:46:16.052442+00:00",
+  "checked_at_utc": "2026-12-23T07:23:14.997448+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 923,
-  "unavailable": 128,
+  "active": 918,
+  "unavailable": 133,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -76,6 +76,10 @@
     {
       "channel": "Thikana Television",
       "reason": "http_403"
+    },
+    {
+      "channel": "U Bangla",
+      "reason": "http_404"
     },
     {
       "channel": "Desh Bangla Tv",
@@ -166,6 +170,18 @@
       "reason": "http_403"
     },
     {
+      "channel": "ATN Samachar",
+      "reason": "URLError"
+    },
+    {
+      "channel": "ITN National",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Network10",
+      "reason": "http_404"
+    },
+    {
       "channel": "Discover Pakistan",
       "reason": "http_403"
     },
@@ -191,6 +207,14 @@
     },
     {
       "channel": "HBO 2",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Warner Channel",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Star Channel Latin America",
       "reason": "http_403"
     },
     {
@@ -234,6 +258,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Discovery World Brazil",
+      "reason": "http_403"
+    },
+    {
       "channel": "Sony BBC Earth HD",
       "reason": "http_403"
     },
@@ -252,18 +280,6 @@
     {
       "channel": "Trace UK",
       "reason": "http_403"
-    },
-    {
-      "channel": "Music Information Channel",
-      "reason": "http_404"
-    },
-    {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
-    },
-    {
-      "channel": "Vantage Music",
-      "reason": "http_404"
     },
     {
       "channel": "XITE",
@@ -391,22 +407,6 @@
     },
     {
       "channel": "Trace Afrikora",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Jama",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Urban Africa Franco",
-      "reason": "http_403"
-    },
-    {
-      "channel": "DBM TV",
-      "reason": "http_302"
-    },
-    {
-      "channel": "CBS TV",
       "reason": "http_403"
     }
   ]

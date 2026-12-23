@@ -1,25 +1,21 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-23T06:39:38.054991+00:00",
+  "checked_at_utc": "2026-12-23T07:17:08.373054+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 583,
-  "unavailable": 11,
+  "active": 580,
+  "unavailable": 14,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "Arputhar Yesu TV (720p)",
-      "reason": "URLError"
-    },
     {
       "channel": "Namdhari (404p) [Not 24/7]",
       "reason": "http_404"
     },
     {
-      "channel": "Steelbird Music (720p) [Not 24/7]",
-      "reason": "URLError"
+      "channel": "Punjabi Shorts (1080p)",
+      "reason": "http_404"
     },
     {
       "channel": "The Movie Club (1080p)",
@@ -34,6 +30,14 @@
       "reason": "http_404"
     },
     {
+      "channel": "Sony KAL Hindi (1080p)",
+      "reason": "http_416"
+    },
+    {
+      "channel": "ETV Telugu USA (720p)",
+      "reason": "http_403"
+    },
+    {
       "channel": "Hindu Dharmam (576p)",
       "reason": "http_404"
     },
@@ -42,7 +46,15 @@
       "reason": "http_404"
     },
     {
+      "channel": "OM TV (576p)",
+      "reason": "http_403"
+    },
+    {
       "channel": "Asianet HD (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Daily Post TV (1080p)",
       "reason": "http_404"
     },
     {
@@ -50,8 +62,8 @@
       "reason": "http_502"
     },
     {
-      "channel": "Mei Alai TV (576p)",
-      "reason": "URLError"
+      "channel": "U Bangla (1080p)",
+      "reason": "http_404"
     }
   ]
 }

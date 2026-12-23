@@ -1,11 +1,11 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-23T06:43:52.931032+00:00",
+  "checked_at_utc": "2026-12-23T07:21:04.579500+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 142,
-  "unavailable": 49,
+  "active": 139,
+  "unavailable": 52,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -38,6 +38,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Cartoon Network Latin America Brazil (720p) [Geo-blocked]",
+      "reason": "http_403"
+    },
+    {
       "channel": "CBeebies (Poland) (576p)",
       "reason": "URLError"
     },
@@ -54,8 +58,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
+      "reason": "http_403"
+    },
+    {
       "channel": "Disney Channel (Germany) (576p)",
       "reason": "http_441"
+    },
+    {
+      "channel": "Disney Channel Latin America (1080p)",
+      "reason": "http_403"
     },
     {
       "channel": "Disney Channel Latin America Panregional HD (1080p)",
@@ -67,19 +79,19 @@
     },
     {
       "channel": "God Stands Kids Club TV",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "God Stands Kids Club TV Arabic",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "God Stands Kids Club TV Chinese",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "God Stands Kids Club TV Urdu",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "Gulli Girl (720p)",
