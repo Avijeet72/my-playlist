@@ -6,7 +6,7 @@ Empty country playlists are created for Bangladesh, USA, UK, Germany, UAE and Ja
 A playlist being listed under a country does not mean it was tested from that country.
 
 ## Bangladesh
-- Passed channels: 1
+- Passed channels: 3
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/bangladesh.m3u
 
 ## Germany
@@ -18,7 +18,7 @@ A playlist being listed under a country does not mean it was tested from that co
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/india.m3u
 
 ## Italy
-- Passed channels: 25
+- Passed channels: 26
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/italy.m3u
 
 ## Japan
@@ -38,6 +38,6 @@ A playlist being listed under a country does not mean it was tested from that co
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/usa.m3u
 
 ## Unclassified
-- Passed channels: 395
+- Passed channels: 447
 - Direct playlist: https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/unclassified.m3u
 
