@@ -127,13 +127,23 @@ def public_url_check(url):
         try:
             addresses = [ipaddress.ip_address(host)]
         except ValueError:
-            try:
-                addresses = [
-                    ipaddress.ip_address(x[4][0])
-                    for x in socket.getaddrinfo(host, None, type=socket.SOCK_STREAM)
-                ]
-            except socket.gaierror as exc:
-                return False, f"dns_resolution_failed:{exc.__class__.__name__}"
+            last_dns_error = None
+            addresses = []
+            # Short bounded DNS retries reduce false UNCERTAIN results caused by
+            # transient resolver failures without adding a long channel delay.
+            for dns_attempt in range(3):
+                try:
+                    addresses = [
+                        ipaddress.ip_address(x[4][0])
+                        for x in socket.getaddrinfo(host, None, type=socket.SOCK_STREAM)
+                    ]
+                    break
+                except socket.gaierror as exc:
+                    last_dns_error = exc
+                    if dns_attempt < 2:
+                        time.sleep(0.25 * (dns_attempt + 1))
+            if not addresses:
+                return False, f"dns_resolution_failed:{last_dns_error.__class__.__name__}"
         if not addresses:
             return False, "hostname_has_no_addresses"
         if not all(address.is_global for address in addresses):
@@ -162,11 +172,35 @@ def get(url, extra=None, limit=MAX_RESPONSE_BYTES):
     if not allowed:
         raise ValueError(reason)
     req = urllib.request.Request(url, headers={**HEAD, **(extra or {})})
-    with OPENER.open(req, timeout=TIMEOUT_SECONDS) as response:
-        body = response.read(limit + 1)
-        if len(body) > limit:
-            raise ValueError("response_too_large")
-        return response.status, body, dict(response.headers.items())
+    last_error = None
+    for attempt in range(3):
+        try:
+            with OPENER.open(req, timeout=TIMEOUT_SECONDS) as response:
+                body = response.read(limit + 1)
+                if len(body) > limit:
+                    # Some hosts ignore HTTP Range. Keep the bounded prefix for
+                    # probes instead of incorrectly marking a live stream uncertain.
+                    if extra and "Range" in extra:
+                        body = body[:limit]
+                    else:
+                        raise ValueError("response_too_large")
+                return response.status, body, dict(response.headers.items())
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                raise
+            last_error = exc
+            retry_after = exc.headers.get("Retry-After", "") if exc.headers else ""
+            try:
+                delay = min(2.0, max(0.25, float(retry_after)))
+            except (TypeError, ValueError):
+                delay = 0.25 * (attempt + 1)
+            time.sleep(delay)
+        except (urllib.error.URLError, TimeoutError, socket.timeout) as exc:
+            last_error = exc
+            if attempt == 2:
+                raise
+            time.sleep(0.25 * (attempt + 1))
+    raise last_error
 
 
 def api(url):
@@ -380,6 +414,339 @@ def playlist_files(owner, repo):
         and item.get("path", "").lower().endswith((".m3u", ".m3u8", ".m3u.txt", "playlist.txt"))
     ]
     return paths[:20], (meta.get("license") or {}).get("spdx_id", "UNKNOWN")
+
+
+def normalize_channel_name(value):
+    """Normalize cosmetic playlist suffixes without merging distinct channels."""
+    value = (value or "").lower()
+    value = re.sub(r"\b(?:2160p|1440p|1080p|720p|576p|480p|4k|hd|sd)\b", " ", value)
+    value = re.sub(r"\s*\(\s*\d+\s*\)\s*$", "", value)
+    return re.sub(r"[^a-z0-9]", "", value)
+
+
+def parse_attributes(extinf):
+    attrs = {}
+    pattern = r"""([\w-]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s,]+))"""
+    for match in re.finditer(pattern, extinf):
+        key = match.group(1).lower()
+        value = next((x for x in match.groups()[1:] if x is not None), "")
+        attrs[key] = value
+    return attrs
+
+
+def parse_playlist(raw):
+    lines = raw.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    groups, current = [], []
+    for line in lines:
+        stripped = line.strip()
+        if not stripped:
+            continue
+        if stripped.upper().startswith("#EXTINF"):
+            if current:
+                groups.append(current)
+            current = [line]
+        elif current:
+            current.append(line)
+    if current:
+        groups.append(current)
+
+    output = []
+    for group in groups:
+        extinf = next((x.strip() for x in group if x.strip().upper().startswith("#EXTINF")), "")
+        stream_url = next((
+            x.strip() for x in reversed(group)
+            if x.strip().lower().startswith(("http://", "https://")) and not x.strip().startswith("#")
+        ), "")
+        if not extinf or not stream_url:
+            continue
+        attrs = parse_attributes(extinf)
+        title = extinf.rsplit(",", 1)[-1].strip() if "," in extinf else ""
+        tvg_name = attrs.get("tvg-name", "")
+        output.append({
+            "extinf": extinf,
+            "channel_name": title or tvg_name or attrs.get("tvg-id", ""),
+            "tvg_name": tvg_name,
+            "tvg_id": attrs.get("tvg-id", ""),
+            "tvg_logo": attrs.get("tvg-logo", ""),
+            "group_title": attrs.get("group-title", ""),
+            "stream_url": stream_url,
+        })
+    return output
+
+
+def media_url_from_playlist(base_url, body):
+    lines = [x.strip() for x in body.decode("utf-8", "replace").splitlines() if x.strip()]
+    # Prefer the first segment in a media playlist. For a master playlist, use
+    # the first child variant; the caller then validates its first media segment.
+    child = next((x for x in lines if not x.startswith("#")), "")
+    return urllib.parse.urljoin(base_url, child) if child else ""
+
+
+def validate_once(url):
+    start = time.monotonic()
+    code, body, headers = get(url, {"Range": "bytes=0-65535", "Accept": "*/*"})
+    elapsed = time.monotonic() - start
+    if not 200 <= code < 300 or not body:
+        return False, "http_status_or_empty_body", elapsed
+    sample = body[:512].lstrip().lower()
+    if any(sample.startswith(marker) for marker in BAD_CONTENT_MARKERS):
+        return False, "html_or_json_error_body", elapsed
+
+    content_type = (headers.get("Content-Type") or headers.get("content-type") or "").lower()
+    is_playlist = body.lstrip().startswith(b"#EXTM3U") or "mpegurl" in content_type
+    if is_playlist:
+        child_url = media_url_from_playlist(url, body)
+        if not child_url:
+            return False, "hls_playlist_has_no_child", elapsed
+        child_code, child_body, child_headers = get(child_url, {"Range": "bytes=0-65535", "Accept": "*/*"})
+        if not 200 <= child_code < 300 or not child_body:
+            return False, "hls_child_playlist_failed", elapsed
+        if child_body.lstrip().startswith(b"#EXTM3U"):
+            segment_url = media_url_from_playlist(child_url, child_body)
+            if not segment_url:
+                return False, "hls_media_playlist_has_no_segment", elapsed
+            seg_code, seg_body, seg_headers = get(segment_url, {"Range": "bytes=0-4095", "Accept": "*/*"}, 8192)
+            if not 200 <= seg_code < 300 or len(seg_body) < 16:
+                return False, "hls_segment_probe_failed", elapsed
+            seg_sample = seg_body[:256].lstrip().lower()
+            if any(seg_sample.startswith(marker) for marker in BAD_CONTENT_MARKERS):
+                return False, "hls_segment_returned_error_page", elapsed
+            return True, "hls_manifest_child_and_segment_pass", elapsed
+        if len(child_body) < 16:
+            return False, "hls_child_response_too_small", elapsed
+        return True, "hls_manifest_and_child_pass", elapsed
+
+    if len(body) < 16:
+        return False, "media_response_too_small", elapsed
+    if "text/html" in content_type or "application/json" in content_type:
+        return False, "unexpected_text_content_type", elapsed
+    return True, "http_media_response_pass", elapsed
+
+
+def probe(url):
+    samples = []
+    outcomes = []
+    errors = []
+    for attempt in range(PROBE_ATTEMPTS):
+        try:
+            ok, reason, elapsed = validate_once(url)
+            outcomes.append(ok)
+            samples.append(round(elapsed, 3))
+            errors.append(reason)
+        except urllib.error.HTTPError as exc:
+            outcomes.append(False)
+            samples.append(round(0, 3))
+            errors.append(f"http_{exc.code}")
+        except ValueError as exc:
+            outcomes.append(False)
+            samples.append(round(0, 3))
+            errors.append(str(exc)[:120])
+        except Exception as exc:
+            outcomes.append(False)
+            samples.append(round(0, 3))
+            errors.append(type(exc).__name__)
+        if attempt + 1 < PROBE_ATTEMPTS:
+            time.sleep(PROBE_GAP_SECONDS)
+
+    passed = sum(outcomes)
+    # DEAD requires three independent, explicit 404/410 responses.
+    if passed == 0 and len(errors) == PROBE_ATTEMPTS and all(x in ("http_404", "http_410") for x in errors):
+        tier = "DEAD"
+    elif passed == 3:
+        avg = sum(samples) / len(samples)
+        tier = "STRONG" if avg <= 2.5 else "MEDIUM" if avg <= 6 else "WEAK"
+    elif passed == 2:
+        tier = "WEAK"
+    else:
+        tier = "UNCERTAIN"
+    return {
+        "tier": tier,
+        "probe_passes": passed,
+        "probe_attempts": PROBE_ATTEMPTS,
+        "latency_samples_seconds": samples,
+        "average_latency_seconds": round(sum(samples) / len(samples), 3),
+        "probe_results": errors,
+        "probe_verified": passed >= 2,
+    }
+
+
+COUNTRIES = {
+    "in": "India", "bd": "Bangladesh", "us": "USA", "gb": "UK",
+    "uk": "UK", "de": "Germany", "ae": "UAE", "sg": "Singapore",
+    "jp": "Japan", "pk": "Pakistan", "lk": "Sri Lanka", "np": "Nepal",
+    "au": "Australia", "ca": "Canada", "nz": "New Zealand", "za": "South Africa",
+    "ng": "Nigeria", "ke": "Kenya", "gh": "Ghana", "ug": "Uganda",
+    "tz": "Tanzania", "rw": "Rwanda", "fr": "France", "it": "Italy",
+    "es": "Spain", "pt": "Portugal", "nl": "Netherlands", "be": "Belgium",
+    "ch": "Switzerland", "at": "Austria", "se": "Sweden", "no": "Norway",
+    "fi": "Finland", "dk": "Denmark", "ie": "Ireland", "tr": "Turkey",
+    "sa": "Saudi Arabia", "qa": "Qatar", "kw": "Kuwait", "om": "Oman",
+    "bh": "Bahrain", "il": "Israel", "kr": "South Korea", "cn": "China",
+    "hk": "Hong Kong", "tw": "Taiwan", "th": "Thailand", "my": "Malaysia",
+    "id": "Indonesia", "ph": "Philippines", "vn": "Vietnam", "br": "Brazil",
+    "mx": "Mexico", "ar": "Argentina", "cl": "Chile", "co": "Colombia",
+    "pe": "Peru", "eg": "Egypt", "ma": "Morocco",
+}
+COUNTRY_NAMES = {name.lower(): name for name in set(COUNTRIES.values())}
+
+
+COUNTRY_ALIASES = {
+    "bangladesh": ("bangladesh", "bdix"),
+    "usa": ("usa", "united states", "united states of america"),
+    "uk": ("uk", "united kingdom", "great britain", "britain", "england"),
+    "germany": ("germany", "deutschland"),
+    "uae": ("uae", "united arab emirates", "emirates"),
+    "japan": ("japan"),
+    "india": ("india", "bharat"),
+    "italy": ("italy", "italia"),
+}
+COUNTRY_CHANNEL_HINTS = {
+    "Bangladesh": {"btv", "btv national", "btv world", "btv chattogram", "channel i", "ntv", "somoy tv", "jamuna tv", "ekattor tv", "independent tv", "maasranga tv", "rtv", "atn bangla", "banglavision"},
+    "USA": {"pbs", "pbs kids", "c span", "c span now", "nasa tv"},
+    "UK": {"bbc one", "bbc two", "bbc news", "itv1", "channel 4", "channel 5", "sky news", "gb news"},
+    "Germany": {"das erste", "ard", "zdf", "dw deutsch", "rtl television", "prosieben", "sat 1", "kika", "3sat"},
+    "UAE": {"abu dhabi tv", "dubai tv", "sharjah tv", "ajman tv", "al emarat"},
+    "Japan": {"nhk general", "nhk e", "nhk world japan", "nippon tv", "tokyo mx", "tv tokyo", "fuji tv", "tv asahi"},
+}
+
+
+def _normalise_country_text(value):
+    return re.sub(r"[^a-z0-9]+", " ", (value or "").lower()).strip()
+
+
+def _country_from_text(value):
+    normalized = _normalise_country_text(value)
+    if not normalized:
+        return ""
+    for country, aliases in COUNTRY_ALIASES.items():
+        for alias in aliases:
+            if re.search(r"(?<![a-z0-9])" + re.escape(alias) + r"(?![a-z0-9])", normalized):
+                canonical = {
+                    "bangladesh": "Bangladesh",
+                    "usa": "USA",
+                    "uk": "UK",
+                    "germany": "Germany",
+                    "uae": "UAE",
+                    "japan": "Japan",
+                    "india": "India",
+                    "italy": "Italy",
+                }
+                return canonical.get(country, country.title())
+    for country in set(COUNTRIES.values()):
+        name = _normalise_country_text(country)
+        if name and re.search(r"(?<![a-z0-9])" + re.escape(name) + r"(?![a-z0-9])", normalized):
+            return country
+    return ""
+
+
+def classify_country(item):
+    """Return country plus explainable confidence; never infer from a stream IP or bypass geo-blocks."""
+    group = item.get("group_title") or ""
+    country = _country_from_text(group)
+    if country:
+        return country, "HIGH", "explicit_country_in_group_title"
+
+    tvg_id = (item.get("tvg_id") or "").strip().lower()
+    match = re.search(r"(?:^|[.-])([a-z]{2})$", tvg_id)
+    suffix = match.group(1) if match else ""
+    if suffix in COUNTRIES:
+        return COUNTRIES[suffix], "HIGH", "country_code_suffix_in_tvg_id"
+
+    # Country tokens inside tvg-id are accepted only as complete tokens.
+    for code in ("bd", "us", "gb", "uk", "de", "ae", "jp", "in", "it"):
+        if re.search(r"(?:^|[._-])" + code + r"(?:$|[._-])", tvg_id):
+            return COUNTRIES[code], "MEDIUM", "country_code_token_in_tvg_id"
+
+    # An explicitly country-named source path or country-code playlist filename
+    # is useful metadata, but weaker than the channel's own EPG metadata.
+    source_file = (item.get("source_file") or "").replace("\\\\", "/")
+    for part in source_file.lower().split("/"):
+        stem = re.sub(r"\.(m3u8?|txt)$", "", part)
+        country = _country_from_text(stem)
+        if country:
+            return country, "MEDIUM", "country_named_source_file"
+        code = stem.strip()
+        if code in ("bd", "us", "gb", "uk", "de", "ae", "jp", "in", "it"):
+            return COUNTRIES[code], "MEDIUM", "country_code_source_file"
+
+    # Carefully curated exact channel identities only; broad brand-name guesses
+    # are intentionally excluded because many channels are retransmitted abroad.
+    channel = _normalise_country_text(item.get("channel_name") or item.get("tvg_name") or "")
+    for known_country, names in COUNTRY_CHANNEL_HINTS.items():
+        if channel in {_normalise_country_text(name) for name in names}:
+            return known_country, "MEDIUM", "curated_exact_channel_identity"
+
+    return "Unclassified", "LOW", "insufficient_country_metadata"
+
+
+def identify_country(item):
+    return classify_country(item)[0]
+
+
+def write_country_playlists(candidates):
+    """Publish only probe-verified streams into country-specific M3U files."""
+    folder = ROOT / "playlists" / "countries"
+    folder.mkdir(parents=True, exist_ok=True)
+    verified_items = [x for x in candidates if x.get("probe_verified") and x.get("tier") != "DEAD"]
+    if not verified_items:
+        raise RuntimeError("No probe-verified candidates; preserving previous country playlists")
+    grouped = {}
+    required_countries = ("Bangladesh", "USA", "UK", "Germany", "UAE", "Japan")
+    for country in required_countries:
+        grouped.setdefault(country, [])
+    for item in candidates:
+        if not item.get("probe_verified") or item.get("tier") == "DEAD":
+            continue
+        country = item.get("country_category") or "Unclassified"
+        if item.get("country_confidence") not in ("HIGH", "MEDIUM"):
+            country = "Unclassified"
+        grouped.setdefault(country, []).append(item)
+
+    # Remove only files generated in this folder, so deleted categories do not linger.
+    for old in folder.glob("*.m3u"):
+        old.unlink()
+
+    categories = []
+    for country in sorted(grouped):
+        rows = grouped[country]
+        slug = re.sub(r"[^a-z0-9]+", "-", country.lower()).strip("-") or "unclassified"
+        path = folder / (slug + ".m3u")
+        lines = ["#EXTM3U"]
+        seen_urls = set()
+        for item in rows:
+            url = item["stream_url"]
+            if url in seen_urls:
+                continue
+            seen_urls.add(url)
+            lines.extend([item["extinf"], url])
+        path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        categories.append({
+            "country": country,
+            "slug": slug,
+            "verified_channels": len(seen_urls),
+            "playlist_path": str(path.relative_to(ROOT)).replace("\\\\", "/"),
+            "playlist_url": f"https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/{slug}.m3u",
+            "playlist_status": "READY" if seen_urls else "EMPTY_AWAITING_VERIFIED_SOURCES",
+            "verification_note": "Probe-verified from one runner; not proof of access from this country or worldwide.",
+        })
+
+    index = [
+        "# PlayON Country-wise Passed Playlists", "",
+        "Only candidates passing at least 2 of 3 media probes are included.",
+        "Country classification uses explainable layers: explicit group-title and tvg-id suffix (HIGH), country tokens in tvg-id or country-named source files or curated exact channel identities (MEDIUM). Weak clues stay Unclassified.",
+        "Empty country playlists are created for Bangladesh, USA, UK, Germany, UAE and Japan so their direct endpoints are ready; they are not presented as having passed channels.",
+        "A playlist being listed under a country does not mean it was tested from that country.", "",
+    ]
+    for row in categories:
+        index.extend([
+            f"## {row['country']}",
+            f"- Passed channels: {row['verified_channels']}",
+            f"- Direct playlist: {row['playlist_url']}", "",
+        ])
+    (ROOT / "playlists" / "COUNTRY-PLAYLISTS.md").write_text("\n".join(index) + "\n", encoding="utf-8")
+    return categories
+
+
 
 
 def parse_attributes(extinf):
@@ -734,7 +1101,7 @@ def main():
                     raw = get(raw_url)[1].decode("utf-8-sig", "replace")
                     scanned += 1
                     for item in parse_playlist(raw):
-                        normalized = re.sub(r"[^a-z0-9]", "", item["channel_name"].lower())
+                        normalized = normalize_channel_name(item["channel_name"])
                         key = (item["stream_url"], normalized)
                         if key in seen:
                             continue
@@ -770,7 +1137,7 @@ def main():
             parsed_url = urllib.parse.urlsplit(playlist_url)
             source_path = parsed_url.path
             for item in parse_playlist(raw):
-                normalized = re.sub(r"[^a-z0-9]", "", item["channel_name"].lower())
+                normalized = normalize_channel_name(item["channel_name"])
                 key = (item["stream_url"], normalized)
                 if key in seen:
                     continue
