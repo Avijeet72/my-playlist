@@ -1,14 +1,18 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-22T19:23:14.707244+00:00",
+  "checked_at_utc": "2026-12-23T00:34:04.086621+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 751,
-  "unavailable": 50,
+  "active": 741,
+  "unavailable": 60,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "Ananda TV HD",
+      "reason": "URLError"
+    },
     {
       "channel": "Balurghat TV",
       "reason": "http_404"
@@ -18,12 +22,32 @@
       "reason": "http_404"
     },
     {
+      "channel": "Channel S",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Global TV HD",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Music Bangla",
+      "reason": "URLError"
+    },
+    {
       "channel": "Desh Bangla Tv",
       "reason": "http_404"
     },
     {
-      "channel": "KTV Bangla",
-      "reason": "http_404"
+      "channel": "RTV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Ekhon TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Channel 1",
+      "reason": "URLError"
     },
     {
       "channel": "RCTV Sangbad",
@@ -46,23 +70,27 @@
       "reason": "http_504"
     },
     {
+      "channel": "Gangaur",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Sana Plus",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Tunes 6",
+      "reason": "http_404"
+    },
+    {
       "channel": "TNP News",
       "reason": "http_404"
     },
     {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
-      "reason": "http_403"
+      "channel": "Tabbar Hits",
+      "reason": "http_404"
     },
     {
       "channel": "WTVJ NBC 6",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Discovery World Brazil",
       "reason": "http_403"
     },
     {
@@ -80,6 +108,14 @@
     {
       "channel": "Play TV",
       "reason": "http_404"
+    },
+    {
+      "channel": "RJTV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
     },
     {
       "channel": "XITE Hits",
@@ -174,6 +210,14 @@
       "reason": "http_500"
     },
     {
+      "channel": "Persiana Nostalgia",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Avang TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Finest TV",
       "reason": "URLError"
     },
@@ -204,10 +248,6 @@
     {
       "channel": "DBM TV",
       "reason": "http_302"
-    },
-    {
-      "channel": "Fortis TV",
-      "reason": "http_404"
     }
   ]
 }

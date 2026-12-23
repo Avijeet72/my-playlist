@@ -1,14 +1,18 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-22T19:21:38.430205+00:00",
+  "checked_at_utc": "2026-12-23T00:32:04.200158+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 579,
-  "unavailable": 15,
+  "active": 580,
+  "unavailable": 14,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "Gangaur TV (1080p)",
+      "reason": "URLError"
+    },
     {
       "channel": "Hebron TV (1080p)",
       "reason": "http_404"
@@ -18,16 +22,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Oli TV (1080p)",
-      "reason": "http_403"
+      "channel": "Sana Plus (1080p)",
+      "reason": "http_404"
     },
     {
       "channel": "Steelbird Music (720p) [Not 24/7]",
       "reason": "URLError"
-    },
-    {
-      "channel": "Subin TV (1080p)",
-      "reason": "http_404"
     },
     {
       "channel": "The Movie Club (1080p)",
@@ -46,7 +46,7 @@
       "reason": "http_416"
     },
     {
-      "channel": "OM TV (576p)",
+      "channel": "ETV Telugu USA (720p)",
       "reason": "http_403"
     },
     {
@@ -54,19 +54,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Hosanna TV Hindi",
-      "reason": "http_404"
-    },
-    {
       "channel": "9X Jalwa (1080p)",
       "reason": "http_502"
     },
     {
-      "channel": "DD Chhattisgarh (720p)",
+      "channel": "Pradesh24 Gujarati (1080p)",
       "reason": "http_404"
     },
     {
-      "channel": "TV7 Bharat (576p)",
+      "channel": "Vistaar News (1080p)",
       "reason": "http_404"
     }
   ]

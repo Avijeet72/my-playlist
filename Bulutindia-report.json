@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-22T19:29:59.350597+00:00",
+  "checked_at_utc": "2026-12-23T00:41:34.132455+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 709,
-  "unavailable": 63,
+  "active": 705,
+  "unavailable": 67,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -38,6 +38,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Daily Post TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "DD Arun Prabha",
       "reason": "http_404"
     },
@@ -62,7 +66,19 @@
       "reason": "http_404"
     },
     {
+      "channel": "Gangaur TV",
+      "reason": "URLError"
+    },
+    {
       "channel": "Hebron TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "IBC 24",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "India Voice",
       "reason": "http_404"
     },
     {
@@ -107,11 +123,7 @@
     },
     {
       "channel": "NTC TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Oli TV",
-      "reason": "http_403"
+      "reason": "URLError"
     },
     {
       "channel": "Only Bharat",
@@ -190,7 +202,15 @@
       "reason": "http_503"
     },
     {
+      "channel": "TV7 National",
+      "reason": "http_404"
+    },
+    {
       "channel": "VCV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Vision",
       "reason": "http_404"
     },
     {
@@ -222,10 +242,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Zingabad",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bhakti Play",
       "reason": "http_504"
     },
@@ -242,6 +258,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Periyar Vision",
+      "reason": "http_503"
+    },
+    {
       "channel": "Thanima",
       "reason": "http_404"
     },
@@ -250,12 +270,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "IN 24 News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sristi TV",
-      "reason": "http_404"
+      "channel": "Powran Media",
+      "reason": "http_503"
     },
     {
       "channel": "Zee Action",

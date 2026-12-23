@@ -1,14 +1,18 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-22T19:27:46.172308+00:00",
+  "checked_at_utc": "2026-12-23T00:39:08.367684+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 916,
-  "unavailable": 135,
+  "active": 913,
+  "unavailable": 138,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "Ananda TV HD",
+      "reason": "URLError"
+    },
     {
       "channel": "Asian TV",
       "reason": "http_403"
@@ -24,10 +28,6 @@
     {
       "channel": "Bangla Vision",
       "reason": "http_403"
-    },
-    {
-      "channel": "Bangla+ HD",
-      "reason": "http_404"
     },
     {
       "channel": "Bijoy TV",
@@ -46,12 +46,20 @@
       "reason": "http_403"
     },
     {
+      "channel": "Channel S",
+      "reason": "URLError"
+    },
+    {
       "channel": "Desh TV",
       "reason": "http_403"
     },
     {
       "channel": "G-Series",
       "reason": "http_403"
+    },
+    {
+      "channel": "Global TV HD",
+      "reason": "URLError"
     },
     {
       "channel": "Maasranga HD",
@@ -82,6 +90,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "RTV",
+      "reason": "URLError"
+    },
+    {
       "channel": "Somoy News",
       "reason": "URLError"
     },
@@ -98,8 +110,20 @@
       "reason": "http_403"
     },
     {
+      "channel": "Ekhon TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Channel 1",
+      "reason": "URLError"
+    },
+    {
       "channel": "Kolkata TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Onkar News",
+      "reason": "http_404"
     },
     {
       "channel": "Sky News",
@@ -120,6 +144,10 @@
     {
       "channel": "CGTN",
       "reason": "http_403"
+    },
+    {
+      "channel": "ticker News",
+      "reason": "http_404"
     },
     {
       "channel": "CP 24",
@@ -166,6 +194,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Sana Plus",
+      "reason": "http_404"
+    },
+    {
       "channel": "TNP News",
       "reason": "http_404"
     },
@@ -195,14 +227,6 @@
     },
     {
       "channel": "HBO 2",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
       "reason": "http_403"
     },
     {
@@ -246,10 +270,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Discovery World Brazil",
-      "reason": "http_403"
-    },
-    {
       "channel": "Sony BBC Earth HD",
       "reason": "http_403"
     },
@@ -274,12 +294,16 @@
       "reason": "http_404"
     },
     {
-      "channel": "Play TV",
+      "channel": "RJTV",
       "reason": "http_404"
     },
     {
       "channel": "SCTV11",
       "reason": "IncompleteRead"
+    },
+    {
+      "channel": "Vantage Music",
+      "reason": "http_404"
     },
     {
       "channel": "XITE",
@@ -326,16 +350,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Нижний Новгород 24",
-      "reason": "http_403"
-    },
-    {
       "channel": "Generations TV",
       "reason": "http_302"
     },
     {
-      "channel": "Rouge TV",
-      "reason": "http_302"
+      "channel": "Radio ZU",
+      "reason": "http_404"
     },
     {
       "channel": "Trace Caribbean",
@@ -388,26 +408,6 @@
     {
       "channel": "TVM3",
       "reason": "http_302"
-    },
-    {
-      "channel": "Arabica TV",
-      "reason": "http_500"
-    },
-    {
-      "channel": "Finest TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Trace Naija",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Mziki",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Afrikora",
-      "reason": "http_403"
     }
   ]
 }
