@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "generated_at_utc": "2026-12-23T11:08:01.436258+00:00",
+  "generated_at_utc": "2026-12-23T13:49:20.893213+00:00",
   "repositories_found": 247,
   "repositories_scanned": 220,
   "playlist_files_scanned": 500,
   "github_and_external_playlist_files_scanned": 500,
-  "external_catalog_playlist_files_scanned": 174,
+  "external_catalog_playlist_files_scanned": 167,
   "external_catalog_sources": [
     {
       "source": "Doubo public channel directory",
@@ -30,24 +30,24 @@
   ],
   "candidates": 800,
   "quality_counts": {
-    "STRONG": 406,
+    "STRONG": 410,
     "MEDIUM": 0,
-    "WEAK": 20,
-    "UNCERTAIN": 252,
-    "DEAD": 122
+    "WEAK": 18,
+    "UNCERTAIN": 255,
+    "DEAD": 117
   },
-  "probe_verified": 426,
+  "probe_verified": 428,
   "global_access_verified": 0,
   "global_access_unverified": 800,
   "country_categories": 9,
-  "country_playlist_channels": 422,
+  "country_playlist_channels": 425,
   "country_confidence_counts": {
     "HIGH": 136,
-    "MEDIUM": 25,
-    "LOW": 639
+    "MEDIUM": 24,
+    "LOW": 640
   },
   "country_candidate_counts": {
-    "Bangladesh": 91,
+    "Bangladesh": 90,
     "USA": 1,
     "UK": 3,
     "Germany": 0,
@@ -55,7 +55,7 @@
     "Japan": 0,
     "India": 3,
     "Italy": 63,
-    "Unclassified": 639
+    "Unclassified": 640
   },
   "regional_checks": "NOT_PERFORMED: GitHub-hosted runner is a single network region"
 }
