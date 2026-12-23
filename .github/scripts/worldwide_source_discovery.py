@@ -338,7 +338,7 @@ def write_country_playlists(candidates):
                 continue
             seen_urls.add(url)
             lines.extend([item["extinf"], url])
-        path.write_text("\\n".join(lines) + "\\n", encoding="utf-8")
+        path.write_text("\n".join(lines) + "\n", encoding="utf-8")
         categories.append({
             "country": country,
             "slug": slug,
@@ -360,7 +360,7 @@ def write_country_playlists(candidates):
             f"- Passed channels: {row['verified_channels']}",
             f"- Direct playlist: {row['playlist_url']}", "",
         ])
-    (ROOT / "playlists" / "COUNTRY-PLAYLISTS.md").write_text("\\n".join(index) + "\\n", encoding="utf-8")
+    (ROOT / "playlists" / "COUNTRY-PLAYLISTS.md").write_text("\n".join(index) + "\n", encoding="utf-8")
     return categories
 
 
