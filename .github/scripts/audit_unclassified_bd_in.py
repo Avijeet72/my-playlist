@@ -19,9 +19,9 @@ MD_OUT = ROOT / "reports" / "bd-in-unclassified-audit-latest.md"
 def review_hints(row):
     hints = []
     group = (row.get("group") or "").casefold()
-    if re.search(r"\\b(bangladesh|bangladeshi|bd)\\b", group):
+    if re.search(r"\b(bangladesh|bangladeshi|bd)\\b", group):
         hints.append("group-title mentions Bangladesh/BD")
-    if re.search(r"\\b(india|indian)\\b", group):
+    if re.search(r"\b(india|indian)\\b", group):
         hints.append("group-title mentions India/Indian")
     host = (urllib.parse.urlparse(row.get("url", "")).hostname or "").casefold()
     if host.endswith(".bd"):
@@ -87,7 +87,7 @@ def main():
     unclassified = [row for row in raw if not identify_country(row)]
     result = audit(unclassified)
     JSON_OUT.parent.mkdir(parents=True, exist_ok=True)
-    JSON_OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    JSON_OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     lines = [
         "# Bangladesh + India Unclassified Entry Audit", "",
         f"- Generated UTC: {result['generated_at_utc']}",
@@ -108,7 +108,7 @@ def main():
         "- Full stream URLs and query tokens are omitted from this report.",
         "- Verify broadcaster identity before adding a curated country alias.", ""
     ]
-    MD_OUT.write_text("\\n".join(lines), encoding="utf-8")
+    MD_OUT.write_text("\n".join(lines), encoding="utf-8")
     print(f"Audited {len(unclassified)} unclassified entries across {len(result['all_unclassified_names'])} normalized names; {len(result['review_candidates'])} names have review-only clues.")
 
 
