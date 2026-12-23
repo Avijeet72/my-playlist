@@ -66,25 +66,59 @@ def fetch(url):
         elapsed = (time.perf_counter() - start) * 1000
         if not 200 <= response.status < 300 or not data:
             raise RuntimeError(f"http_{response.status}_empty")
-        return data, elapsed
+        content_type = response.headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
+        return data, elapsed, content_type
+
+def validate_payload(data, content_type):
+    sample = data[:1024].lstrip().lower()
+    if not data:
+        return False, "empty_response"
+    if content_type in ("text/html", "application/xhtml+xml", "application/json", "text/json"):
+        return False, f"invalid_content_type_{content_type.replace('/', '_')}"
+    if sample.startswith((b"<!doctype html", b"<html", b"<head", b"<body", b"<script")):
+        return False, "html_error_page"
+    if sample.startswith((b"{", b"[")):
+        return False, "json_error_payload"
+    if data.lstrip().startswith(b"#EXTM3U"):
+        return True, "hls_manifest"
+    if content_type.startswith(("video/", "audio/")) or content_type in (
+        "application/octet-stream", "application/vnd.apple.mpegurl",
+        "application/x-mpegurl", "application/dash+xml"
+    ):
+        return True, "media_content_type"
+    # Common direct-stream signatures: MPEG-TS, MP4, ID3, FLV, Ogg, WebM, WAV/AVI.
+    if (len(data) > 188 and data[0] == 0x47 and data[188] == 0x47) or        b"ftyp" in data[:32] or data.startswith((b"ID3", b"FLV", b"OggS", b"RIFF", b"\x1aE\xdf\xa3")):
+        return True, "media_signature"
+    if content_type.startswith("text/"):
+        return False, "unexpected_text_response"
+    return False, "unrecognized_response"
 
 def probe_once(url):
     try:
-        data, elapsed = fetch(url)
+        data, elapsed, content_type = fetch(url)
+        valid, reason = validate_payload(data, content_type)
+        if not valid:
+            return False, False, elapsed, reason
         if data.lstrip().startswith(b"#EXTM3U"):
             lines = [x.strip() for x in data.decode("utf-8", "replace").splitlines()
                      if x.strip() and not x.lstrip().startswith("#")]
             if not lines:
                 return False, False, elapsed, "empty_hls"
             child = urljoin(url, lines[0])
-            child_data, child_ms = fetch(child)
+            child_data, child_ms, child_type = fetch(child)
             elapsed += child_ms
+            child_valid, child_reason = validate_payload(child_data, child_type)
+            if not child_valid:
+                return False, False, elapsed, f"invalid_hls_child_{child_reason}"
             if child_data.lstrip().startswith(b"#EXTM3U"):
                 parts = [x.strip() for x in child_data.decode("utf-8", "replace").splitlines()
                          if x.strip() and not x.lstrip().startswith("#")]
                 if parts:
-                    _, seg_ms = fetch(urljoin(child, parts[0]))
+                    segment_data, seg_ms, segment_type = fetch(urljoin(child, parts[0]))
                     elapsed += seg_ms
+                    segment_valid, segment_reason = validate_payload(segment_data, segment_type)
+                    if not segment_valid:
+                        return False, False, elapsed, f"invalid_segment_{segment_reason}"
         return True, False, elapsed, "passed"
     except HTTPError as e:
         return False, e.code in (404, 410), None, f"http_{e.code}"
@@ -107,7 +141,7 @@ def test_source(source):
     elif len(samples) == 2:
         tier = "MEDIUM"
     elif len(samples) == 1:
-        tier = "SLOW"
+        tier = "WEAK"
     elif dead_count == REPEATS:
         tier = "DEAD"
     else:
@@ -182,29 +216,29 @@ def main():
 
     ordered_keys = sorted(grouped, key=lambda k: (order.get(k, 10**9), k))
     output = ["#EXTM3U", "# PlayON all-server master playlist",
-              "# Channel order follows temporay.m3u; sources ranked Strong > Medium > Slow > Uncertain.",
+              "# Channel order follows temporay.m3u; sources ranked Strong > Medium > Weak > Uncertain.",
               "# Dead means HTTP 404/410 on all three repeated probes; uncertain sources are retained."]
-    tested_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "SLOW", "UNCERTAIN", "DEAD")}
-    output_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "SLOW", "UNCERTAIN")}
+    tested_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")}
+    output_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN")}
     kept_urls = 0
     channels_with_three_sources = 0
     channels_with_fewer_than_three_sources = 0
     for key in ordered_keys:
         channel = grouped[key]
         results = tested.get(key, [])
-        results.sort(key=lambda x: (["STRONG", "MEDIUM", "SLOW", "UNCERTAIN", "DEAD"].index(x["tier"]),
+        results.sort(key=lambda x: (["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"].index(x["tier"]),
                                     x["median_ms"] if x["median_ms"] is not None else 10**12))
         for result in results:
             tested_tier_counts[result["tier"]] += 1
 
         viable = [r for r in results if r["tier"] != "DEAD"]
-        # Prefer one source from each requested tier: Strong, Medium, then Slow/Uncertain.
+        # Prefer one source from each requested tier: Strong, Medium, then Weak/Uncertain.
         selected = []
         for preferred in ("STRONG", "MEDIUM"):
             match = next((r for r in viable if r["tier"] == preferred and r not in selected), None)
             if match:
                 selected.append(match)
-        third = next((r for r in viable if r["tier"] in ("SLOW", "UNCERTAIN") and r not in selected), None)
+        third = next((r for r in viable if r["tier"] in ("WEAK", "UNCERTAIN") and r not in selected), None)
         if third:
             selected.append(third)
         # If a tier is unavailable, fill remaining slots with the next best tested source.
@@ -244,7 +278,7 @@ def main():
         "channels_with_fewer_than_three_sources": channels_with_fewer_than_three_sources,
         "output_tier_counts": output_tier_counts, "tested_tier_counts": tested_tier_counts,
         "dead_removed": tested_tier_counts["DEAD"],
-        "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Slow=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Slow/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
+        "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
         "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
         "temporary_playlist_sources_included": True
     }
