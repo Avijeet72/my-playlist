@@ -32,22 +32,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run worldwide discovery with retries
+      - name: Run worldwide discovery (bounded parallel probes)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -e
-          for attempt in 1 2 3; do
-            echo "Worldwide discovery attempt ${attempt}/3"
-            if python .github/scripts/worldwide_source_discovery.py; then
-              exit 0
-            fi
-            if [ "${attempt}" -lt 3 ]; then
-              echo "Discovery failed; waiting 45 seconds before retry."
-              sleep 45
-            fi
-          done
-          exit 1
+        run: python .github/scripts/worldwide_source_discovery.py
 
       - name: Record failed discovery heartbeat
         if: failure()
