@@ -1,17 +1,19 @@
 {
   "status": "success",
-  "generated_at_utc": "2026-12-23T06:53:35.461710+00:00",
+  "generated_at_utc": "2026-12-23T07:37:10.464457+00:00",
   "repositories_found": 79,
   "repositories_scanned": 79,
-  "playlist_files_scanned": 123,
-  "candidates": 500,
+  "playlist_files_scanned": 113,
+  "candidates": 400,
   "quality_counts": {
-    "STRONG": 282,
-    "MEDIUM": 0,
-    "WEAK": 0,
-    "UNCERTAIN": 174,
-    "DEAD": 44
+    "STRONG": 116,
+    "MEDIUM": 2,
+    "WEAK": 5,
+    "UNCERTAIN": 223,
+    "DEAD": 54
   },
+  "probe_verified": 123,
   "global_access_verified": 0,
-  "global_access_unverified": 500
+  "global_access_unverified": 400,
+  "regional_checks": "NOT_PERFORMED: GitHub-hosted runner is a single network region"
 }
