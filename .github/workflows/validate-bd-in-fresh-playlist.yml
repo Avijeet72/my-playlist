@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - ".github/scripts/build_bd_in_fresh_playlist.py"
+      - ".github/scripts/audit_unclassified_bd_in.py"
       - ".github/workflows/bd-in-fresh-playlist.yml"
       - ".github/workflows/validate-bd-in-fresh-playlist.yml"
 
@@ -22,8 +23,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Compile builder
-        run: python -m py_compile .github/scripts/build_bd_in_fresh_playlist.py
+      - name: Compile builder and audit
+        run: python -m py_compile .github/scripts/build_bd_in_fresh_playlist.py .github/scripts/audit_unclassified_bd_in.py
       - name: Test normalization, parsing and country detection
         run: |
           python - <<'PY'
@@ -51,5 +52,13 @@ jobs:
           assert len(rows) == 1
           assert rows[0]["name"] == "BTV HD"
           assert rows[0]["server"] == "test-server"
-          print("BD-IN builder helper tests passed.")
+          audit_spec = importlib.util.spec_from_file_location("bdin_audit", Path(".github/scripts/audit_unclassified_bd_in.py"))
+          audit_module = importlib.util.module_from_spec(audit_spec)
+          audit_spec.loader.exec_module(audit_module)
+          sample = [{"name": "Mystery TV", "tvg_name": "Mystery TV", "group": "Indian News", "url": "https://stream.example.in/live.m3u8", "server": "test", "tvg_id": "", "language": ""}]
+          audit = audit_module.audit(sample)
+          assert audit["unclassified_entry_count"] == 1
+          assert audit["review_candidates_with_country_clues"] == 1
+          assert "country is assigned" in audit["country_assignment_policy"]
+          print("BD-IN builder and unclassified audit helper tests passed.")
           PY
