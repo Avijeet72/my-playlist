@@ -5,6 +5,7 @@ This tool never bypasses geo-restrictions and never edits player playlists.
 A single GitHub runner cannot establish worldwide availability.
 """
 import ipaddress
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 import os
 import re
@@ -41,8 +42,9 @@ MAX_REPOSITORIES = 180
 MAX_PLAYLIST_FILES = 350
 MAX_CANDIDATES = 400
 PROBE_ATTEMPTS = 3
-PROBE_GAP_SECONDS = 1.25
-TIMEOUT_SECONDS = 12
+PROBE_GAP_SECONDS = 0.5
+TIMEOUT_SECONDS = 8
+PROBE_WORKERS = 8
 MAX_RESPONSE_BYTES = 256 * 1024
 BAD_CONTENT_MARKERS = (b"<html", b"<!doctype html", b'{"error"', b'{"message"', b"access denied")
 
@@ -407,24 +409,42 @@ def main():
             errors.append({"repository": repo["repository"], "error": type(exc).__name__})
 
     candidates = candidates[:MAX_CANDIDATES]
-    for index, item in enumerate(candidates, 1):
-        result = probe(item["stream_url"])
-        item.update(result)
-        item["global_access_status"] = "GLOBAL_ACCESS_UNVERIFIED"
-        item["regional_checks"] = {
-            "india": "NOT_TESTED_SEPARATELY",
-            "bangladesh": "NOT_TESTED_SEPARATELY",
-            "singapore": "NOT_TESTED_SEPARATELY",
-            "uk": "NOT_TESTED_SEPARATELY",
-            "usa": "NOT_TESTED_SEPARATELY",
-            "germany": "NOT_TESTED_SEPARATELY",
-            "uae": "NOT_TESTED_SEPARATELY",
-            "japan": "NOT_TESTED_SEPARATELY",
-        }
-        item["approval_status"] = "PENDING_MANUAL_REVIEW" if item["probe_verified"] else "DO_NOT_APPROVE"
-        item["country_category"] = identify_country(item)
-        if index % 25 == 0:
-            print(f"Validated {index}/{len(candidates)} worldwide candidates")
+    # Probe independent stream URLs concurrently, but cap workers to avoid
+    # flooding public hosts. Keep the conservative 3-attempt DEAD rule.
+    completed = 0
+    with ThreadPoolExecutor(max_workers=PROBE_WORKERS) as pool:
+        futures = {pool.submit(probe, item["stream_url"]): item for item in candidates}
+        for future in as_completed(futures):
+            item = futures[future]
+            try:
+                result = future.result()
+            except Exception as exc:
+                result = {
+                    "tier": "UNCERTAIN",
+                    "probe_passes": 0,
+                    "probe_attempts": PROBE_ATTEMPTS,
+                    "latency_samples_seconds": [],
+                    "average_latency_seconds": 0,
+                    "probe_results": [type(exc).__name__],
+                    "probe_verified": False,
+                }
+            item.update(result)
+            item["global_access_status"] = "GLOBAL_ACCESS_UNVERIFIED"
+            item["regional_checks"] = {
+                "india": "NOT_TESTED_SEPARATELY",
+                "bangladesh": "NOT_TESTED_SEPARATELY",
+                "singapore": "NOT_TESTED_SEPARATELY",
+                "uk": "NOT_TESTED_SEPARATELY",
+                "usa": "NOT_TESTED_SEPARATELY",
+                "germany": "NOT_TESTED_SEPARATELY",
+                "uae": "NOT_TESTED_SEPARATELY",
+                "japan": "NOT_TESTED_SEPARATELY",
+            }
+            item["approval_status"] = "PENDING_MANUAL_REVIEW" if item["probe_verified"] else "DO_NOT_APPROVE"
+            item["country_category"] = identify_country(item)
+            completed += 1
+            if completed % 25 == 0 or completed == len(candidates):
+                print(f"Validated {completed}/{len(candidates)} worldwide candidates")
 
     tiers = ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")
     counts = {tier: sum(x["tier"] == tier for x in candidates) for tier in tiers}
