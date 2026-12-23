@@ -50,7 +50,7 @@ jobs:
               "run_id": os.environ.get("GITHUB_RUN_ID"),
               "run_attempt": os.environ.get("GITHUB_RUN_ATTEMPT"),
               "global_access_verified": 0,
-              "message": "Worldwide discovery failed after three attempts. Previous report files are retained; inspect this run's logs."
+              "message": "Worldwide discovery failed. Previous report files are retained; inspect this run's logs."
           }
           with open("reports/worldwide-discovery-status.json", "w", encoding="utf-8") as f:
               json.dump(status, f, ensure_ascii=False, indent=2)
