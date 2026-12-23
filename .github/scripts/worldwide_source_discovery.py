@@ -37,10 +37,24 @@ QUERIES = [
     "global iptv playlist",
     "open tv channels m3u",
     "europe america asia africa tv playlist",
+    "Bangladesh public television M3U IPTV playlist",
+    "Bangla TV channels M3U8 public stream playlist",
+    "BDIX Bangladesh TV playlist M3U",
+    "USA public television FAST channels M3U playlist",
+    "United States local TV M3U8 playlist",
+    "UK Freeview public television M3U playlist",
+    "British television channels M3U8 playlist",
+    "Germany öffentlich rechtliche TV M3U playlist",
+    "German television channels M3U8 playlist",
+    "UAE United Arab Emirates TV M3U playlist",
+    "Dubai Abu Dhabi television M3U8 playlist",
+    "Japan public television channels M3U playlist",
+    "Japanese TV channels M3U8 playlist",
 ]
-MAX_REPOSITORIES = 180
-MAX_PLAYLIST_FILES = 350
-MAX_CANDIDATES = 400
+COUNTRY_QUERIES = set(QUERIES[8:])
+MAX_REPOSITORIES = 220
+MAX_PLAYLIST_FILES = 500
+MAX_CANDIDATES = 800
 PROBE_ATTEMPTS = 3
 PROBE_GAP_SECONDS = 0.5
 TIMEOUT_SECONDS = 8
@@ -126,13 +140,20 @@ def repositories():
                     "updated": item.get("updated_at", ""),
                     "stars": item.get("stargazers_count", 0),
                     "queries": [],
+                    "country_query_hits": [],
                 })
                 if query not in row["queries"]:
                     row["queries"].append(query)
+                if query in COUNTRY_QUERIES and query not in row["country_query_hits"]:
+                    row["country_query_hits"].append(query)
         except Exception as exc:
             print("Repository search warning:", type(exc).__name__)
         time.sleep(0.2)
-    return sorted(found.values(), key=lambda x: (x["updated"], x["stars"]), reverse=True)
+    return sorted(
+        found.values(),
+        key=lambda x: (len(x["country_query_hits"]), len(x["queries"]), x["updated"], x["stars"]),
+        reverse=True,
+    )
 
 
 def playlist_files(owner, repo):
@@ -315,23 +336,87 @@ COUNTRIES = {
 COUNTRY_NAMES = {name.lower(): name for name in set(COUNTRIES.values())}
 
 
-def identify_country(item):
-    """Use explicit playlist metadata only; never guess from a channel brand."""
-    group = (item.get("group_title") or "").strip().lower()
-    if group in COUNTRY_NAMES:
-        return COUNTRY_NAMES[group]
+COUNTRY_ALIASES = {
+    "bangladesh": ("bangladesh", "bd", "bangla", "bdix"),
+    "usa": ("usa", "united states", "united states of america", "us"),
+    "uk": ("uk", "united kingdom", "great britain", "britain", "england"),
+    "germany": ("germany", "deutschland", "de"),
+    "uae": ("uae", "united arab emirates", "emirates"),
+    "japan": ("japan", "jp"),
+    "india": ("india", "bharat", "in"),
+    "italy": ("italy", "italia", "it"),
+}
+COUNTRY_CHANNEL_HINTS = {
+    "Bangladesh": {"btv", "btv national", "btv world", "btv chattogram", "channel i", "ntv", "somoy tv", "jamuna tv", "ekattor tv", "independent tv", "maasranga tv", "rtv", "atn bangla", "banglavision"},
+    "USA": {"pbs", "pbs kids", "c span", "c span now", "nasa tv"},
+    "UK": {"bbc one", "bbc two", "bbc news", "itv1", "channel 4", "channel 5", "sky news", "gb news"},
+    "Germany": {"das erste", "ard", "zdf", "dw deutsch", "rtl television", "prosieben", "sat 1", "kika", "3sat"},
+    "UAE": {"abu dhabi tv", "dubai tv", "sharjah tv", "ajman tv", "al emarat"},
+    "Japan": {"nhk general", "nhk e", "nhk world japan", "nippon tv", "tokyo mx", "tv tokyo", "fuji tv", "tv asahi"},
+}
+
+
+def _normalise_country_text(value):
+    return re.sub(r"[^a-z0-9]+", " ", (value or "").lower()).strip()
+
+
+def _country_from_text(value):
+    normalized = _normalise_country_text(value)
+    if not normalized:
+        return ""
+    for country, aliases in COUNTRY_ALIASES.items():
+        for alias in aliases:
+            if re.search(r"(?<![a-z0-9])" + re.escape(alias) + r"(?![a-z0-9])", normalized):
+                return country
+    for country in set(COUNTRIES.values()):
+        name = _normalise_country_text(country)
+        if name and re.search(r"(?<![a-z0-9])" + re.escape(name) + r"(?![a-z0-9])", normalized):
+            return country
+    return ""
+
+
+def classify_country(item):
+    """Return country plus explainable confidence; never infer from a stream IP or bypass geo-blocks."""
+    group = item.get("group_title") or ""
+    country = _country_from_text(group)
+    if country:
+        return country, "HIGH", "explicit_country_in_group_title"
+
     tvg_id = (item.get("tvg_id") or "").strip().lower()
-    # IPTV identifiers commonly use both domain-style (.in) and
-    # hyphen-style (-in) country suffixes, e.g. dd-national-in.
     match = re.search(r"(?:^|[.-])([a-z]{2})$", tvg_id)
     suffix = match.group(1) if match else ""
     if suffix in COUNTRIES:
-        return COUNTRIES[suffix]
-    # Some lists put the country explicitly in group-title with a region label.
-    for code, country in COUNTRIES.items():
-        if group in (country.lower() + " tv", country.lower() + " channels"):
-            return country
-    return "Unclassified"
+        return COUNTRIES[suffix], "HIGH", "country_code_suffix_in_tvg_id"
+
+    # Country tokens inside tvg-id are accepted only as complete tokens.
+    for code in ("bd", "us", "gb", "uk", "de", "ae", "jp", "in", "it"):
+        if re.search(r"(?:^|[._-])" + code + r"(?:$|[._-])", tvg_id):
+            return COUNTRIES[code], "MEDIUM", "country_code_token_in_tvg_id"
+
+    # An explicitly country-named source path or country-code playlist filename
+    # is useful metadata, but weaker than the channel's own EPG metadata.
+    source_file = (item.get("source_file") or "").replace("\\\\", "/")
+    for part in source_file.lower().split("/"):
+        stem = re.sub(r"\\.(m3u8?|txt)$", "", part)
+        country = _country_from_text(stem)
+        if country:
+            return country, "MEDIUM", "country_named_source_file"
+        code = stem.strip()
+        if code in ("bd", "us", "gb", "uk", "de", "ae", "jp", "in", "it"):
+            return COUNTRIES[code], "MEDIUM", "country_code_source_file"
+
+    # Carefully curated exact channel identities only; broad brand-name guesses
+    # are intentionally excluded because many channels are retransmitted abroad.
+    channel = _normalise_country_text(item.get("channel_name") or item.get("tvg_name") or "")
+    for known_country, names in COUNTRY_CHANNEL_HINTS.items():
+        if channel in {_normalise_country_text(name) for name in names}:
+            return known_country, "MEDIUM", "curated_exact_channel_identity"
+
+    return "Unclassified", "LOW", "insufficient_country_metadata"
+
+
+def identify_country(item):
+    return classify_country(item)[0]
 
 
 def write_country_playlists(candidates):
@@ -339,10 +424,15 @@ def write_country_playlists(candidates):
     folder = ROOT / "playlists" / "countries"
     folder.mkdir(parents=True, exist_ok=True)
     grouped = {}
+    required_countries = ("Bangladesh", "USA", "UK", "Germany", "UAE", "Japan")
+    for country in required_countries:
+        grouped.setdefault(country, [])
     for item in candidates:
         if not item.get("probe_verified") or item.get("tier") == "DEAD":
             continue
         country = item.get("country_category") or "Unclassified"
+        if item.get("country_confidence") not in ("HIGH", "MEDIUM"):
+            country = "Unclassified"
         grouped.setdefault(country, []).append(item)
 
     # Remove only files generated in this folder, so deleted categories do not linger.
@@ -369,13 +459,15 @@ def write_country_playlists(candidates):
             "verified_channels": len(seen_urls),
             "playlist_path": str(path.relative_to(ROOT)).replace("\\\\", "/"),
             "playlist_url": f"https://raw.githubusercontent.com/Avijeet72/my-playlist/main/playlists/countries/{slug}.m3u",
+            "playlist_status": "READY" if seen_urls else "EMPTY_AWAITING_VERIFIED_SOURCES",
             "verification_note": "Probe-verified from one runner; not proof of access from this country or worldwide.",
         })
 
     index = [
         "# PlayON Country-wise Passed Playlists", "",
         "Only candidates passing at least 2 of 3 media probes are included.",
-        "Country labels are assigned only from explicit two-letter tvg-id country suffix (including hyphen and dot forms) or country group-title metadata.",
+        "Country classification uses explainable layers: explicit group-title and tvg-id suffix (HIGH), country tokens in tvg-id or country-named source files or curated exact channel identities (MEDIUM). Weak clues stay Unclassified.",
+        "Empty country playlists are created for Bangladesh, USA, UK, Germany, UAE and Japan so their direct endpoints are ready; they are not presented as having passed channels.",
         "A playlist being listed under a country does not mean it was tested from that country.", "",
     ]
     for row in categories:
@@ -463,7 +555,10 @@ def main():
                 "japan": "NOT_TESTED_SEPARATELY",
             }
             item["approval_status"] = "PENDING_MANUAL_REVIEW" if item["probe_verified"] else "DO_NOT_APPROVE"
-            item["country_category"] = identify_country(item)
+            country, confidence, reason = classify_country(item)
+            item["country_category"] = country
+            item["country_confidence"] = confidence
+            item["country_reason"] = reason
             completed += 1
             if completed % 25 == 0 or completed == len(candidates):
                 print(f"Validated {completed}/{len(candidates)} worldwide candidates")
@@ -485,6 +580,14 @@ def main():
         "global_access_unverified": len(candidates),
         "country_categories": len(country_categories),
         "country_playlist_channels": sum(x["verified_channels"] for x in country_categories),
+        "country_confidence_counts": {
+            level: sum(x.get("country_confidence") == level for x in candidates)
+            for level in ("HIGH", "MEDIUM", "LOW")
+        },
+        "country_candidate_counts": {
+            country: sum(x.get("country_category") == country for x in candidates)
+            for country in ("Bangladesh", "USA", "UK", "Germany", "UAE", "Japan", "India", "Italy", "Unclassified")
+        },
         "regional_checks": "NOT_PERFORMED: GitHub-hosted runner is a single network region",
     }
     report = {
@@ -550,6 +653,7 @@ def main():
             f"- Average latency: {item['average_latency_seconds']}s",
             f"- Probe results: {', '.join(item['probe_results'])}",
             f"- Global access: {item['global_access_status']}",
+            f"- Country classification: {item.get('country_category', 'Unclassified')} / {item.get('country_confidence', 'LOW')} / {item.get('country_reason', 'not_classified')}",
             f"- Repository/license: {item['source_repository']} / {item['repository_license']}",
             f"- Playlist: {item['source_file_url']}",
             f"- Rights/review: {item['rights_status']} / {item['approval_status']}",
