@@ -52,6 +52,48 @@ QUERIES = [
     "Japanese TV channels M3U8 playlist",
 ]
 COUNTRY_QUERIES = set(QUERIES[8:])
+
+# Curated repositories supplied by the PlayON owner. These are discovery
+# starting points only; every playlist file and stream is still re-parsed
+# and probed before it can enter a country report.
+SEED_REPOSITORIES = [
+    "saeidrahmanbd/BDIX-IPTV",
+    "Shadmanislam/bdiptv",
+    "iptv-org/iptv",
+    "Free-TV/IPTV",
+    "dearbulut/iptv",
+    "DuckKota/iptv",
+    "abusaeeidx/Mrgify-BDIX-IPTV",
+    "gnaidu05/Iptv",
+    "Zaman-Topu/Ip-tv-Collection",
+    "masumbill/bdiptv",
+    "Mrbotrx/BDXI_KB",
+    "time2shine/Rokon-IPTV",
+    "tunnabri-ops/BDIX-IPTV",
+    "dhrubonai/Free-BD-IPTV",
+    "MohammadKobirShah/AynaOTT-M3U",
+    "sm-monirulislam/AynaOTT_Auto_Update_Playlist",
+    "Mrbotrx/All-FREE-TV",
+    "Mrbotrx/VIP-m3u-playlist",
+    "sarsx3/aladin430",
+    "BuddyChewChew/app-m3u-generator",
+    "CybermanXD/zio-tv-via-livetgtv",
+    "judy-gotv/iptv",
+    "sarsx3/tv-api",
+    "slava-67/TV",
+    "Romaxa55/world_ip_tv",
+    "nexonic-technologies/nexonic-iptv",
+    "azamstv00-cpu/Public_Iptv_Channels",
+    "amazeyourself/m3u",
+    "iptvorg-bd/iptvorg-bd",
+]
+SEED_OWNER_QUERIES = [
+    "user:mahdiridoy", "user:ahan443", "user:sanjoykb",
+    "user:MRM3UK", "user:shiptv75", "user:SIDDXELCE",
+    "user:Tapas-Creation", "user:eishakilei-bd08",
+    "user:iptvmaxmupro", "user:zmhd-cpu", "user:nafitv24-web",
+    "user:srhady", "user:riponmiah11",
+]
 MAX_REPOSITORIES = 220
 MAX_PLAYLIST_FILES = 500
 MAX_CANDIDATES = 800
@@ -130,6 +172,50 @@ def api(url):
 
 def repositories():
     found = {}
+
+    # Add exact user-provided repositories first. A missing, private, renamed,
+    # or deleted repository is recorded as a warning, never treated as fatal.
+    for full_name in SEED_REPOSITORIES:
+        try:
+            item = api(f"{API}/repos/{full_name}")
+            if item.get("archived") or not item.get("full_name"):
+                continue
+            found[item["full_name"].lower()] = {
+                "repository": item["full_name"],
+                "url": item.get("html_url", ""),
+                "description": (item.get("description") or "")[:250],
+                "updated": item.get("updated_at", ""),
+                "stars": item.get("stargazers_count", 0),
+                "queries": ["owner_supplied_seed"],
+                "country_query_hits": [],
+            }
+        except Exception as exc:
+            print("Seed repository warning:", full_name, type(exc).__name__)
+
+    # Search repositories owned by the supplied GitHub accounts as well.
+    for query in SEED_OWNER_QUERIES:
+        url = API + "/search/repositories?q=" + urllib.parse.quote(query + " fork:false") + "&sort=updated&order=desc&per_page=50"
+        try:
+            data = api(url)
+            for item in data.get("items", []):
+                if item.get("archived") or not item.get("full_name"):
+                    continue
+                key = item["full_name"].lower()
+                row = found.setdefault(key, {
+                    "repository": item["full_name"],
+                    "url": item.get("html_url", ""),
+                    "description": (item.get("description") or "")[:250],
+                    "updated": item.get("updated_at", ""),
+                    "stars": item.get("stargazers_count", 0),
+                    "queries": [],
+                    "country_query_hits": [],
+                })
+                if query not in row["queries"]:
+                    row["queries"].append(query)
+        except Exception as exc:
+            print("Seed owner search warning:", query, type(exc).__name__)
+        time.sleep(0.2)
+
     for query in QUERIES:
         url = API + "/search/repositories?q=" + urllib.parse.quote(query + " fork:false") + "&sort=updated&order=desc&per_page=50"
         try:
