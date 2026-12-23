@@ -74,6 +74,11 @@ def public_url_check(url):
         host = parsed.hostname.rstrip(".").lower()
         if host == "localhost" or host.endswith((".local", ".internal")):
             return False, "local_hostname_blocked"
+        # GitHub API and its raw-content host are fixed trusted public endpoints.
+        # Avoid environment-dependent DNS validation for these known hosts;
+        # external stream hosts still receive full public-IP validation.
+        if host in {"api.github.com", "raw.githubusercontent.com", "github.com"}:
+            return True, "trusted_github_endpoint"
         try:
             addresses = [ipaddress.ip_address(host)]
         except ValueError:
@@ -433,6 +438,9 @@ def write_country_playlists(candidates):
     """Publish only probe-verified streams into country-specific M3U files."""
     folder = ROOT / "playlists" / "countries"
     folder.mkdir(parents=True, exist_ok=True)
+    verified_items = [x for x in candidates if x.get("probe_verified") and x.get("tier") != "DEAD"]
+    if not verified_items:
+        raise RuntimeError("No probe-verified candidates; preserving previous country playlists")
     grouped = {}
     required_countries = ("Bangladesh", "USA", "UK", "Germany", "UAE", "Japan")
     for country in required_countries:
@@ -496,6 +504,12 @@ def main():
     candidates, errors, seen = [], [], set()
     scanned = 0
 
+    # Never replace a good report or delete generated playlists after a failed
+    # repository search. A zero-result run is a discovery failure, not success.
+    if not repo_rows:
+        print("Discovery aborted: repository search returned zero repositories; previous outputs preserved.")
+        raise SystemExit(2)
+
     for repo in repo_rows[:MAX_REPOSITORIES]:
         owner, name = repo["repository"].split("/", 1)
         try:
@@ -533,6 +547,9 @@ def main():
             errors.append({"repository": repo["repository"], "error": type(exc).__name__})
 
     candidates = candidates[:MAX_CANDIDATES]
+    if not candidates:
+        print("Discovery aborted: no playlist candidates found; previous reports and country playlists preserved.")
+        raise SystemExit(2)
     # Probe independent stream URLs concurrently, but cap workers to avoid
     # flooding public hosts. Keep the conservative 3-attempt DEAD rule.
     completed = 0
