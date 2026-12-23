@@ -1,0 +1,42 @@
+name: Intelligent IPTV Engine - Strict Auto Publish
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: intelligent-iptv-engine-publish
+  cancel-in-progress: false
+
+jobs:
+  validate-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile engine
+        run: python -m py_compile .github/scripts/intelligent_iptv_engine.py
+      - name: Run strict validation and gated publish
+        env:
+          PLAYON_PUBLISH_ALLOWED_HOSTS: ${{ vars.PLAYON_PUBLISH_ALLOWED_HOSTS }}
+        run: python .github/scripts/intelligent_iptv_engine.py
+      - name: Publish separate engine artifact only
+        if: success()
+        run: |
+          if git diff --quiet -- playlists/Intelligent-Engine-Approved.m3u reports/intelligent-engine-latest.json; then
+            echo "No generated artifact changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlists/Intelligent-Engine-Approved.m3u reports/intelligent-engine-latest.json
+          git commit -m "Publish strict Intelligent Engine playlist"
+          git push origin HEAD:main
