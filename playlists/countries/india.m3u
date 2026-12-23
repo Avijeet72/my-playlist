@@ -1,21 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ndtv-24x7-in" tvg-name="NDTV 24x7" tvg-language="English" group-title="News",NDTV 24x7
-https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
-#EXTINF:-1 tvg-id="ndtv-india-in" tvg-name="NDTV India" tvg-language="Hindi" group-title="News",NDTV India
-https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
-#EXTINF:-1 tvg-id="india-today-in" tvg-name="India Today" tvg-language="English" group-title="News",India Today
-https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
-#EXTINF:-1 tvg-id="aaj-tak-in" tvg-name="Aaj Tak" tvg-language="Hindi" group-title="News",Aaj Tak
-https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8
-#EXTINF:-1 tvg-id="wion-in" tvg-name="WION" tvg-language="English" group-title="News",WION
-https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
-#EXTINF:-1 tvg-id="india-tv-in" tvg-name="India TV" tvg-language="Hindi" group-title="News",India TV
-https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
-#EXTINF:-1 tvg-id="puthiya-thalaimurai-in" tvg-name="Puthiya Thalaimurai" tvg-language="Tamil" group-title="News",Puthiya Thalaimurai
-https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
-#EXTINF:-1 tvg-id="twentyfour-news-in" tvg-name="24 News" tvg-language="Malayalam" group-title="News",24 News
-https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
-#EXTINF:-1 tvg-id="aastha-tv-in" tvg-name="Aastha TV" tvg-language="Hindi" group-title="Devotional",Aastha TV
-https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="aastha-bhajan-in" tvg-name="Aastha Bhajan" tvg-language="Hindi" group-title="Devotional",Aastha Bhajan
-https://aasthaott.akamaized.net/110923/smil:bhajan.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony TV HD" group-title="India",Sony TV HD
+http://premimum.online:80/live/jen12345/jen54321/98854.ts
+#EXTINF:-1 tvg-name="Pardesi TV" group-title="India",Pardesi TV
+http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Bhojpuri Cinema" group-title="India",Bhojpuri Cinema
+https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8

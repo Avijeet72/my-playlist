@@ -1,21 +1,37 @@
 {
   "status": "success",
-  "generated_at_utc": "2026-12-23T09:39:56.653223+00:00",
-  "repositories_found": 79,
-  "repositories_scanned": 79,
-  "playlist_files_scanned": 113,
-  "candidates": 400,
+  "generated_at_utc": "2026-12-23T09:51:45.736928+00:00",
+  "repositories_found": 83,
+  "repositories_scanned": 83,
+  "playlist_files_scanned": 116,
+  "candidates": 800,
   "quality_counts": {
-    "STRONG": 120,
-    "MEDIUM": 0,
-    "WEAK": 6,
-    "UNCERTAIN": 222,
-    "DEAD": 52
+    "STRONG": 189,
+    "MEDIUM": 4,
+    "WEAK": 11,
+    "UNCERTAIN": 471,
+    "DEAD": 125
   },
-  "probe_verified": 126,
+  "probe_verified": 204,
   "global_access_verified": 0,
-  "global_access_unverified": 400,
-  "country_categories": 3,
-  "country_playlist_channels": 125,
+  "global_access_unverified": 800,
+  "country_categories": 11,
+  "country_playlist_channels": 203,
+  "country_confidence_counts": {
+    "HIGH": 207,
+    "MEDIUM": 26,
+    "LOW": 567
+  },
+  "country_candidate_counts": {
+    "Bangladesh": 11,
+    "USA": 2,
+    "UK": 3,
+    "Germany": 0,
+    "UAE": 0,
+    "Japan": 0,
+    "India": 0,
+    "Italy": 63,
+    "Unclassified": 567
+  },
   "regional_checks": "NOT_PERFORMED: GitHub-hosted runner is a single network region"
 }
