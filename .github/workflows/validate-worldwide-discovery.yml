@@ -1,0 +1,62 @@
+name: Validate Worldwide Discovery Script
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/worldwide_source_discovery.py"
+      - ".github/workflows/validate-worldwide-discovery.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  syntax-and-helper-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out pull request code
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile discovery script
+        run: python -m py_compile .github/scripts/worldwide_source_discovery.py
+      - name: Test pure playlist helpers
+        run: |
+          python - <<'PY'
+          import importlib.util
+          from pathlib import Path
+
+          path = Path(".github/scripts/worldwide_source_discovery.py")
+          spec = importlib.util.spec_from_file_location("worldwide_discovery", path)
+          module = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(module)
+
+          assert module.normalize_channel_name("BBC News HD (2)") == "bbcnews"
+          assert module.normalize_channel_name("BBC News 1080p") == "bbcnews"
+
+          rows = module.parse_playlist(
+              '#EXTM3U\\n'
+              '#EXTINF:-1 tvg-id="bbc.news.uk" tvg-name="BBC News" '
+              'tvg-logo="https://example.com/logo.png" group-title="United Kingdom",BBC News\\n'
+              'https://example.com/live.m3u8\\n'
+          )
+          assert len(rows) == 1
+          assert rows[0]["channel_name"] == "BBC News"
+          assert rows[0]["stream_url"] == "https://example.com/live.m3u8"
+          assert module.classify_country(rows[0])[0] == "UK"
+
+          assert module.classify_country({
+              "channel_name": "NHK World Japan",
+              "tvg_name": "NHK World Japan",
+              "tvg_id": "",
+              "group_title": "",
+              "source_file": "",
+          })[0] == "Japan"
+
+          print("Python syntax and playlist helper tests passed.")
+          PY
