@@ -1,11 +1,11 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-23T00:36:35.471896+00:00",
+  "checked_at_utc": "2026-12-23T06:43:52.931032+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 141,
-  "unavailable": 50,
+  "active": 142,
+  "unavailable": 49,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -20,6 +20,10 @@
     {
       "channel": "Aqlvoy",
       "reason": "http_404"
+    },
+    {
+      "channel": "Balapan International (1080p)",
+      "reason": "http_503"
     },
     {
       "channel": "Bolajon (576p)",
@@ -63,19 +67,19 @@
     },
     {
       "channel": "God Stands Kids Club TV",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Arabic",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Chinese",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Urdu",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "Gulli Girl (720p)",
@@ -108,10 +112,6 @@
     {
       "channel": "Nick Jr. (Russia) (576p)",
       "reason": "http_403"
-    },
-    {
-      "channel": "Nick Jr. (United States) (720p)",
-      "reason": "http_404"
     },
     {
       "channel": "Nickelodeon (Russia) (576p)",
@@ -188,10 +188,6 @@
     {
       "channel": "ToonGoggles (720p)",
       "reason": "URLError"
-    },
-    {
-      "channel": "TRT Diyanet Cocuk (720p)",
-      "reason": "http_404"
     },
     {
       "channel": "V gostyakh u skazki (1080p)",

@@ -1,53 +1,25 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-23T00:34:04.086621+00:00",
+  "checked_at_utc": "2026-12-23T06:41:20.983956+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 741,
-  "unavailable": 60,
+  "active": 757,
+  "unavailable": 44,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "Ananda TV HD",
-      "reason": "URLError"
-    },
     {
       "channel": "Balurghat TV",
       "reason": "http_404"
     },
     {
-      "channel": "Bangla+ HD",
+      "channel": "Jalsha Bangla BD",
       "reason": "http_404"
-    },
-    {
-      "channel": "Channel S",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Global TV HD",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Music Bangla",
-      "reason": "URLError"
     },
     {
       "channel": "Desh Bangla Tv",
       "reason": "http_404"
-    },
-    {
-      "channel": "RTV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Ekhon TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Channel 1",
-      "reason": "URLError"
     },
     {
       "channel": "RCTV Sangbad",
@@ -70,23 +42,7 @@
       "reason": "http_504"
     },
     {
-      "channel": "Gangaur",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Sana Plus",
-      "reason": "http_404"
-    },
-    {
       "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TNP News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Tabbar Hits",
       "reason": "http_404"
     },
     {
@@ -104,18 +60,6 @@
     {
       "channel": "Trace UK",
       "reason": "http_403"
-    },
-    {
-      "channel": "Play TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "RJTV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
     },
     {
       "channel": "XITE Hits",
@@ -139,6 +83,10 @@
     },
     {
       "channel": "Union TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "VIP TV",
       "reason": "http_404"
     },
     {
@@ -210,20 +158,8 @@
       "reason": "http_500"
     },
     {
-      "channel": "Persiana Nostalgia",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Avang TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Finest TV",
       "reason": "URLError"
-    },
-    {
-      "channel": "Number 1 TV",
-      "reason": "http_404"
     },
     {
       "channel": "Trace Naija",

@@ -1,28 +1,20 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-23T00:32:04.200158+00:00",
+  "checked_at_utc": "2026-12-23T06:39:38.054991+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 580,
-  "unavailable": 14,
+  "active": 583,
+  "unavailable": 11,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Gangaur TV (1080p)",
+      "channel": "Arputhar Yesu TV (720p)",
       "reason": "URLError"
     },
     {
-      "channel": "Hebron TV (1080p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "Namdhari (404p) [Not 24/7]",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sana Plus (1080p)",
       "reason": "http_404"
     },
     {
@@ -42,12 +34,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Sony KAL Hindi (1080p)",
-      "reason": "http_416"
+      "channel": "Hindu Dharmam (576p)",
+      "reason": "http_404"
     },
     {
-      "channel": "ETV Telugu USA (720p)",
-      "reason": "http_403"
+      "channel": "MKN Marathi (576p)",
+      "reason": "http_404"
     },
     {
       "channel": "Asianet HD (720p)",
@@ -58,12 +50,8 @@
       "reason": "http_502"
     },
     {
-      "channel": "Pradesh24 Gujarati (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Vistaar News (1080p)",
-      "reason": "http_404"
+      "channel": "Mei Alai TV (576p)",
+      "reason": "URLError"
     }
   ]
 }

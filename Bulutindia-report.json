@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-23T00:41:34.132455+00:00",
+  "checked_at_utc": "2026-12-23T06:48:47.037077+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 705,
-  "unavailable": 67,
+  "active": 707,
+  "unavailable": 65,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -38,10 +38,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Daily Post TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "DD Arun Prabha",
       "reason": "http_404"
     },
@@ -66,19 +62,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Gangaur TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Hebron TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "IBC 24",
-      "reason": "TimeoutError"
-    },
-    {
-      "channel": "India Voice",
+      "channel": "Hindu Dharmam",
       "reason": "http_404"
     },
     {
@@ -94,12 +78,20 @@
       "reason": "URLError"
     },
     {
+      "channel": "Mei Alai TV",
+      "reason": "URLError"
+    },
+    {
       "channel": "Metro TV",
       "reason": "http_404"
     },
     {
       "channel": "Mojo TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Munsif TV",
+      "reason": "http_404"
     },
     {
       "channel": "Namdhari TV (360p)",
@@ -123,7 +115,7 @@
     },
     {
       "channel": "NTC TV",
-      "reason": "URLError"
+      "reason": "http_404"
     },
     {
       "channel": "Only Bharat",
@@ -150,16 +142,16 @@
       "reason": "http_403"
     },
     {
+      "channel": "Santvani Channel",
+      "reason": "http_404"
+    },
+    {
       "channel": "Sathiyam TV",
       "reason": "http_403"
     },
     {
       "channel": "Shemaroo Filmi Gaane",
       "reason": "http_403"
-    },
-    {
-      "channel": "Shemaroo TV",
-      "reason": "http_404"
     },
     {
       "channel": "Sindh TV",
@@ -190,27 +182,19 @@
       "reason": "http_403"
     },
     {
-      "channel": "Times Now",
-      "reason": "http_403"
+      "channel": "Thendral TV",
+      "reason": "http_404"
     },
     {
-      "channel": "TNP News",
-      "reason": "http_404"
+      "channel": "Times Now",
+      "reason": "http_403"
     },
     {
       "channel": "Travelxp",
       "reason": "http_503"
     },
     {
-      "channel": "TV7 National",
-      "reason": "http_404"
-    },
-    {
       "channel": "VCV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Vision",
       "reason": "http_404"
     },
     {
@@ -258,6 +242,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Kerala Today TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Periyar Vision",
       "reason": "http_503"
     },
@@ -270,8 +258,12 @@
       "reason": "http_404"
     },
     {
+      "channel": "Pulse 24",
+      "reason": "http_404"
+    },
+    {
       "channel": "Powran Media",
-      "reason": "http_503"
+      "reason": "http_403"
     },
     {
       "channel": "Zee Action",

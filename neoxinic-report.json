@@ -1,14 +1,18 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-23T00:35:37.934718+00:00",
+  "checked_at_utc": "2026-12-23T06:42:52.759237+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 492,
-  "unavailable": 22,
+  "active": 497,
+  "unavailable": 17,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "9 Plus News",
+      "reason": "http_404"
+    },
     {
       "channel": "9X Jalwa",
       "reason": "http_502"
@@ -26,31 +30,27 @@
       "reason": "http_502"
     },
     {
-      "channel": "Aastha",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ANB News",
-      "reason": "http_404"
-    },
-    {
       "channel": "DD Arun Prabha",
       "reason": "http_404"
     },
     {
-      "channel": "Hebron TV",
+      "channel": "Gujarat First",
       "reason": "http_404"
     },
     {
-      "channel": "India Voice",
+      "channel": "Hindu Dharmam",
       "reason": "http_404"
     },
     {
-      "channel": "Kasargod Vision",
+      "channel": "Live Times",
       "reason": "http_404"
     },
     {
-      "channel": "Mahua Play",
+      "channel": "Mei Alai TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Metro TV",
       "reason": "http_404"
     },
     {
@@ -58,15 +58,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "R Plus Gold",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sakshi TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Santvani Channel",
+      "channel": "Sana Plus",
       "reason": "http_404"
     },
     {
@@ -82,19 +74,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "TNP News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TV7 National",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Vande Bharat News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "World Punjabi TV",
+      "channel": "TV45",
       "reason": "http_404"
     }
   ]

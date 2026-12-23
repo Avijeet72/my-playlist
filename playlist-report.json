@@ -1,28 +1,20 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-23T00:30:39.375620+00:00",
+  "checked_at_utc": "2026-12-23T06:38:11.910037+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 753,
-  "active": 749,
-  "unavailable": 4,
+  "total": 749,
+  "active": 747,
+  "unavailable": 2,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "7X Music KB",
+      "channel": "IN 24 News KB",
       "reason": "http_404"
     },
     {
-      "channel": "CTV KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sana Plus KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Mediavision TV KB",
+      "channel": "Hindu Dharmam KB",
       "reason": "http_404"
     }
   ]
