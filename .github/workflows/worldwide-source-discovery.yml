@@ -1,0 +1,51 @@
+name: PlayON Worldwide Source Discovery
+
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playon-worldwide-source-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run worldwide discovery with retries
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          for attempt in 1 2 3; do
+            echo "Worldwide discovery attempt ${attempt}/3"
+            if python .github/scripts/worldwide_source_discovery.py; then exit 0; fi
+            if [ "${attempt}" -lt 3 ]; then sleep 30; fi
+          done
+          exit 1
+      - name: Commit worldwide reports
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/worldwide-sources-latest.md reports/worldwide-sources-latest.json reports/worldwide-discovery-status.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update worldwide source discovery report"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 10
+          done
+          exit 1
