@@ -1,31 +1,30 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-24T18:00:27.519203+00:00
+- Generated UTC: 2026-12-24T22:19:05.328717+00:00
 - Configured sources: 9
-- Source entries: 5653
-- Bangladesh/India discovery candidates loaded: 30
-- Unique URLs found: 2559
-- URLs tested: 2559
+- Source entries: 5593
+- Bangladesh/India discovery candidates loaded: 0
+- Unique URLs found: 2535
+- URLs tested: 2535
 - URLs over test cap: 0
-- Passed initial HTTP/HLS probe: 2126
-- Failed: 208
-- Uncertain: 225
+- Passed initial HTTP/HLS probe: 2153
+- Failed: 158
+- Uncertain: 224
 - Skipped private/local: 0
-- Grouped channels: 1988
-- Channels with multiple sources: 115
-- Sources retained in grouped output: 2126
+- Grouped channels: 2017
+- Channels with multiple sources: 120
+- Sources retained in grouped output: 2153
 
 ## Per-server scan
-- **PlayON** (Active-PlayON.m3u): LOADED; entries: 717
-- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 583
-- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 742
+- **PlayON** (Active-PlayON.m3u): LOADED; entries: 701
+- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 576
+- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 743
 - **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 498
-- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 141
-- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 912
-- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 708
-- **AynaOTT** (AynaOTT-active.m3u): LOADED; entries: 127
-- **Temporary current playlist** (temporay.m3u): LOADED; entries: 1195
-- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 30
+- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 139
+- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 909
+- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 704
+- **AynaOTT** (AynaOTT-active.m3u): LOADED; entries: 134
+- **Temporary current playlist** (temporay.m3u): LOADED; entries: 1189
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
