@@ -1,17 +1,17 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-24T08:54:07.969245+00:00",
+  "checked_at_utc": "2026-12-24T13:00:57.213326+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 583,
-  "unavailable": 11,
+  "active": 584,
+  "unavailable": 10,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
       "channel": "MediBizTV (720p)",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Steelbird Music (720p) [Not 24/7]",
@@ -19,10 +19,6 @@
     },
     {
       "channel": "The Movie Club (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TNP News (1080p)",
       "reason": "http_404"
     },
     {
@@ -34,6 +30,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Sony KAL Hindi (1080p)",
+      "reason": "http_416"
+    },
+    {
       "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
@@ -42,15 +42,11 @@
       "reason": "http_502"
     },
     {
-      "channel": "All Time Movies (576p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "9 Plus News (1080p)",
       "reason": "http_404"
     },
     {
-      "channel": "Falak TV",
+      "channel": "Pradesh24 Gujarati (1080p)",
       "reason": "http_404"
     }
   ]

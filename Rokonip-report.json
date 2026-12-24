@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-24T09:00:45.751666+00:00",
+  "checked_at_utc": "2026-12-24T13:07:31.779519+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 912,
-  "unavailable": 139,
+  "active": 915,
+  "unavailable": 136,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -55,7 +55,7 @@
     },
     {
       "channel": "Jalsha Bangla BD",
-      "reason": "http_523"
+      "reason": "TimeoutError"
     },
     {
       "channel": "Maasranga HD",
@@ -72,10 +72,6 @@
     {
       "channel": "NTV HD",
       "reason": "http_403"
-    },
-    {
-      "channel": "Ruposhi Bangla",
-      "reason": "http_404"
     },
     {
       "channel": "SA TV HD",
@@ -134,6 +130,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "ticker News",
+      "reason": "http_404"
+    },
+    {
       "channel": "CP 24",
       "reason": "http_403"
     },
@@ -182,20 +182,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
       "channel": "Discover Pakistan",
       "reason": "http_403"
     },
     {
       "channel": "SEE TV",
       "reason": "URLError"
-    },
-    {
-      "channel": "Falak TV",
-      "reason": "http_404"
     },
     {
       "channel": "GNN",
@@ -250,6 +242,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "TV Direct 13",
+      "reason": "URLError"
+    },
+    {
       "channel": "Animal Planet",
       "reason": "http_404"
     },
@@ -278,10 +274,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Amazing Discoveries TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Trace Urban",
       "reason": "http_403"
     },
@@ -298,8 +290,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "Vintage Radio Tv",
-      "reason": "http_404"
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
     },
     {
       "channel": "XITE",
@@ -322,7 +314,7 @@
       "reason": "URLError"
     },
     {
-      "channel": "Mi Musica Popular",
+      "channel": "Latin Zone TV",
       "reason": "http_404"
     },
     {
@@ -356,10 +348,6 @@
     {
       "channel": "Rouge TV",
       "reason": "http_302"
-    },
-    {
-      "channel": "Stereo 5 TV",
-      "reason": "http_404"
     },
     {
       "channel": "Trace Caribbean",
@@ -408,6 +396,18 @@
     {
       "channel": "TVM 3",
       "reason": "http_302"
+    },
+    {
+      "channel": "TVM3",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Arabica TV",
+      "reason": "http_500"
+    },
+    {
+      "channel": "Finest TV",
+      "reason": "URLError"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-24T08:57:26.379982+00:00",
+  "checked_at_utc": "2026-12-24T13:04:13.103064+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 496,
-  "unavailable": 18,
+  "active": 497,
+  "unavailable": 17,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -34,15 +34,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "HSTV",
-      "reason": "TimeoutError"
-    },
-    {
-      "channel": "Ind 24",
+      "channel": "Goldmines",
       "reason": "http_404"
     },
     {
-      "channel": "Mahua Khabar",
+      "channel": "Gujarat First",
+      "reason": "http_404"
+    },
+    {
+      "channel": "HSTV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Ind 24",
       "reason": "http_404"
     },
     {
@@ -50,15 +54,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Namma Bangalore",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Nattuvartha",
-      "reason": "http_500"
-    },
-    {
-      "channel": "R Plus Gold",
+      "channel": "Sana Plus",
       "reason": "http_404"
     },
     {
@@ -70,11 +66,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "The Movie Club",
+      "channel": "Suriya TV",
       "reason": "http_404"
     },
     {
-      "channel": "Wayanad Vision Movies",
+      "channel": "The Movie Club",
       "reason": "http_404"
     },
     {
