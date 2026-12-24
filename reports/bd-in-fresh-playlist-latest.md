@@ -1,25 +1,25 @@
 # Bangladesh + India Fresh Multi-Source Playlist
 
-- Generated UTC: 2026-12-23T21:22:24.363366+00:00
-- Raw entries scanned: 5523
-- Entries identified as Bangladesh/India: 2363
-- Entries without explicit country metadata: 3160
-- Unique country URLs found/tested: 1253/1253
+- Generated UTC: 2026-12-24T02:33:27.711357+00:00
+- Raw entries scanned: 5484
+- Entries identified as Bangladesh/India: 2337
+- Entries without explicit country metadata: 3147
+- Unique country URLs found/tested: 1247/1247
 - URLs over test cap: 0
-- Grouped channels with at least one passing source: 1120
+- Grouped channels with at least one passing source: 1108
 - Channels with multiple sources: 95
-- Strong / Medium / Weak source URLs: 1147 / 69 / 10
+- Strong / Medium / Weak source URLs: 1154 / 54 / 7
 
 ## Source playlists
-- PlayON (Active-PlayON.m3u): LOADED; entries: 733
+- PlayON (Active-PlayON.m3u): LOADED; entries: 725
 - TV Chit (Tvchit-active.m3u): LOADED; entries: 576
-- Bypass 3 (Bypass-3-active.m3u): LOADED; entries: 743
-- Neoxinic (neoxinic-active.m3u): LOADED; entries: 490
-- FreeHunter (FreeHunter-active.m3u): LOADED; entries: 140
-- Rokonip (Rokonip-active.m3u): LOADED; entries: 913
-- Bulutindia (Bulutindia-active.m3u): LOADED; entries: 702
-- Temporary current playlist (temporay.m3u): LOADED; entries: 1213
-- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 13
+- Bypass 3 (Bypass-3-active.m3u): LOADED; entries: 745
+- Neoxinic (neoxinic-active.m3u): LOADED; entries: 489
+- FreeHunter (FreeHunter-active.m3u): LOADED; entries: 136
+- Rokonip (Rokonip-active.m3u): LOADED; entries: 914
+- Bulutindia (Bulutindia-active.m3u): LOADED; entries: 697
+- Temporary current playlist (temporay.m3u): LOADED; entries: 1202
+- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 0
 
 ## Tier policy
 - STRONG: 3 of 3 HTTP/HLS probes passed.

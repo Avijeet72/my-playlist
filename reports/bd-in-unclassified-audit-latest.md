@@ -1,9 +1,9 @@
 # Bangladesh + India Unclassified Entry Audit
 
-- Generated UTC: 2026-12-23T21:22:24.554354+00:00
-- Unclassified entries: 3160
-- Unique normalized channel names: 1735
-- Names with review-only country clues: 362
+- Generated UTC: 2026-12-24T02:33:27.929431+00:00
+- Unclassified entries: 3147
+- Unique normalized channel names: 1725
+- Names with review-only country clues: 357
 
 ## Review candidates (not automatically classified)
 These clues only help manual review; they do not establish country.
@@ -31,7 +31,6 @@ These clues only help manual review; they do not establish country.
 - **Enterr 10 Bangla (720p) [Not 24/7]** — 3 entries; groups: Entertainment; clues: stream hostname uses .in domain
 - **Epic Bharat (576p)** — 3 entries; groups: Entertainment; clues: stream hostname uses .in domain
 - **First India News (360p) [Not 24/7]** — 3 entries; groups: News; clues: stream hostname uses .in domain
-- **Friends TV (1080p)** — 3 entries; groups: Entertainment, Other; clues: stream hostname uses .in domain
 - **Goldmines (576p)** — 3 entries; groups: Movies, India; clues: stream hostname uses .in domain
 - **GTC Punjabi (1080p)** — 3 entries; groups: Entertainment, Other; clues: stream hostname uses .in domain
 - **Gyandarshan HD (576p)** — 3 entries; groups: Education, Other; clues: stream hostname uses .in domain
@@ -116,6 +115,7 @@ These clues only help manual review; they do not establish country.
 - **Fakt Marathi (576p)** — 2 entries; groups: Entertainment; clues: stream hostname uses .in domain
 - **Fateh TV (1080p) [Not 24/7]** — 2 entries; groups: Religious; clues: stream hostname uses .in domain
 - **Food Food (576p)** — 2 entries; groups: Cooking;Lifestyle; clues: stream hostname uses .in domain
+- **Friends TV (1080p)** — 2 entries; groups: Other, Entertainment; clues: stream hostname uses .in domain
 - **Global India (720p)** — 2 entries; groups: India, News; clues: stream hostname uses .in domain
 - **Global Punjab (1080p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **Goldmines 2 (576p)** — 2 entries; groups: Movies; clues: stream hostname uses .in domain
@@ -169,7 +169,6 @@ These clues only help manual review; they do not establish country.
 - **MH One Movies (576p)** — 2 entries; groups: Movies; clues: stream hostname uses .in domain
 - **MH One Shraddha (576p)** — 2 entries; groups: Religious; clues: stream hostname uses .in domain
 - **MNTV (1080p)** — 2 entries; groups: Entertainment; clues: stream hostname uses .in domain
-- **Movie Punjab (720p)** — 2 entries; groups: Movies; clues: stream hostname uses .in domain
 - **Munsif TV (576p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **Music India (576p)** — 2 entries; groups: Music; clues: stream hostname uses .in domain
 - **Nandighosha TV (576p)** — 2 entries; groups: General; clues: stream hostname uses .in domain
@@ -187,7 +186,6 @@ These clues only help manual review; they do not establish country.
 - **NSC9 News (1080p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **Odisha TV (720p)** — 2 entries; groups: Culture; clues: stream hostname uses .in domain
 - **Oli TV (1080p)** — 2 entries; groups: Entertainment; clues: stream hostname uses .in domain
-- **OM TV (576p)** — 2 entries; groups: Religious; clues: stream hostname uses .in domain
 - **Pankh (360p)** — 2 entries; groups: Other, Music; clues: stream hostname uses .in domain
 - **Paras Gold (576p)** — 2 entries; groups: Religious; clues: stream hostname uses .in domain
 - **Pear TV (576p)** — 2 entries; groups: Entertainment; clues: stream hostname uses .in domain
@@ -223,8 +221,6 @@ These clues only help manual review; they do not establish country.
 - **Sarv Dharm Sangam (576p)** — 2 entries; groups: Religious; clues: stream hostname uses .in domain
 - **Shakthi TV (576p)** — 2 entries; groups: Undefined, General; clues: stream hostname uses .in domain
 - **Sharnam TV (576p)** — 2 entries; groups: Undefined, Religious; clues: stream hostname uses .in domain
-- **Sonar Bangla (360p)** — 2 entries; groups: Bangla, Movies; clues: stream hostname uses .in domain
-- **Soneri Cinema (360p)** — 2 entries; groups: Movies; clues: stream hostname uses .in domain
 - **Studio Yuva (576p)** — 2 entries; groups: Entertainment; clues: stream hostname uses .in domain
 - **Sudarshan News (1080p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **Suriyan TV (576p)** — 2 entries; groups: Movies; clues: stream hostname uses .in domain
@@ -242,7 +238,6 @@ These clues only help manual review; they do not establish country.
 - **TV13 Gujarati (720p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **TV27 News (360p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **TV45 (1080p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
-- **TV7 Bharat (576p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **Unique TV (576p)** — 2 entries; groups: Entertainment;Kids; clues: stream hostname uses .in domain
 - **Vasanth TV (576p)** — 2 entries; groups: Entertainment; clues: stream hostname uses .in domain
 - **Vendhar TV (576p)** — 2 entries; groups: Entertainment; clues: stream hostname uses .in domain
@@ -257,6 +252,11 @@ These clues only help manual review; they do not establish country.
 - **AKD Calcutta News (1080p)** — 1 entries; groups: Uncategorized; clues: stream hostname uses .in domain
 - **Amrit Gurbani (720p)** — 1 entries; groups: Religious; clues: stream hostname uses .in domain
 - **Anand TV (India) (1080p)** — 1 entries; groups: Other; clues: stream hostname uses .in domain
+- **Anand Wari TV (576p)** — 1 entries; groups: Religious; clues: stream hostname uses .in domain
+- **ANB News (1080p)** — 1 entries; groups: News; clues: stream hostname uses .in domain
+- **Andy Haryana (576p)** — 1 entries; groups: Culture;Music; clues: stream hostname uses .in domain
+- **Argus News (576p)** — 1 entries; groups: News; clues: stream hostname uses .in domain
+- **B4U Movies (576p)** — 1 entries; groups: Movies; clues: stream hostname uses .in domain
 
 ## Policy
 - No country is assigned from group-title or stream hostname clues alone.
