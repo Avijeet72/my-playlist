@@ -14,13 +14,15 @@ CONFIG_FILE = "playon-sources.json"
 MANIFEST_FILE = ".playon-generated-files.txt"
 WORKERS = 20
 TIMEOUT = 12
+PLAYON_WORKERS = 40
+PLAYON_TIMEOUT = 6
 RETRIES = 3
 USER_AGENT = "PlayON-Playlist-Monitor/2.0"
 
 
-def fetch(url, headers=None):
+def fetch(url, headers=None, timeout=TIMEOUT):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
+    with urllib.request.urlopen(req, timeout=timeout) as response:
         return response.status, response.read(256 * 1024), response.headers.get("Content-Type", "")
 
 
@@ -54,7 +56,7 @@ def stream_url(entry):
     return None
 
 
-def check_hls_child(playlist_url, body):
+def check_hls_child(playlist_url, body, timeout=TIMEOUT):
     """Verify at least one referenced HLS child playlist or segment."""
     text = body.decode("utf-8", errors="replace")
     child = next((line.strip() for line in text.splitlines()
@@ -62,7 +64,7 @@ def check_hls_child(playlist_url, body):
     if not child:
         return True, "hls_playlist_has_no_child"
     child_url = urllib.parse.urljoin(playlist_url, child)
-    status, child_body, _ = fetch(child_url, {"Range": "bytes=0-65535"})
+    status, child_body, _ = fetch(child_url, {"Range": "bytes=0-65535"}, timeout=timeout)
     if not 200 <= status < 300 or not child_body:
         return False, f"hls_child_http_{status}" if status else "hls_child_empty"
     if child_body.lstrip().startswith(b"#EXTM3U"):
@@ -71,7 +73,7 @@ def check_hls_child(playlist_url, body):
                         if line.strip() and not line.lstrip().startswith("#")), None)
         if segment:
             segment_url = urllib.parse.urljoin(child_url, segment)
-            seg_status, seg_body, _ = fetch(segment_url, {"Range": "bytes=0-65535"})
+            seg_status, seg_body, _ = fetch(segment_url, {"Range": "bytes=0-65535"}, timeout=timeout)
             if not 200 <= seg_status < 300 or not seg_body:
                 return False, f"hls_segment_http_{seg_status}" if seg_status else "hls_segment_empty"
     return True, "ok"
@@ -144,7 +146,7 @@ def check_one_three_pass(item):
     dead_count = 0
     for attempt in range(RETRIES):
         try:
-            status, body, _ = fetch(url, {"Range": "bytes=0-65535"})
+            status, body, _ = fetch(url, {"Range": "bytes=0-65535"}, timeout=PLAYON_TIMEOUT)
             if not 200 <= status < 300:
                 detail = f"http_{status}"
                 dead = status in (404, 410)
@@ -152,8 +154,8 @@ def check_one_three_pass(item):
             elif not body:
                 detail, dead, ok = "empty_response", False, False
             elif body.lstrip().startswith(b"#EXTM3U"):
-                ok, detail = check_hls_child(url, body)
-                dead = False
+                ok, detail = check_hls_child(url, body, timeout=PLAYON_TIMEOUT)
+                dead = any(code in detail for code in ("http_404", "http_410"))
             else:
                 ok, detail, dead = True, "ok", False
         except urllib.error.HTTPError as exc:
@@ -236,7 +238,7 @@ def process_playon_source(item):
         raise RuntimeError("No PlayON entries available for validation.")
 
     results = {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=PLAYON_WORKERS) as pool:
         futures = [pool.submit(check_one_three_pass, pair) for pair in enumerate(entries)]
         for future in concurrent.futures.as_completed(futures):
             idx, tier, details, successes, dead_count = future.result()
@@ -276,7 +278,7 @@ def process_playon_source(item):
             continue
         item_result = results[i]
         reason = ";".join(item_result["details"]).replace("\r", " ").replace("\n", " ")[:240]
-        annotated = list(entry)
+        annotated = [line for line in entry if not line.lstrip().startswith("#PLAYON-STATUS:")]
         ext_index = next((j for j, line in enumerate(annotated)
                           if line.lstrip().startswith("#EXTINF")), None)
         if ext_index is not None:
@@ -319,7 +321,8 @@ def process_playon_source(item):
         "unverified": len(quarantine_entries),
         "dead_removed": len(dead_entries),
         "tier_counts": tier_counts,
-        "workers": WORKERS,
+        "workers": PLAYON_WORKERS,
+        "timeout_seconds_per_request": PLAYON_TIMEOUT,
         "probe_attempts_per_source": RETRIES,
         "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
         "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
