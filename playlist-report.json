@@ -1,45 +1,25 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-24T01:29:29.845744+00:00",
+  "checked_at_utc": "2026-12-24T08:52:49.251886+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 733,
-  "active": 725,
-  "unavailable": 8,
+  "total": 725,
+  "active": 722,
+  "unavailable": 3,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Bharat Express KB",
+      "channel": "Ind 24 KB",
       "reason": "http_404"
     },
     {
-      "channel": "Nattuvartha KB",
+      "channel": "Sivan Temple TV KB",
       "reason": "http_404"
     },
     {
-      "channel": "Onkar News KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Movie Punjab KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Drishya TV KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Chhaya Chitram Telugu KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sonar Bangla KB",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Soneri Cinema KB",
-      "reason": "http_404"
+      "channel": "UP NOW KB",
+      "reason": "TimeoutError"
     }
   ]
 }

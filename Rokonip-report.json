@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-24T01:37:53.624273+00:00",
+  "checked_at_utc": "2026-12-24T09:00:45.751666+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 914,
-  "unavailable": 137,
+  "active": 912,
+  "unavailable": 139,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -16,10 +16,6 @@
     {
       "channel": "ATN Bangla",
       "reason": "http_403"
-    },
-    {
-      "channel": "ATN Bangla UK",
-      "reason": "http_500"
     },
     {
       "channel": "Bangla TV",
@@ -58,6 +54,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Jalsha Bangla BD",
+      "reason": "http_523"
+    },
+    {
       "channel": "Maasranga HD",
       "reason": "http_403"
     },
@@ -74,15 +74,15 @@
       "reason": "http_403"
     },
     {
+      "channel": "Ruposhi Bangla",
+      "reason": "http_404"
+    },
+    {
       "channel": "SA TV HD",
       "reason": "http_403"
     },
     {
       "channel": "Sananda TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sonar Bangla",
       "reason": "http_404"
     },
     {
@@ -182,12 +182,20 @@
       "reason": "http_403"
     },
     {
+      "channel": "Tunes 6",
+      "reason": "http_404"
+    },
+    {
       "channel": "Discover Pakistan",
       "reason": "http_403"
     },
     {
       "channel": "SEE TV",
       "reason": "URLError"
+    },
+    {
+      "channel": "Falak TV",
+      "reason": "http_404"
     },
     {
       "channel": "GNN",
@@ -286,6 +294,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Play TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Vintage Radio Tv",
       "reason": "http_404"
     },
@@ -308,6 +320,10 @@
     {
       "channel": "Mi Musica Reggaeton",
       "reason": "URLError"
+    },
+    {
+      "channel": "Mi Musica Popular",
+      "reason": "http_404"
     },
     {
       "channel": "Mi Musica Romantica",
@@ -338,12 +354,12 @@
       "reason": "http_302"
     },
     {
-      "channel": "70-80 TV",
-      "reason": "URLError"
-    },
-    {
       "channel": "Rouge TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "Stereo 5 TV",
+      "reason": "http_404"
     },
     {
       "channel": "Trace Caribbean",
@@ -392,22 +408,6 @@
     {
       "channel": "TVM 3",
       "reason": "http_302"
-    },
-    {
-      "channel": "TVM3",
-      "reason": "http_302"
-    },
-    {
-      "channel": "Arabica TV",
-      "reason": "http_500"
-    },
-    {
-      "channel": "Finest TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Trace Naija",
-      "reason": "http_403"
     }
   ]
 }

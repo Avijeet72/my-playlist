@@ -1,11 +1,11 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-24T01:35:27.342142+00:00",
+  "checked_at_utc": "2026-12-24T08:58:23.908701+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 136,
-  "unavailable": 55,
+  "active": 142,
+  "unavailable": 49,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -18,20 +18,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Balapan International (1080p)",
-      "reason": "http_503"
-    },
-    {
       "channel": "Bolajon (576p)",
       "reason": "http_404"
     },
     {
       "channel": "Box Kids TV (720p)",
       "reason": "URLError"
-    },
-    {
-      "channel": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
-      "reason": "http_403"
     },
     {
       "channel": "Cartoon Network Asia Thailand",
@@ -46,16 +38,16 @@
       "reason": "URLError"
     },
     {
-      "channel": "Chithiram (576p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "DeA Kids",
       "reason": "http_403"
     },
     {
       "channel": "Detskiy (576p)",
       "reason": "http_404"
+    },
+    {
+      "channel": "Discovery Kids Latin America (1080p)",
+      "reason": "URLError"
     },
     {
       "channel": "Disney Channel (Germany) (576p)",
@@ -75,19 +67,19 @@
     },
     {
       "channel": "God Stands Kids Club TV",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "God Stands Kids Club TV Arabic",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "God Stands Kids Club TV Chinese",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "God Stands Kids Club TV Urdu",
-      "reason": "URLError"
+      "reason": "empty_response"
     },
     {
       "channel": "Gulli Girl (720p)",
@@ -102,10 +94,6 @@
       "reason": "URLError"
     },
     {
-      "channel": "JimJam Europe (720p)",
-      "reason": "http_403"
-    },
-    {
       "channel": "Kapitan Fantastika (1080p)",
       "reason": "http_403"
     },
@@ -118,19 +106,11 @@
       "reason": "http_403"
     },
     {
-      "channel": "Nick Jr. (Italy) (720p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "Nick Jr. (Poland) (576i)",
       "reason": "URLError"
     },
     {
       "channel": "Nick Jr. (Russia) (576p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Nick Jr. (United States) (720p)",
       "reason": "http_403"
     },
     {
@@ -200,10 +180,6 @@
     {
       "channel": "Teletoon+ HD (1080i)",
       "reason": "URLError"
-    },
-    {
-      "channel": "Tom And Jerry (720p) [Not 24/7]",
-      "reason": "http_404"
     },
     {
       "channel": "Tooncast Argentina (720p)",

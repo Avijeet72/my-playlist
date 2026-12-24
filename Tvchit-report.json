@@ -1,29 +1,17 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-24T01:30:57.380126+00:00",
+  "checked_at_utc": "2026-12-24T08:54:07.969245+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 576,
-  "unavailable": 18,
+  "active": 583,
+  "unavailable": 11,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Arputhar Yesu TV (720p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "KTV Bangla (720p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "MediBizTV (720p)",
       "reason": "TimeoutError"
-    },
-    {
-      "channel": "Namdhari (404p) [Not 24/7]",
-      "reason": "http_404"
     },
     {
       "channel": "Steelbird Music (720p) [Not 24/7]",
@@ -46,14 +34,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "ATN Bangla UK (576p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "OM TV (576p)",
-      "reason": "http_403"
-    },
-    {
       "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
@@ -62,23 +42,15 @@
       "reason": "http_502"
     },
     {
-      "channel": "Mei Alai TV (576p)",
-      "reason": "URLError"
+      "channel": "All Time Movies (576p)",
+      "reason": "http_404"
     },
     {
       "channel": "9 Plus News (1080p)",
       "reason": "http_404"
     },
     {
-      "channel": "Chithiram (576p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Friends TV (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Pradesh24 Gujarati (1080p)",
+      "channel": "Falak TV",
       "reason": "http_404"
     }
   ]

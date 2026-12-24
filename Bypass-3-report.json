@@ -1,6 +1,6 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-24T01:32:46.737807+00:00",
+  "checked_at_utc": "2026-12-24T08:55:53.634958+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
@@ -10,20 +10,16 @@
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "ATN Bangla UK",
-      "reason": "http_404"
-    },
-    {
       "channel": "Balurghat TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bangla+ HD",
       "reason": "http_404"
     },
     {
       "channel": "Colors Bangla Cinema",
       "reason": "http_403"
+    },
+    {
+      "channel": "Jalsha Bangla BD",
+      "reason": "http_523"
     },
     {
       "channel": "Jalsha Movies HD",
@@ -35,10 +31,6 @@
     },
     {
       "channel": "Sananda TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sonar Bangla",
       "reason": "http_404"
     },
     {
@@ -70,7 +62,11 @@
       "reason": "http_400"
     },
     {
-      "channel": "Bharat AtoZ",
+      "channel": "Bharat Express",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Falak TV",
       "reason": "http_404"
     },
     {
@@ -100,6 +96,10 @@
     {
       "channel": "Trace UK",
       "reason": "http_403"
+    },
+    {
+      "channel": "Play TV",
+      "reason": "http_404"
     },
     {
       "channel": "Vintage Radio Tv",
@@ -146,12 +146,12 @@
       "reason": "http_302"
     },
     {
-      "channel": "70-80 TV",
-      "reason": "URLError"
-    },
-    {
       "channel": "Rouge TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "Stereo 5 TV",
+      "reason": "http_404"
     },
     {
       "channel": "Trace Caribbean",
