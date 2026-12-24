@@ -39,7 +39,7 @@ jobs:
           assert len(rows) == 1 and rows[0]["name"] == "Demo TV"
           assert len(rows[0]["sources"]) == 2
           assert m.origin("https://one.example/a") != m.origin("https://two.example/a")
-          assert m.first_media_url("https://one.example/master.m3u8", b"#EXTM3U\\nseg/one.ts\\n") == "https://one.example/seg/one.ts"
+          assert m.first_media_url("https://one.example/master.m3u8", b"#EXTM3U\nseg/one.ts\n") == "https://one.example/seg/one.ts"
           assert not m.safe_url("file:///etc/passwd")
           assert not m.safe_url("http://127.0.0.1/live.m3u8")
           print("Intelligent IPTV Engine tests passed")
