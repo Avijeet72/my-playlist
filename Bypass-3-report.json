@@ -1,17 +1,29 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-24T13:02:41.319281+00:00",
+  "checked_at_utc": "2026-12-24T16:34:13.326160+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 747,
-  "unavailable": 54,
+  "active": 742,
+  "unavailable": 59,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
+      "channel": "Ananda TV HD",
+      "reason": "http_500"
+    },
+    {
       "channel": "Balurghat TV",
       "reason": "http_404"
+    },
+    {
+      "channel": "Bangla+ HD",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Channel S",
+      "reason": "http_500"
     },
     {
       "channel": "Colors Bangla Cinema",
@@ -30,6 +42,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Music Bangla",
+      "reason": "http_500"
+    },
+    {
       "channel": "Sananda TV",
       "reason": "http_404"
     },
@@ -43,10 +59,6 @@
     },
     {
       "channel": "RCTV Sangbad",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ticker News",
       "reason": "http_404"
     },
     {
@@ -64,6 +76,10 @@
     {
       "channel": "9X Jhakaas",
       "reason": "http_400"
+    },
+    {
+      "channel": "MKN News",
+      "reason": "http_404"
     },
     {
       "channel": "Star Movies Select",
@@ -144,6 +160,10 @@
     {
       "channel": "Rouge TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "Stereo 5 TV",
+      "reason": "http_404"
     },
     {
       "channel": "Trace Caribbean",

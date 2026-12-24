@@ -1,11 +1,11 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-24T13:04:13.103064+00:00",
+  "checked_at_utc": "2026-12-24T16:35:44.285237+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 497,
-  "unavailable": 17,
+  "active": 498,
+  "unavailable": 16,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -30,19 +30,15 @@
       "reason": "http_502"
     },
     {
+      "channel": "Aaryaa TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "DD Arun Prabha",
       "reason": "http_404"
     },
     {
-      "channel": "Goldmines",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Gujarat First",
-      "reason": "http_404"
-    },
-    {
-      "channel": "HSTV",
+      "channel": "Hare Krsna TV",
       "reason": "http_404"
     },
     {
@@ -51,10 +47,10 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     },
     {
-      "channel": "Sana Plus",
+      "channel": "NKR TV Kannada",
       "reason": "http_404"
     },
     {

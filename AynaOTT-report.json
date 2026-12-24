@@ -1,11 +1,11 @@
 {
   "name": "AynaOTT",
-  "checked_at_utc": "2026-12-24T13:12:16.026711+00:00",
+  "checked_at_utc": "2026-12-24T16:44:00.341690+00:00",
   "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/a7c515004196ee3c9fb890d1cb6d3fe1915ab6c3/aynaott.m3u",
   "output": "AynaOTT-active.m3u",
   "total": 235,
-  "active": 126,
-  "unavailable": 109,
+  "active": 127,
+  "unavailable": 108,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -23,6 +23,10 @@
     },
     {
       "channel": "BTV World",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Channel 9",
       "reason": "http_404"
     },
     {
@@ -58,15 +62,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Amc",
-      "reason": "http_404"
-    },
-    {
       "channel": "ANB News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bharat Samachar",
       "reason": "http_404"
     },
     {
@@ -99,6 +95,10 @@
     },
     {
       "channel": "Republic TV Bharat",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sadhna Prime News",
       "reason": "http_404"
     },
     {
@@ -202,6 +202,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Network 10",
+      "reason": "http_404"
+    },
+    {
       "channel": "News Time Bangla",
       "reason": "http_404"
     },
@@ -278,14 +282,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Goldmines",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Goldmines Movies",
-      "reason": "http_404"
-    },
-    {
       "channel": "Hi Dost",
       "reason": "http_404"
     },
@@ -311,6 +307,10 @@
     },
     {
       "channel": "Shemaroo TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TheQ",
       "reason": "http_404"
     },
     {
@@ -398,16 +398,16 @@
       "reason": "http_404"
     },
     {
-      "channel": "Kids TV",
-      "reason": "http_503"
-    },
-    {
       "channel": "SKY CINEMA ANIMATION",
       "reason": "http_403"
     },
     {
       "channel": "Teen Nick",
       "reason": "http_403"
+    },
+    {
+      "channel": "Channel Win",
+      "reason": "http_404"
     }
   ]
 }

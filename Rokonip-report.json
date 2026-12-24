@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-24T13:07:31.779519+00:00",
+  "checked_at_utc": "2026-12-24T16:39:15.825196+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 915,
-  "unavailable": 136,
+  "active": 912,
+  "unavailable": 139,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -130,12 +130,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "ticker News",
-      "reason": "http_404"
-    },
-    {
       "channel": "CP 24",
       "reason": "http_403"
+    },
+    {
+      "channel": "100% News",
+      "reason": "http_404"
     },
     {
       "channel": "OAN",
@@ -180,6 +180,14 @@
     {
       "channel": "9X Tashan",
       "reason": "http_403"
+    },
+    {
+      "channel": "Tunes 6",
+      "reason": "http_404"
+    },
+    {
+      "channel": "MKN News",
+      "reason": "http_404"
     },
     {
       "channel": "Discover Pakistan",
@@ -246,6 +254,10 @@
       "reason": "URLError"
     },
     {
+      "channel": "Discovery Channel",
+      "reason": "URLError"
+    },
+    {
       "channel": "Animal Planet",
       "reason": "http_404"
     },
@@ -290,10 +302,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
-    },
-    {
       "channel": "XITE",
       "reason": "http_403"
     },
@@ -312,10 +320,6 @@
     {
       "channel": "Mi Musica Reggaeton",
       "reason": "URLError"
-    },
-    {
-      "channel": "Latin Zone TV",
-      "reason": "http_404"
     },
     {
       "channel": "Mi Musica Romantica",
@@ -404,10 +408,6 @@
     {
       "channel": "Arabica TV",
       "reason": "http_500"
-    },
-    {
-      "channel": "Finest TV",
-      "reason": "URLError"
     }
   ]
 }

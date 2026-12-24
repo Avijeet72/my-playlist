@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-24T13:10:07.354617+00:00",
+  "checked_at_utc": "2026-12-24T16:41:54.145241+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 704,
-  "unavailable": 68,
+  "active": 708,
+  "unavailable": 64,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -38,10 +38,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Big TV 24x7",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bollygold",
       "reason": "http_404"
     },
@@ -62,6 +58,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Dhoom Music",
+      "reason": "http_404"
+    },
+    {
       "channel": "Divya Bhajan",
       "reason": "http_404"
     },
@@ -78,7 +78,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "HSTV",
+      "channel": "Gujarat First",
       "reason": "http_404"
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     },
     {
       "channel": "Mojo TV",
@@ -118,10 +118,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "News Tamil 24x7",
-      "reason": "http_404"
-    },
-    {
       "channel": "NH BollyFlix",
       "reason": "http_404"
     },
@@ -131,10 +127,6 @@
     },
     {
       "channel": "NTC TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Onkar News",
       "reason": "http_404"
     },
     {
@@ -188,10 +180,6 @@
     {
       "channel": "Sun Surya",
       "reason": "http_403"
-    },
-    {
-      "channel": "Suriya TV",
-      "reason": "http_404"
     },
     {
       "channel": "Suriyan TV",
@@ -250,10 +238,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Bhakti Play",
-      "reason": "http_504"
-    },
-    {
       "channel": "Parvasi TV",
       "reason": "http_404"
     },
@@ -262,15 +246,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Malabar Plus",
-      "reason": "http_404"
-    },
-    {
       "channel": "Thanima",
       "reason": "http_404"
     },
     {
       "channel": "CC NET",
+      "reason": "http_404"
+    },
+    {
+      "channel": "NewStar",
       "reason": "http_404"
     },
     {

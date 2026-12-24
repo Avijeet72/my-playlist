@@ -1,16 +1,28 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-24T12:59:43.371498+00:00",
+  "checked_at_utc": "2026-12-24T16:31:06.625731+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 722,
-  "active": 721,
-  "unavailable": 1,
+  "total": 721,
+  "active": 717,
+  "unavailable": 4,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Zingabad KB",
+      "channel": "Marquee Sports Network",
+      "reason": "http_404"
+    },
+    {
+      "channel": "News 21 KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Tabbar Hits KB",
+      "reason": "http_404"
+    },
+    {
+      "channel": "NewStar KB",
       "reason": "http_404"
     }
   ]
