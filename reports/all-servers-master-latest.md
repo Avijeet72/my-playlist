@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-24T02:01:12.357065+00:00
+- Generated UTC: 2026-12-24T03:48:11.648507+00:00
 - Configured sources: 8
 - Source entries: 5484
 - Bangladesh/India discovery candidates loaded: 0
 - Unique URLs found: 2484
 - URLs tested: 2484
 - URLs over test cap: 0
-- Passed initial HTTP/HLS probe: 2111
-- Failed: 145
-- Uncertain: 228
+- Passed initial HTTP/HLS probe: 2108
+- Failed: 153
+- Uncertain: 223
 - Skipped private/local: 0
-- Grouped channels: 1995
-- Channels with multiple sources: 107
-- Sources retained in grouped output: 2111
+- Grouped channels: 1991
+- Channels with multiple sources: 108
+- Sources retained in grouped output: 2108
 
 ## Per-server scan
 - **PlayON** (Active-PlayON.m3u): LOADED; entries: 725
