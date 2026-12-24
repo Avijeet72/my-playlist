@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at_utc": "2026-12-24T09:28:29.975759+00:00",
+  "generated_at_utc": "2026-12-24T17:00:06.749547+00:00",
   "repositories_found": 248,
   "repositories_scanned": 220,
   "playlist_files_scanned": 500,
@@ -11,7 +11,7 @@
       "source": "Doubo public channel directory",
       "page": "https://doubo.tv/en/playlists/",
       "adapter": "html_country_category_language_playlist_scraper",
-      "playlist_urls_discovered": 420,
+      "playlist_urls_discovered": 424,
       "status": "DISCOVERED",
       "note": "M3U candidates are parsed and media-probed independently; directory counts are not treated as verified streams."
     },
@@ -30,17 +30,17 @@
   ],
   "candidates": 800,
   "quality_counts": {
-    "STRONG": 439,
-    "MEDIUM": 2,
-    "WEAK": 30,
-    "UNCERTAIN": 196,
-    "DEAD": 133
+    "STRONG": 467,
+    "MEDIUM": 0,
+    "WEAK": 19,
+    "UNCERTAIN": 195,
+    "DEAD": 119
   },
-  "probe_verified": 471,
+  "probe_verified": 486,
   "global_access_verified": 0,
   "global_access_unverified": 800,
   "country_categories": 9,
-  "country_playlist_channels": 467,
+  "country_playlist_channels": 481,
   "country_confidence_counts": {
     "HIGH": 136,
     "MEDIUM": 24,
