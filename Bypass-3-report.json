@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-24T19:49:31.831543+00:00",
+  "checked_at_utc": "2026-12-24T22:03:52.689337+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 738,
-  "unavailable": 63,
+  "active": 743,
+  "unavailable": 58,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -18,20 +18,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Deepto TV HD",
-      "reason": "http_404"
-    },
-    {
       "channel": "Jalsha Bangla BD",
       "reason": "TimeoutError"
     },
     {
       "channel": "Jalsha Movies HD",
       "reason": "http_403"
-    },
-    {
-      "channel": "Khushboo Bangla",
-      "reason": "http_404"
     },
     {
       "channel": "Matribhumi TV",
@@ -47,10 +39,6 @@
     },
     {
       "channel": "Desh Bangla Tv",
-      "reason": "http_404"
-    },
-    {
-      "channel": "KTV Bangla",
       "reason": "http_404"
     },
     {
@@ -74,15 +62,11 @@
       "reason": "http_400"
     },
     {
-      "channel": "Bharat Express",
+      "channel": "India Daily Live",
       "reason": "http_404"
     },
     {
       "channel": "MKN News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TV7 National",
       "reason": "http_404"
     },
     {
@@ -118,10 +102,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
-    },
-    {
       "channel": "XITE Hits",
       "reason": "http_403"
     },
@@ -139,10 +119,6 @@
     },
     {
       "channel": "Trace Latina",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Metaleitor TV",
       "reason": "http_403"
     },
     {
@@ -176,6 +152,10 @@
     {
       "channel": "Generations TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "Kronehit",
+      "reason": "http_404"
     },
     {
       "channel": "Rouge TV",
@@ -259,7 +239,7 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     }
   ]
 }

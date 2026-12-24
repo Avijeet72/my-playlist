@@ -1,28 +1,40 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-24T19:47:54.522244+00:00",
+  "checked_at_utc": "2026-12-24T22:02:07.900352+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 579,
-  "unavailable": 15,
+  "active": 576,
+  "unavailable": 18,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "GTC News (1080p)",
-      "reason": "http_404"
-    },
     {
       "channel": "Kannur Vision (1080p)",
       "reason": "URLError"
     },
     {
       "channel": "MediBizTV (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "R Plus (768p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sadhna (720p)",
       "reason": "TimeoutError"
     },
     {
       "channel": "Steelbird Music (720p) [Not 24/7]",
+      "reason": "http_404"
+    },
+    {
+      "channel": "SVBC 3 (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Swatantra TV (1080p)",
       "reason": "http_404"
     },
     {
@@ -50,7 +62,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Hosanna TV Hindi",
+      "channel": "BRK News (720p)",
       "reason": "http_404"
     },
     {
@@ -58,15 +70,15 @@
       "reason": "http_502"
     },
     {
-      "channel": "Live Times (720p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "9 Plus News (1080p)",
       "reason": "http_404"
     },
     {
       "channel": "Pradesh24 Gujarati (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Prime News (1080p)",
       "reason": "http_404"
     }
   ]

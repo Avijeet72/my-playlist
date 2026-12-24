@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-24T19:54:00.436419+00:00",
+  "checked_at_utc": "2026-12-24T22:08:38.918796+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 908,
-  "unavailable": 143,
+  "active": 909,
+  "unavailable": 142,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -46,10 +46,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Deepto TV HD",
-      "reason": "http_404"
-    },
-    {
       "channel": "Desh TV",
       "reason": "http_403"
     },
@@ -60,10 +56,6 @@
     {
       "channel": "Jalsha Bangla BD",
       "reason": "TimeoutError"
-    },
-    {
-      "channel": "Khushboo Bangla",
-      "reason": "http_404"
     },
     {
       "channel": "Maasranga HD",
@@ -150,10 +142,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "The Q TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Zee TV",
       "reason": "http_404"
     },
@@ -188,6 +176,10 @@
     {
       "channel": "9X Tashan",
       "reason": "http_403"
+    },
+    {
+      "channel": "Deewana HD",
+      "reason": "TimeoutError"
     },
     {
       "channel": "MKN News",
@@ -298,12 +290,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Play TV",
+      "channel": "Music Information Channel",
       "reason": "http_404"
     },
     {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
+      "channel": "Play TV",
+      "reason": "http_404"
     },
     {
       "channel": "XITE",
@@ -332,6 +324,10 @@
     {
       "channel": "Mi Musica Reggaeton",
       "reason": "URLError"
+    },
+    {
+      "channel": "Metaleitor TV",
+      "reason": "http_403"
     },
     {
       "channel": "Mi Musica Romantica",
@@ -407,6 +403,10 @@
     },
     {
       "channel": "Trace Urban Southern Africa",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Vanilla Islands",
       "reason": "http_403"
     }
   ]

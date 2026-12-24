@@ -1,6 +1,6 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-24T19:50:51.871005+00:00",
+  "checked_at_utc": "2026-12-24T22:05:17.790546+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
@@ -38,6 +38,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Gujarat First",
+      "reason": "http_404"
+    },
+    {
       "channel": "Hare Krsna TV",
       "reason": "http_404"
     },
@@ -46,16 +50,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "Khushboo Bangla",
-      "reason": "http_404"
-    },
-    {
       "channel": "MediBizTV",
       "reason": "TimeoutError"
-    },
-    {
-      "channel": "Sadvidya TV",
-      "reason": "http_404"
     },
     {
       "channel": "SRK TV",
@@ -63,6 +59,10 @@
     },
     {
       "channel": "Steelbird Music",
+      "reason": "http_404"
+    },
+    {
+      "channel": "SVBC 3",
       "reason": "http_404"
     },
     {

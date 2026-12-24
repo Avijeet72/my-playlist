@@ -1,25 +1,31 @@
 #EXTM3U x-tvg-url="https://doubo.tv/epg/doubo.xml.gz"
-#EXTINF:-1 tvg-id="019efa45-e6cf-77d1-ab66-0528b71c3826" tvg-name="NTV Europe" group-title="Bangla" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",NTV Europe
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_500;http_500;ok
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="ABCNews.in" tvg-name="ABC News KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",ABC News KB
+#EXTINF:-1 tvg-id="019efa45-e0fb-7703-b852-f19226e91f76" tvg-name="MSNBC News" group-title="News" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",MSNBC News
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://tvsen6.aynaott.com/msnbcxfdsthsdth/index.m3u8
+#EXTINF:-1 tvg-id="AnandTV.in" tvg-name="Anand TV KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Anand TV KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://live.legitpro.co.in/anandtv/index.m3u8
+#EXTINF:-1 tvg-id="ANBNews.in" tvg-name="ANB News KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",ANB News KB
 #PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://stream.ottlive.co.in/abcnews/index.m3u8
+https://stream.ottlive.co.in/anb/index.m3u8
+#EXTINF:-1 tvg-id="PrimeNews.in" tvg-name="Prime News KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Prime News KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://stream.ottlive.co.in/primenews/index.m3u8
+#EXTINF:-1 tvg-id="HeadlinesTripura.in" tvg-name="Headlines Tripura KB" tvg-country="IN" group-title="News" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Headlines Tripura KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
+#EXTINF:-1 tvg-id="PowervisionTV.in" tvg-name="Powervision TV KB" tvg-country="IN" group-title="IPTV" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Powervision TV KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8
+#EXTINF:-1 tvg-id="NewsLeader.in" tvg-name="News Leader KB" tvg-country="IN" group-title="News" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",News Leader KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://stream.ottlive.co.in/newsleader/index.m3u8
+#EXTINF:-1 tvg-id="DY365.in" tvg-name="DY 365 KB" tvg-country="IN" group-title="News" tvg-quality="360p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",DY 365 KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
+https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
 #EXTINF:-1 tvg-id="KannurVision.in" tvg-name="Kannur Vision KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Kannur Vision KB
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://stream.logichost.in/kannurvision/live/playlist.m3u8
-#EXTINF:-1 tvg-id="SristiTV.in" tvg-name="Sristi TV KB" tvg-country="IN" group-title="IPTV" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Sristi TV KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://stream.ottlive.co.in/sristitv/index.m3u8
-#EXTINF:-1 tvg-id="TopNewsMarathi.in" tvg-name="Top News Marathi KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Top News Marathi KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
-#EXTINF:-1 tvg-id="BHIChannel.in" tvg-name="BHI Channel KB" tvg-country="IN" group-title="News" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",BHI Channel KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
-#EXTINF:-1 tvg-id="Darshan24.in" tvg-name="Darshan 24 KB" tvg-country="IN" group-title="IPTV" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Darshan 24 KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
 #EXTINF:-1 tvg-id="VelichamTV.in" tvg-name="Velicham TV KB" tvg-country="IN" group-title="News" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Velicham TV KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
 https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8

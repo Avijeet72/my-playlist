@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-24T19:56:58.562447+00:00",
+  "checked_at_utc": "2026-12-24T22:11:03.989257+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 706,
-  "unavailable": 66,
+  "active": 704,
+  "unavailable": 68,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -70,7 +70,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "GTC News",
+      "channel": "Gujarat First",
       "reason": "http_404"
     },
     {
@@ -126,11 +126,15 @@
       "reason": "http_403"
     },
     {
+      "channel": "Oscar Movies Bhojpuri",
+      "reason": "http_404"
+    },
+    {
       "channel": "Pocket Films",
       "reason": "http_403"
     },
     {
-      "channel": "Prameya News7",
+      "channel": "Prime News",
       "reason": "http_404"
     },
     {
@@ -148,6 +152,10 @@
     {
       "channel": "Sahana News",
       "reason": "http_403"
+    },
+    {
+      "channel": "Sana Plus",
+      "reason": "http_404"
     },
     {
       "channel": "Sathiyam TV",
@@ -178,6 +186,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "SVBC 3",
+      "reason": "http_404"
+    },
+    {
       "channel": "Swadesh News",
       "reason": "http_403"
     },
@@ -192,10 +204,6 @@
     {
       "channel": "Travelxp",
       "reason": "http_503"
-    },
-    {
-      "channel": "Tunes 6",
-      "reason": "http_404"
     },
     {
       "channel": "TV45",
@@ -238,6 +246,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Bhakti Play",
+      "reason": "http_504"
+    },
+    {
       "channel": "Parvasi TV",
       "reason": "http_404"
     },
@@ -252,10 +264,6 @@
     {
       "channel": "N Vision",
       "reason": "http_404"
-    },
-    {
-      "channel": "Periyar Vision",
-      "reason": "http_503"
     },
     {
       "channel": "Thanima",

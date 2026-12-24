@@ -1,11 +1,11 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-24T19:51:46.788011+00:00",
+  "checked_at_utc": "2026-12-24T22:06:14.509443+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 141,
-  "unavailable": 50,
+  "active": 139,
+  "unavailable": 52,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -16,6 +16,10 @@
     {
       "channel": "Aqlvoy",
       "reason": "http_404"
+    },
+    {
+      "channel": "BabyFirst Spanish (1080p)",
+      "reason": "URLError"
     },
     {
       "channel": "Balapan International (1080p)",
@@ -48,10 +52,6 @@
     {
       "channel": "Detskiy (576p)",
       "reason": "http_404"
-    },
-    {
-      "channel": "Discovery Kids Latin America (1080p)",
-      "reason": "URLError"
     },
     {
       "channel": "Disney Channel (Germany) (576p)",
@@ -186,12 +186,20 @@
       "reason": "URLError"
     },
     {
+      "channel": "Tom And Jerry (720p) [Not 24/7]",
+      "reason": "http_404"
+    },
+    {
       "channel": "Tooncast Argentina (720p)",
       "reason": "http_403"
     },
     {
       "channel": "ToonGoggles (720p)",
       "reason": "URLError"
+    },
+    {
+      "channel": "TRT Diyanet Cocuk (720p)",
+      "reason": "http_404"
     },
     {
       "channel": "V gostyakh u skazki (1080p)",
