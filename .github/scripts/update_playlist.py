@@ -130,7 +130,222 @@ def validate_config(config):
     return playlists
 
 
+const QUARANTINE_FILE = "Unverified-PlayON.m3u";
+
+def check_one_three_pass(item):
+    """Classify a PlayON URL only after three independent probe attempts."""
+    index, entry = item
+    url = stream_url(entry)
+    if not url or not re.match(r"^https?://", url, re.I):
+        return index, "UNCERTAIN", ["missing_or_invalid_url"] * RETRIES, 0, 0
+
+    details = []
+    successes = 0
+    dead_count = 0
+    for attempt in range(RETRIES):
+        try:
+            status, body, _ = fetch(url, {"Range": "bytes=0-65535"})
+            if not 200 <= status < 300:
+                detail = f"http_{status}"
+                dead = status in (404, 410)
+                ok = False
+            elif not body:
+                detail, dead, ok = "empty_response", False, False
+            elif body.lstrip().startswith(b"#EXTM3U"):
+                ok, detail = check_hls_child(url, body)
+                dead = False
+            else:
+                ok, detail, dead = True, "ok", False
+        except urllib.error.HTTPError as exc:
+            detail = f"http_{exc.code}"
+            dead = exc.code in (404, 410)
+            ok = False
+        except Exception as exc:
+            detail = type(exc).__name__
+            dead = False
+            ok = False
+
+        details.append(detail)
+        if ok:
+            successes += 1
+        if dead:
+            dead_count += 1
+        if attempt + 1 < RETRIES:
+            time.sleep(0.35)
+
+    if successes == 3:
+        tier = "STRONG"
+    elif successes == 2:
+        tier = "MEDIUM"
+    elif successes == 1:
+        tier = "WEAK"
+    elif dead_count == RETRIES:
+        tier = "DEAD"
+    else:
+        tier = "UNCERTAIN"
+    return index, tier, details, successes, dead_count
+
+
+def process_playon_source(item):
+    """Keep only 3/3 and 2/3 sources active; retry quarantine entries every run."""
+    name = item.get("name") or item["output_file"]
+    source_url = item["source_url"]
+    output_file = item["output_file"]
+    report_file = item["report_file"]
+
+    raw = b""
+    status = 0
+    source_error = "unknown"
+    for attempt in range(5):
+        try:
+            status, raw, _ = fetch(source_url)
+            if 200 <= status < 300 and raw:
+                break
+            source_error = f"HTTP {status}"
+        except urllib.error.HTTPError as exc:
+            source_error = f"HTTP {exc.code}"
+            if exc.code not in (408, 425, 429, 500, 502, 503, 504):
+                break
+        except Exception as exc:
+            source_error = f"{type(exc).__name__}: {exc}"
+        if attempt < 4:
+            time.sleep(min(2 ** attempt, 12))
+    if not 200 <= status < 300 or not raw:
+        raise RuntimeError(
+            f"Could not download PlayON source {source_url} after 5 attempts ({source_error})"
+        )
+
+    source_text = raw.decode("utf-8-sig", errors="replace")
+    header, entries = parse_playlist(source_text)
+    if not entries:
+        raise RuntimeError(f"PlayON source contains no EXTINF entries: {source_url}")
+
+    # Recheck last run's quarantine alongside the current Active list.
+    # This prevents uncertain sources from being lost permanently.
+    if os.path.exists(QUARANTINE_FILE):
+        with open(QUARANTINE_FILE, "r", encoding="utf-8-sig", errors="replace") as f:
+            _, quarantined_previous = parse_playlist(f.read())
+        known = {stream_url(entry) for entry in entries if stream_url(entry)}
+        for entry in quarantined_previous:
+            url = stream_url(entry)
+            if url and url not in known:
+                entries.append(entry)
+                known.add(url)
+
+    if not entries:
+        raise RuntimeError("No PlayON entries available for validation.")
+
+    results = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = [pool.submit(check_one_three_pass, pair) for pair in enumerate(entries)]
+        for future in concurrent.futures.as_completed(futures):
+            idx, tier, details, successes, dead_count = future.result()
+            results[idx] = {
+                "tier": tier, "details": details,
+                "successes": successes, "dead_count": dead_count
+            }
+
+    active_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] in ("STRONG", "MEDIUM")
+    ]
+    quarantine_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] in ("WEAK", "UNCERTAIN")
+    ]
+    dead_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] == "DEAD"
+    ]
+
+    # Refuse to replace either list if the active result looks implausibly small.
+    minimum_active = max(1, int(len(entries) * 0.05))
+    if len(active_entries) == 0 or len(active_entries) < minimum_active:
+        raise RuntimeError(
+            f"Safety stop for {output_file}: only {len(active_entries)}/{len(entries)} "
+            "sources passed Strong/Medium. Existing Active and Unverified playlists were not replaced."
+        )
+
+    active_output = header.rstrip() + "\n"
+    for entry in active_entries:
+        active_output += "\n".join(entry).rstrip() + "\n"
+
+    quarantine_output = header.rstrip() + "\n"
+    for i, entry in enumerate(entries):
+        if results[i]["tier"] not in ("WEAK", "UNCERTAIN"):
+            continue
+        item_result = results[i]
+        reason = ";".join(item_result["details"]).replace("\r", " ").replace("\n", " ")[:240]
+        annotated = list(entry)
+        ext_index = next((j for j, line in enumerate(annotated)
+                          if line.lstrip().startswith("#EXTINF")), None)
+        if ext_index is not None:
+            annotated.insert(
+                ext_index + 1,
+                f"#PLAYON-STATUS:{item_result['tier']}|success={item_result['successes']}/3|reason={reason}"
+            )
+        quarantine_output += "\n".join(annotated).rstrip() + "\n"
+
+    with open(output_file, "w", encoding="utf-8", newline="\n") as f:
+        f.write(active_output)
+    with open(QUARANTINE_FILE, "w", encoding="utf-8", newline="\n") as f:
+        f.write(quarantine_output)
+
+    tier_counts = {
+        tier: sum(1 for result in results.values() if result["tier"] == tier)
+        for tier in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")
+    }
+    def sample_for(indices):
+        samples = []
+        for i in indices[:100]:
+            channel = next((line.rsplit(",", 1)[-1] for line in entries[i]
+                            if line.startswith("#EXTINF")), "Unknown")
+            samples.append({
+                "channel": channel,
+                "tier": results[i]["tier"],
+                "successes": results[i]["successes"],
+                "details": results[i]["details"]
+            })
+        return samples
+
+    report = {
+        "name": name,
+        "checked_at_utc": datetime.now(timezone.utc).isoformat(),
+        "source": source_url,
+        "output": output_file,
+        "unverified_output": QUARANTINE_FILE,
+        "total_checked": len(entries),
+        "active": len(active_entries),
+        "unverified": len(quarantine_entries),
+        "dead_removed": len(dead_entries),
+        "tier_counts": tier_counts,
+        "workers": WORKERS,
+        "probe_attempts_per_source": RETRIES,
+        "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+        "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+        "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+        "unverified_samples": sample_for([
+            i for i in range(len(entries))
+            if results[i]["tier"] in ("WEAK", "UNCERTAIN")
+        ]),
+        "dead_samples": sample_for([
+            i for i in range(len(entries)) if results[i]["tier"] == "DEAD"
+        ]),
+        "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+    }
+    with open(report_file, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+
+    print(
+        f"{name}: checked {len(entries)}; Active {len(active_entries)}, "
+        f"Unverified {len(quarantine_entries)}, Dead removed {len(dead_entries)}."
+    )
+    return [output_file, QUARANTINE_FILE, report_file]
+
 def process_source(item):
+    if item.get("output_file") == "Active-PlayON.m3u":
+        return process_playon_source(item)
+
     name = item.get("name") or item["output_file"]
     source_url = item["source_url"]
     output_file = item["output_file"]
