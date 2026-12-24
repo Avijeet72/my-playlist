@@ -1,11 +1,11 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-23T20:46:01.294373+00:00",
+  "checked_at_utc": "2026-12-24T01:34:25.530257+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 490,
-  "unavailable": 24,
+  "active": 489,
+  "unavailable": 25,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -30,23 +30,15 @@
       "reason": "http_502"
     },
     {
-      "channel": "ABC News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ABN Andhra Jyoti",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ANB News",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
     {
-      "channel": "Channel WIN",
+      "channel": "Bharat24",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Chhaya Chitram Telugu",
       "reason": "http_404"
     },
     {
@@ -54,11 +46,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "DY 365",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Goldmines",
+      "channel": "Drishya TV",
       "reason": "http_404"
     },
     {
@@ -66,7 +54,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "India Daily Live",
+      "channel": "Kasargod Vision",
       "reason": "http_404"
     },
     {
@@ -74,7 +62,19 @@
       "reason": "http_404"
     },
     {
+      "channel": "Mei Alai TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Movie Punjab",
+      "reason": "http_404"
+    },
+    {
       "channel": "Namdhari TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Nattuvartha",
       "reason": "http_404"
     },
     {
@@ -82,11 +82,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "R Plus Gold",
+      "channel": "Sonar Bangla",
       "reason": "http_404"
     },
     {
-      "channel": "Sadvidya TV",
+      "channel": "Soneri Cinema",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Spondon",
       "reason": "http_404"
     },
     {

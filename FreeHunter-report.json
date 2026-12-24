@@ -1,11 +1,11 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-23T20:46:55.865473+00:00",
+  "checked_at_utc": "2026-12-24T01:35:27.342142+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 140,
-  "unavailable": 51,
+  "active": 136,
+  "unavailable": 55,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -28,6 +28,10 @@
     {
       "channel": "Box Kids TV (720p)",
       "reason": "URLError"
+    },
+    {
+      "channel": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
+      "reason": "http_403"
     },
     {
       "channel": "Cartoon Network Asia Thailand",
@@ -71,19 +75,19 @@
     },
     {
       "channel": "God Stands Kids Club TV",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Arabic",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Chinese",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "God Stands Kids Club TV Urdu",
-      "reason": "empty_response"
+      "reason": "URLError"
     },
     {
       "channel": "Gulli Girl (720p)",
@@ -96,6 +100,10 @@
     {
       "channel": "IRIB Omid",
       "reason": "URLError"
+    },
+    {
+      "channel": "JimJam Europe (720p)",
+      "reason": "http_403"
     },
     {
       "channel": "Kapitan Fantastika (1080p)",
@@ -119,6 +127,10 @@
     },
     {
       "channel": "Nick Jr. (Russia) (576p)",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Nick Jr. (United States) (720p)",
       "reason": "http_403"
     },
     {
@@ -188,6 +200,10 @@
     {
       "channel": "Teletoon+ HD (1080i)",
       "reason": "URLError"
+    },
+    {
+      "channel": "Tom And Jerry (720p) [Not 24/7]",
+      "reason": "http_404"
     },
     {
       "channel": "Tooncast Argentina (720p)",

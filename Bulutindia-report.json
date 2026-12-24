@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-23T20:51:25.352894+00:00",
+  "checked_at_utc": "2026-12-24T01:40:35.853349+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 702,
-  "unavailable": 70,
+  "active": 697,
+  "unavailable": 75,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -34,6 +34,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Argus News",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
@@ -43,6 +47,10 @@
     },
     {
       "channel": "CCV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Chhaya Chitram Telugu",
       "reason": "http_404"
     },
     {
@@ -74,10 +82,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "GoodNews TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Gujarat First",
       "reason": "http_404"
     },
@@ -99,11 +103,19 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
+    },
+    {
+      "channel": "Mei Alai TV",
+      "reason": "URLError"
     },
     {
       "channel": "Mojo TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Movie Punjab",
+      "reason": "http_404"
     },
     {
       "channel": "Movies Now (360p)",
@@ -114,7 +126,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "News 24",
+      "channel": "Namma Bangalore",
       "reason": "http_404"
     },
     {
@@ -154,10 +166,6 @@
       "reason": "http_401"
     },
     {
-      "channel": "Rozana Spokesman",
-      "reason": "http_404"
-    },
-    {
       "channel": "Saang",
       "reason": "http_404"
     },
@@ -190,12 +198,16 @@
       "reason": "http_403"
     },
     {
-      "channel": "Steelbird Music",
+      "channel": "Sonar Bangla",
       "reason": "http_404"
     },
     {
-      "channel": "Sun Surya",
-      "reason": "http_403"
+      "channel": "Soneri Cinema",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Steelbird Music",
+      "reason": "http_404"
     },
     {
       "channel": "Swadesh News",
@@ -220,10 +232,6 @@
     {
       "channel": "Vissa TV",
       "reason": "http_403"
-    },
-    {
-      "channel": "Vistaar News",
-      "reason": "http_404"
     },
     {
       "channel": "Zainabia Channel",
@@ -262,6 +270,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "The Bonus",
+      "reason": "http_404"
+    },
+    {
       "channel": "AJ Net News",
       "reason": "http_404"
     },
@@ -270,8 +282,12 @@
       "reason": "http_404"
     },
     {
+      "channel": "Drishya TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Periyar Vision",
-      "reason": "http_503"
+      "reason": "http_403"
     },
     {
       "channel": "Thanima",
@@ -279,6 +295,10 @@
     },
     {
       "channel": "CC NET",
+      "reason": "http_404"
+    },
+    {
+      "channel": "IN 24 News",
       "reason": "http_404"
     },
     {

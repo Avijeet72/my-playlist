@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-23T20:44:38.422250+00:00",
+  "checked_at_utc": "2026-12-24T01:32:46.737807+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 743,
-  "unavailable": 58,
+  "active": 745,
+  "unavailable": 56,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -15,6 +15,10 @@
     },
     {
       "channel": "Balurghat TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Bangla+ HD",
       "reason": "http_404"
     },
     {
@@ -31,6 +35,10 @@
     },
     {
       "channel": "Sananda TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sonar Bangla",
       "reason": "http_404"
     },
     {
@@ -66,14 +74,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "India Daily Live",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TNP News",
-      "reason": "http_404"
-    },
-    {
       "channel": "Star Movies Select",
       "reason": "http_403"
     },
@@ -102,10 +102,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
-    },
-    {
       "channel": "Vintage Radio Tv",
       "reason": "http_404"
     },
@@ -120,10 +116,6 @@
     {
       "channel": "Trace Latina",
       "reason": "http_403"
-    },
-    {
-      "channel": "Latin Zone TV",
-      "reason": "http_404"
     },
     {
       "channel": "Teleritmo",
@@ -152,6 +144,10 @@
     {
       "channel": "Generations TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "70-80 TV",
+      "reason": "URLError"
     },
     {
       "channel": "Rouge TV",
@@ -208,10 +204,6 @@
     {
       "channel": "Finest TV",
       "reason": "URLError"
-    },
-    {
-      "channel": "Number 1 TV",
-      "reason": "http_404"
     },
     {
       "channel": "Trace Naija",

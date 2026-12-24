@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-23T20:49:01.684346+00:00",
+  "checked_at_utc": "2026-12-24T01:37:53.624273+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 913,
-  "unavailable": 138,
+  "active": 914,
+  "unavailable": 137,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -19,7 +19,7 @@
     },
     {
       "channel": "ATN Bangla UK",
-      "reason": "http_404"
+      "reason": "http_500"
     },
     {
       "channel": "Bangla TV",
@@ -70,10 +70,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Nagorik HD",
-      "reason": "URLError"
-    },
-    {
       "channel": "NTV HD",
       "reason": "http_403"
     },
@@ -83,6 +79,10 @@
     },
     {
       "channel": "Sananda TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sonar Bangla",
       "reason": "http_404"
     },
     {
@@ -96,10 +96,6 @@
     {
       "channel": "Desh Bangla Tv",
       "reason": "http_404"
-    },
-    {
-      "channel": "Somoy News",
-      "reason": "URLError"
     },
     {
       "channel": "DBC News HD",
@@ -163,6 +159,10 @@
     },
     {
       "channel": "Hindi Movie Classic 24",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Pocket Films",
       "reason": "http_403"
     },
     {
@@ -238,6 +238,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "NACTV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Animal Planet",
       "reason": "http_404"
     },
@@ -278,8 +282,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
+      "channel": "Music Information Channel",
+      "reason": "http_404"
     },
     {
       "channel": "Vintage Radio Tv",
@@ -304,14 +308,6 @@
     {
       "channel": "Mi Musica Reggaeton",
       "reason": "URLError"
-    },
-    {
-      "channel": "Latin Zone TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Metaleitor TV",
-      "reason": "http_404"
     },
     {
       "channel": "Mi Musica Romantica",
@@ -340,6 +336,10 @@
     {
       "channel": "Generations TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "70-80 TV",
+      "reason": "URLError"
     },
     {
       "channel": "Rouge TV",
@@ -406,8 +406,8 @@
       "reason": "URLError"
     },
     {
-      "channel": "Number 1 TV",
-      "reason": "http_404"
+      "channel": "Trace Naija",
+      "reason": "http_403"
     }
   ]
 }

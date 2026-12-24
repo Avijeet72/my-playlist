@@ -1,6 +1,6 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-23T20:43:03.546262+00:00",
+  "checked_at_utc": "2026-12-24T01:30:57.380126+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
@@ -10,19 +10,19 @@
   "retry_attempts": 3,
   "unavailable_samples": [
     {
+      "channel": "Arputhar Yesu TV (720p)",
+      "reason": "URLError"
+    },
+    {
       "channel": "KTV Bangla (720p)",
       "reason": "http_404"
     },
     {
       "channel": "MediBizTV (720p)",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     },
     {
       "channel": "Namdhari (404p) [Not 24/7]",
-      "reason": "http_404"
-    },
-    {
-      "channel": "R Plus (768p)",
       "reason": "http_404"
     },
     {
@@ -46,12 +46,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Sony KAL Hindi (1080p)",
-      "reason": "http_416"
-    },
-    {
       "channel": "ATN Bangla UK (576p)",
       "reason": "http_404"
+    },
+    {
+      "channel": "OM TV (576p)",
+      "reason": "http_403"
     },
     {
       "channel": "Asianet HD (720p)",
@@ -62,6 +62,10 @@
       "reason": "http_502"
     },
     {
+      "channel": "Mei Alai TV (576p)",
+      "reason": "URLError"
+    },
+    {
       "channel": "9 Plus News (1080p)",
       "reason": "http_404"
     },
@@ -70,15 +74,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "News Tamil 24x7 (576p)",
+      "channel": "Friends TV (1080p)",
       "reason": "http_404"
     },
     {
       "channel": "Pradesh24 Gujarati (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Rupasi Bangla (720p)",
       "reason": "http_404"
     }
   ]
