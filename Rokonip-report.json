@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-24T16:39:15.825196+00:00",
+  "checked_at_utc": "2026-12-24T19:54:00.436419+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 912,
-  "unavailable": 139,
+  "active": 908,
+  "unavailable": 143,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -46,6 +46,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Deepto TV HD",
+      "reason": "http_404"
+    },
+    {
       "channel": "Desh TV",
       "reason": "http_403"
     },
@@ -56,6 +60,10 @@
     {
       "channel": "Jalsha Bangla BD",
       "reason": "TimeoutError"
+    },
+    {
+      "channel": "Khushboo Bangla",
+      "reason": "http_404"
     },
     {
       "channel": "Maasranga HD",
@@ -134,16 +142,16 @@
       "reason": "http_403"
     },
     {
-      "channel": "100% News",
-      "reason": "http_404"
-    },
-    {
       "channel": "OAN",
       "reason": "http_403"
     },
     {
       "channel": "&TV HD",
       "reason": "http_403"
+    },
+    {
+      "channel": "The Q TV",
+      "reason": "http_404"
     },
     {
       "channel": "Zee TV",
@@ -180,10 +188,6 @@
     {
       "channel": "9X Tashan",
       "reason": "http_403"
-    },
-    {
-      "channel": "Tunes 6",
-      "reason": "http_404"
     },
     {
       "channel": "MKN News",
@@ -294,12 +298,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Music Information Channel",
+      "channel": "Play TV",
       "reason": "http_404"
     },
     {
-      "channel": "Play TV",
-      "reason": "http_404"
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
     },
     {
       "channel": "XITE",
@@ -308,6 +312,14 @@
     {
       "channel": "XITE Hits",
       "reason": "http_403"
+    },
+    {
+      "channel": "HTV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Claro Musica TV",
+      "reason": "URLError"
     },
     {
       "channel": "Trace Brazuca",
@@ -343,6 +355,10 @@
     },
     {
       "channel": "Muz TV Uzbekistan",
+      "reason": "http_404"
+    },
+    {
+      "channel": "VIVA Russia",
       "reason": "http_404"
     },
     {
@@ -392,22 +408,6 @@
     {
       "channel": "Trace Urban Southern Africa",
       "reason": "http_403"
-    },
-    {
-      "channel": "Trace Vanilla Islands",
-      "reason": "http_403"
-    },
-    {
-      "channel": "TVM 3",
-      "reason": "http_302"
-    },
-    {
-      "channel": "TVM3",
-      "reason": "http_302"
-    },
-    {
-      "channel": "Arabica TV",
-      "reason": "http_500"
     }
   ]
 }

@@ -1,17 +1,25 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-24T16:32:24.696226+00:00",
+  "checked_at_utc": "2026-12-24T19:47:54.522244+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 583,
-  "unavailable": 11,
+  "active": 579,
+  "unavailable": 15,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "MediBizTV (720p)",
+      "channel": "GTC News (1080p)",
       "reason": "http_404"
+    },
+    {
+      "channel": "Kannur Vision (1080p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "MediBizTV (720p)",
+      "reason": "TimeoutError"
     },
     {
       "channel": "Steelbird Music (720p) [Not 24/7]",
@@ -30,7 +38,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Aaj Ki Khabar (1080p)",
+      "channel": "Sony KAL Hindi (1080p)",
+      "reason": "http_416"
+    },
+    {
+      "channel": "MKN Marathi (576p)",
       "reason": "http_404"
     },
     {
@@ -38,11 +50,15 @@
       "reason": "http_404"
     },
     {
+      "channel": "Hosanna TV Hindi",
+      "reason": "http_404"
+    },
+    {
       "channel": "9X Jalwa (1080p)",
       "reason": "http_502"
     },
     {
-      "channel": "All Time Movies (576p)",
+      "channel": "Live Times (720p)",
       "reason": "http_404"
     },
     {

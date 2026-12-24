@@ -1,33 +1,25 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-24T16:34:13.326160+00:00",
+  "checked_at_utc": "2026-12-24T19:49:31.831543+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 742,
-  "unavailable": 59,
+  "active": 738,
+  "unavailable": 63,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "Ananda TV HD",
-      "reason": "http_500"
-    },
     {
       "channel": "Balurghat TV",
       "reason": "http_404"
     },
     {
-      "channel": "Bangla+ HD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Channel S",
-      "reason": "http_500"
-    },
-    {
       "channel": "Colors Bangla Cinema",
       "reason": "http_403"
+    },
+    {
+      "channel": "Deepto TV HD",
+      "reason": "http_404"
     },
     {
       "channel": "Jalsha Bangla BD",
@@ -38,12 +30,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Matribhumi TV",
+      "channel": "Khushboo Bangla",
       "reason": "http_404"
     },
     {
-      "channel": "Music Bangla",
-      "reason": "http_500"
+      "channel": "Matribhumi TV",
+      "reason": "http_404"
     },
     {
       "channel": "Sananda TV",
@@ -55,6 +47,10 @@
     },
     {
       "channel": "Desh Bangla Tv",
+      "reason": "http_404"
+    },
+    {
+      "channel": "KTV Bangla",
       "reason": "http_404"
     },
     {
@@ -78,7 +74,15 @@
       "reason": "http_400"
     },
     {
+      "channel": "Bharat Express",
+      "reason": "http_404"
+    },
+    {
       "channel": "MKN News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TV7 National",
       "reason": "http_404"
     },
     {
@@ -122,11 +126,23 @@
       "reason": "http_403"
     },
     {
+      "channel": "HTV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Claro Musica TV",
+      "reason": "URLError"
+    },
+    {
       "channel": "Trace Brazuca",
       "reason": "http_403"
     },
     {
       "channel": "Trace Latina",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Metaleitor TV",
       "reason": "http_403"
     },
     {
@@ -150,6 +166,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "VIVA Russia",
+      "reason": "http_404"
+    },
+    {
       "channel": "Radio Norba TV",
       "reason": "http_404"
     },
@@ -160,10 +180,6 @@
     {
       "channel": "Rouge TV",
       "reason": "http_302"
-    },
-    {
-      "channel": "Stereo 5 TV",
-      "reason": "http_404"
     },
     {
       "channel": "Trace Caribbean",
@@ -243,7 +259,7 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     }
   ]
 }

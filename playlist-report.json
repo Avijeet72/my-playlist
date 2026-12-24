@@ -1,29 +1,108 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-24T16:31:06.625731+00:00",
+  "checked_at_utc": "2026-12-24T19:46:50.366883+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
-  "total": 721,
-  "active": 717,
-  "unavailable": 4,
-  "workers": 20,
-  "retry_attempts": 3,
-  "unavailable_samples": [
+  "unverified_output": "Unverified-PlayON.m3u",
+  "total_checked": 717,
+  "active": 709,
+  "unverified": 8,
+  "dead_removed": 0,
+  "tier_counts": {
+    "STRONG": 682,
+    "MEDIUM": 27,
+    "WEAK": 7,
+    "UNCERTAIN": 1,
+    "DEAD": 0
+  },
+  "workers": 40,
+  "timeout_seconds_per_request": 6,
+  "probe_attempts_per_source": 3,
+  "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+  "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+  "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+  "unverified_samples": [
     {
-      "channel": "Marquee Sports Network",
-      "reason": "http_404"
+      "channel": "NTV Europe",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_500",
+        "http_500",
+        "ok"
+      ]
     },
     {
-      "channel": "News 21 KB",
-      "reason": "http_404"
+      "channel": "ABC News KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "http_404",
+        "ok"
+      ]
     },
     {
-      "channel": "Tabbar Hits KB",
-      "reason": "http_404"
+      "channel": "Kannur Vision KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
     },
     {
-      "channel": "NewStar KB",
-      "reason": "http_404"
+      "channel": "Sristi TV KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "http_404",
+        "ok"
+      ]
+    },
+    {
+      "channel": "Top News Marathi KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "ok",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "BHI Channel KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "ok",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "Darshan 24 KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "ok",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "Velicham TV KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "ok",
+        "http_404",
+        "http_404"
+      ]
     }
-  ]
+  ],
+  "dead_samples": [],
+  "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
 }

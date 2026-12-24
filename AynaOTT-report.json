@@ -1,11 +1,11 @@
 {
   "name": "AynaOTT",
-  "checked_at_utc": "2026-12-24T16:44:00.341690+00:00",
+  "checked_at_utc": "2026-12-24T19:59:07.474853+00:00",
   "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/a7c515004196ee3c9fb890d1cb6d3fe1915ab6c3/aynaott.m3u",
   "output": "AynaOTT-active.m3u",
   "total": 235,
-  "active": 127,
-  "unavailable": 108,
+  "active": 128,
+  "unavailable": 107,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -66,6 +66,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Bharat Samachar",
+      "reason": "http_404"
+    },
+    {
       "channel": "CBS TV",
       "reason": "http_403"
     },
@@ -84,10 +88,6 @@
     {
       "channel": "LIFE TIME",
       "reason": "http_403"
-    },
-    {
-      "channel": "News 1 India",
-      "reason": "http_404"
     },
     {
       "channel": "News India 24x7",
@@ -198,10 +198,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Khushboo",
-      "reason": "http_404"
-    },
-    {
       "channel": "Network 10",
       "reason": "http_404"
     },
@@ -215,10 +211,6 @@
     },
     {
       "channel": "Republic Bangla",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sangeet Bangla",
       "reason": "http_404"
     },
     {
@@ -239,6 +231,10 @@
     },
     {
       "channel": "9x Jhakaas",
+      "reason": "http_404"
+    },
+    {
+      "channel": "9X Tashan",
       "reason": "http_404"
     },
     {
@@ -270,15 +266,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Dangal 2",
-      "reason": "http_404"
-    },
-    {
       "channel": "Dhamaal",
       "reason": "URLError"
     },
     {
-      "channel": "Dhinchaak",
+      "channel": "Goldmines Movies",
       "reason": "http_404"
     },
     {
@@ -291,6 +283,10 @@
     },
     {
       "channel": "Manoranjan Movies",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Manoranjan TV",
       "reason": "http_404"
     },
     {
@@ -307,10 +303,6 @@
     },
     {
       "channel": "Shemaroo TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TheQ",
       "reason": "http_404"
     },
     {
@@ -398,6 +390,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Kids TV",
+      "reason": "http_503"
+    },
+    {
       "channel": "SKY CINEMA ANIMATION",
       "reason": "http_403"
     },
@@ -407,6 +403,10 @@
     },
     {
       "channel": "Channel Win",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Eman Channel",
       "reason": "http_404"
     }
   ]

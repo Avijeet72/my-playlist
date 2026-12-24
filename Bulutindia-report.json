@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-24T16:41:54.145241+00:00",
+  "checked_at_utc": "2026-12-24T19:56:58.562447+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 708,
-  "unavailable": 64,
+  "active": 706,
+  "unavailable": 66,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -20,10 +20,6 @@
     {
       "channel": "9X Jhakaas",
       "reason": "http_502"
-    },
-    {
-      "channel": "9X Tashan",
-      "reason": "http_403"
     },
     {
       "channel": "9XM",
@@ -47,10 +43,6 @@
     },
     {
       "channel": "DD Arun Prabha",
-      "reason": "http_404"
-    },
-    {
-      "channel": "DD Kashir",
       "reason": "http_404"
     },
     {
@@ -78,7 +70,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Gujarat First",
+      "channel": "GTC News",
       "reason": "http_404"
     },
     {
@@ -99,7 +91,7 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Mojo TV",
@@ -136,6 +128,10 @@
     {
       "channel": "Pocket Films",
       "reason": "http_403"
+    },
+    {
+      "channel": "Prameya News7",
+      "reason": "http_404"
     },
     {
       "channel": "RDX Goa",
@@ -182,10 +178,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Suriyan TV",
-      "reason": "http_503"
-    },
-    {
       "channel": "Swadesh News",
       "reason": "http_403"
     },
@@ -200,6 +192,14 @@
     {
       "channel": "Travelxp",
       "reason": "http_503"
+    },
+    {
+      "channel": "Tunes 6",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TV45",
+      "reason": "http_404"
     },
     {
       "channel": "VCV",
@@ -242,8 +242,20 @@
       "reason": "http_404"
     },
     {
+      "channel": "Kannur Vision",
+      "reason": "URLError"
+    },
+    {
+      "channel": "AJ Net News",
+      "reason": "URLError"
+    },
+    {
       "channel": "N Vision",
       "reason": "http_404"
+    },
+    {
+      "channel": "Periyar Vision",
+      "reason": "http_503"
     },
     {
       "channel": "Thanima",
@@ -251,10 +263,6 @@
     },
     {
       "channel": "CC NET",
-      "reason": "http_404"
-    },
-    {
-      "channel": "NewStar",
       "reason": "http_404"
     },
     {
