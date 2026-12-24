@@ -1,30 +1,30 @@
 # Bangladesh + India Unclassified Entry Audit
 
-- Generated UTC: 2026-12-24T12:37:32.446274+00:00
-- Unclassified entries: 3149
-- Unique normalized channel names: 1734
-- Names with review-only country clues: 357
+- Generated UTC: 2026-12-24T17:46:34.085688+00:00
+- Unclassified entries: 3241
+- Unique normalized channel names: 1750
+- Names with review-only country clues: 355
 
 ## Review candidates (not automatically classified)
 These clues only help manual review; they do not establish country.
 - **Sana Plus (1080p)** — 5 entries; groups: Music, India, Other; clues: stream hostname uses .in domain
 - **Times Now Navbharat HD (1080p)** — 5 entries; groups: News, India; clues: stream hostname uses .in domain
 - **ABP Ganga (1080p)** — 4 entries; groups: Uncategorized, India, News; clues: stream hostname uses .in domain
+- **BBC News** — 4 entries; groups: News, International News; clues: stream hostname uses .in domain
+- **Bloomberg TV** — 4 entries; groups: News, International News; clues: stream hostname uses .in domain
+- **India Today** — 4 entries; groups: News, India; clues: stream hostname uses .in domain
 - **Mahaa Max (1080p)** — 4 entries; groups: Entertainment, Other; clues: stream hostname uses .in domain
 - **News 21** — 4 entries; groups: India, Bangla, News; clues: stream hostname uses .in domain
 - **Rongeen TV (720p)** — 4 entries; groups: Undefined, Bangla, General; clues: stream hostname uses .in domain
 - **24 News (396p)** — 3 entries; groups: Uncategorized, News; clues: stream hostname uses .in domain
 - **7S Music (576p)** — 3 entries; groups: Music; clues: stream hostname uses .in domain
 - **9X Jhakaas (1080p)** — 3 entries; groups: Uncategorized, Music; clues: stream hostname uses .in domain
-- **Aaj Ki Khabar (1080p)** — 3 entries; groups: News, India; clues: stream hostname uses .in domain
 - **Aaryaa TV (1080p)** — 3 entries; groups: Uncategorized, India, Music; clues: stream hostname uses .in domain
 - **Apna Punjab TV (India) (576p)** — 3 entries; groups: General, India; clues: stream hostname uses .in domain
-- **BBC News** — 3 entries; groups: News, International News; clues: stream hostname uses .in domain
 - **Bhakti Sagar (576p)** — 3 entries; groups: Religious, Other; clues: stream hostname uses .in domain
 - **Bharat Express (576p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **Bharat Samachar (576p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **Big TV 24x7 (1080p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
-- **Bloomberg TV** — 3 entries; groups: News, International News; clues: stream hostname uses .in domain
 - **BRK News (720p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **CVR Health (576p)** — 3 entries; groups: Lifestyle, Other; clues: stream hostname uses .in domain
 - **Darshan 24 (576p)** — 3 entries; groups: Religious, News; clues: stream hostname uses .in domain
@@ -37,7 +37,6 @@ These clues only help manual review; they do not establish country.
 - **Gyandarshan HD (576p)** — 3 entries; groups: Education, Other; clues: stream hostname uses .in domain
 - **HNN 24x7 (576p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **India Daily Live (1080p)** — 3 entries; groups: News, India; clues: stream hostname uses .in domain
-- **India Today (1080p)** — 3 entries; groups: India, News; clues: stream hostname uses .in domain
 - **Jaihind TV (396p)** — 3 entries; groups: Entertainment; clues: stream hostname uses .in domain
 - **Janam TV (576p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **Kairali We (576p)** — 3 entries; groups: Movies; clues: stream hostname uses .in domain
@@ -55,6 +54,7 @@ These clues only help manual review; they do not establish country.
 - **Sadhna Plus News (720p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **Sai TV (576p)** — 3 entries; groups: Undefined, Religious; clues: stream hostname uses .in domain
 - **Shubhsandesh TV (720p) [Not 24/7]** — 3 entries; groups: Religious; clues: stream hostname uses .in domain
+- **Taaza TV (720p)** — 3 entries; groups: Undefined, Hindi, General; clues: stream hostname uses .in domain
 - **Tara TV** — 3 entries; groups: Bangla, News; clues: stream hostname uses .in domain
 - **Thanthi TV (576p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **Ultimate TV (1080p)** — 3 entries; groups: Music, Other; clues: stream hostname uses .in domain
@@ -62,6 +62,7 @@ These clues only help manual review; they do not establish country.
 - **Wild Earth** — 3 entries; groups: Educational, Documentary; clues: stream hostname uses .in domain
 - **10 TV (720p)** — 2 entries; groups: Uncategorized, News; clues: stream hostname uses .in domain
 - **Aadinath TV (576p)** — 2 entries; groups: Religious; clues: stream hostname uses .in domain
+- **Aaj ki Khabar** — 2 entries; groups: India; clues: stream hostname uses .in domain
 - **Aaj Tak HD (1080p)** — 2 entries; groups: Uncategorized, News; clues: stream hostname uses .in domain
 - **Aakaash Aath (576p)** — 2 entries; groups: Entertainment; clues: stream hostname uses .in domain
 - **Aaseervatham TV (576p)** — 2 entries; groups: Uncategorized, Religious; clues: stream hostname uses .in domain
@@ -83,6 +84,7 @@ These clues only help manual review; they do not establish country.
 - **Awakening TV (576p)** — 2 entries; groups: Religious; clues: stream hostname uses .in domain
 - **B4U Kadak (576p)** — 2 entries; groups: Movies; clues: stream hostname uses .in domain
 - **BBC Earth** — 2 entries; groups: Educational; clues: stream hostname uses .in domain
+- **Bharat Express** — 2 entries; groups: India; clues: stream hostname uses .in domain
 - **Bharat24 (576p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **BHI Channel** — 2 entries; groups: Bangla, News; clues: stream hostname uses .in domain
 - **BSTV** — 2 entries; groups: Pakistan; clues: stream hostname uses .in domain
@@ -225,7 +227,6 @@ These clues only help manual review; they do not establish country.
 - **Suvarna News (576p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **Swaraj Express SMBC (576p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **Swatantra TV (1080p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
-- **Taaza TV (720p)** — 2 entries; groups: Undefined, General; clues: stream hostname uses .in domain
 - **Tamil Janam (576p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **Tarang Music (720p)** — 2 entries; groups: Music; clues: stream hostname uses .in domain
 - **Tarang TV (720p)** — 2 entries; groups: Entertainment; clues: stream hostname uses .in domain
@@ -256,7 +257,6 @@ These clues only help manual review; they do not establish country.
 - **Argus News (576p)** — 1 entries; groups: News; clues: stream hostname uses .in domain
 - **B4U Movies (576p)** — 1 entries; groups: Movies; clues: stream hostname uses .in domain
 - **Bangla Jago (720p)** — 1 entries; groups: News; clues: stream hostname uses .in domain
-- **Bharat Express** — 1 entries; groups: India; clues: stream hostname uses .in domain
 
 ## Policy
 - No country is assigned from group-title or stream hostname clues alone.

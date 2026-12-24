@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-24T12:37:32.446274+00:00",
-  "unclassified_entry_count": 3149,
-  "unique_normalized_names": 1734,
-  "review_candidates_with_country_clues": 357,
+  "generated_at_utc": "2026-12-24T17:46:34.085688+00:00",
+  "unclassified_entry_count": 3241,
+  "unique_normalized_names": 1750,
+  "review_candidates_with_country_clues": 355,
   "country_assignment_policy": "Review hints only. No country is assigned from group-title or hostname clues.",
   "review_candidates": [
     {
@@ -84,6 +84,84 @@
       "hosts": [
         "d2l4ar6y3mrs4k.cloudfront.net",
         "mumt05.tangotv.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "BBC News",
+      "entry_count": 4,
+      "groups": {
+        "News": 2,
+        "International News": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Bypass 3",
+        "PlayON",
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "019de785-3b7d-74a7-8be1-7bd2335ecb31",
+        "BBCNews.uk"
+      ],
+      "languages": [],
+      "hosts": [
+        "mumbai-edge.smartplaytv.in",
+        "tvsen7.aynaott.com"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "Bloomberg TV",
+      "entry_count": 4,
+      "groups": {
+        "News": 3,
+        "International News": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3b88-7be1-b385-a9648ad6a2cd",
+        "BloombergTV.us"
+      ],
+      "languages": [],
+      "hosts": [
+        "mumbai-edge.smartplaytv.in",
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "India Today",
+      "entry_count": 4,
+      "groups": {
+        "News": 3,
+        "India": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3a43-72bb-8d94-e1309e246905",
+        "IndiaToday.in@SD"
+      ],
+      "languages": [
+        "English"
+      ],
+      "hosts": [
+        "d2lk5u59tns74c.cloudfront.net",
+        "feeds.intoday.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -244,30 +322,6 @@
       ]
     },
     {
-      "name": "Aaj Ki Khabar (1080p)",
-      "entry_count": 3,
-      "groups": {
-        "News": 1,
-        "India": 2
-      },
-      "servers": [
-        "Bypass 3",
-        "Rokonip",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "AajkiKhabar",
-        "AajKiKhabar.in@SD"
-      ],
-      "languages": [],
-      "hosts": [
-        "stream.ottlive.co.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
       "name": "Aaryaa TV (1080p)",
       "entry_count": 3,
       "groups": {
@@ -311,31 +365,6 @@
       ],
       "hosts": [
         "samitaorigin.tangotv.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "BBC News",
-      "entry_count": 3,
-      "groups": {
-        "News": 1,
-        "International News": 2
-      },
-      "servers": [
-        "Bypass 3",
-        "PlayON",
-        "Rokonip"
-      ],
-      "tvg_ids": [
-        "019de785-3b7d-74a7-8be1-7bd2335ecb31",
-        "BBCNews.uk"
-      ],
-      "languages": [],
-      "hosts": [
-        "mumbai-edge.smartplaytv.in",
-        "tvsen7.aynaott.com"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -431,31 +460,6 @@
       ],
       "hosts": [
         "stream.ottlive.co.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "Bloomberg TV",
-      "entry_count": 3,
-      "groups": {
-        "News": 2,
-        "International News": 1
-      },
-      "servers": [
-        "PlayON",
-        "Rokonip",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3b88-7be1-b385-a9648ad6a2cd",
-        "BloombergTV.us"
-      ],
-      "languages": [],
-      "hosts": [
-        "mumbai-edge.smartplaytv.in",
-        "tvsen6.aynaott.com"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -746,31 +750,6 @@
       ],
       "hosts": [
         "indiadaily.ottlive.co.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "India Today (1080p)",
-      "entry_count": 3,
-      "groups": {
-        "India": 1,
-        "News": 2
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3a43-72bb-8d94-e1309e246905",
-        "IndiaToday.in@SD"
-      ],
-      "languages": [
-        "English"
-      ],
-      "hosts": [
-        "d2lk5u59tns74c.cloudfront.net",
-        "feeds.intoday.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -1192,6 +1171,34 @@
       ]
     },
     {
+      "name": "Taaza TV (720p)",
+      "entry_count": 3,
+      "groups": {
+        "Undefined": 1,
+        "Hindi": 1,
+        "General": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "019de785-3b67-7f41-bb8e-f5ad36bb3bcb",
+        "TaazaTV.in@SD"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "hosts": [
+        "live.we2live.in",
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
       "name": "Tara TV",
       "entry_count": 3,
       "groups": {
@@ -1358,6 +1365,27 @@
       ],
       "hosts": [
         "mumt01.tangotv.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "Aaj ki Khabar",
+      "entry_count": 2,
+      "groups": {
+        "India": 2
+      },
+      "servers": [
+        "Bypass 3",
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "AajkiKhabar"
+      ],
+      "languages": [],
+      "hosts": [
+        "stream.ottlive.co.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -1841,6 +1869,27 @@
       "languages": [],
       "hosts": [
         "mumbai-edge.smartplaytv.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "Bharat Express",
+      "entry_count": 2,
+      "groups": {
+        "India": 2
+      },
+      "servers": [
+        "Bypass 3",
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "Bharat Express"
+      ],
+      "languages": [],
+      "hosts": [
+        "stream.ottlive.co.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -5122,30 +5171,6 @@
       ]
     },
     {
-      "name": "Taaza TV (720p)",
-      "entry_count": 2,
-      "groups": {
-        "Undefined": 1,
-        "General": 1
-      },
-      "servers": [
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "TaazaTV.in@SD"
-      ],
-      "languages": [
-        "Hindi"
-      ],
-      "hosts": [
-        "live.we2live.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
       "name": "Tamil Janam (576p)",
       "entry_count": 2,
       "groups": {
@@ -5812,26 +5837,6 @@
       ],
       "hosts": [
         "banglajagotv.livebox.co.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "Bharat Express",
-      "entry_count": 1,
-      "groups": {
-        "India": 1
-      },
-      "servers": [
-        "Rokonip"
-      ],
-      "tvg_ids": [
-        "Bharat Express"
-      ],
-      "languages": [],
-      "hosts": [
-        "stream.ottlive.co.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -6812,26 +6817,6 @@
       ]
     },
     {
-      "name": "Music Bangla",
-      "entry_count": 1,
-      "groups": {
-        "Bangla": 1
-      },
-      "servers": [
-        "Bypass 3"
-      ],
-      "tvg_ids": [
-        "MUSICBANGLA"
-      ],
-      "languages": [],
-      "hosts": [
-        "app24.jagobd.com.bd"
-      ],
-      "review_hints": [
-        "stream hostname uses .bd domain"
-      ]
-    },
-    {
       "name": "Nanaksar Live (720p)",
       "entry_count": 1,
       "groups": {
@@ -7000,28 +6985,6 @@
       ],
       "hosts": [
         "streamlive.livebox.co.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "NewStar (576p)",
-      "entry_count": 1,
-      "groups": {
-        "Entertainment": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "NewStar.in@SD"
-      ],
-      "languages": [
-        "English"
-      ],
-      "hosts": [
-        "live.skystream.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -7238,26 +7201,6 @@
       ],
       "hosts": [
         "stream.onecloudlive.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "Pradesh24 Gujarati (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "News": 1
-      },
-      "servers": [
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "Pradesh24Gujarati.in@SD"
-      ],
-      "languages": [],
-      "hosts": [
-        "stream2.livebox.co.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -7862,6 +7805,26 @@
       ]
     },
     {
+      "name": "TNP News (1080p)",
+      "entry_count": 1,
+      "groups": {
+        "News": 1
+      },
+      "servers": [
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "TNPNews.in@SD"
+      ],
+      "languages": [],
+      "hosts": [
+        "server.thelegitpro.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
       "name": "TV 100 (India) (576p)",
       "entry_count": 1,
       "groups": {
@@ -8122,6 +8085,79 @@
   ],
   "all_unclassified_names": [
     {
+      "name": "PBS Kids",
+      "entry_count": 6,
+      "groups": {
+        "Kids": 6
+      },
+      "servers": [
+        "AynaOTT",
+        "FreeHunter",
+        "PlayON",
+        "Temporary current playlist",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "019de785-3a34-7633-bc80-6c35f6723bca"
+      ],
+      "languages": [
+        "English"
+      ],
+      "hosts": [
+        "2-fss-2.streamhoster.com",
+        "livestream.pbskids.org"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Adventure Earth",
+      "entry_count": 5,
+      "groups": {
+        "English": 3,
+        "Educational": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Bypass 3",
+        "PlayON",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3c27-75af-aecc-b972908c76b3",
+        "Adventure Earth"
+      ],
+      "languages": [],
+      "hosts": [
+        "autentic-adventure-earth-1-eu.rakuten.wurl.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Channel 52",
+      "entry_count": 5,
+      "groups": {
+        "Bangla": 5
+      },
+      "servers": [
+        "AynaOTT",
+        "Bypass 3",
+        "PlayON",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019f9d1e-903a-70f7-b217-aabdbdc97163",
+        "Channel52"
+      ],
+      "languages": [],
+      "hosts": [
+        "str24.l9574.com",
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "COURT TV",
       "entry_count": 5,
       "groups": {
@@ -8149,6 +8185,56 @@
       "review_hints": []
     },
     {
+      "name": "Fox Weather",
+      "entry_count": 5,
+      "groups": {
+        "News": 3,
+        "International News": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Bypass 3",
+        "PlayON",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bfc-77c2-821f-120164b37e37",
+        "FoxWeather.us"
+      ],
+      "languages": [],
+      "hosts": [
+        "247wlive.foxweather.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "MTV",
+      "entry_count": 5,
+      "groups": {
+        "News": 3,
+        "Entertainment": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "019de785-3b9c-7741-ad38-6473e3f02b5d",
+        "MTV.in@SD"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "hosts": [
+        "da86m1sqpm3o0.cloudfront.net",
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "News18 India (1080p)",
       "entry_count": 5,
       "groups": {
@@ -8171,30 +8257,6 @@
       "hosts": [
         "amg01448-samsungin-news18india-samsungin-ad-gx.amagi.tv",
         "n18syndication.akamaized.net"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "PBS Kids",
-      "entry_count": 5,
-      "groups": {
-        "Kids": 5
-      },
-      "servers": [
-        "FreeHunter",
-        "PlayON",
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "019de785-3a34-7633-bc80-6c35f6723bca"
-      ],
-      "languages": [
-        "English"
-      ],
-      "hosts": [
-        "2-fss-2.streamhoster.com",
-        "livestream.pbskids.org"
       ],
       "review_hints": []
     },
@@ -8279,6 +8341,55 @@
       ]
     },
     {
+      "name": "Weather SPY",
+      "entry_count": 5,
+      "groups": {
+        "News": 3,
+        "Weather": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "019de785-3c00-718e-9487-01b8e71feb2d",
+        "WeatherSpy.in@SD"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "hosts": [
+        "jukin-weatherspy-2-in.samsung.wurl.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Wild TV",
+      "entry_count": 5,
+      "groups": {
+        "English": 3,
+        "Educational": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Bypass 3",
+        "PlayON",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3b9e-7f03-a443-6f49d828ee88",
+        "Wild TV"
+      ],
+      "languages": [],
+      "hosts": [
+        "dfhsahpa45kk2.cloudfront.net"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Zee Business (720p)",
       "entry_count": 5,
       "groups": {
@@ -8333,6 +8444,51 @@
       "review_hints": []
     },
     {
+      "name": "3ABN Kids",
+      "entry_count": 4,
+      "groups": {
+        "Kids": 4
+      },
+      "servers": [
+        "AynaOTT",
+        "FreeHunter",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3a2e-7cc6-ae53-9a7700f7b056"
+      ],
+      "languages": [],
+      "hosts": [
+        "3abn.bozztv.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "ABC News",
+      "entry_count": 4,
+      "groups": {
+        "News": 4
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "019de785-3b8a-7550-9145-b7491e246d50"
+      ],
+      "languages": [
+        "English"
+      ],
+      "hosts": [
+        "abc-news-dmd-streams-1.akamaized.net",
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "ABP Ganga (1080p)",
       "entry_count": 4,
       "groups": {
@@ -8362,29 +8518,6 @@
       ]
     },
     {
-      "name": "Adventure Earth",
-      "entry_count": 4,
-      "groups": {
-        "English": 2,
-        "Educational": 2
-      },
-      "servers": [
-        "Bypass 3",
-        "PlayON",
-        "Rokonip",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3c27-75af-aecc-b972908c76b3",
-        "Adventure Earth"
-      ],
-      "languages": [],
-      "hosts": [
-        "autentic-adventure-earth-1-eu.rakuten.wurl.tv"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Artflix Movie Classics",
       "entry_count": 4,
       "groups": {
@@ -8406,6 +8539,58 @@
         "amogonetworx-artflix-1-nl.samsung.wurl.tv"
       ],
       "review_hints": []
+    },
+    {
+      "name": "BBC News",
+      "entry_count": 4,
+      "groups": {
+        "News": 2,
+        "International News": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Bypass 3",
+        "PlayON",
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "019de785-3b7d-74a7-8be1-7bd2335ecb31",
+        "BBCNews.uk"
+      ],
+      "languages": [],
+      "hosts": [
+        "mumbai-edge.smartplaytv.in",
+        "tvsen7.aynaott.com"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "Bloomberg TV",
+      "entry_count": 4,
+      "groups": {
+        "News": 3,
+        "International News": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3b88-7be1-b385-a9648ad6a2cd",
+        "BloombergTV.us"
+      ],
+      "languages": [],
+      "hosts": [
+        "mumbai-edge.smartplaytv.in",
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
     },
     {
       "name": "Brat TV",
@@ -8430,29 +8615,6 @@
         "brat-samsung-us.amagi.tv",
         "d14l10e3k15i6k.cloudfront.net",
         "streams2.sofast.tv"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Channel 52",
-      "entry_count": 4,
-      "groups": {
-        "Bangla": 4
-      },
-      "servers": [
-        "Bypass 3",
-        "PlayON",
-        "Rokonip",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019f9d1e-903a-70f7-b217-aabdbdc97163",
-        "Channel52"
-      ],
-      "languages": [],
-      "hosts": [
-        "str24.l9574.com",
-        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -8532,6 +8694,47 @@
       "review_hints": []
     },
     {
+      "name": "Dios Te Ve Kids",
+      "entry_count": 4,
+      "groups": {
+        "Kids": 4
+      },
+      "servers": [
+        "AynaOTT",
+        "FreeHunter",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3a2a-7029-93bc-c12049a5d8d9"
+      ],
+      "languages": [],
+      "hosts": [
+        "s.emisoras.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Drama 24",
+      "entry_count": 4,
+      "groups": {
+        "Bangla": 4
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019efa45-db24-7232-933d-0105a23669d7"
+      ],
+      "languages": [],
+      "hosts": [
+        "vods2.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Dry Bar Comedy",
       "entry_count": 4,
       "groups": {
@@ -8604,25 +8807,49 @@
       "review_hints": []
     },
     {
-      "name": "Fox Weather",
+      "name": "FIFA+",
       "entry_count": 4,
       "groups": {
-        "News": 2,
-        "International News": 2
+        "Sports": 4
       },
       "servers": [
-        "Bypass 3",
+        "AynaOTT",
         "PlayON",
         "Rokonip",
         "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019de785-3bfc-77c2-821f-120164b37e37",
-        "FoxWeather.us"
+        "019efa45-d8f0-7732-8263-6030073a34fe",
+        "FIFA+"
       ],
       "languages": [],
       "hosts": [
-        "247wlive.foxweather.com"
+        "37b4c228.wurl.com",
+        "4397879b.wurl.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Fox News",
+      "entry_count": 4,
+      "groups": {
+        "News": 3,
+        "International News": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3b94-797d-aeee-9faee1bc9b40",
+        "FoxNews.us"
+      ],
+      "languages": [],
+      "hosts": [
+        "fox-foxnewsnow-vizio.amagi.tv",
+        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -8648,6 +8875,29 @@
       "hosts": [
         "amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv",
         "cdn-apse1-prod.tsv2.amagi.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Golf Channel",
+      "entry_count": 4,
+      "groups": {
+        "Sports": 4
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-39e8-70c1-8c94-9012cb5fe91f",
+        "Golf Channel"
+      ],
+      "languages": [],
+      "hosts": [
+        "45.5.116.228",
+        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -8723,6 +8973,32 @@
       "review_hints": []
     },
     {
+      "name": "India Today",
+      "entry_count": 4,
+      "groups": {
+        "News": 3,
+        "India": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3a43-72bb-8d94-e1309e246905",
+        "IndiaToday.in@SD"
+      ],
+      "languages": [
+        "English"
+      ],
+      "hosts": [
+        "d2lk5u59tns74c.cloudfront.net",
+        "feeds.intoday.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
       "name": "India TV Speed News (1080p)",
       "entry_count": 4,
       "groups": {
@@ -8770,6 +9046,28 @@
       ],
       "hosts": [
         "amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Iqra Bangla",
+      "entry_count": 4,
+      "groups": {
+        "Bangla": 3,
+        "Islamic": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3c08-74f1-942b-3613fd2d61cf"
+      ],
+      "languages": [],
+      "hosts": [
+        "app.ncare.live",
+        "tvsen5.aynaott.com"
       ],
       "review_hints": []
     },
@@ -8915,31 +9213,6 @@
       "review_hints": []
     },
     {
-      "name": "MTV",
-      "entry_count": 4,
-      "groups": {
-        "News": 2,
-        "Entertainment": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "019de785-3b9c-7741-ad38-6473e3f02b5d",
-        "MTV.in@SD"
-      ],
-      "languages": [
-        "Hindi"
-      ],
-      "hosts": [
-        "da86m1sqpm3o0.cloudfront.net",
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "NBC News NOW",
       "entry_count": 4,
       "groups": {
@@ -8989,6 +9262,30 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
+    },
+    {
+      "name": "NFL Network",
+      "entry_count": 4,
+      "groups": {
+        "News": 3,
+        "Sports": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-39ef-748a-9af9-aa3d3f488760",
+        "NFLNetwork.us"
+      ],
+      "languages": [],
+      "hosts": [
+        "ac-009.live.p7s1video.net",
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
     },
     {
       "name": "PTC Music (720p)",
@@ -9063,6 +9360,29 @@
       "review_hints": []
     },
     {
+      "name": "Travel XP",
+      "entry_count": 4,
+      "groups": {
+        "English": 3,
+        "Travel": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3be2-7139-8c0c-8009bd0b8c74",
+        "Travelxp.in@SD"
+      ],
+      "languages": [],
+      "hosts": [
+        "27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "TV9 Bharatvarsh (720p)",
       "entry_count": 4,
       "groups": {
@@ -9088,49 +9408,26 @@
       "review_hints": []
     },
     {
-      "name": "Weather SPY",
-      "entry_count": 4,
-      "groups": {
-        "News": 2,
-        "Weather": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "019de785-3c00-718e-9487-01b8e71feb2d",
-        "WeatherSpy.in@SD"
-      ],
-      "languages": [
-        "Hindi"
-      ],
-      "hosts": [
-        "jukin-weatherspy-2-in.samsung.wurl.tv"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Wild TV",
+      "name": "World War TV",
       "entry_count": 4,
       "groups": {
         "English": 2,
-        "Educational": 2
+        "International": 2
       },
       "servers": [
+        "AynaOTT",
         "Bypass 3",
         "PlayON",
-        "Rokonip",
-        "Temporary current playlist"
+        "Rokonip"
       ],
       "tvg_ids": [
-        "019de785-3b9e-7f03-a443-6f49d828ee88",
-        "Wild TV"
+        "019de785-3bf0-7393-9a87-366242140422",
+        "World War TV"
       ],
       "languages": [],
       "hosts": [
-        "dfhsahpa45kk2.cloudfront.net"
+        "aenetworks-worldwartv-rakuten.amagi.tv",
+        "amg00841-aenetworksukane-worldwartv-samsunguk-fiod1.amagi.tv"
       ],
       "review_hints": []
     },
@@ -9182,26 +9479,6 @@
       ]
     },
     {
-      "name": "3ABN Kids",
-      "entry_count": 3,
-      "groups": {
-        "Kids": 3
-      },
-      "servers": [
-        "FreeHunter",
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3a2e-7cc6-ae53-9a7700f7b056"
-      ],
-      "languages": [],
-      "hosts": [
-        "3abn.bozztv.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "7S Music (576p)",
       "entry_count": 3,
       "groups": {
@@ -9251,28 +9528,30 @@
       ]
     },
     {
-      "name": "Aaj Ki Khabar (1080p)",
+      "name": "9X Tashan (1080p)",
       "entry_count": 3,
       "groups": {
-        "News": 1,
-        "India": 2
+        "Uncategorized": 1,
+        "Hindi": 1,
+        "Music": 1
       },
       "servers": [
-        "Bypass 3",
-        "Rokonip",
+        "AynaOTT",
+        "Temporary current playlist",
         "TV Chit"
       ],
       "tvg_ids": [
-        "AajkiKhabar",
-        "AajKiKhabar.in@SD"
+        "019de785-3a47-7ef0-a5aa-b31bc6b7d02e",
+        "9XTashan.in@SD"
       ],
-      "languages": [],
+      "languages": [
+        "Punjabi"
+      ],
       "hosts": [
-        "stream.ottlive.co.in"
+        "amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv",
+        "tvsen6.aynaott.com"
       ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
+      "review_hints": []
     },
     {
       "name": "Aaryaa TV (1080p)",
@@ -9368,25 +9647,22 @@
       "review_hints": []
     },
     {
-      "name": "ABC News",
+      "name": "ABN",
       "entry_count": 3,
       "groups": {
         "News": 3
       },
       "servers": [
+        "AynaOTT",
         "PlayON",
-        "Temporary current playlist",
-        "TV Chit"
+        "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019de785-3b8a-7550-9145-b7491e246d50"
+        "019de785-3c2b-750a-a77e-06dda24907f2"
       ],
-      "languages": [
-        "English"
-      ],
+      "languages": [],
       "hosts": [
-        "abc-news-dmd-streams-1.akamaized.net",
-        "tvsen6.aynaott.com"
+        "mediaserver.abnvideos.com"
       ],
       "review_hints": []
     },
@@ -9434,6 +9710,26 @@
       "review_hints": []
     },
     {
+      "name": "Accu Weather",
+      "entry_count": 3,
+      "groups": {
+        "News": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bfa-71a7-92c2-a1cad28b99e5"
+      ],
+      "languages": [],
+      "hosts": [
+        "cdn-ue1-prod.tsv2.amagi.tv"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Action Hollywood Movies",
       "entry_count": 3,
       "groups": {
@@ -9475,6 +9771,26 @@
       ],
       "hosts": [
         "ddash74r36xqp.cloudfront.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Animal Planet HD",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bb5-776c-a07f-e00276c4629e"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
       ],
       "review_hints": []
     },
@@ -9527,6 +9843,26 @@
       ]
     },
     {
+      "name": "AXS",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bec-7c6d-aa44-9cee1291ec86"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Baby Shark TV",
       "entry_count": 3,
       "groups": {
@@ -9547,29 +9883,24 @@
       "review_hints": []
     },
     {
-      "name": "BBC News",
+      "name": "Bahrain Sports 1",
       "entry_count": 3,
       "groups": {
-        "News": 1,
-        "International News": 2
+        "Sports": 3
       },
       "servers": [
-        "Bypass 3",
+        "AynaOTT",
         "PlayON",
-        "Rokonip"
+        "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019de785-3b7d-74a7-8be1-7bd2335ecb31",
-        "BBCNews.uk"
+        "019de785-39fd-7973-b24f-0a07344fa15f"
       ],
       "languages": [],
       "hosts": [
-        "mumbai-edge.smartplaytv.in",
-        "tvsen7.aynaott.com"
+        "5c7b683162943.streamlock.net"
       ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
+      "review_hints": []
     },
     {
       "name": "Bhakti Sagar (576p)",
@@ -9688,31 +10019,6 @@
       ]
     },
     {
-      "name": "Bloomberg TV",
-      "entry_count": 3,
-      "groups": {
-        "News": 2,
-        "International News": 1
-      },
-      "servers": [
-        "PlayON",
-        "Rokonip",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3b88-7be1-b385-a9648ad6a2cd",
-        "BloombergTV.us"
-      ],
-      "languages": [],
-      "hosts": [
-        "mumbai-edge.smartplaytv.in",
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
       "name": "BRK News (720p)",
       "entry_count": 3,
       "groups": {
@@ -9735,6 +10041,26 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
+    },
+    {
+      "name": "CNBC TV",
+      "entry_count": 3,
+      "groups": {
+        "News": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3b8c-7795-b739-15e0a02e5237"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
     },
     {
       "name": "Colors Kannada HD (1080i)",
@@ -9821,6 +10147,46 @@
       ],
       "hosts": [
         "da86m1sqpm3o0.cloudfront.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "COOKING TV",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bcf-7b6b-8fc1-575809f11a35"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Cricket Gold",
+      "entry_count": 3,
+      "groups": {
+        "Sports": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019efa45-e8e5-7353-a606-b361cf5f42ce"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -9918,41 +10284,125 @@
       "review_hints": []
     },
     {
-      "name": "Dios Te Ve Kids",
+      "name": "Deen TV",
+      "entry_count": 3,
+      "groups": {
+        "Religious": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3c13-703e-b125-6fe000541d15"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Discover Pikstan",
+      "entry_count": 3,
+      "groups": {
+        "Weather": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3c02-77aa-aa8c-5457eec46ac3"
+      ],
+      "languages": [],
+      "hosts": [
+        "livecdn.live247stream.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Discovery Family",
       "entry_count": 3,
       "groups": {
         "Kids": 3
       },
       "servers": [
-        "FreeHunter",
+        "AynaOTT",
         "PlayON",
         "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019de785-3a2a-7029-93bc-c12049a5d8d9"
+        "019de785-3a1c-7a97-a58d-01d956ebcfe9"
       ],
       "languages": [],
       "hosts": [
-        "s.emisoras.tv"
+        "tvsen5.aynaott.com"
       ],
       "review_hints": []
     },
     {
-      "name": "Drama 24",
+      "name": "Discovery Science",
       "entry_count": 3,
       "groups": {
-        "Bangla": 3
+        "English": 3
       },
       "servers": [
+        "AynaOTT",
         "PlayON",
         "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019efa45-db24-7232-933d-0105a23669d7"
+        "019de785-3bb3-70ca-b613-205c5c22da6b"
       ],
       "languages": [],
       "hosts": [
-        "vods2.aynaott.com"
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Discovery Turbo",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bae-7f5e-a48a-e01313b0913f"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "DW News",
+      "entry_count": 3,
+      "groups": {
+        "International News": 2,
+        "News": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "Bypass 3",
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "019de785-3b86-739c-ae1e-0e7c43b5b36d",
+        "DWNews.de"
+      ],
+      "languages": [],
+      "hosts": [
+        "dwamdstream102.akamaized.net",
+        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -10048,6 +10498,26 @@
       "review_hints": []
     },
     {
+      "name": "EPIX TV",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bbb-7b94-89d6-5aaa3a3706aa"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "ETV Cinema HD (1080p)",
       "entry_count": 3,
       "groups": {
@@ -10135,24 +10605,24 @@
       "review_hints": []
     },
     {
-      "name": "FIFA+",
+      "name": "Falak TV",
       "entry_count": 3,
       "groups": {
-        "Sports": 3
+        "Entertainment": 1,
+        "Pakistan": 2
       },
       "servers": [
-        "PlayON",
+        "Bypass 3",
         "Rokonip",
-        "Temporary current playlist"
+        "TV Chit"
       ],
       "tvg_ids": [
-        "019efa45-d8f0-7732-8263-6030073a34fe",
-        "FIFA+"
+        "FalakTV.ae",
+        "FalakTV.pk@SD"
       ],
       "languages": [],
       "hosts": [
-        "37b4c228.wurl.com",
-        "4397879b.wurl.com"
+        "falak.rst.ae"
       ],
       "review_hints": []
     },
@@ -10181,24 +10651,21 @@
       ]
     },
     {
-      "name": "Fox News",
+      "name": "Food Network",
       "entry_count": 3,
       "groups": {
-        "News": 2,
-        "International News": 1
+        "English": 3
       },
       "servers": [
+        "AynaOTT",
         "PlayON",
-        "Rokonip",
         "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019de785-3b94-797d-aeee-9faee1bc9b40",
-        "FoxNews.us"
+        "019de785-3bd5-71a5-8724-86b9aae512ae"
       ],
       "languages": [],
       "hosts": [
-        "fox-foxnewsnow-vizio.amagi.tv",
         "tvsen6.aynaott.com"
       ],
       "review_hints": []
@@ -10228,6 +10695,46 @@
       ]
     },
     {
+      "name": "G series",
+      "entry_count": 3,
+      "groups": {
+        "Live TV": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3995-7e6d-9338-21fd1417ccee"
+      ],
+      "languages": [],
+      "hosts": [
+        "vods2.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Goal TV",
+      "entry_count": 3,
+      "groups": {
+        "Sports": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-39de-7743-b801-2f7bd6007fe5"
+      ],
+      "languages": [],
+      "hosts": [
+        "streams2.sofast.tv"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Goldmines (576p)",
       "entry_count": 3,
       "groups": {
@@ -10251,28 +10758,6 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
-    },
-    {
-      "name": "Golf Channel",
-      "entry_count": 3,
-      "groups": {
-        "Sports": 3
-      },
-      "servers": [
-        "PlayON",
-        "Rokonip",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-39e8-70c1-8c94-9012cb5fe91f",
-        "Golf Channel"
-      ],
-      "languages": [],
-      "hosts": [
-        "45.5.116.228",
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
     },
     {
       "name": "GREAT! Romance",
@@ -10369,6 +10854,66 @@
       ]
     },
     {
+      "name": "HGTV",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bbd-7236-a103-7ffd2858e328"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Hindi Movie Classic 24",
+      "entry_count": 3,
+      "groups": {
+        "Hindi": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3b6b-7874-988b-5d148182b02d"
+      ],
+      "languages": [],
+      "hosts": [
+        "vods2.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "HISTORY TV",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bc1-763c-b24e-c328f7336861"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen5.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "HNN 24x7 (576p)",
       "entry_count": 3,
       "groups": {
@@ -10411,31 +10956,6 @@
       ],
       "hosts": [
         "indiadaily.ottlive.co.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "India Today (1080p)",
-      "entry_count": 3,
-      "groups": {
-        "India": 1,
-        "News": 2
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3a43-72bb-8d94-e1309e246905",
-        "IndiaToday.in@SD"
-      ],
-      "languages": [
-        "English"
-      ],
-      "hosts": [
-        "d2lk5u59tns74c.cloudfront.net",
-        "feeds.intoday.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -10487,23 +11007,22 @@
       "review_hints": []
     },
     {
-      "name": "Iqra Bangla",
+      "name": "Islam TV",
       "entry_count": 3,
       "groups": {
-        "Bangla": 2,
-        "Islamic": 1
+        "Religious": 3
       },
       "servers": [
+        "AynaOTT",
         "PlayON",
         "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019de785-3c08-74f1-942b-3613fd2d61cf"
+        "019de785-3c04-7852-b09a-dbcacbe4740e"
       ],
       "languages": [],
       "hosts": [
-        "app.ncare.live",
-        "tvsen5.aynaott.com"
+        "tvsen1.aynaott.com"
       ],
       "review_hints": []
     },
@@ -10627,6 +11146,26 @@
       ]
     },
     {
+      "name": "MADANI TV",
+      "entry_count": 3,
+      "groups": {
+        "Bangla": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3c17-7ee9-9f97-7bc4e8bd84e7"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Mahaa News (1080p)",
       "entry_count": 3,
       "groups": {
@@ -10745,6 +11284,26 @@
       "review_hints": []
     },
     {
+      "name": "MSNBC News",
+      "entry_count": 3,
+      "groups": {
+        "News": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019efa45-e0fb-7703-b852-f19226e91f76"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Mythbusters",
       "entry_count": 3,
       "groups": {
@@ -10765,6 +11324,26 @@
       "hosts": [
         "d1cgf0ptrv4t22.cloudfront.net",
         "d2bog959vw5xq.cloudfront.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Nat Geo TV",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bac-72a7-b7ff-9d20d69bb27d"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
       ],
       "review_hints": []
     },
@@ -11072,25 +11651,22 @@
       "review_hints": []
     },
     {
-      "name": "NFL Network",
+      "name": "NTV Europe",
       "entry_count": 3,
       "groups": {
-        "News": 2,
-        "Sports": 1
+        "Bangla": 3
       },
       "servers": [
+        "AynaOTT",
         "PlayON",
-        "Rokonip",
         "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019de785-39ef-748a-9af9-aa3d3f488760",
-        "NFLNetwork.us"
+        "019efa45-e6cf-77d1-ab66-0528b71c3826"
       ],
       "languages": [],
       "hosts": [
-        "ac-009.live.p7s1video.net",
-        "tvsen6.aynaott.com"
+        "app.ncare.live"
       ],
       "review_hints": []
     },
@@ -11117,6 +11693,26 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
+    },
+    {
+      "name": "Oman Sports TV HD",
+      "entry_count": 3,
+      "groups": {
+        "Live TV": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-39ff-7db1-94c6-e17acf6a6da4"
+      ],
+      "languages": [],
+      "hosts": [
+        "partneta.cdn.mgmlcdn.com"
+      ],
+      "review_hints": []
     },
     {
       "name": "One Paschima (400p)",
@@ -11181,6 +11777,26 @@
       "hosts": [
         "d2lk5u59tns74c.cloudfront.net",
         "vg-pitaaratvlive.akamaized.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Power Turk",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3be8-7ff3-b1fe-7d1221d39d34"
+      ],
+      "languages": [],
+      "hosts": [
+        "livetv.powerapp.com.tr"
       ],
       "review_hints": []
     },
@@ -11563,6 +12179,66 @@
       ]
     },
     {
+      "name": "Sky News",
+      "entry_count": 3,
+      "groups": {
+        "News": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3b90-744e-bd01-4b335dc7cb0b"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen5.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Sports First TV",
+      "entry_count": 3,
+      "groups": {
+        "Sports": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-39d0-72a7-a714-e1e8998a87d2"
+      ],
+      "languages": [],
+      "hosts": [
+        "d4ddgdmj1cvnm.cloudfront.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Sports Fishing TV",
+      "entry_count": 3,
+      "groups": {
+        "Sports": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3a07-7ed8-95b9-91d3fcaea7c0"
+      ],
+      "languages": [],
+      "hosts": [
+        "streams2.sofast.tv"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Star Maa HD (720p)",
       "entry_count": 3,
       "groups": {
@@ -11828,6 +12504,54 @@
       "review_hints": []
     },
     {
+      "name": "Taaza TV (720p)",
+      "entry_count": 3,
+      "groups": {
+        "Undefined": 1,
+        "Hindi": 1,
+        "General": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "019de785-3b67-7f41-bb8e-f5ad36bb3bcb",
+        "TaazaTV.in@SD"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "hosts": [
+        "live.we2live.in",
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "Talk Sport",
+      "entry_count": 3,
+      "groups": {
+        "Sports": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019efa45-eb97-7633-b4b2-682cef878a7e"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Tara TV",
       "entry_count": 3,
       "groups": {
@@ -11853,6 +12577,26 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
+    },
+    {
+      "name": "TBS",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3c2d-78b8-a288-e6198a7d344c"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
     },
     {
       "name": "Teletubbies",
@@ -11967,24 +12711,43 @@
       "review_hints": []
     },
     {
-      "name": "Travel XP",
+      "name": "Travel Channel",
       "entry_count": 3,
       "groups": {
-        "English": 2,
-        "Travel": 1
+        "English": 3
       },
       "servers": [
+        "AynaOTT",
         "PlayON",
-        "Rokonip",
         "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019de785-3be2-7139-8c0c-8009bd0b8c74",
-        "Travelxp.in@SD"
+        "019de785-3be0-7c5b-ad73-e7b18ab18245"
       ],
       "languages": [],
       "hosts": [
-        "27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com"
+        "tvsen3.aynaott.com",
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "TVCARiB Kids & Teens",
+      "entry_count": 3,
+      "groups": {
+        "Kids": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3a28-7902-88ee-0f42afbc7d50"
+      ],
+      "languages": [],
+      "hosts": [
+        "cdn.mycloudstream.io"
       ],
       "review_hints": []
     },
@@ -12032,6 +12795,26 @@
       ],
       "hosts": [
         "d31z96rdrmwfsp.cloudfront.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "USA TV",
+      "entry_count": 3,
+      "groups": {
+        "News": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bc5-70aa-b7d9-555b10cb474f"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen7.aynaott.com"
       ],
       "review_hints": []
     },
@@ -12109,25 +12892,42 @@
       ]
     },
     {
-      "name": "World War TV",
+      "name": "Wion",
       "entry_count": 3,
       "groups": {
-        "English": 1,
-        "International": 2
+        "News": 3
       },
       "servers": [
-        "Bypass 3",
+        "AynaOTT",
         "PlayON",
-        "Rokonip"
+        "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019de785-3bf0-7393-9a87-366242140422",
-        "World War TV"
+        "019de785-3baa-7783-bf80-236068ce4990"
       ],
       "languages": [],
       "hosts": [
-        "aenetworks-worldwartv-rakuten.amagi.tv",
-        "amg00841-aenetworksukane-worldwartv-samsunguk-fiod1.amagi.tv"
+        "d7x8z4yuq42qn.cloudfront.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Xtrem Sports",
+      "entry_count": 3,
+      "groups": {
+        "Sports": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-39e6-7f60-8105-3113bd407d09"
+      ],
+      "languages": [],
+      "hosts": [
+        "streams2.sofast.tv"
       ],
       "review_hints": []
     },
@@ -12150,6 +12950,26 @@
       ],
       "hosts": [
         "cdn-uw2-prod.tsv2.amagi.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "YTV",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bcb-7259-a57e-958eec7798ae"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -12906,28 +13726,6 @@
       "review_hints": []
     },
     {
-      "name": "9X Tashan (1080p)",
-      "entry_count": 2,
-      "groups": {
-        "Uncategorized": 1,
-        "Music": 1
-      },
-      "servers": [
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "9XTashan.in@SD"
-      ],
-      "languages": [
-        "Punjabi"
-      ],
-      "hosts": [
-        "amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "A Plus",
       "entry_count": 2,
       "groups": {
@@ -12983,6 +13781,27 @@
       ],
       "hosts": [
         "mumt01.tangotv.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "Aaj ki Khabar",
+      "entry_count": 2,
+      "groups": {
+        "India": 2
+      },
+      "servers": [
+        "Bypass 3",
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "AajkiKhabar"
+      ],
+      "languages": [],
+      "hosts": [
+        "stream.ottlive.co.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -13246,25 +14065,6 @@
       "review_hints": []
     },
     {
-      "name": "ABN",
-      "entry_count": 2,
-      "groups": {
-        "News": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3c2b-750a-a77e-06dda24907f2"
-      ],
-      "languages": [],
-      "hosts": [
-        "mediaserver.abnvideos.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "ABN TV India (540p)",
       "entry_count": 2,
       "groups": {
@@ -13346,25 +14146,6 @@
       "languages": [],
       "hosts": [
         "atomic.streamnet.ro"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Accu Weather",
-      "entry_count": 2,
-      "groups": {
-        "News": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bfa-71a7-92c2-a1cad28b99e5"
-      ],
-      "languages": [],
-      "hosts": [
-        "cdn-ue1-prod.tsv2.amagi.tv"
       ],
       "review_hints": []
     },
@@ -13768,6 +14549,44 @@
       "review_hints": []
     },
     {
+      "name": "Amazing Discoveries TV",
+      "entry_count": 2,
+      "groups": {
+        "Educational": 2
+      },
+      "servers": [
+        "Bypass 3",
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "AmazingDiscoveriesTV"
+      ],
+      "languages": [],
+      "hosts": [
+        "uni01rtmp.tulix.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Amc",
+      "entry_count": 2,
+      "groups": {
+        "News": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019f400c-f681-70a8-a70f-9858e64716be"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "AMC Thriller",
       "entry_count": 2,
       "groups": {
@@ -14001,25 +14820,6 @@
       ],
       "hosts": [
         "amg00353-lionsgatestudio-angermgmt-samsungau-o9jg9.amagi.tv"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Animal Planet HD",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bb5-776c-a07f-e00276c4629e"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
       ],
       "review_hints": []
     },
@@ -14598,25 +15398,6 @@
       "review_hints": []
     },
     {
-      "name": "AXS",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bec-7c6d-aa44-9cee1291ec86"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Ayush Next Communication Network (576p)",
       "entry_count": 2,
       "groups": {
@@ -14782,25 +15563,6 @@
       "review_hints": []
     },
     {
-      "name": "Bahrain Sports 1",
-      "entry_count": 2,
-      "groups": {
-        "Sports": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-39fd-7973-b24f-0a07344fa15f"
-      ],
-      "languages": [],
-      "hosts": [
-        "5c7b683162943.streamlock.net"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Balle Balle HD (1080p)",
       "entry_count": 2,
       "groups": {
@@ -14838,25 +15600,6 @@
       "hosts": [
         "streams.sofast.tv",
         "streams2.sofast.tv"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Bangla+ HD",
-      "entry_count": 2,
-      "groups": {
-        "Bangla": 2
-      },
-      "servers": [
-        "Bypass 3",
-        "Rokonip"
-      ],
-      "tvg_ids": [
-        "BanglaPlusHD"
-      ],
-      "languages": [],
-      "hosts": [
-        "live-stream.utkalbongo.com"
       ],
       "review_hints": []
     },
@@ -15093,6 +15836,25 @@
       "review_hints": []
     },
     {
+      "name": "beIN SPORTS",
+      "entry_count": 2,
+      "groups": {
+        "Sports": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON"
+      ],
+      "tvg_ids": [
+        "019de785-39d4-7fe5-9ad1-34b1e4fb98c9"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Best Action TV",
       "entry_count": 2,
       "groups": {
@@ -15171,6 +15933,27 @@
         "cdn.pishow.tv"
       ],
       "review_hints": []
+    },
+    {
+      "name": "Bharat Express",
+      "entry_count": 2,
+      "groups": {
+        "India": 2
+      },
+      "servers": [
+        "Bypass 3",
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "Bharat Express"
+      ],
+      "languages": [],
+      "hosts": [
+        "stream.ottlive.co.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
     },
     {
       "name": "Bharat Update (576p)",
@@ -16558,25 +17341,6 @@
       "review_hints": []
     },
     {
-      "name": "CNBC TV",
-      "entry_count": 2,
-      "groups": {
-        "News": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3b8c-7795-b739-15e0a02e5237"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "CNBC TV18 (1080p)",
       "entry_count": 2,
       "groups": {
@@ -16914,25 +17678,6 @@
       "review_hints": []
     },
     {
-      "name": "COOKING TV",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bcf-7b6b-8fc1-575809f11a35"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Cool FM 98.9",
       "entry_count": 2,
       "groups": {
@@ -16987,25 +17732,6 @@
       "languages": [],
       "hosts": [
         "173.225.32.123"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Cricket Gold",
-      "entry_count": 2,
-      "groups": {
-        "Sports": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019efa45-e8e5-7353-a606-b361cf5f42ce"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -17962,25 +18688,6 @@
       "review_hints": []
     },
     {
-      "name": "Deen TV",
-      "entry_count": 2,
-      "groups": {
-        "Religious": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3c13-703e-b125-6fe000541d15"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Deen TV (576p)",
       "entry_count": 2,
       "groups": {
@@ -18204,25 +18911,6 @@
       "review_hints": []
     },
     {
-      "name": "Discover Pikstan",
-      "entry_count": 2,
-      "groups": {
-        "Weather": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3c02-77aa-aa8c-5457eec46ac3"
-      ],
-      "languages": [],
-      "hosts": [
-        "livecdn.live247stream.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Discovering China",
       "entry_count": 2,
       "groups": {
@@ -18238,83 +18926,6 @@
       "languages": [],
       "hosts": [
         "fastlive.cctvplus.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Discovery Channel",
-      "entry_count": 2,
-      "groups": {
-        "Educational": 2
-      },
-      "servers": [
-        "Bypass 3",
-        "Rokonip"
-      ],
-      "tvg_ids": [
-        "DiscoveryChannel"
-      ],
-      "languages": [],
-      "hosts": [
-        "23.237.104.27",
-        "88.212.7.14"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Discovery Family",
-      "entry_count": 2,
-      "groups": {
-        "Kids": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3a1c-7a97-a58d-01d956ebcfe9"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen5.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Discovery Science",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bb3-70ca-b613-205c5c22da6b"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Discovery Turbo",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bae-7f5e-a48a-e01313b0913f"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
       ],
       "review_hints": []
     },
@@ -18617,25 +19228,6 @@
       "review_hints": []
     },
     {
-      "name": "DW News",
-      "entry_count": 2,
-      "groups": {
-        "International News": 2
-      },
-      "servers": [
-        "Bypass 3",
-        "Rokonip"
-      ],
-      "tvg_ids": [
-        "DWNews.de"
-      ],
-      "languages": [],
-      "hosts": [
-        "dwamdstream102.akamaized.net"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "E 24 (576p)",
       "entry_count": 2,
       "groups": {
@@ -18886,25 +19478,6 @@
       "hosts": [
         "cc-czbq30x55knit.akamaized.net",
         "d1fodel5fjpe8b.cloudfront.net"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "EPIX TV",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bbb-7b94-89d6-5aaa3a3706aa"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
       ],
       "review_hints": []
     },
@@ -19413,25 +19986,6 @@
       ]
     },
     {
-      "name": "Food Network",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bd5-71a5-8724-86b9aae512ae"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Fortis TV",
       "entry_count": 2,
       "groups": {
@@ -19466,6 +20020,44 @@
       "languages": [],
       "hosts": [
         "all3media-four-in-a-bed-1-au.samsung.wurl.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Fox 5",
+      "entry_count": 2,
+      "groups": {
+        "News": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3ba0-791c-8c0e-49ddadbe2415"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Fox business",
+      "entry_count": 2,
+      "groups": {
+        "News": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3ba2-744b-8df9-2fbba4e15303"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -19580,25 +20172,6 @@
       "languages": [],
       "hosts": [
         "23.237.104.106"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "G series",
-      "entry_count": 2,
-      "groups": {
-        "Live TV": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3995-7e6d-9338-21fd1417ccee"
-      ],
-      "languages": [],
-      "hosts": [
-        "vods2.aynaott.com"
       ],
       "review_hints": []
     },
@@ -19742,25 +20315,6 @@
       "languages": [],
       "hosts": [
         "stream.condoristream.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Goal TV",
-      "entry_count": 2,
-      "groups": {
-        "Sports": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-39de-7743-b801-2f7bd6007fe5"
-      ],
-      "languages": [],
-      "hosts": [
-        "streams2.sofast.tv"
       ],
       "review_hints": []
     },
@@ -20412,25 +20966,6 @@
       "review_hints": []
     },
     {
-      "name": "HGTV",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bbd-7236-a103-7ffd2858e328"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Hi Dost! (720p)",
       "entry_count": 2,
       "groups": {
@@ -20560,25 +21095,6 @@
       ]
     },
     {
-      "name": "Hindi Movie Classic 24",
-      "entry_count": 2,
-      "groups": {
-        "Hindi": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3b6b-7874-988b-5d148182b02d"
-      ],
-      "languages": [],
-      "hosts": [
-        "vods2.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "History",
       "entry_count": 2,
       "groups": {
@@ -20632,25 +21148,6 @@
       "languages": [],
       "hosts": [
         "ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "HISTORY TV",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bc1-763c-b24e-c328f7336861"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen5.aynaott.com"
       ],
       "review_hints": []
     },
@@ -21531,25 +22028,6 @@
       "review_hints": []
     },
     {
-      "name": "Islam TV",
-      "entry_count": 2,
-      "groups": {
-        "Religious": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3c04-7852-b09a-dbcacbe4740e"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen1.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Island Luck TV",
       "entry_count": 2,
       "groups": {
@@ -22226,6 +22704,25 @@
       "review_hints": []
     },
     {
+      "name": "Kids TV",
+      "entry_count": 2,
+      "groups": {
+        "Kids": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3a32-7736-87ef-a8588bdc159f"
+      ],
+      "languages": [],
+      "hosts": [
+        "origin5.mediacdn.ru"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Kiss Kiss Italia TV",
       "entry_count": 2,
       "groups": {
@@ -22380,6 +22877,25 @@
       "languages": [],
       "hosts": [
         "streams2.sofast.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "LAFF TV",
+      "entry_count": 2,
+      "groups": {
+        "English": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bd7-7f2e-bd91-7b0fca28970f"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
       ],
       "review_hints": []
     },
@@ -22738,25 +23254,6 @@
       "review_hints": []
     },
     {
-      "name": "MADANI TV",
-      "entry_count": 2,
-      "groups": {
-        "Bangla": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3c17-7ee9-9f97-7bc4e8bd84e7"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Madha TV (576p)",
       "entry_count": 2,
       "groups": {
@@ -23079,6 +23576,30 @@
       ]
     },
     {
+      "name": "Manoranjan TV",
+      "entry_count": 2,
+      "groups": {
+        "Hindi": 1,
+        "Entertainment": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3b7b-7f49-8f57-6c8fdcb2ee40",
+        "ManoranjanTV.in@SD"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "hosts": [
+        "cdn.pishow.tv",
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Mantavya News (576p)",
       "entry_count": 2,
       "groups": {
@@ -23106,7 +23627,7 @@
         "Sports": 2
       },
       "servers": [
-        "PlayON",
+        "AynaOTT",
         "Temporary current playlist"
       ],
       "tvg_ids": [
@@ -23535,6 +24056,25 @@
       ]
     },
     {
+      "name": "Mi Musica Popular",
+      "entry_count": 2,
+      "groups": {
+        "Music": 2
+      },
+      "servers": [
+        "Bypass 3",
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "POP"
+      ],
+      "languages": [],
+      "hosts": [
+        "190.60.32.178"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Mirror Now (720p)",
       "entry_count": 2,
       "groups": {
@@ -23657,6 +24197,25 @@
       "review_hints": []
     },
     {
+      "name": "Moonbug Kids (1080p)",
+      "entry_count": 2,
+      "groups": {
+        "Kids": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "FreeHunter"
+      ],
+      "tvg_ids": [
+        "019de785-3a2c-791d-bed4-1a70e99b3858"
+      ],
+      "languages": [],
+      "hosts": [
+        "moonbug-rokuus.amagi.tv"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Movie Dome Family",
       "entry_count": 2,
       "groups": {
@@ -23748,25 +24307,6 @@
       "languages": [],
       "hosts": [
         "moviesphereuk-samsunguk.amagi.tv"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "MSNBC News",
-      "entry_count": 2,
-      "groups": {
-        "News": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019efa45-e0fb-7703-b852-f19226e91f76"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -24149,25 +24689,6 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
-    },
-    {
-      "name": "Nat Geo TV",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bac-72a7-b7ff-9d20d69bb27d"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
-      ],
-      "review_hints": []
     },
     {
       "name": "Nature Time",
@@ -25300,25 +25821,6 @@
       ]
     },
     {
-      "name": "NTV Europe",
-      "entry_count": 2,
-      "groups": {
-        "Bangla": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019efa45-e6cf-77d1-ab66-0528b71c3826"
-      ],
-      "languages": [],
-      "hosts": [
-        "app.ncare.live"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Number 1 Ask",
       "entry_count": 2,
       "groups": {
@@ -25391,6 +25893,25 @@
       "languages": [],
       "hosts": [
         "b01c02nl.mediatriple.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "OAN",
+      "entry_count": 2,
+      "groups": {
+        "English": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON"
+      ],
+      "tvg_ids": [
+        "019de785-3c29-7f47-bacb-ad12c787ba00"
+      ],
+      "languages": [],
+      "hosts": [
+        "a-cdn.klowdtv.com"
       ],
       "review_hints": []
     },
@@ -25500,25 +26021,6 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
-    },
-    {
-      "name": "Oman Sports TV HD",
-      "entry_count": 2,
-      "groups": {
-        "Live TV": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-39ff-7db1-94c6-e17acf6a6da4"
-      ],
-      "languages": [],
-      "hosts": [
-        "partneta.cdn.mgmlcdn.com"
-      ],
-      "review_hints": []
     },
     {
       "name": "ON FM",
@@ -26116,6 +26618,25 @@
       "review_hints": []
     },
     {
+      "name": "Pix 11",
+      "entry_count": 2,
+      "groups": {
+        "English": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bc9-734a-a037-6bfc2379c3fc"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "PMC",
       "entry_count": 2,
       "groups": {
@@ -26329,25 +26850,6 @@
       ],
       "tvg_ids": [
         "PowerLove.tr@SD"
-      ],
-      "languages": [],
-      "hosts": [
-        "livetv.powerapp.com.tr"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Power Turk",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3be8-7ff3-b1fe-7d1221d39d34"
       ],
       "languages": [],
       "hosts": [
@@ -28417,25 +28919,6 @@
       "review_hints": []
     },
     {
-      "name": "SCTV11",
-      "entry_count": 2,
-      "groups": {
-        "Music": 2
-      },
-      "servers": [
-        "Bypass 3",
-        "Rokonip"
-      ],
-      "tvg_ids": [
-        "SCTV11.us"
-      ],
-      "languages": [],
-      "hosts": [
-        "vtvgolive-sctvdrm.vtvdigital.vn"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Señal Perú TV",
       "entry_count": 2,
       "groups": {
@@ -28771,21 +29254,21 @@
       "review_hints": []
     },
     {
-      "name": "Sky News",
+      "name": "Sky News Weather",
       "entry_count": 2,
       "groups": {
         "News": 2
       },
       "servers": [
-        "PlayON",
+        "AynaOTT",
         "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019de785-3b90-744e-bd01-4b335dc7cb0b"
+        "019de785-3bfe-7a3a-920f-aa4ed99d20ac"
       ],
       "languages": [],
       "hosts": [
-        "tvsen5.aynaott.com"
+        "distro001-gb-hls1-prd.delivery.skycdp.com"
       ],
       "review_hints": []
     },
@@ -28963,44 +29446,6 @@
       "languages": [],
       "hosts": [
         "cloudvideo.servers10.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Sports First TV",
-      "entry_count": 2,
-      "groups": {
-        "Sports": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-39d0-72a7-a714-e1e8998a87d2"
-      ],
-      "languages": [],
-      "hosts": [
-        "d4ddgdmj1cvnm.cloudfront.net"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Sports Fishing TV",
-      "entry_count": 2,
-      "groups": {
-        "Sports": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3a07-7ed8-95b9-91d3fcaea7c0"
-      ],
-      "languages": [],
-      "hosts": [
-        "streams2.sofast.tv"
       ],
       "review_hints": []
     },
@@ -29642,6 +30087,27 @@
       "review_hints": []
     },
     {
+      "name": "T Sports HD",
+      "entry_count": 2,
+      "groups": {
+        "Bangla": 1,
+        "Sports": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3962-77a1-8f50-c541bb5a02c7"
+      ],
+      "languages": [],
+      "hosts": [
+        "103.205.132.29",
+        "tvsen5.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "T2 TV",
       "entry_count": 2,
       "groups": {
@@ -29659,30 +30125,6 @@
         "t2hls.wns.live"
       ],
       "review_hints": []
-    },
-    {
-      "name": "Taaza TV (720p)",
-      "entry_count": 2,
-      "groups": {
-        "Undefined": 1,
-        "General": 1
-      },
-      "servers": [
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "TaazaTV.in@SD"
-      ],
-      "languages": [
-        "Hindi"
-      ],
-      "hosts": [
-        "live.we2live.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
     },
     {
       "name": "Tabbar Hits (1080p)",
@@ -29721,25 +30163,6 @@
       "languages": [],
       "hosts": [
         "cdn11.live247stream.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Talk Sport",
-      "entry_count": 2,
-      "groups": {
-        "Sports": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019efa45-eb97-7633-b4b2-682cef878a7e"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -29893,25 +30316,6 @@
       ],
       "hosts": [
         "live.suricloud.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "TBS",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3c2d-78b8-a288-e6198a7d344c"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -30412,6 +30816,25 @@
       "review_hints": []
     },
     {
+      "name": "TLC HD",
+      "entry_count": 2,
+      "groups": {
+        "English": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bd1-7502-8aaf-aca55d0c6489"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "TMA",
       "entry_count": 2,
       "groups": {
@@ -30611,26 +31034,6 @@
       "review_hints": []
     },
     {
-      "name": "Travel Channel",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3be0-7c5b-ad73-e7b18ab18245"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com",
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Travel XP Bangla",
       "entry_count": 2,
       "groups": {
@@ -30722,25 +31125,6 @@
       "languages": [],
       "hosts": [
         "linear-188.frequency.stream"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "TV Direct 13",
-      "entry_count": 2,
-      "groups": {
-        "Movies": 2
-      },
-      "servers": [
-        "Bypass 3",
-        "Rokonip"
-      ],
-      "tvg_ids": [
-        "TVDirect13.cw"
-      ],
-      "languages": [],
-      "hosts": [
-        "oqgdrog4d4rm-hls-live.5centscdn.com"
       ],
       "review_hints": []
     },
@@ -31020,21 +31404,21 @@
       "review_hints": []
     },
     {
-      "name": "TVCARiB Kids & Teens",
+      "name": "TVC Arabic Kids",
       "entry_count": 2,
       "groups": {
         "Kids": 2
       },
       "servers": [
-        "PlayON",
+        "AynaOTT",
         "Temporary current playlist"
       ],
       "tvg_ids": [
-        "019de785-3a28-7902-88ee-0f42afbc7d50"
+        "019efa45-e9a4-7c81-b8bd-efdeb31d84ec"
       ],
       "languages": [],
       "hosts": [
-        "cdn.mycloudstream.io"
+        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -31249,25 +31633,6 @@
       "languages": [],
       "hosts": [
         "59ef525c24caa.streamlock.net"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "USA TV",
-      "entry_count": 2,
-      "groups": {
-        "News": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bc5-70aa-b7d9-555b10cb474f"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen7.aynaott.com"
       ],
       "review_hints": []
     },
@@ -32030,25 +32395,6 @@
       "review_hints": []
     },
     {
-      "name": "Wion",
-      "entry_count": 2,
-      "groups": {
-        "News": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3baa-7783-bf80-236068ce4990"
-      ],
-      "languages": [],
-      "hosts": [
-        "d7x8z4yuq42qn.cloudfront.net"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Wipeout Xtra Powered by Banijay",
       "entry_count": 2,
       "groups": {
@@ -32167,25 +32513,6 @@
       "review_hints": []
     },
     {
-      "name": "Xtrem Sports",
-      "entry_count": 2,
-      "groups": {
-        "Sports": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-39e6-7f60-8105-3113bd407d09"
-      ],
-      "languages": [],
-      "hosts": [
-        "streams2.sofast.tv"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "XXTreme Jobs Hindi",
       "entry_count": 2,
       "groups": {
@@ -32258,25 +32585,6 @@
       "languages": [],
       "hosts": [
         "stream-us-east-1.getpublica.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "YTV",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bcb-7259-a57e-958eec7798ae"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -32582,24 +32890,6 @@
       "review_hints": []
     },
     {
-      "name": "100% News",
-      "entry_count": 1,
-      "groups": {
-        "International News": 1
-      },
-      "servers": [
-        "Rokonip"
-      ],
-      "tvg_ids": [
-        "100News.ua"
-      ],
-      "languages": [],
-      "hosts": [
-        "85.238.112.40"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "123TV (480p)",
       "entry_count": 1,
       "groups": {
@@ -32713,6 +33003,24 @@
         "Temporary current playlist"
       ],
       "tvg_ids": [],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "9x Jalwa",
+      "entry_count": 1,
+      "groups": {
+        "Hindi": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3a49-76c5-baa6-12c71aa6e36e"
+      ],
       "languages": [],
       "hosts": [
         "tvsen6.aynaott.com"
@@ -33028,6 +33336,24 @@
       "review_hints": []
     },
     {
+      "name": "Aljazeera News",
+      "entry_count": 1,
+      "groups": {
+        "News": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3b82-7f2d-a547-3c57eaa3dc10"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen5.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "All Time Movies (576p)",
       "entry_count": 1,
       "groups": {
@@ -33048,24 +33374,6 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
-    },
-    {
-      "name": "Amc",
-      "entry_count": 1,
-      "groups": {
-        "News": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019f400c-f681-70a8-a70f-9858e64716be"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
     },
     {
       "name": "American Crimes",
@@ -33392,6 +33700,24 @@
       "review_hints": []
     },
     {
+      "name": "ATN News",
+      "entry_count": 1,
+      "groups": {
+        "Bangla": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3947-7f58-bf5b-525377fb71bd"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Autentic Travel",
       "entry_count": 1,
       "groups": {
@@ -33520,6 +33846,24 @@
       "review_hints": []
     },
     {
+      "name": "Bahrain Sports 2",
+      "entry_count": 1,
+      "groups": {
+        "Sports": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019efa45-dea3-7243-b8d8-f530f119cd09"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Balapan HD (1080p)",
       "entry_count": 1,
       "groups": {
@@ -33532,22 +33876,6 @@
       "languages": [],
       "hosts": [
         "balapantv-stream.qazcdn.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Balapan International (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "Kids": 1
-      },
-      "servers": [
-        "FreeHunter"
-      ],
-      "tvg_ids": [],
-      "languages": [],
-      "hosts": [
-        "live-3.otcnet.ru"
       ],
       "review_hints": []
     },
@@ -33572,6 +33900,24 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
+    },
+    {
+      "name": "Bangla+ HD",
+      "entry_count": 1,
+      "groups": {
+        "Bangla": 1
+      },
+      "servers": [
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "BanglaPlusHD"
+      ],
+      "languages": [],
+      "hosts": [
+        "live-stream.utkalbongo.com"
+      ],
+      "review_hints": []
     },
     {
       "name": "BBC Earth US",
@@ -33610,42 +33956,6 @@
       "review_hints": []
     },
     {
-      "name": "beIN SPORTS",
-      "entry_count": 1,
-      "groups": {
-        "Sports": 1
-      },
-      "servers": [
-        "PlayON"
-      ],
-      "tvg_ids": [
-        "019de785-39d4-7fe5-9ad1-34b1e4fb98c9"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "beIN Sports 4",
-      "entry_count": 1,
-      "groups": {
-        "Sports": 1
-      },
-      "servers": [
-        "Rokonip"
-      ],
-      "tvg_ids": [
-        "BeINSPORTS4"
-      ],
-      "languages": [],
-      "hosts": [
-        "foxbleu-cdn.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "beIN Sports 5",
       "entry_count": 1,
       "groups": {
@@ -33656,24 +33966,6 @@
       ],
       "tvg_ids": [
         "BeINSPORTS5"
-      ],
-      "languages": [],
-      "hosts": [
-        "foxbleu-cdn.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "beIN Sports 6",
-      "entry_count": 1,
-      "groups": {
-        "Sports": 1
-      },
-      "servers": [
-        "Rokonip"
-      ],
-      "tvg_ids": [
-        "beINSports6.qa"
       ],
       "languages": [],
       "hosts": [
@@ -33808,24 +34100,22 @@
       "review_hints": []
     },
     {
-      "name": "Bharat Express",
+      "name": "Bharat Samachar",
       "entry_count": 1,
       "groups": {
-        "India": 1
+        "News": 1
       },
       "servers": [
-        "Rokonip"
+        "AynaOTT"
       ],
       "tvg_ids": [
-        "Bharat Express"
+        "019de785-3a41-744d-9181-46d6365a8432"
       ],
       "languages": [],
       "hosts": [
-        "stream.ottlive.co.in"
+        "tvsen3.aynaott.com"
       ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
+      "review_hints": []
     },
     {
       "name": "Big 12 Studios",
@@ -34664,6 +34954,24 @@
       ]
     },
     {
+      "name": "CNN",
+      "entry_count": 1,
+      "groups": {
+        "News": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3b80-71c1-84a7-8a74b1a63534"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Colors (576p)",
       "entry_count": 1,
       "groups": {
@@ -34752,6 +35060,24 @@
       "languages": [],
       "hosts": [
         "amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "CP 24",
+      "entry_count": 1,
+      "groups": {
+        "News": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3b84-75ce-b64d-bd376de18c49"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -34886,6 +35212,24 @@
       "review_hints": []
     },
     {
+      "name": "Dangal",
+      "entry_count": 1,
+      "groups": {
+        "Hindi": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3a5f-738e-b2e2-f6110c5e8c09"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Dateline 24/7",
       "entry_count": 1,
       "groups": {
@@ -34900,6 +35244,24 @@
       ],
       "hosts": [
         "d1si3n1st4nkgb.cloudfront.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "DBC News",
+      "entry_count": 1,
+      "groups": {
+        "Bangla": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3968-7782-b69b-7c6151ae6fe1"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -35068,6 +35430,24 @@
       ],
       "hosts": [
         "cable91tataplay.akamaized.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Discovery Channel",
+      "entry_count": 1,
+      "groups": {
+        "Educational": 1
+      },
+      "servers": [
+        "Bypass 3"
+      ],
+      "tvg_ids": [
+        "DiscoveryChannel"
+      ],
+      "languages": [],
+      "hosts": [
+        "88.212.7.14"
       ],
       "review_hints": []
     },
@@ -35658,6 +36038,24 @@
       "review_hints": []
     },
     {
+      "name": "ETV",
+      "entry_count": 1,
+      "groups": {
+        "Bangla": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-395b-7132-9cc9-b3571e766644"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "ETV 2 (720p)",
       "entry_count": 1,
       "groups": {
@@ -35948,42 +36346,6 @@
       "review_hints": []
     },
     {
-      "name": "Fox 5",
-      "entry_count": 1,
-      "groups": {
-        "News": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3ba0-791c-8c0e-49ddadbe2415"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Fox business",
-      "entry_count": 1,
-      "groups": {
-        "News": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3ba2-744b-8df9-2fbba4e15303"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Fox Sports 501 HD",
       "entry_count": 1,
       "groups": {
@@ -36034,6 +36396,24 @@
       "languages": [],
       "hosts": [
         "185.121.1.163"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "FX TV",
+      "entry_count": 1,
+      "groups": {
+        "News": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3bc7-7ba1-b72d-13662809fa0b"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
       ],
       "review_hints": []
     },
@@ -36132,6 +36512,60 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
+    },
+    {
+      "name": "Goldmines",
+      "entry_count": 1,
+      "groups": {
+        "Hindi": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3a55-70ed-9fa1-e0459e2294dc"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Goldmines Bollywood",
+      "entry_count": 1,
+      "groups": {
+        "Hindi": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019efa45-e724-7ca0-90fd-8a837b01220c"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Goldmines Movies",
+      "entry_count": 1,
+      "groups": {
+        "Hindi": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3a57-7892-b06f-caf61a17d1cb"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": []
     },
     {
       "name": "Golf Channel Latin America",
@@ -36646,6 +37080,24 @@
       "review_hints": []
     },
     {
+      "name": "Independent TV",
+      "entry_count": 1,
+      "groups": {
+        "Bangla": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-396a-7e3b-ae50-1d20c8ce2323"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "India News Gujarati (576p)",
       "entry_count": 1,
       "groups": {
@@ -37140,24 +37592,6 @@
       "review_hints": []
     },
     {
-      "name": "Kids TV",
-      "entry_count": 1,
-      "groups": {
-        "Kids": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3a32-7736-87ef-a8588bdc159f"
-      ],
-      "languages": [],
-      "hosts": [
-        "origin5.mediacdn.ru"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "KidsFlix (1080p) [Not 24/7]",
       "entry_count": 1,
       "groups": {
@@ -37288,24 +37722,6 @@
       "languages": [],
       "hosts": [
         "w2.manasat.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "LAFF TV",
-      "entry_count": 1,
-      "groups": {
-        "English": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bd7-7f2e-bd91-7b0fca28970f"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
       ],
       "review_hints": []
     },
@@ -37608,26 +38024,6 @@
       "review_hints": []
     },
     {
-      "name": "Manoranjan TV (720p)",
-      "entry_count": 1,
-      "groups": {
-        "Entertainment": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "ManoranjanTV.in@SD"
-      ],
-      "languages": [
-        "Hindi"
-      ],
-      "hosts": [
-        "cdn.pishow.tv"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "MBC 3 USA (1080p) [Geo-blocked]",
       "entry_count": 1,
       "groups": {
@@ -37858,24 +38254,6 @@
       ]
     },
     {
-      "name": "Mi Musica Popular",
-      "entry_count": 1,
-      "groups": {
-        "Music": 1
-      },
-      "servers": [
-        "Bypass 3"
-      ],
-      "tvg_ids": [
-        "POP"
-      ],
-      "languages": [],
-      "hosts": [
-        "190.60.32.178"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Mi Musica Salsa",
       "entry_count": 1,
       "groups": {
@@ -38070,22 +38448,6 @@
       "review_hints": []
     },
     {
-      "name": "Moonbug Kids (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "Kids": 1
-      },
-      "servers": [
-        "FreeHunter"
-      ],
-      "tvg_ids": [],
-      "languages": [],
-      "hosts": [
-        "moonbug-rokuus.amagi.tv"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Movie Bangla",
       "entry_count": 1,
       "groups": {
@@ -38238,26 +38600,6 @@
         "service-stitcher.clusters.pluto.tv"
       ],
       "review_hints": []
-    },
-    {
-      "name": "Music Bangla",
-      "entry_count": 1,
-      "groups": {
-        "Bangla": 1
-      },
-      "servers": [
-        "Bypass 3"
-      ],
-      "tvg_ids": [
-        "MUSICBANGLA"
-      ],
-      "languages": [],
-      "hosts": [
-        "app24.jagobd.com.bd"
-      ],
-      "review_hints": [
-        "stream hostname uses .bd domain"
-      ]
     },
     {
       "name": "MUTV",
@@ -38584,6 +38926,24 @@
       "review_hints": []
     },
     {
+      "name": "News 24 BD",
+      "entry_count": 1,
+      "groups": {
+        "Bangla": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3966-7972-9dda-3707d71073ac"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "News 7 Tamil (576p)",
       "entry_count": 1,
       "groups": {
@@ -38758,28 +39118,6 @@
       ],
       "hosts": [
         "streamlive.livebox.co.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "NewStar (576p)",
-      "entry_count": 1,
-      "groups": {
-        "Entertainment": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "NewStar.in@SD"
-      ],
-      "languages": [
-        "English"
-      ],
-      "hosts": [
-        "live.skystream.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -39038,24 +39376,6 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
-    },
-    {
-      "name": "OAN",
-      "entry_count": 1,
-      "groups": {
-        "English": 1
-      },
-      "servers": [
-        "PlayON"
-      ],
-      "tvg_ids": [
-        "019de785-3c29-7f47-bacb-ad12c787ba00"
-      ],
-      "languages": [],
-      "hosts": [
-        "a-cdn.klowdtv.com"
-      ],
-      "review_hints": []
     },
     {
       "name": "Oli TV (India) (1080p)",
@@ -39402,24 +39722,6 @@
       "review_hints": []
     },
     {
-      "name": "Pix 11",
-      "entry_count": 1,
-      "groups": {
-        "English": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bc9-734a-a037-6bfc2379c3fc"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Plim Plim (1080p)",
       "entry_count": 1,
       "groups": {
@@ -39546,26 +39848,6 @@
       ],
       "hosts": [
         "stream.onecloudlive.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "Pradesh24 Gujarati (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "News": 1
-      },
-      "servers": [
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "Pradesh24Gujarati.in@SD"
-      ],
-      "languages": [],
-      "hosts": [
-        "stream2.livebox.co.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -39808,6 +40090,24 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
+    },
+    {
+      "name": "PTV Sports",
+      "entry_count": 1,
+      "groups": {
+        "Sports": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-39bc-7bd5-b9e5-bab23ceba9ea"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen5.aynaott.com"
+      ],
+      "review_hints": []
     },
     {
       "name": "Public First (576p)",
@@ -40120,6 +40420,24 @@
       "review_hints": []
     },
     {
+      "name": "RDS Social TV",
+      "entry_count": 1,
+      "groups": {
+        "English": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3bd9-7f0c-9cba-351b78930e42"
+      ],
+      "languages": [],
+      "hosts": [
+        "stream.rdstv.radio"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "RDX Goa (720p) [Geo-blocked]",
       "entry_count": 1,
       "groups": {
@@ -40404,6 +40722,24 @@
       ]
     },
     {
+      "name": "SCTV11",
+      "entry_count": 1,
+      "groups": {
+        "Music": 1
+      },
+      "servers": [
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "SCTV11.us"
+      ],
+      "languages": [],
+      "hosts": [
+        "vtvgolive-sctvdrm.vtvdigital.vn"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "SEC Network",
       "entry_count": 1,
       "groups": {
@@ -40630,24 +40966,6 @@
       "languages": [],
       "hosts": [
         "stream-us-east-1.getpublica.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Sky News Weather",
-      "entry_count": 1,
-      "groups": {
-        "News": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bfe-7a3a-920f-aa4ed99d20ac"
-      ],
-      "languages": [],
-      "hosts": [
-        "distro001-gb-hls1-prd.delivery.skycdp.com"
       ],
       "review_hints": []
     },
@@ -41078,6 +41396,24 @@
       "review_hints": []
     },
     {
+      "name": "Stereo 5 TV",
+      "entry_count": 1,
+      "groups": {
+        "Music": 1
+      },
+      "servers": [
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "Stereo5TV.it@SD"
+      ],
+      "languages": [],
+      "hosts": [
+        "stream1.aswifi.it"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "Strongman",
       "entry_count": 1,
       "groups": {
@@ -41240,22 +41576,6 @@
       "review_hints": []
     },
     {
-      "name": "T Sports HD",
-      "entry_count": 1,
-      "groups": {
-        "Sports": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [],
-      "languages": [],
-      "hosts": [
-        "103.205.132.29"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Taha TV (576p)",
       "entry_count": 1,
       "groups": {
@@ -41340,6 +41660,24 @@
       "languages": [],
       "hosts": [
         "amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Test Live TV",
+      "entry_count": 1,
+      "groups": {
+        "Live TV": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3937-7e18-be86-47d2a7a4ab2d"
+      ],
+      "languages": [],
+      "hosts": [
+        "byphdgllyk.gpcdn.net"
       ],
       "review_hints": []
     },
@@ -41532,24 +41870,6 @@
       "review_hints": []
     },
     {
-      "name": "TLC HD",
-      "entry_count": 1,
-      "groups": {
-        "English": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bd1-7502-8aaf-aca55d0c6489"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "TNA Wrestling Channel",
       "entry_count": 1,
       "groups": {
@@ -41564,6 +41884,44 @@
       "languages": [],
       "hosts": [
         "amg00966-amg00966c1-freelivesports-emea-7712.playouts.now.amagi.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "TNP News (1080p)",
+      "entry_count": 1,
+      "groups": {
+        "News": 1
+      },
+      "servers": [
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "TNPNews.in@SD"
+      ],
+      "languages": [],
+      "hosts": [
+        "server.thelegitpro.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "TNT Sport 1",
+      "entry_count": 1,
+      "groups": {
+        "Sports": 1
+      },
+      "servers": [
+        "AynaOTT"
+      ],
+      "tvg_ids": [
+        "019de785-3a0f-7a8d-aa40-1bc1d60c9817"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen5.aynaott.com"
       ],
       "review_hints": []
     },
@@ -41908,24 +42266,6 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
-    },
-    {
-      "name": "TVC Arabic Kids",
-      "entry_count": 1,
-      "groups": {
-        "Kids": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019efa45-e9a4-7c81-b8bd-efdeb31d84ec"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
     },
     {
       "name": "TVCARiB Kids & Teens (720p) [Not 24/7]",
