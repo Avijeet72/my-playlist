@@ -136,9 +136,30 @@ def process_source(item):
     output_file = item["output_file"]
     report_file = item["report_file"]
 
-    status, raw, _ = fetch(source_url)
+    # Source playlist hosts can temporarily reject connections (for example
+    # HTTP 503 Backend.max_conn reached). Retry transient failures before
+    # marking this source failed; do not discard other successfully built sources.
+    source_error = "unknown"
+    raw = b""
+    status = 0
+    for attempt in range(5):
+        try:
+            status, raw, _ = fetch(source_url)
+            if 200 <= status < 300 and raw:
+                break
+            source_error = f"HTTP {status}"
+        except urllib.error.HTTPError as exc:
+            source_error = f"HTTP {exc.code}"
+            if exc.code not in (408, 425, 429, 500, 502, 503, 504):
+                break
+        except Exception as exc:
+            source_error = f"{type(exc).__name__}: {exc}"
+        if attempt < 4:
+            time.sleep(min(2 ** attempt, 12))
     if not 200 <= status < 300 or not raw:
-        raise RuntimeError(f"Could not download source playlist {source_url} (HTTP {status})")
+        raise RuntimeError(
+            f"Could not download source playlist {source_url} after 5 attempts ({source_error})"
+        )
 
     source = raw.decode("utf-8-sig", errors="replace")
     header, entries = parse_playlist(source)
