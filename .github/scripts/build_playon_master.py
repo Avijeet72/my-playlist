@@ -236,8 +236,17 @@ def main():
     for key in ordered_keys:
         channel = grouped[key]
         results = tested.get(key, [])
-        results.sort(key=lambda x: (["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"].index(x["tier"]),
-                                    x["median_ms"] if x["median_ms"] is not None else 10**12))
+        # AynaOTT is the preferred first server only when it passes all 3 probes.
+        # Other sources remain ranked by tier and latency as fallbacks.
+        def is_ayna_strong(result):
+            server = (result.get("server") or "").casefold()
+            return result.get("tier") == "STRONG" and ("aynaott" in server or "ayna" in server)
+
+        results.sort(key=lambda x: (
+            ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"].index(x["tier"]),
+            0 if is_ayna_strong(x) else 1,
+            x["median_ms"] if x["median_ms"] is not None else 10**12
+        ))
         for result in results:
             tested_tier_counts[result["tier"]] += 1
 
