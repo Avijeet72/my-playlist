@@ -132,7 +132,7 @@ def validate_config(config):
     return playlists
 
 
-const QUARANTINE_FILE = "Unverified-PlayON.m3u";
+QUARANTINE_FILE = "Unverified-PlayON.m3u"
 
 def check_one_three_pass(item):
     """Classify a PlayON URL only after three independent probe attempts."""
