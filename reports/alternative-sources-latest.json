@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T20:16:26.743247+00:00",
+  "generated_at_utc": "2026-12-25T20:48:06.327594+00:00",
   "target_note": "Compared temporay-before-rank-20261225-175657-UTC.m3u against all configured active server playlists. No removed channels found; scanning alternatives for all unique channels across configured servers.",
   "discovery_scope": [
     "Bangladesh",
@@ -60,7 +60,43 @@
       "channels": 1176
     }
   ],
-  "target_server_playlist_errors": [],
+  "target_server_playlist_errors": [
+    {
+      "source": "Doubo India",
+      "file": "Doubo-India-active.m3u",
+      "reason": "file_not_found"
+    },
+    {
+      "source": "Dearbulut India",
+      "file": "Dearbulut-India-active.m3u",
+      "reason": "file_not_found"
+    },
+    {
+      "source": "Dearbulut Bangladesh",
+      "file": "Dearbulut-Bangladesh-active.m3u",
+      "reason": "file_not_found"
+    },
+    {
+      "source": "DuckKota India",
+      "file": "DuckKota-India-active.m3u",
+      "reason": "file_not_found"
+    },
+    {
+      "source": "DuckKota Bangladesh",
+      "file": "DuckKota-Bangladesh-active.m3u",
+      "reason": "file_not_found"
+    },
+    {
+      "source": "Tunnabri BDIX",
+      "file": "Tunnabri-BDIX-active.m3u",
+      "reason": "file_not_found"
+    },
+    {
+      "source": "Mrgify Clean BDIX",
+      "file": "Mrgify-Clean-BDIX-active.m3u",
+      "reason": "file_not_found"
+    }
+  ],
   "repositories_selected_for_scan": 220,
   "repository_scan_limit": 220,
   "playlist_file_scan_limit": 500,
@@ -2108,7 +2144,7 @@
   ],
   "playlist_files_scanned": 500,
   "candidate_count": 300,
-  "probe_passed_count": 251,
+  "probe_passed_count": 246,
   "candidates": [
     {
       "channel": "ATN Bangla",
@@ -2218,9 +2254,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_500",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Iqra Bangla",
@@ -2634,9 +2670,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Rongeen TV",
@@ -2650,9 +2686,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Rongeen TV",
@@ -2666,9 +2702,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Rongeen TV",
@@ -2683,7 +2719,7 @@
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
       "probe_passed": false,
-      "probe_result": "ValueError",
+      "probe_result": "http_404",
       "approval_status": "DO_NOT_APPROVE"
     },
     {
@@ -2842,9 +2878,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Islam TV",
@@ -4010,9 +4046,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Q TV KB",
@@ -5914,9 +5950,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Indywood TV (720p)",
@@ -6635,7 +6671,7 @@
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
       "probe_passed": false,
-      "probe_result": "ValueError",
+      "probe_result": "http_404",
       "approval_status": "DO_NOT_APPROVE"
     },
     {

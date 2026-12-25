@@ -1,6 +1,6 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-25T20:16:26.743247+00:00
+- Generated: 2026-12-25T20:48:06.327594+00:00
 - Target channels across configured servers: 3926
 - Repositories discovered: 336
 - Repositories selected for scan: 220
@@ -9,7 +9,7 @@
 - Configured target playlists loaded: 10
 - Playlist files scanned: 500
 - Candidate URLs: 300
-- Passed initial HTTP/HLS probe: 251
+- Passed initial HTTP/HLS probe: 246
 
 Target identification: Compared temporay-before-rank-20261225-175657-UTC.m3u against all configured active server playlists. No removed channels found; scanning alternatives for all unique channels across configured servers.
 
@@ -1121,8 +1121,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_500)
+- Approval: DO_NOT_APPROVE
 
 ## Iqra Bangla
 - Candidate channel: Iqra Bangla
@@ -1329,31 +1329,31 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://mumbai-edge.smartplaytv.in/RongeenTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Rongeen TV
 - Candidate channel: Rongeen TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://mumt05.tangotv.in/87NeALx2RONGEENTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Rongeen TV
 - Candidate channel: Rongeen TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Rongeen TV
 - Candidate channel: Rongeen TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://stream.ottlive.co.in/rongeentv/index.m3u8
-- Probe: FAILED (ValueError)
+- Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
 ## Adventure Earth
@@ -1433,8 +1433,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Islam TV
 - Candidate channel: Islam TV
@@ -2017,8 +2017,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Q TV KB
 - Candidate channel: Q TV
@@ -2969,8 +2969,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Indywood TV (720p)
 - Candidate channel: Indywood TV
@@ -3329,7 +3329,7 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://stream.ottlive.co.in/rongeentv/index.m3u8
-- Probe: FAILED (ValueError)
+- Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
 ## Safari TV (480p) [Not 24/7]
