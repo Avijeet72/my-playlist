@@ -45,8 +45,12 @@ def normalize_name(value):
     return re.sub(r"[\W_]+","",(value or "").casefold().strip(),flags=re.UNICODE)
 
 def channel_key(e):
+    # Prefer stable tvg-id; use normalized name only when no ID exists.
+    tvg_id=(e.get("tvg_id") or "").strip().casefold()
+    if tvg_id:
+        return "id:"+tvg_id
     identity=normalize_name(e.get("tvg_name") or e.get("name"))
-    return "name:"+identity if identity else "id:"+(e.get("tvg_id") or e["url"])
+    return "name:"+identity if identity else "url:"+e["url"]
 
 def local_url(url):
     host=urllib.parse.urlparse(url).hostname
@@ -154,19 +158,26 @@ def main():
             "entries": 0
         })
 
-    unique={}
+    # Probe each exact URL once, but preserve every parsed channel record.
+    url_servers={}
     for e in entries:
-        u=e["url"]
-        if u not in unique: unique[u]={**e,"servers":[e["server"]]}
-        elif e["server"] not in unique[u]["servers"]: unique[u]["servers"].append(e["server"])
-    all_unique=list(unique.values()); items=all_unique[:MAX_UNIQUE_URLS]
+        url_servers.setdefault(e["url"],[])
+        if e["server"] not in url_servers[e["url"]]:
+            url_servers[e["url"]].append(e["server"])
+    all_unique_urls=list(url_servers)
+    tested_urls=all_unique_urls[:MAX_UNIQUE_URLS]
     results={}
     with concurrent.futures.ThreadPoolExecutor(max_workers=24) as pool:
-        for u,(status,detail) in pool.map(probe,items): results[u]={"status":status,"detail":detail}
-    for e in items:
-        e["probe"]=results[e["url"]]
-        e["approval_status"]="PENDING_MANUAL_REVIEW" if e["probe"]["status"]=="PASSED_INITIAL_PROBE" else "NOT_APPROVED"
-    passed=[e for e in items if e["probe"]["status"]=="PASSED_INITIAL_PROBE"]
+        probe_items=[{"url":u} for u in tested_urls]
+        for u,(status,detail) in pool.map(probe,probe_items):
+            results[u]={"status":status,"detail":detail}
+    passed=[]
+    for original in entries:
+        u=original["url"]
+        if u not in results or results[u]["status"]!="PASSED_INITIAL_PROBE":
+            continue
+        passed.append({**original,"servers":url_servers[u],"probe":results[u],
+                       "approval_status":"PENDING_MANUAL_REVIEW"})
 
     grouped={}
     for e in passed:
@@ -181,7 +192,14 @@ def main():
         if e["tvg_name"] and e["tvg_name"] not in c["_names"]: c["_names"].append(e["tvg_name"])
         if e["url"] not in c["_urls"]:
             c["_urls"].add(e["url"])
-            source_item = {"server":e["server"],"also_found_on":e["servers"],"url":e["url"],
+            # Preserve source identity when the exact same URL appears in multiple
+            # playlists. Prefer the explicit AynaOTT label so the downstream tuner can
+            # protect an AynaOTT candidate instead of silently relabelling it as PlayON.
+            source_server = next(
+                (name for name in e["servers"] if "aynaott" in name.casefold()),
+                e["server"]
+            )
+            source_item = {"server":source_server,"also_found_on":e["servers"],"url":e["url"],
                 "probe_status":e["probe"]["status"],"probe_detail":e["probe"]["detail"],
                 "priority":len(c["sources"])+1,"approval_status":e["approval_status"]}
             if e.get("discovery_source"):
@@ -223,8 +241,8 @@ def main():
     multi=sum(1 for c in channels if c["source_count"]>1)
     report={"generated_at_utc":now,"source_count":len(sources),"source_results":source_report,
         "discovery_candidates_loaded":discovery_candidates_loaded,
-        "raw_entries":len(entries),"unique_stream_urls_found":len(all_unique),"unique_stream_urls_tested":len(items),
-        "unique_stream_urls_over_test_limit":max(0,len(all_unique)-len(items)),
+        "raw_entries":len(entries),"unique_stream_urls_found":len(all_unique_urls),"unique_stream_urls_tested":len(tested_urls),
+        "unique_stream_urls_over_test_limit":max(0,len(all_unique_urls)-len(tested_urls)),
         "passed_initial_probe":len(passed),"failed":sum(x["status"]=="FAILED" for x in results.values()),
         "uncertain":sum(x["status"]=="UNCERTAIN" for x in results.values()),
         "skipped_private_or_local":sum(x["status"]=="SKIPPED_PRIVATE_OR_LOCAL" for x in results.values()),
@@ -236,7 +254,7 @@ def main():
     md=["# PlayON All-Servers Multi-Source Analysis","",f"- Generated UTC: {now}",
         f"- Configured sources: {len(sources)}",f"- Source entries: {len(entries)}",
         f"- Bangladesh/India discovery candidates loaded: {discovery_candidates_loaded}",
-        f"- Unique URLs found: {len(all_unique)}",f"- URLs tested: {len(items)}",
+        f"- Unique URLs found: {len(all_unique_urls)}",f"- URLs tested: {len(tested_urls)}",
         f"- URLs over test cap: {report['unique_stream_urls_over_test_limit']}",
         f"- Passed initial HTTP/HLS probe: {len(passed)}",f"- Failed: {report['failed']}",
         f"- Uncertain: {report['uncertain']}",f"- Skipped private/local: {report['skipped_private_or_local']}",
@@ -256,6 +274,6 @@ def main():
         "- All sources remain candidates pending manual playback and permission review.",
         "- No source playlist or active temporay.m3u is modified.",""]
     MD.write_text("\n".join(md),encoding="utf-8")
-    print(f"Done: {len(sources)} sources; {len(entries)} entries; {len(all_unique)} unique URLs; {len(passed)} passed; {len(channels)} grouped channels; {multi} multi-source.")
+    print(f"Done: {len(sources)} sources; {len(entries)} entries; {len(all_unique_urls)} unique URLs; {len(passed)} passed; {len(channels)} grouped channels; {multi} multi-source.")
 
 if __name__=="__main__": main()
