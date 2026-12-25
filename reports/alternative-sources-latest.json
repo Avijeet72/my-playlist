@@ -1,53 +1,53 @@
 {
-  "generated_at_utc": "2026-12-25T05:48:32.881562+00:00",
+  "generated_at_utc": "2026-12-25T09:42:09.334600+00:00",
   "target_note": "Compared temporay-current-backup-20261223.m3u against all configured active server playlists.",
   "discovery_scope": [
     "Bangladesh",
     "India"
   ],
   "discovery_method": "GitHub public repository search sorted by most recently updated; results are leads, not verified or endorsed sources.",
-  "missing_channels_detected": 18,
+  "missing_channels_detected": 20,
   "repositories_discovered": 336,
   "target_server_playlists": [
     {
       "server": "PlayON",
       "file": "Active-PlayON.m3u",
-      "channels": 700
+      "channels": 697
     },
     {
       "server": "TV Chit",
       "file": "Tvchit-active.m3u",
-      "channels": 581
+      "channels": 580
     },
     {
       "server": "Bypass 3",
       "file": "Bypass-3-active.m3u",
-      "channels": 744
+      "channels": 747
     },
     {
       "server": "Neoxinic",
       "file": "neoxinic-active.m3u",
-      "channels": 500
+      "channels": 499
     },
     {
       "server": "FreeHunter",
       "file": "FreeHunter-active.m3u",
-      "channels": 141
+      "channels": 140
     },
     {
       "server": "Rokonip",
       "file": "Rokonip-active.m3u",
-      "channels": 907
+      "channels": 912
     },
     {
       "server": "Bulutindia",
       "file": "Bulutindia-active.m3u",
-      "channels": 703
+      "channels": 700
     },
     {
       "server": "AynaOTT",
       "file": "AynaOTT-active.m3u",
-      "channels": 130
+      "channels": 125
     },
     {
       "server": "Temporary current playlist",
@@ -62,6 +62,60 @@
   "candidate_probe_limit": 300,
   "new_repository_discoveries": 150,
   "discovered_repositories": [
+    {
+      "repository": "time2shine/Rokon-IPTV",
+      "url": "https://github.com/time2shine/Rokon-IPTV",
+      "description": "Curated and automatically maintained M3U IPTV playlist with Bangla and international live TV channels.",
+      "last_updated": "2026-12-25T07:16:44Z",
+      "stars": 14,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "BDIX IPTV",
+        "Bangla TV playlist",
+        "Bangladesh M3U playlist",
+        "Bangla IPTV M3U"
+      ]
+    },
+    {
+      "repository": "saeidrahmanbd/BDIX-IPTV",
+      "url": "https://github.com/saeidrahmanbd/BDIX-IPTV",
+      "description": "Free Bangladesh IPTV M3U/M3U8 playlists featuring Bangla TV, Indian, Pakistani, Sports, and international channels, with organized groups, local logos, backup streams, and XMLTV EPG.",
+      "last_updated": "2026-12-25T06:45:27Z",
+      "stars": 36,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "BDIX IPTV",
+        "Bangla TV playlist",
+        "Bangladesh M3U playlist",
+        "Bangla IPTV M3U",
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "amazeyourself/m3u",
+      "url": "https://github.com/amazeyourself/m3u",
+      "description": "Various M3U TV playlists, primarily for South Asian TV services.",
+      "last_updated": "2026-12-25T06:36:52Z",
+      "stars": 49,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "Bangladesh M3U playlist",
+        "iptv India",
+        "Indian IPTV playlist",
+        "India M3U TV"
+      ]
+    },
     {
       "repository": "AyushRao/Iptv-epgV2",
       "url": "https://github.com/AyushRao/Iptv-epgV2",
@@ -134,24 +188,6 @@
       ]
     },
     {
-      "repository": "amazeyourself/m3u",
-      "url": "https://github.com/amazeyourself/m3u",
-      "description": "Various M3U TV playlists, primarily for South Asian TV services.",
-      "last_updated": "2026-12-24T04:51:31Z",
-      "stars": 48,
-      "countries": [
-        "Bangladesh",
-        "India"
-      ],
-      "matched_queries": [
-        "iptv Bangladesh",
-        "Bangladesh M3U playlist",
-        "iptv India",
-        "Indian IPTV playlist",
-        "India M3U TV"
-      ]
-    },
-    {
       "repository": "kananinirav/Indian-IPTV-App",
       "url": "https://github.com/kananinirav/Indian-IPTV-App",
       "description": "Watch 500+ live india TV channels with IPTV Android Application",
@@ -188,25 +224,6 @@
       ],
       "matched_queries": [
         "BDIX IPTV"
-      ]
-    },
-    {
-      "repository": "saeidrahmanbd/BDIX-IPTV",
-      "url": "https://github.com/saeidrahmanbd/BDIX-IPTV",
-      "description": "Free Bangladesh IPTV M3U/M3U8 playlists featuring Bangla TV, Indian, Pakistani, Sports, and international channels, with organized groups, local logos, backup streams, and XMLTV EPG.",
-      "last_updated": "2026-12-23T15:11:06Z",
-      "stars": 35,
-      "countries": [
-        "Bangladesh",
-        "India"
-      ],
-      "matched_queries": [
-        "iptv Bangladesh",
-        "BDIX IPTV",
-        "Bangla TV playlist",
-        "Bangladesh M3U playlist",
-        "Bangla IPTV M3U",
-        "Indian IPTV playlist"
       ]
     },
     {
@@ -334,23 +351,6 @@
       "matched_queries": [
         "iptv Bangladesh",
         "Bangla TV playlist"
-      ]
-    },
-    {
-      "repository": "time2shine/Rokon-IPTV",
-      "url": "https://github.com/time2shine/Rokon-IPTV",
-      "description": "Curated and automatically maintained M3U IPTV playlist with Bangla and international live TV channels.",
-      "last_updated": "2026-12-20T12:26:48Z",
-      "stars": 13,
-      "countries": [
-        "Bangladesh"
-      ],
-      "matched_queries": [
-        "iptv Bangladesh",
-        "BDIX IPTV",
-        "Bangla TV playlist",
-        "Bangladesh M3U playlist",
-        "Bangla IPTV M3U"
       ]
     },
     {
@@ -2102,8 +2102,8 @@
     }
   ],
   "playlist_files_scanned": 500,
-  "candidate_count": 117,
-  "probe_passed_count": 27,
+  "candidate_count": 124,
+  "probe_passed_count": 35,
   "candidates": [
     {
       "channel": "Me Tv",
@@ -2293,9 +2293,41 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "URLError",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "DD Kashir (504p)",
+      "candidate_channel": "DD Kashir",
+      "candidate_tvg_id": "DDKashir.in@SD",
+      "stream_url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "DD Kashir (504p)",
+      "candidate_channel": "DD Kashir",
+      "candidate_tvg_id": "DDKashir.in@SD",
+      "stream_url": "https://cdn.pishow.tv/ott/live/16/master.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Zainabia Channel",
@@ -2325,9 +2357,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Boishakhi TV",
@@ -2586,6 +2618,22 @@
       "approval_status": "DO_NOT_APPROVE"
     },
     {
+      "channel": "DD Kashir (504p)",
+      "candidate_channel": "DD Kashir",
+      "candidate_tvg_id": "DDKashir.in@SD",
+      "stream_url": "https://fta.ektv.in/live/248/master.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "International-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
       "channel": "Movies Now",
       "candidate_channel": "Movies Now",
       "candidate_tvg_id": "",
@@ -2755,7 +2803,7 @@
       "source_file": "playlists/india.m3u",
       "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
       "probe_passed": false,
-      "probe_result": "http_404",
+      "probe_result": "TimeoutError",
       "approval_status": "DO_NOT_APPROVE"
     },
     {
@@ -2763,6 +2811,32 @@
       "candidate_channel": "Boishakhi TV (720p)",
       "candidate_tvg_id": "BoishakhiTV.bd@SD",
       "stream_url": "https://tvsen6.aynaott.com/boishakhitv/index.m3u8",
+      "source_repository": "gnaidu05/Iptv",
+      "source_countries": [],
+      "source_file": "playlists/india.m3u",
+      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Hosanna TV Hindi",
+      "candidate_channel": "Hosanna TV Hindi",
+      "candidate_tvg_id": "HosannaTV.in@Hindi",
+      "stream_url": "https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8",
+      "source_repository": "gnaidu05/Iptv",
+      "source_countries": [],
+      "source_file": "playlists/india.m3u",
+      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "Hosanna TV Hindi",
+      "candidate_channel": "Hosanna TV Hindi (720p)",
+      "candidate_tvg_id": "HosannaTV.in@Hindi",
+      "stream_url": "https://mumbai-edge.smartplaytv.in/HosannaTV/index.m3u8",
       "source_repository": "gnaidu05/Iptv",
       "source_countries": [],
       "source_file": "playlists/india.m3u",
@@ -2793,9 +2867,9 @@
       "source_countries": [],
       "source_file": "playlists/india.m3u",
       "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "BeiN Sports 2",
@@ -2839,7 +2913,7 @@
       "source_file": "index.m3u",
       "source_file_url": "https://github.com/masumbill/bdiptv/blob/main/index.m3u",
       "probe_passed": false,
-      "probe_result": "ValueError",
+      "probe_result": "http_429",
       "approval_status": "DO_NOT_APPROVE"
     },
     {
@@ -3048,6 +3122,19 @@
       "probe_passed": false,
       "probe_result": "ValueError",
       "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "DD Kashir (504p)",
+      "candidate_channel": "DD Kashir (504p)",
+      "candidate_tvg_id": "",
+      "stream_url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8#skym3u.dev",
+      "source_repository": "sarsx3/tv-api",
+      "source_countries": [],
+      "source_file": "community/20-09-26_File-TV.m3u",
+      "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "9 Plus News (1080p)",
@@ -3497,6 +3584,21 @@
       "probe_passed": false,
       "probe_result": "http_404",
       "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "DD Kashir (504p)",
+      "candidate_channel": "DD Kashir",
+      "candidate_tvg_id": "DDKashir.in@SD",
+      "stream_url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index_3.m3u8",
+      "source_repository": "TariqueRahman/bangladesh-iptv-live-tv",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "South_Asian_Live_TV_US.m3u",
+      "source_file_url": "https://github.com/TariqueRahman/bangladesh-iptv-live-tv/blob/main/South_Asian_Live_TV_US.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Sun Bangla",

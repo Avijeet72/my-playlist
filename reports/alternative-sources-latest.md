@@ -1,15 +1,15 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-25T05:48:32.881562+00:00
-- Target channels across configured servers: 18
+- Generated: 2026-12-25T09:42:09.334600+00:00
+- Target channels across configured servers: 20
 - Repositories discovered: 336
 - Repositories selected for scan: 220
 - Playlist-file scan limit: 500
 - Candidate probe limit: 300
 - Configured target playlists loaded: 9
 - Playlist files scanned: 500
-- Candidate URLs: 117
-- Passed initial HTTP/HLS probe: 27
+- Candidate URLs: 124
+- Passed initial HTTP/HLS probe: 35
 
 Target identification: Compared temporay-current-backup-20261223.m3u against all configured active server playlists.
 
@@ -17,6 +17,27 @@ Target identification: Compared temporay-current-backup-20261223.m3u against all
 
 ## Newly discovered Bangladesh / India repositories
 These are repository leads, not verified stream sources. Check the repository's license, update workflow, and stream permissions before use.
+
+### time2shine/Rokon-IPTV
+- Countries matched: Bangladesh
+- Last repository update: 2026-12-25T07:16:44Z
+- Stars: 14
+- Description: Curated and automatically maintained M3U IPTV playlist with Bangla and international live TV channels.
+- Repository: https://github.com/time2shine/Rokon-IPTV
+
+### saeidrahmanbd/BDIX-IPTV
+- Countries matched: Bangladesh, India
+- Last repository update: 2026-12-25T06:45:27Z
+- Stars: 36
+- Description: Free Bangladesh IPTV M3U/M3U8 playlists featuring Bangla TV, Indian, Pakistani, Sports, and international channels, with organized groups, local logos, backup streams, and XMLTV EPG.
+- Repository: https://github.com/saeidrahmanbd/BDIX-IPTV
+
+### amazeyourself/m3u
+- Countries matched: Bangladesh, India
+- Last repository update: 2026-12-25T06:36:52Z
+- Stars: 49
+- Description: Various M3U TV playlists, primarily for South Asian TV services.
+- Repository: https://github.com/amazeyourself/m3u
 
 ### AyushRao/Iptv-epgV2
 - Countries matched: India
@@ -53,13 +74,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Description: Mrgify-Tv provides a regularly updated BDIX IPTV playlist featuring Bangladeshi and international live TV channels. It is designed for seamless streaming through BDIX networks, offering sports, news, movies, and entertainment channels.
 - Repository: https://github.com/abusaeeidx/Mrgify-BDIX-IPTV
 
-### amazeyourself/m3u
-- Countries matched: Bangladesh, India
-- Last repository update: 2026-12-24T04:51:31Z
-- Stars: 48
-- Description: Various M3U TV playlists, primarily for South Asian TV services.
-- Repository: https://github.com/amazeyourself/m3u
-
 ### kananinirav/Indian-IPTV-App
 - Countries matched: India
 - Last repository update: 2026-12-24T04:09:41Z
@@ -80,13 +94,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 33
 - Description: The Ultimate Free IPTV Playlist 2026. Auto-updating M3U links for BD Live TV, BDIX, Sports, and Movies.
 - Repository: https://github.com/Zaman-Topu/Ip-tv-Collection
-
-### saeidrahmanbd/BDIX-IPTV
-- Countries matched: Bangladesh, India
-- Last repository update: 2026-12-23T15:11:06Z
-- Stars: 35
-- Description: Free Bangladesh IPTV M3U/M3U8 playlists featuring Bangla TV, Indian, Pakistani, Sports, and international channels, with organized groups, local logos, backup streams, and XMLTV EPG.
-- Repository: https://github.com/saeidrahmanbd/BDIX-IPTV
 
 ### shawon100/M3u8-URL-Extractor-from-Live-Server
 - Countries matched: Bangladesh, India
@@ -150,13 +157,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 1
 - Description: Sportiva — A modern, mobile-friendly Bengali live TV streaming website with channel search, favorites, and a built-in video player. Powered by the iptv-org Bengali playlist.
 - Repository: https://github.com/Tahliluzzaman/Sportiva-bangladeshi-iptv
-
-### time2shine/Rokon-IPTV
-- Countries matched: Bangladesh
-- Last repository update: 2026-12-20T12:26:48Z
-- Stars: 13
-- Description: Curated and automatically maintained M3U IPTV playlist with Bangla and international live TV channels.
-- Repository: https://github.com/time2shine/Rokon-IPTV
 
 ### Mrbotrx/BD-OTT-PLAYLIST
 - Countries matched: Bangladesh, India
@@ -1161,8 +1161,24 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8
-- Probe: FAILED (URLError)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## DD Kashir (504p)
+- Candidate channel: DD Kashir
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## DD Kashir (504p)
+- Candidate channel: DD Kashir
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://cdn.pishow.tv/ott/live/16/master.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Zainabia Channel
 - Candidate channel: Zainabia Channel
@@ -1177,8 +1193,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Boishakhi TV
 - Candidate channel: Boishakhi TV
@@ -1308,6 +1324,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
+## DD Kashir (504p)
+- Candidate channel: DD Kashir
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://fta.ektv.in/live/248/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
 ## Movies Now
 - Candidate channel: Movies Now
 - Repository: Shadmanislam/bdiptv
@@ -1409,7 +1433,7 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: gnaidu05/Iptv
 - Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
 - Stream URL: https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
-- Probe: FAILED (http_404)
+- Probe: FAILED (TimeoutError)
 - Approval: DO_NOT_APPROVE
 
 ## Boishakhi TV
@@ -1417,6 +1441,22 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: gnaidu05/Iptv
 - Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
 - Stream URL: https://tvsen6.aynaott.com/boishakhitv/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Hosanna TV Hindi
+- Candidate channel: Hosanna TV Hindi
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Hosanna TV Hindi
+- Candidate channel: Hosanna TV Hindi (720p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://mumbai-edge.smartplaytv.in/HosannaTV/index.m3u8
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
@@ -1433,8 +1473,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: gnaidu05/Iptv
 - Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
 - Stream URL: https://stream2.livebox.co.in/pradesh24hls/live.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## BeiN Sports 2
 - Candidate channel: BeIN Sports 2
@@ -1457,7 +1497,7 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: masumbill/bdiptv
 - Playlist file: https://github.com/masumbill/bdiptv/blob/main/index.m3u
 - Stream URL: https://app.uckingcrazy1.workers.dev/api/play/Boishakhi%20TV.m3u8
-- Probe: FAILED (ValueError)
+- Probe: FAILED (http_429)
 - Approval: DO_NOT_APPROVE
 
 ## Sun Bangla
@@ -1579,6 +1619,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stream URL: http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/429.ts
 - Probe: FAILED (ValueError)
 - Approval: DO_NOT_APPROVE
+
+## DD Kashir (504p)
+- Candidate channel: DD Kashir (504p)
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u
+- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8#skym3u.dev
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## 9 Plus News (1080p)
 - Candidate channel: 9 Plus News (1080p)
@@ -1843,6 +1891,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stream URL: https://iptvlive.ahmed-bd-org.workers.dev/boishakhi-tv-1/index.m3u8
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
+
+## DD Kashir (504p)
+- Candidate channel: DD Kashir
+- Repository: TariqueRahman/bangladesh-iptv-live-tv
+- Playlist file: https://github.com/TariqueRahman/bangladesh-iptv-live-tv/blob/main/South_Asian_Live_TV_US.m3u
+- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index_3.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Sun Bangla
 - Candidate channel: SUN BANGLA
