@@ -1,19 +1,19 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-25T02:35:54.476302+00:00",
+  "checked_at_utc": "2026-12-25T05:40:09.389814+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
   "unverified_output": "Unverified-PlayON.m3u",
-  "total_checked": 711,
-  "active": 700,
-  "unverified": 8,
-  "dead_removed": 3,
+  "total_checked": 708,
+  "active": 697,
+  "unverified": 10,
+  "dead_removed": 1,
   "tier_counts": {
-    "STRONG": 669,
-    "MEDIUM": 31,
-    "WEAK": 7,
-    "UNCERTAIN": 1,
-    "DEAD": 3
+    "STRONG": 667,
+    "MEDIUM": 30,
+    "WEAK": 8,
+    "UNCERTAIN": 2,
+    "DEAD": 1
   },
   "workers": 40,
   "timeout_seconds_per_request": 6,
@@ -23,7 +23,7 @@
   "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
   "unverified_samples": [
     {
-      "channel": "Hindi Movie Classic 24",
+      "channel": "NFL Network",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -33,12 +33,42 @@
       ]
     },
     {
-      "channel": "HGTV",
+      "channel": "Shri Shyam TV KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "http_404",
+        "ok"
+      ]
+    },
+    {
+      "channel": "BHI Channel KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
         "http_404",
         "ok",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "News Leader KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "http_404",
+        "ok"
+      ]
+    },
+    {
+      "channel": "Velicham TV KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "ok",
+        "http_404",
         "http_404"
       ]
     },
@@ -53,22 +83,12 @@
       ]
     },
     {
-      "channel": "10 TV KB",
-      "tier": "WEAK",
-      "successes": 1,
+      "channel": "NAN TV KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
       "details": [
         "http_404",
-        "ok",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "NAN TV KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_500",
-        "ok",
+        "http_404",
         "http_500"
       ]
     },
@@ -105,27 +125,7 @@
   ],
   "dead_samples": [
     {
-      "channel": "Live Times KB",
-      "tier": "DEAD",
-      "successes": 0,
-      "details": [
-        "http_404",
-        "http_404",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "JTBS Classic KB",
-      "tier": "DEAD",
-      "successes": 0,
-      "details": [
-        "http_404",
-        "http_404",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "ABC News KB",
+      "channel": "Manoranjan TV KB",
       "tier": "DEAD",
       "successes": 0,
       "details": [

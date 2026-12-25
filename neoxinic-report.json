@@ -1,11 +1,11 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-25T02:40:30.815738+00:00",
+  "checked_at_utc": "2026-12-25T05:44:48.085073+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 500,
-  "unavailable": 14,
+  "active": 499,
+  "unavailable": 15,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -30,11 +30,11 @@
       "reason": "http_502"
     },
     {
-      "channel": "BIG TV",
+      "channel": "Bharat24",
       "reason": "http_404"
     },
     {
-      "channel": "DD Arun Prabha",
+      "channel": "Gujarat First",
       "reason": "http_404"
     },
     {
@@ -42,8 +42,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "Manoranjan TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sadvidya TV",
+      "reason": "http_404"
     },
     {
       "channel": "SRK TV",
@@ -55,10 +63,6 @@
     },
     {
       "channel": "The Movie Club",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TNP News",
       "reason": "http_404"
     },
     {

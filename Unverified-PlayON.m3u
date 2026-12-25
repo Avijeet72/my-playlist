@@ -1,18 +1,24 @@
 #EXTM3U x-tvg-url="https://doubo.tv/epg/doubo.xml.gz"
-#EXTINF:-1 tvg-id="019de785-3b6b-7874-988b-5d148182b02d" tvg-name="Hindi Movie Classic 24" group-title="Hindi" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Hindi Movie Classic 24
+#EXTINF:-1 tvg-id="019de785-39ef-748a-9af9-aa3d3f488760" tvg-name="NFL Network" group-title="News" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",NFL Network
 #PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://vods2.aynaott.com/hindimovies/index.m3u8
-#EXTINF:-1 tvg-id="019de785-3bbd-7236-a103-7ffd2858e328" tvg-name="HGTV" group-title="English" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",HGTV
+https://tvsen6.aynaott.com/nflftrjxjkfykjk/index.m3u8
+#EXTINF:-1 tvg-id="ShriShyamTV.in" tvg-name="Shri Shyam TV KB" tvg-country="IN" group-title="Music" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Shri Shyam TV KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://7xshreeshyam.akamaized.net/shreeshyamtv/index.m3u8
+#EXTINF:-1 tvg-id="BHIChannel.in" tvg-name="BHI Channel KB" tvg-country="IN" group-title="News" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",BHI Channel KB
 #PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8
+https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
+#EXTINF:-1 tvg-id="NewsLeader.in" tvg-name="News Leader KB" tvg-country="IN" group-title="News" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",News Leader KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://stream.ottlive.co.in/newsleader/index.m3u8
+#EXTINF:-1 tvg-id="VelichamTV.in" tvg-name="Velicham TV KB" tvg-country="IN" group-title="News" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Velicham TV KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
+https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8
 #EXTINF:-1 tvg-id="PMCTelugu.in" tvg-name="PMC Telugu KB" tvg-country="IN" group-title="IPTV" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",PMC Telugu KB
 #PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
 https://mumbai-edge.smartplaytv.in/PMC/index.m3u8
-#EXTINF:-1 tvg-id="10TV.in" tvg-name="10 TV KB" tvg-country="IN" group-title="News" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",10 TV KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
 #EXTINF:-1 tvg-id="NANTV.bd" tvg-name="NAN TV KB" tvg-country="BD" group-title="News" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",NAN TV KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_500;ok;http_500
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;http_404;http_500
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ZBMusic.in" tvg-name="ZB Music KB" tvg-country="IN" group-title="Music" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",ZB Music KB
 #PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404

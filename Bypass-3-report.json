@@ -1,20 +1,16 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-25T02:39:00.954159+00:00",
+  "checked_at_utc": "2026-12-25T05:43:16.502902+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 744,
-  "unavailable": 57,
+  "active": 747,
+  "unavailable": 54,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
       "channel": "Balurghat TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bangla+ HD",
       "reason": "http_404"
     },
     {
@@ -42,11 +38,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Sun Bangla HD",
+      "channel": "SNB Cinema",
       "reason": "http_404"
     },
     {
-      "channel": "Desh Bangla Tv",
+      "channel": "Sun Bangla HD",
       "reason": "http_404"
     },
     {
@@ -68,14 +64,6 @@
     {
       "channel": "9X Jhakaas",
       "reason": "http_400"
-    },
-    {
-      "channel": "Gangaur",
-      "reason": "URLError"
-    },
-    {
-      "channel": "MKN News",
-      "reason": "http_404"
     },
     {
       "channel": "Star Movies Select",
@@ -110,6 +98,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
+    },
+    {
       "channel": "XITE Hits",
       "reason": "http_403"
     },
@@ -122,20 +114,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Metaleitor TV",
-      "reason": "http_403"
-    },
-    {
       "channel": "Teleritmo",
       "reason": "http_403"
     },
     {
       "channel": "Trace Ayiti",
       "reason": "http_403"
-    },
-    {
-      "channel": "Union TV",
-      "reason": "http_404"
     },
     {
       "channel": "BIZ Music",
@@ -152,6 +136,10 @@
     {
       "channel": "Generations TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "Kronehit",
+      "reason": "http_404"
     },
     {
       "channel": "Rouge TV",

@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-25T02:46:59.526884+00:00",
+  "checked_at_utc": "2026-12-25T05:50:36.253860+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 703,
-  "unavailable": 69,
+  "active": 700,
+  "unavailable": 72,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -42,7 +42,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "DD Arun Prabha",
+      "channel": "DD Kashir",
       "reason": "http_404"
     },
     {
@@ -70,12 +70,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "Gangaur TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "IBC 24",
-      "reason": "URLError"
+      "channel": "Gujarat First",
+      "reason": "http_404"
     },
     {
       "channel": "Janam TV",
@@ -90,12 +86,16 @@
       "reason": "URLError"
     },
     {
+      "channel": "KTV Bangla",
+      "reason": "http_404"
+    },
+    {
       "channel": "Laxmi TV Gujarati",
       "reason": "http_404"
     },
     {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Mojo TV",
@@ -103,6 +103,10 @@
     },
     {
       "channel": "Movies Now (360p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Namdhari TV (360p)",
       "reason": "http_404"
     },
     {
@@ -150,11 +154,7 @@
       "reason": "http_403"
     },
     {
-      "channel": "Sana Plus",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sandesh News",
+      "channel": "Santvani Channel",
       "reason": "http_404"
     },
     {
@@ -178,6 +178,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Spondon",
+      "reason": "http_404"
+    },
+    {
       "channel": "Steelbird Music",
       "reason": "http_404"
     },
@@ -186,12 +190,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Swadesh News",
-      "reason": "http_403"
+      "channel": "Suriya TV",
+      "reason": "http_404"
     },
     {
-      "channel": "Tabbar Hits",
-      "reason": "http_404"
+      "channel": "Swadesh News",
+      "reason": "http_403"
     },
     {
       "channel": "Thanthi One",
@@ -206,16 +210,16 @@
       "reason": "http_503"
     },
     {
-      "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
       "channel": "VCV",
       "reason": "http_404"
     },
     {
       "channel": "Vissa TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Vistaar News",
+      "reason": "http_404"
     },
     {
       "channel": "Zainabia Channel",
@@ -246,12 +250,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Parvasi TV",
-      "reason": "http_404"
+      "channel": "Bhakti Play",
+      "reason": "http_504"
     },
     {
-      "channel": "Vii MEDIA",
-      "reason": "URLError"
+      "channel": "Parvasi TV",
+      "reason": "http_404"
     },
     {
       "channel": "Kannur Vision",
@@ -267,7 +271,7 @@
     },
     {
       "channel": "Periyar Vision",
-      "reason": "http_403"
+      "reason": "http_404"
     },
     {
       "channel": "Thanima",
@@ -275,6 +279,14 @@
     },
     {
       "channel": "CC NET",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sristi TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Media Today News",
       "reason": "http_404"
     },
     {

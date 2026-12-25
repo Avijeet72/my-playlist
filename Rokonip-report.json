@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-25T02:44:01.297109+00:00",
+  "checked_at_utc": "2026-12-25T05:48:08.269671+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 907,
-  "unavailable": 144,
+  "active": 912,
+  "unavailable": 139,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -40,10 +40,6 @@
     {
       "channel": "BTV Chattogram",
       "reason": "http_403"
-    },
-    {
-      "channel": "Channel 52",
-      "reason": "http_404"
     },
     {
       "channel": "Channel Europe",
@@ -94,16 +90,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "SNB Cinema",
+      "reason": "http_404"
+    },
+    {
       "channel": "Sun Bangla HD",
       "reason": "http_404"
     },
     {
       "channel": "Thikana Television",
       "reason": "http_403"
-    },
-    {
-      "channel": "Desh Bangla Tv",
-      "reason": "http_404"
     },
     {
       "channel": "DBC News HD",
@@ -154,10 +150,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "The Q TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Zee TV",
       "reason": "http_404"
     },
@@ -192,10 +184,6 @@
     {
       "channel": "9X Tashan",
       "reason": "http_403"
-    },
-    {
-      "channel": "MKN News",
-      "reason": "http_404"
     },
     {
       "channel": "Discover Pakistan",
@@ -334,14 +322,6 @@
       "reason": "URLError"
     },
     {
-      "channel": "Latin Zone TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Metaleitor TV",
-      "reason": "http_403"
-    },
-    {
       "channel": "Mi Musica Romantica",
       "reason": "URLError"
     },
@@ -408,6 +388,26 @@
     {
       "channel": "Trace Urban International HD",
       "reason": "http_403"
+    },
+    {
+      "channel": "Trace Urban Southern Africa",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Vanilla Islands",
+      "reason": "http_403"
+    },
+    {
+      "channel": "TVM 3",
+      "reason": "http_302"
+    },
+    {
+      "channel": "TVM3",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Arabica TV",
+      "reason": "http_500"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "name": "AynaOTT",
-  "checked_at_utc": "2026-12-25T02:49:02.174625+00:00",
-  "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/a7c515004196ee3c9fb890d1cb6d3fe1915ab6c3/aynaott.m3u",
+  "checked_at_utc": "2026-12-25T05:52:43.633648+00:00",
+  "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/main/aynaott.m3u",
   "output": "AynaOTT-active.m3u",
   "total": 235,
-  "active": 130,
-  "unavailable": 105,
+  "active": 125,
+  "unavailable": 110,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -58,6 +58,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Aljazeera News",
+      "reason": "http_404"
+    },
+    {
       "channel": "ANB News",
       "reason": "http_404"
     },
@@ -87,6 +91,10 @@
     },
     {
       "channel": "News India 24x7",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Republic TV Bharat",
       "reason": "http_404"
     },
     {
@@ -258,12 +266,24 @@
       "reason": "http_404"
     },
     {
+      "channel": "Dangal",
+      "reason": "http_404"
+    },
+    {
       "channel": "Dangal 2",
       "reason": "http_404"
     },
     {
       "channel": "Dhamaal",
       "reason": "URLError"
+    },
+    {
+      "channel": "Dhinchaak",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Goldmines Bollywood",
+      "reason": "http_404"
     },
     {
       "channel": "Hi Dost",
@@ -278,6 +298,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Manoranjan TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Mastiii Music",
       "reason": "http_404"
     },
@@ -287,10 +311,6 @@
     },
     {
       "channel": "Rplus Gold",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Shemaroo TV",
       "reason": "http_404"
     },
     {
@@ -338,10 +358,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "EPIX TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "HBO",
       "reason": "http_403"
     },
@@ -386,28 +402,12 @@
       "reason": "http_404"
     },
     {
+      "channel": "Kids TV",
+      "reason": "http_503"
+    },
+    {
       "channel": "SKY CINEMA ANIMATION",
       "reason": "http_403"
-    },
-    {
-      "channel": "Teen Nick",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Channel Win",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Eman Channel",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Geo ENT",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Hum TV",
-      "reason": "http_404"
     }
   ]
 }
