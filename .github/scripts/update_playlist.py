@@ -335,6 +335,7 @@ def process_playon_source(item):
         "output": output_file,
         "unverified_output": QUARANTINE_FILE,
         "total_checked": len(entries),
+        "excluded_drm_dash_or_url_less": len(excluded_entries),
         "active": len(active_entries),
         "unverified": len(quarantine_entries),
         "dead_removed": len(dead_entries),
@@ -397,6 +398,30 @@ def process_tiered_source(item):
     header, entries = parse_playlist(source_text)
     if not entries:
         raise RuntimeError(f"{name} source contains no EXTINF entries: {source_url}")
+
+    # Some upstream M3U files mix ordinary HLS with Kodi ClearKey/DASH entries.
+    # Exclude DRM-tagged, DASH/MPD, and URL-less entries before any probe so
+    # those streams can never enter Active or Unverified PlayON outputs.
+    excluded_entries = []
+    if item.get("exclude_drm", False):
+        eligible_entries = []
+        for entry in entries:
+            entry_text = "\\n".join(entry)
+            url = stream_url(entry) or ""
+            has_drm_markers = re.search(
+                r"#KODIPROP|#KID\\s*:|#KEY\\s*:|license_key|clearkey",
+                entry_text, re.IGNORECASE
+            ) is not None
+            is_dash = re.search(r"\\.mpd(?:$|[?#])", url, re.IGNORECASE) is not None
+            if has_drm_markers or is_dash or not url:
+                excluded_entries.append(entry)
+            else:
+                eligible_entries.append(entry)
+        entries = eligible_entries
+        if not entries:
+            raise RuntimeError(
+                f"{name}: all source entries were excluded as DRM/DASH/URL-less; outputs were not replaced."
+            )
 
     # Recheck prior uncertain entries even if they temporarily disappear upstream.
     if os.path.exists(unverified_file):

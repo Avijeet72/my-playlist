@@ -118,6 +118,26 @@
       "report_file": "Mrgify-Clean-BDIX-report.json",
       "validation_mode": "three_pass",
       "upstream_refresh": "hourly"
+    },
+    {
+      "name": "EITV",
+      "source_url": "https://raw.githubusercontent.com/eishakilei-bd08/eitv/main/ETV.m3u",
+      "output_file": "EITV-active.m3u",
+      "unverified_file": "EITV-Unverified.m3u",
+      "report_file": "EITV-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "NAFI-TV",
+      "source_url": "https://raw.githubusercontent.com/nafitv24-web/NAFI-TV/main/HOST%20Channel%20NF.m3u",
+      "output_file": "NAFI-TV-active.m3u",
+      "unverified_file": "NAFI-TV-Unverified.m3u",
+      "report_file": "NAFI-TV-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
     }
   ]
 }
