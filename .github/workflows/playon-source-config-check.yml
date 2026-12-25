@@ -1,0 +1,52 @@
+name: PlayON Source Config Validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "playon-sources.json"
+      - "playon-source-registry.json"
+      - ".github/scripts/update_playlist.py"
+      - ".github/workflows/playon-source-config-check.yml"
+  push:
+    branches: [all-25-sources-sync-main-20261226]
+    paths:
+      - "playon-sources.json"
+      - "playon-source-registry.json"
+      - ".github/scripts/update_playlist.py"
+      - ".github/workflows/playon-source-config-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Python syntax
+        run: python3 -m py_compile .github/scripts/update_playlist.py
+      - name: Validate source config and full submitted-link registry
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          config = json.loads(Path("playon-sources.json").read_text(encoding="utf-8"))
+          registry = json.loads(Path("playon-source-registry.json").read_text(encoding="utf-8"))
+          playlists = config.get("playlists", [])
+          assert playlists, "No playlist sources configured"
+          assert registry.get("total_user_submitted_links") == 25
+          assert len(registry.get("sources", [])) == 25, "A submitted link is missing from registry"
+          seen = set()
+          for item in playlists:
+              for key in ("source_url", "output_file", "report_file"):
+                  assert isinstance(item.get(key), str) and item[key], f"Missing {key}: {item}"
+              assert item["source_url"].startswith(("http://", "https://"))
+              for key in ("output_file", "unverified_file", "report_file"):
+                  value = item.get(key)
+                  if value:
+                      assert "/" not in value and "\\" not in value, f"Unsafe output path: {value}"
+                      assert value not in seen, f"Duplicate generated filename: {value}"
+                      seen.add(value)
+          print(f"Validated {len(playlists)} configured playlist feeds and all 25 submitted links.")
+          PY
