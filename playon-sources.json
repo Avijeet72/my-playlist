@@ -55,6 +55,14 @@
       "unverified_file": "Doubo-Bangla-Unverified.m3u",
       "report_file": "Doubo-Bangla-report.json",
       "validation_mode": "three_pass"
+    },
+    {
+      "name": "Doubo India",
+      "source_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "output_file": "Doubo-India-active.m3u",
+      "unverified_file": "Doubo-India-Unverified.m3u",
+      "report_file": "Doubo-India-report.json",
+      "validation_mode": "three_pass"
     }
   ]
 }
