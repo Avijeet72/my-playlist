@@ -1,58 +1,58 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-25T14:22:36.958277+00:00
+- Generated UTC: 2026-12-25T18:25:40.866745+00:00
 - Configured playlists: 9
-- Playlist entries: 1857
-- Unique URLs found: 1329
-- URLs tested: 1329
-- Fully passed (3/3): 1023
-- Partially passed: 86
-- Failed: 220
-- Channels found: 1184
-- Channels with multiple testable sources: 77
+- Playlist entries: 383
+- Unique URLs found: 382
+- URLs tested: 382
+- Fully passed (3/3): 216
+- Partially passed: 29
+- Failed: 137
+- Channels found: 381
+- Channels with multiple testable sources: 0
 
 ## Source loading
-- **PlayON** (Active-PlayON.m3u): LOADED; entries 217
-- **TV Chit** (Tvchit-active.m3u): LOADED; entries 263
-- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries 265
-- **Neoxinic** (neoxinic-active.m3u): LOADED; entries 210
+- **PlayON** (Active-PlayON.m3u): LOAD_FAILED; entries 0
+- **TV Chit** (Tvchit-active.m3u): LOAD_FAILED; entries 0
+- **Bypass 3** (Bypass-3-active.m3u): LOAD_FAILED; entries 0
+- **Neoxinic** (neoxinic-active.m3u): LOAD_FAILED; entries 0
 - **FreeHunter** (FreeHunter-active.m3u): LOADED; entries 191
-- **Rokonip** (Rokonip-active.m3u): LOADED; entries 262
-- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries 191
+- **Rokonip** (Rokonip-active.m3u): LOAD_FAILED; entries 0
+- **Bulutindia** (Bulutindia-active.m3u): LOAD_FAILED; entries 0
 - **AynaOTT** (AynaOTT-active.m3u): LOADED; entries 192
-- **Temporary current playlist** (temporay.m3u): LOADED; entries 66
+- **Temporary current playlist** (temporay.m3u): LOAD_FAILED; entries 0
 
 ## Fastest measured sources (first 30)
-- **Salaam TV (720p)** — TV Chit: 100.0% success; median 53.6 ms; rank 1 for this channel.
-- **Real Americas Voice** — Bypass 3: 100.0% success; median 57.4 ms; rank 1 for this channel.
-- **DD URDU** — Bypass 3: 100.0% success; median 57.9 ms; rank 1 for this channel.
-- **Program Promo** — FreeHunter: 100.0% success; median 59.8 ms; rank 1 for this channel.
-- **Asianet Movies** — Neoxinic: 100.0% success; median 60.5 ms; rank 1 for this channel.
-- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 62.5 ms; rank 1 for this channel.
-- **City News 24/7** — Bypass 3: 100.0% success; median 63.7 ms; rank 1 for this channel.
-- **DD Tripura** — Bypass 3: 100.0% success; median 64.2 ms; rank 1 for this channel.
-- **Star Maa Movies** — Bypass 3: 100.0% success; median 64.8 ms; rank 1 for this channel.
-- **Star Jalsha HD** — Bypass 3: 100.0% success; median 65.3 ms; rank 1 for this channel.
-- **CNA International** — Bypass 3: 100.0% success; median 67.9 ms; rank 1 for this channel.
-- **Zee Uttar Pradesh/Uttarakhand (720p)** — Temporary current playlist: 100.0% success; median 68.1 ms; rank 1 for this channel.
-- **DD Bangla** — PlayON: 100.0% success; median 68.7 ms; rank 1 for this channel.
-- **Wion** — PlayON: 100.0% success; median 69.6 ms; rank 1 for this channel.
-- **TOI Global** — Bypass 3: 100.0% success; median 69.8 ms; rank 1 for this channel.
-- **Channel 16** — Bypass 3: 100.0% success; median 71.7 ms; rank 1 for this channel.
-- **DD Mizoram (504p)** — TV Chit: 100.0% success; median 71.7 ms; rank 1 for this channel.
-- **DD Chandana (504p)** — TV Chit: 100.0% success; median 72.4 ms; rank 1 for this channel.
-- **Wild TV** — PlayON: 100.0% success; median 72.4 ms; rank 1 for this channel.
-- **Asianet HD KB** — PlayON: 100.0% success; median 72.9 ms; rank 1 for this channel.
-- **CBS 3 Omaha NE** — Bypass 3: 100.0% success; median 73.0 ms; rank 1 for this channel.
-- **Lego Channel (1080p)** — FreeHunter: 100.0% success; median 73.1 ms; rank 1 for this channel.
-- **DD Haryana (504p)** — TV Chit: 100.0% success; median 73.7 ms; rank 1 for this channel.
-- **DD Himachal Pradesh** — Bypass 3: 100.0% success; median 74.4 ms; rank 1 for this channel.
-- **Colors Marathi** — Neoxinic: 100.0% success; median 74.6 ms; rank 1 for this channel.
-- **DD Manipur (504p)** — TV Chit: 100.0% success; median 74.7 ms; rank 1 for this channel.
-- **Sansad TV 1 HD KB** — PlayON: 100.0% success; median 74.8 ms; rank 1 for this channel.
-- **ABC 15 Phoenix AZ (KNXV)** — Bypass 3: 100.0% success; median 75.3 ms; rank 1 for this channel.
-- **Colors Kannada** — Neoxinic: 100.0% success; median 75.3 ms; rank 1 for this channel.
-- **Colors MENA** — Neoxinic: 100.0% success; median 75.7 ms; rank 1 for this channel.
+- **Wion** — AynaOTT: 100.0% success; median 31.0 ms; rank 1 for this channel.
+- **PBS Kids (720p)** — FreeHunter: 100.0% success; median 32.3 ms; rank 1 for this channel.
+- **PBS Kids Alaska (1080p)** — FreeHunter: 100.0% success; median 32.9 ms; rank 1 for this channel.
+- **MeTV Toons** — FreeHunter: 100.0% success; median 35.0 ms; rank 1 for this channel.
+- **Super Simple Songs (1080p)** — FreeHunter: 100.0% success; median 35.3 ms; rank 1 for this channel.
+- **Baby Shark TV (1080p)** — FreeHunter: 100.0% success; median 39.1 ms; rank 1 for this channel.
+- **PBS Kids Mountain (1080p)** — FreeHunter: 100.0% success; median 41.5 ms; rank 1 for this channel.
+- **Sky News Weather** — AynaOTT: 100.0% success; median 42.8 ms; rank 1 for this channel.
+- **PBS Kids Hawaii (720p)** — FreeHunter: 100.0% success; median 43.6 ms; rank 1 for this channel.
+- **Adventure Earth** — AynaOTT: 100.0% success; median 44.0 ms; rank 1 for this channel.
+- **Ninja Kidz TV (1080p)** — FreeHunter: 100.0% success; median 44.1 ms; rank 1 for this channel.
+- **BabyFirst (720p)** — FreeHunter: 100.0% success; median 48.3 ms; rank 1 for this channel.
+- **Weather SPY** — AynaOTT: 100.0% success; median 49.4 ms; rank 1 for this channel.
+- **DD Bangla** — AynaOTT: 100.0% success; median 51.5 ms; rank 1 for this channel.
+- **Cartoon Network (United States) [Not 24/7;Geo-blocked]** — FreeHunter: 100.0% success; median 54.0 ms; rank 1 for this channel.
+- **Cartoonito HD (720p)** — FreeHunter: 100.0% success; median 60.0 ms; rank 1 for this channel.
+- **Mr Bean Animated (1080p)** — FreeHunter: 100.0% success; median 60.6 ms; rank 1 for this channel.
+- **Enter 10 Bangla** — AynaOTT: 100.0% success; median 61.6 ms; rank 1 for this channel.
+- **TRT Diyanet Cocuk (720p)** — FreeHunter: 100.0% success; median 74.2 ms; rank 1 for this channel.
+- **FIFA+** — AynaOTT: 100.0% success; median 103.6 ms; rank 1 for this channel.
+- **Lego Channel (1080p)** — FreeHunter: 100.0% success; median 113.0 ms; rank 1 for this channel.
+- **DeParinti.ro (576p)** — FreeHunter: 100.0% success; median 114.0 ms; rank 1 for this channel.
+- **TG Junior (720p)** — FreeHunter: 100.0% success; median 114.7 ms; rank 1 for this channel.
+- **pocket.watch (1080p)** — FreeHunter: 100.0% success; median 115.5 ms; rank 1 for this channel.
+- **HappyKids (1080p)** — FreeHunter: 100.0% success; median 121.7 ms; rank 1 for this channel.
+- **Kartoon Channel! (1080p)** — FreeHunter: 100.0% success; median 148.2 ms; rank 1 for this channel.
+- **Ryan and Friends (1080p)** — FreeHunter: 100.0% success; median 152.4 ms; rank 1 for this channel.
+- **TVOKids (720p)** — FreeHunter: 100.0% success; median 156.2 ms; rank 1 for this channel.
+- **OAN** — AynaOTT: 100.0% success; median 158.3 ms; rank 1 for this channel.
+- **Teletubbies (720p)** — FreeHunter: 100.0% success; median 173.5 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
