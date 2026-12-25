@@ -1,6 +1,13 @@
 name: AynaOTT Primary PR Validation
 
 on:
+  push:
+    branches: ["fix/ayna-primary-verified-20261225"]
+    paths:
+      - ".github/scripts/build_playon_master.py"
+      - ".github/scripts/test_playon_primary_overrides.py"
+      - "playon-primary-overrides.json"
+      - ".github/workflows/ayna-primary-validation.yml"
   pull_request:
     branches: [main]
     paths:
