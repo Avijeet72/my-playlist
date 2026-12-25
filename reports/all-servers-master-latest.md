@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-25T05:48:44.297837+00:00
+- Generated UTC: 2026-12-25T05:52:13.775356+00:00
 - Configured sources: 9
-- Source entries: 5624
-- Bangladesh/India discovery candidates loaded: 30
+- Source entries: 5621
+- Bangladesh/India discovery candidates loaded: 27
 - Unique URLs found: 2558
 - URLs tested: 2558
 - URLs over test cap: 0
-- Passed initial HTTP/HLS probe: 2168
-- Failed: 166
-- Uncertain: 224
+- Passed initial HTTP/HLS probe: 2156
+- Failed: 180
+- Uncertain: 222
 - Skipped private/local: 0
-- Grouped channels: 2023
-- Channels with multiple sources: 122
-- Sources retained in grouped output: 2168
+- Grouped channels: 2010
+- Channels with multiple sources: 123
+- Sources retained in grouped output: 2156
 
 ## Per-server scan
 - **PlayON** (Active-PlayON.m3u): LOADED; entries: 700
@@ -25,7 +25,7 @@
 - **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 703
 - **AynaOTT** (AynaOTT-active.m3u): LOADED; entries: 130
 - **Temporary current playlist** (temporay.m3u): LOADED; entries: 1188
-- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 30
+- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 27
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
