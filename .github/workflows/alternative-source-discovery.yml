@@ -24,7 +24,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: playon-alternative-source-discovery
+  group: playon-alternative-source-discovery-v2
   cancel-in-progress: false
 
 jobs:
