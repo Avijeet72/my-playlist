@@ -1,6 +1,6 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-25T18:09:17.636885+00:00",
+  "checked_at_utc": "2026-12-25T18:38:05.342694+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
@@ -15,7 +15,11 @@
     },
     {
       "channel": "MediBizTV (720p)",
-      "reason": "http_404"
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "Oli TV (1080p)",
+      "reason": "http_403"
     },
     {
       "channel": "Steelbird Music (720p) [Not 24/7]",
@@ -42,11 +46,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Asianet HD (720p)",
-      "reason": "http_404"
+      "channel": "OM TV (576p)",
+      "reason": "http_403"
     },
     {
-      "channel": "Hosanna TV Hindi",
+      "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
     {
@@ -71,10 +75,6 @@
     },
     {
       "channel": "Rupasi Bangla (720p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "News Leader (576p)",
       "reason": "http_404"
     }
   ]

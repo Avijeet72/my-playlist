@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-25T18:21:01.113137+00:00",
+  "checked_at_utc": "2026-12-25T18:49:35.062361+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 707,
-  "unavailable": 65,
+  "active": 703,
+  "unavailable": 69,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,10 +26,6 @@
       "reason": "http_502"
     },
     {
-      "channel": "ABN Andhra Jyoti",
-      "reason": "http_404"
-    },
-    {
       "channel": "Anand Wari TV",
       "reason": "http_403"
     },
@@ -39,6 +35,10 @@
     },
     {
       "channel": "Bharat AtoZ",
+      "reason": "http_404"
+    },
+    {
+      "channel": "BIG TV",
       "reason": "http_404"
     },
     {
@@ -90,6 +90,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Living India News",
+      "reason": "http_404"
+    },
+    {
       "channel": "MediBizTV",
       "reason": "TimeoutError"
     },
@@ -107,7 +111,7 @@
     },
     {
       "channel": "News State MP & CHG",
-      "reason": "http_504"
+      "reason": "http_404"
     },
     {
       "channel": "NH BollyFlix",
@@ -120,6 +124,10 @@
     {
       "channel": "NTC TV",
       "reason": "http_404"
+    },
+    {
+      "channel": "Oli TV",
+      "reason": "http_403"
     },
     {
       "channel": "Only Bharat",
@@ -172,10 +180,6 @@
     {
       "channel": "Sun Surya",
       "reason": "http_403"
-    },
-    {
-      "channel": "Suriyan TV",
-      "reason": "http_503"
     },
     {
       "channel": "Swadesh News",
@@ -238,6 +242,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "The Bonus",
+      "reason": "http_404"
+    },
+    {
       "channel": "AJ Net News",
       "reason": "http_404"
     },
@@ -259,6 +267,14 @@
     },
     {
       "channel": "CC NET",
+      "reason": "http_404"
+    },
+    {
+      "channel": "IN 24 News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Media Today News",
       "reason": "http_404"
     },
     {

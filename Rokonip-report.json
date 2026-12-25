@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-25T18:16:31.150788+00:00",
+  "checked_at_utc": "2026-12-25T18:45:44.342655+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 914,
-  "unavailable": 137,
+  "active": 905,
+  "unavailable": 146,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -24,6 +24,10 @@
     {
       "channel": "Bangla Vision",
       "reason": "http_403"
+    },
+    {
+      "channel": "Bangla+ HD",
+      "reason": "http_404"
     },
     {
       "channel": "Bijoy TV",
@@ -126,6 +130,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "ticker News",
+      "reason": "http_404"
+    },
+    {
       "channel": "CP 24",
       "reason": "http_403"
     },
@@ -170,6 +178,14 @@
       "reason": "http_403"
     },
     {
+      "channel": "Deewana HD",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "Tunes 6",
+      "reason": "http_404"
+    },
+    {
       "channel": "Manoranjan Grand",
       "reason": "http_404"
     },
@@ -206,6 +222,14 @@
       "reason": "http_403"
     },
     {
+      "channel": "Warner Channel",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Star Channel Latin America",
+      "reason": "http_403"
+    },
+    {
       "channel": "FX TV",
       "reason": "http_403"
     },
@@ -231,7 +255,7 @@
     },
     {
       "channel": "NACTV",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "channel": "TV Direct 13",
@@ -258,6 +282,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Discovery World Brazil",
+      "reason": "http_403"
+    },
+    {
       "channel": "Sony BBC Earth HD",
       "reason": "http_403"
     },
@@ -278,8 +306,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "Music Information Channel",
-      "reason": "http_404"
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
     },
     {
       "channel": "Vantage Music",
@@ -316,6 +344,10 @@
     {
       "channel": "Mi Musica Salsa",
       "reason": "URLError"
+    },
+    {
+      "channel": "Radio Punto 9",
+      "reason": "http_404"
     },
     {
       "channel": "Teleritmo",
@@ -375,38 +407,6 @@
     },
     {
       "channel": "Trace Urban International HD",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Urban Southern Africa",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Vanilla Islands",
-      "reason": "http_403"
-    },
-    {
-      "channel": "TVM 3",
-      "reason": "http_302"
-    },
-    {
-      "channel": "TVM3",
-      "reason": "http_302"
-    },
-    {
-      "channel": "Arabica TV",
-      "reason": "http_500"
-    },
-    {
-      "channel": "Finest TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Trace Naija",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Mziki",
       "reason": "http_403"
     }
   ]

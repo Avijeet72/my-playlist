@@ -1,20 +1,16 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-25T18:11:36.550428+00:00",
+  "checked_at_utc": "2026-12-25T18:40:58.785612+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 742,
-  "unavailable": 59,
+  "active": 740,
+  "unavailable": 61,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
       "channel": "Balurghat TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bangla+ HD",
       "reason": "http_404"
     },
     {
@@ -66,11 +62,23 @@
       "reason": "http_404"
     },
     {
-      "channel": "Lokmat Bharat",
+      "channel": "Tabbar Hits",
       "reason": "http_404"
     },
     {
+      "channel": "HBO Hits",
+      "reason": "empty_response"
+    },
+    {
       "channel": "Star Movies Select",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Warner Channel",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Star Channel Latin America",
       "reason": "http_403"
     },
     {
@@ -88,6 +96,10 @@
     {
       "channel": "Animal Planet",
       "reason": "http_404"
+    },
+    {
+      "channel": "Discovery World Brazil",
+      "reason": "http_403"
     },
     {
       "channel": "Amazing Discoveries TV",
@@ -122,8 +134,8 @@
       "reason": "URLError"
     },
     {
-      "channel": "Radio Punto 9",
-      "reason": "http_404"
+      "channel": "Metaleitor TV",
+      "reason": "http_403"
     },
     {
       "channel": "Teleritmo",
@@ -135,10 +147,6 @@
     },
     {
       "channel": "Union TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "BRIDGE",
       "reason": "http_404"
     },
     {
@@ -243,7 +251,7 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     }
   ]
 }

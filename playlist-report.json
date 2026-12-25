@@ -1,19 +1,19 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-25T18:08:10.967157+00:00",
+  "checked_at_utc": "2026-12-25T18:36:59.870094+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
   "unverified_output": "Unverified-PlayON.m3u",
-  "total_checked": 702,
-  "active": 698,
-  "unverified": 3,
-  "dead_removed": 1,
+  "total_checked": 701,
+  "active": 695,
+  "unverified": 6,
+  "dead_removed": 0,
   "tier_counts": {
-    "STRONG": 661,
-    "MEDIUM": 37,
-    "WEAK": 3,
+    "STRONG": 660,
+    "MEDIUM": 35,
+    "WEAK": 6,
     "UNCERTAIN": 0,
-    "DEAD": 1
+    "DEAD": 0
   },
   "workers": 40,
   "timeout_seconds_per_request": 6,
@@ -23,7 +23,7 @@
   "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
   "unverified_samples": [
     {
-      "channel": "DD News KB",
+      "channel": "USA TV",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "channel": "The Voice TV KB",
+      "channel": "CNBC TV",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -43,7 +43,7 @@
       ]
     },
     {
-      "channel": "Lokshahi News KB",
+      "channel": "World Punjabi TV KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -51,19 +51,38 @@
         "ok",
         "http_404"
       ]
-    }
-  ],
-  "dead_samples": [
+    },
     {
-      "channel": "Darshana TV KB",
-      "tier": "DEAD",
-      "successes": 0,
+      "channel": "Sach Bedhadak KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "ok",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "10 TV KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "ok",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "Velicham TV KB",
+      "tier": "WEAK",
+      "successes": 1,
       "details": [
         "http_404",
         "http_404",
-        "http_404"
+        "ok"
       ]
     }
   ],
+  "dead_samples": [],
   "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
 }

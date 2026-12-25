@@ -1,11 +1,11 @@
 {
   "name": "AynaOTT",
-  "checked_at_utc": "2026-12-25T18:23:11.124194+00:00",
+  "checked_at_utc": "2026-12-25T18:51:42.689760+00:00",
   "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/main/aynaott.m3u",
   "output": "AynaOTT-active.m3u",
   "total": 235,
-  "active": 127,
-  "unavailable": 108,
+  "active": 131,
+  "unavailable": 104,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -98,6 +98,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Republic TV Bharat",
+      "reason": "http_404"
+    },
+    {
       "channel": "Sadhna Prime News",
       "reason": "http_404"
     },
@@ -107,7 +111,7 @@
     },
     {
       "channel": "TV9 Bharatvarsh",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "VTV USA",
@@ -198,14 +202,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Khushboo",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Network 10",
-      "reason": "http_404"
-    },
-    {
       "channel": "News Time Bangla",
       "reason": "http_404"
     },
@@ -215,10 +211,6 @@
     },
     {
       "channel": "Republic Bangla",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sangeet Bangla",
       "reason": "http_404"
     },
     {
@@ -266,10 +258,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Dangal 2",
-      "reason": "http_404"
-    },
-    {
       "channel": "Dhamaal",
       "reason": "URLError"
     },
@@ -302,7 +290,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Taaza TV",
+      "channel": "Shemaroo TV",
       "reason": "http_404"
     },
     {
@@ -402,11 +390,23 @@
       "reason": "http_403"
     },
     {
-      "channel": "TVC Arabic Kids",
+      "channel": "Channel Win",
       "reason": "http_404"
     },
     {
-      "channel": "Channel Win",
+      "channel": "Eman Channel",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Geo ENT",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Hum TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Quran",
       "reason": "http_404"
     }
   ]
