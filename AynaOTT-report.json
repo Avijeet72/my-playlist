@@ -1,11 +1,11 @@
 {
   "name": "AynaOTT",
-  "checked_at_utc": "2026-12-25T19:18:33.096544+00:00",
+  "checked_at_utc": "2026-12-25T19:36:31.310145+00:00",
   "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/main/aynaott.m3u",
   "output": "AynaOTT-active.m3u",
   "total": 235,
-  "active": 128,
-  "unavailable": 107,
+  "active": 124,
+  "unavailable": 111,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -27,6 +27,10 @@
     },
     {
       "channel": "Channel 9",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Desh TV",
       "reason": "http_404"
     },
     {
@@ -95,6 +99,10 @@
     },
     {
       "channel": "News India 24x7",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Republic TV Bharat",
       "reason": "http_404"
     },
     {
@@ -194,6 +202,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Khushboo",
+      "reason": "http_404"
+    },
+    {
       "channel": "Network 10",
       "reason": "http_404"
     },
@@ -259,6 +271,10 @@
     },
     {
       "channel": "Dangal",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Dangal 2",
       "reason": "http_404"
     },
     {
@@ -392,22 +408,6 @@
     {
       "channel": "Kids TV",
       "reason": "http_503"
-    },
-    {
-      "channel": "SKY CINEMA ANIMATION",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Teen Nick",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Channel Win",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Eman Channel",
-      "reason": "http_404"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-25T19:16:30.340525+00:00",
+  "checked_at_utc": "2026-12-25T19:34:23.119285+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 702,
-  "unavailable": 70,
+  "active": 699,
+  "unavailable": 73,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -70,24 +70,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "Gangaur TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Gujarat First",
-      "reason": "http_404"
-    },
-    {
-      "channel": "IBC 24",
-      "reason": "URLError"
-    },
-    {
       "channel": "Janam TV",
       "reason": "http_403"
-    },
-    {
-      "channel": "JTBS Classic",
-      "reason": "http_404"
     },
     {
       "channel": "KBC News",
@@ -106,8 +90,12 @@
       "reason": "http_404"
     },
     {
+      "channel": "Live Times",
+      "reason": "http_404"
+    },
+    {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Mojo TV",
@@ -138,12 +126,20 @@
       "reason": "http_404"
     },
     {
+      "channel": "Oli TV",
+      "reason": "http_403"
+    },
+    {
       "channel": "Only Bharat",
       "reason": "http_403"
     },
     {
       "channel": "Pocket Films",
       "reason": "http_403"
+    },
+    {
+      "channel": "Prime9 News",
+      "reason": "http_404"
     },
     {
       "channel": "RDX Goa",
@@ -194,6 +190,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Tabbar Hits",
+      "reason": "http_404"
+    },
+    {
       "channel": "Thanthi One",
       "reason": "http_403"
     },
@@ -210,12 +210,20 @@
       "reason": "http_404"
     },
     {
+      "channel": "TV27 News",
+      "reason": "http_404"
+    },
+    {
       "channel": "VCV",
       "reason": "http_404"
     },
     {
       "channel": "Vissa TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Vistaar News",
+      "reason": "http_404"
     },
     {
       "channel": "Zainabia Channel",
@@ -246,12 +254,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Parvasi TV",
-      "reason": "http_404"
+      "channel": "Bhakti Play",
+      "reason": "http_504"
     },
     {
-      "channel": "Vii MEDIA",
-      "reason": "URLError"
+      "channel": "Parvasi TV",
+      "reason": "http_404"
     },
     {
       "channel": "AJ Net News",
@@ -275,6 +283,10 @@
     },
     {
       "channel": "CC NET",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Lokmat Bharat",
       "reason": "http_404"
     },
     {

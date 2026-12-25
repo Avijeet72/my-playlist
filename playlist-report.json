@@ -1,19 +1,19 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-25T19:03:24.527137+00:00",
+  "checked_at_utc": "2026-12-25T19:20:52.403893+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
   "unverified_output": "Unverified-PlayON.m3u",
   "total_checked": 701,
-  "active": 697,
-  "unverified": 3,
-  "dead_removed": 1,
+  "active": 692,
+  "unverified": 6,
+  "dead_removed": 3,
   "tier_counts": {
-    "STRONG": 656,
-    "MEDIUM": 41,
-    "WEAK": 3,
+    "STRONG": 657,
+    "MEDIUM": 35,
+    "WEAK": 6,
     "UNCERTAIN": 0,
-    "DEAD": 1
+    "DEAD": 3
   },
   "workers": 40,
   "timeout_seconds_per_request": 6,
@@ -23,7 +23,7 @@
   "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
   "unverified_samples": [
     {
-      "channel": "Discovery Turbo",
+      "channel": "CTVN AKD Plus KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "channel": "Gujarat First KB",
+      "channel": "CVR News KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -43,19 +43,69 @@
       ]
     },
     {
-      "channel": "Rozana Spokesman KB",
+      "channel": "Mahotsav TV KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
         "http_404",
         "ok",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "Shri Shyam TV KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "http_404",
+        "ok"
+      ]
+    },
+    {
+      "channel": "PMC Telugu KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "ok",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "Mahaa Max KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "ok",
+        "http_404",
         "http_404"
       ]
     }
   ],
   "dead_samples": [
     {
+      "channel": "KTV Bangla KB",
+      "tier": "DEAD",
+      "successes": 0,
+      "details": [
+        "http_404",
+        "http_404",
+        "http_404"
+      ]
+    },
+    {
       "channel": "Media Today News HD KB",
+      "tier": "DEAD",
+      "successes": 0,
+      "details": [
+        "http_404",
+        "http_404",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "Lokmat Bharat KB",
       "tier": "DEAD",
       "successes": 0,
       "details": [

@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-25T19:06:49.995902+00:00",
+  "checked_at_utc": "2026-12-25T19:25:22.613178+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 744,
-  "unavailable": 57,
+  "active": 740,
+  "unavailable": 61,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -16,10 +16,6 @@
     {
       "channel": "Colors Bangla Cinema",
       "reason": "http_403"
-    },
-    {
-      "channel": "Deepto TV HD",
-      "reason": "http_404"
     },
     {
       "channel": "Jalsha Bangla BD",
@@ -46,10 +42,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "ticker News",
-      "reason": "http_404"
-    },
-    {
       "channel": "Star Gold Select HD",
       "reason": "http_403"
     },
@@ -62,15 +54,27 @@
       "reason": "http_400"
     },
     {
-      "channel": "Gangaur",
-      "reason": "URLError"
+      "channel": "Tunes 6",
+      "reason": "http_404"
     },
     {
       "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
     {
+      "channel": "Dunya News",
+      "reason": "http_404"
+    },
+    {
       "channel": "Star Movies Select",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Warner Channel",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Star Channel Latin America",
       "reason": "http_403"
     },
     {
@@ -88,6 +92,10 @@
     {
       "channel": "Animal Planet",
       "reason": "http_404"
+    },
+    {
+      "channel": "Discovery World Brazil",
+      "reason": "http_403"
     },
     {
       "channel": "Amazing Discoveries TV",
@@ -150,6 +158,10 @@
       "reason": "http_302"
     },
     {
+      "channel": "Albania Music",
+      "reason": "http_404"
+    },
+    {
       "channel": "Rouge TV",
       "reason": "http_302"
     },
@@ -198,6 +210,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "ZICO TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Arabica TV",
       "reason": "http_500"
     },
@@ -235,7 +251,7 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     }
   ]
 }

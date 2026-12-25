@@ -1,17 +1,17 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-25T19:08:26.499565+00:00",
+  "checked_at_utc": "2026-12-25T19:26:48.146210+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 499,
-  "unavailable": 15,
+  "active": 496,
+  "unavailable": 18,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "IBC 24",
-      "reason": "URLError"
+      "channel": "Oli TV",
+      "reason": "http_403"
     },
     {
       "channel": "9 Plus News",
@@ -42,6 +42,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "IN 24 News",
+      "reason": "http_404"
+    },
+    {
       "channel": "Ind 24",
       "reason": "http_404"
     },
@@ -55,7 +59,11 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
+    },
+    {
+      "channel": "News Leader",
+      "reason": "http_404"
     },
     {
       "channel": "Steelbird Music",
@@ -63,6 +71,10 @@
     },
     {
       "channel": "The Movie Club",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Vande Bharat News",
       "reason": "http_404"
     },
     {
