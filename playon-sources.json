@@ -138,6 +138,316 @@
       "validation_mode": "three_pass",
       "exclude_drm": true,
       "upstream_refresh": "hourly"
+    },
+    {
+      "name": "IPTVmax",
+      "source_url": "https://raw.githubusercontent.com/iptvmaxmupro/Iptvmaxm3upro/main/IPTVMAX%202027.m3u",
+      "output_file": "IPTVmax-active.m3u",
+      "unverified_file": "IPTVmax-active-Unverified.m3u",
+      "report_file": "IPTVmax-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Azam Public IPTV",
+      "source_url": "https://raw.githubusercontent.com/azamstv00-cpu/Public_Iptv_Channels/main/playlist.m3u8",
+      "output_file": "Azam-Public-active.m3u8",
+      "unverified_file": "Azam-Public-active-Unverified.m3u",
+      "report_file": "Azam-Public-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "SonyLiv",
+      "source_url": "https://raw.githubusercontent.com/srhady/SonyLiv/main/sonyliv_playlist.m3u",
+      "output_file": "SonyLiv-active.m3u",
+      "unverified_file": "SonyLiv-active-Unverified.m3u",
+      "report_file": "SonyLiv-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "SRHADY Telegram Playlist",
+      "source_url": "https://raw.githubusercontent.com/srhady/join_telegram_chennal-livesportsplay/main/playlist.m3u",
+      "output_file": "SRHADY-Telegram-active.m3u",
+      "unverified_file": "SRHADY-Telegram-active-Unverified.m3u",
+      "report_file": "SRHADY-Telegram-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Aladin Television BD",
+      "source_url": "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/television-bd.m3u",
+      "output_file": "Aladin-BD-active.m3u",
+      "unverified_file": "Aladin-BD-active-Unverified.m3u",
+      "report_file": "Aladin-BD-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Aladin Eamin TV",
+      "source_url": "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/eamin-tv.m3u",
+      "output_file": "Aladin-Eamin-active.m3u",
+      "unverified_file": "Aladin-Eamin-active-Unverified.m3u",
+      "report_file": "Aladin-Eamin-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Aladin HK TV",
+      "source_url": "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/hk-tv.m3u",
+      "output_file": "Aladin-HK-active.m3u",
+      "unverified_file": "Aladin-HK-active-Unverified.m3u",
+      "report_file": "Aladin-HK-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Aladin SM IPTV",
+      "source_url": "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/sm-iptv.m3u",
+      "output_file": "Aladin-SM-active.m3u",
+      "unverified_file": "Aladin-SM-active-Unverified.m3u",
+      "report_file": "Aladin-SM-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "World IPTV Bangladesh",
+      "source_url": "https://raw.githubusercontent.com/Romaxa55/world_ip_tv/master/output/bd.m3u",
+      "output_file": "World-IPTV-BD-active.m3u",
+      "unverified_file": "World-IPTV-BD-active-Unverified.m3u",
+      "report_file": "World-IPTV-BD-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "World IPTV India",
+      "source_url": "https://raw.githubusercontent.com/Romaxa55/world_ip_tv/master/output/in.m3u",
+      "output_file": "World-IPTV-IN-active.m3u",
+      "unverified_file": "World-IPTV-IN-active-Unverified.m3u",
+      "report_file": "World-IPTV-IN-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Slava TV",
+      "source_url": "https://raw.githubusercontent.com/slava-67/TV/IPTV/playlist.m3u8",
+      "output_file": "Slava-TV-active.m3u8",
+      "unverified_file": "Slava-TV-active-Unverified.m3u",
+      "report_file": "Slava-TV-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Rokon IPTV Upstream",
+      "source_url": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+      "output_file": "Rokon-IPTV-Upstream-active.m3u",
+      "unverified_file": "Rokon-IPTV-Upstream-active-Unverified.m3u",
+      "report_file": "Rokon-IPTV-Upstream-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "SHIPTV",
+      "source_url": "https://raw.githubusercontent.com/shiptv75/SHIPTV/main/playlist.m3u",
+      "output_file": "SHIPTV-active.m3u",
+      "unverified_file": "SHIPTV-active-Unverified.m3u",
+      "report_file": "SHIPTV-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "MRM3UK IPTV Worker",
+      "source_url": "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/combined.m3u",
+      "output_file": "MRM3UK-Worker-active.m3u",
+      "unverified_file": "MRM3UK-Worker-active-Unverified.m3u",
+      "report_file": "MRM3UK-Worker-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "MRM3UK Auto Playlist",
+      "source_url": "https://raw.githubusercontent.com/MRM3UK/auto-playlist/main/playlist.m3u",
+      "output_file": "MRM3UK-Auto-active.m3u",
+      "unverified_file": "MRM3UK-Auto-active-Unverified.m3u",
+      "report_file": "MRM3UK-Auto-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "MRM3UK Kichuna",
+      "source_url": "https://raw.githubusercontent.com/MRM3UK/Kichuna/main/output/All.m3u",
+      "output_file": "MRM3UK-Kichuna-active.m3u",
+      "unverified_file": "MRM3UK-Kichuna-active-Unverified.m3u",
+      "report_file": "MRM3UK-Kichuna-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "KB TV Auto Update",
+      "source_url": "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Github%20Auto%20Update%20Channel.m3u",
+      "output_file": "KB-TV-Auto-active.m3u",
+      "unverified_file": "KB-TV-Auto-active-Unverified.m3u",
+      "report_file": "KB-TV-Auto-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "KB TV M3U8 Update",
+      "source_url": "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/KB%20M3u8%20Update.m3u",
+      "output_file": "KB-TV-M3U8-active.m3u",
+      "unverified_file": "KB-TV-M3U8-active-Unverified.m3u",
+      "report_file": "KB-TV-M3U8-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Judy IPTV Combined",
+      "source_url": "https://raw.githubusercontent.com/judy-gotv/iptv/main/combined-playlist.m3u",
+      "output_file": "Judy-IPTV-active.m3u",
+      "unverified_file": "Judy-IPTV-active-Unverified.m3u",
+      "report_file": "Judy-IPTV-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Mahdiridoy IPTV",
+      "source_url": "https://raw.githubusercontent.com/mahdiridoy/Tv/main/ridoyiptv.m3u",
+      "output_file": "Mahdiridoy-active.m3u",
+      "unverified_file": "Mahdiridoy-active-Unverified.m3u",
+      "report_file": "Mahdiridoy-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Buddy Plex All",
+      "source_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u",
+      "output_file": "Buddy-Plex-active.m3u",
+      "unverified_file": "Buddy-Plex-active-Unverified.m3u",
+      "report_file": "Buddy-Plex-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Buddy Pluto All",
+      "source_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_all.m3u",
+      "output_file": "Buddy-Pluto-active.m3u",
+      "unverified_file": "Buddy-Pluto-active-Unverified.m3u",
+      "report_file": "Buddy-Pluto-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Buddy Roku All",
+      "source_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u",
+      "output_file": "Buddy-Roku-active.m3u",
+      "unverified_file": "Buddy-Roku-active-Unverified.m3u",
+      "report_file": "Buddy-Roku-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Buddy Samsung All",
+      "source_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u",
+      "output_file": "Buddy-Samsung-active.m3u",
+      "unverified_file": "Buddy-Samsung-active-Unverified.m3u",
+      "report_file": "Buddy-Samsung-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Buddy Tubi All",
+      "source_url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u",
+      "output_file": "Buddy-Tubi-active.m3u",
+      "unverified_file": "Buddy-Tubi-active-Unverified.m3u",
+      "report_file": "Buddy-Tubi-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Mrbotrx VIP",
+      "source_url": "https://raw.githubusercontent.com/Mrbotrx/VIP-m3u-playlist/main/Vip%20playlists/vip_kbpro.m3u8",
+      "output_file": "Mrbotrx-VIP-active.m3u8",
+      "unverified_file": "Mrbotrx-VIP-active-Unverified.m3u",
+      "report_file": "Mrbotrx-VIP-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Mrbotrx All Free TV",
+      "source_url": "https://raw.githubusercontent.com/Mrbotrx/All-FREE-TV/main/combined_playlist.m3u",
+      "output_file": "Mrbotrx-AllFree-active.m3u",
+      "unverified_file": "Mrbotrx-AllFree-active-Unverified.m3u",
+      "report_file": "Mrbotrx-AllFree-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Masumbill BD IPTV",
+      "source_url": "https://raw.githubusercontent.com/masumbill/bdiptv/main/mix.m3u",
+      "output_file": "Masumbill-BD-active.m3u",
+      "unverified_file": "Masumbill-BD-active-Unverified.m3u",
+      "report_file": "Masumbill-BD-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "gnaidu India Active",
+      "source_url": "https://raw.githubusercontent.com/gnaidu05/Iptv/main/playlists/india-active.m3u",
+      "output_file": "gnaidu-India-active.m3u",
+      "unverified_file": "gnaidu-India-active-Unverified.m3u",
+      "report_file": "gnaidu-India-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "Zaman IPTV Active",
+      "source_url": "https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u",
+      "output_file": "Zaman-Active.m3u",
+      "unverified_file": "Zaman-Active-Unverified.m3u",
+      "report_file": "Zaman-Active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
+    },
+    {
+      "name": "iptv-org Global",
+      "source_url": "https://raw.githubusercontent.com/iptv-org/iptv/master/index.m3u",
+      "output_file": "iptv-org-Global-active.m3u",
+      "unverified_file": "iptv-org-Global-active-Unverified.m3u",
+      "report_file": "iptv-org-Global-active-report.json",
+      "validation_mode": "three_pass",
+      "exclude_drm": true,
+      "upstream_refresh": "hourly"
     }
   ]
 }
