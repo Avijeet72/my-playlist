@@ -1,6 +1,6 @@
 {
   "format": "playon-multisource-v1",
-  "generated_at_utc": "2026-12-25T19:08:13.436772+00:00",
+  "generated_at_utc": "2026-12-25T19:31:12.840766+00:00",
   "candidate_only": true,
   "matching": "exact normalized tvg-name or channel name; no fuzzy matching",
   "channels": [
@@ -943,7 +943,7 @@
           ],
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "http_206_nonempty_response",
+          "probe_detail": "http_200_nonempty_response",
           "priority": 3,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {

@@ -1,7 +1,7 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-25T19:08:13.436772+00:00
-- Configured sources: 9
+- Generated UTC: 2026-12-25T19:31:12.840766+00:00
+- Configured sources: 10
 - Source entries: 41
 - Bangladesh/India discovery candidates loaded: 41
 - Unique URLs found: 41
@@ -24,6 +24,7 @@
 - **Rokonip** (Rokonip-active.m3u): LOAD_FAILED; entries: 0
 - **Bulutindia** (Bulutindia-active.m3u): LOAD_FAILED; entries: 0
 - **AynaOTT** (AynaOTT-active.m3u): LOAD_FAILED; entries: 0
+- **Doubo Bangla** (Doubo-Bangla-active.m3u): LOAD_FAILED; entries: 0
 - **Temporary current playlist** (temporay.m3u): LOAD_FAILED; entries: 0
 - **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 41
 
