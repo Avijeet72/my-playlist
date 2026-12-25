@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "description": "Persistent AynaOTT primary overrides. Other candidate URLs are retained and ranked as backups.",
+  "channels": [
+    {
+      "name": "Ekattor TV",
+      "aliases": [
+        "Ekattor HD"
+      ],
+      "primary_server": "AynaOTT",
+      "primary_url": "https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8"
+    },
+    {
+      "name": "Channel I",
+      "aliases": [
+        "Channel i"
+      ],
+      "primary_server": "AynaOTT",
+      "primary_url": "https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8"
+    },
+    {
+      "name": "Maasranga",
+      "aliases": [
+        "Maasranga TV"
+      ],
+      "primary_server": "AynaOTT",
+      "primary_url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8"
+    },
+    {
+      "name": "Channel 9",
+      "aliases": [
+        "Channel 9 HD"
+      ],
+      "primary_server": "AynaOTT",
+      "primary_url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8"
+    }
+  ]
+}
