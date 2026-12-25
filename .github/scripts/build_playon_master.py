@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 TEMP = ROOT / "temporay.m3u"
 CANDIDATES = ROOT / "master-all-servers-playon.m3u"
 OUT = ROOT / "PlayON.m3u"
+UNVERIFIED_OUT = ROOT / "Unverified-PlayON.m3u"
 REPORT = ROOT / "reports" / "playon-master-latest.json"
 REPEATS, WORKERS, TIMEOUT = 3, 24, 7
 MAX_URLS, MAX_BYTES = 6000, 65536
@@ -24,7 +25,12 @@ def norm(s):
     return re.sub(r"[\W_]+", "", (s or "").casefold(), flags=re.UNICODE)
 
 def channel_key(meta):
-    return norm(meta.get("tvg-name") or meta.get("display") or meta.get("tvg-id"))
+    # Stable tvg-id wins; normalized name is a fallback only when ID is absent.
+    tvg_id = (meta.get("tvg-id") or "").strip().casefold()
+    if tvg_id:
+        return "id:" + tvg_id
+    name = norm(meta.get("tvg-name") or meta.get("display"))
+    return "name:" + name if name else ""
 
 def parse_temp(text):
     rows, ext = [], None
@@ -225,47 +231,71 @@ def main():
             tested.setdefault(key, []).append(future.result())
 
     ordered_keys = sorted(grouped, key=lambda k: (order.get(k, 10**9), k))
-    output = ["#EXTM3U", "# PlayON all-server master playlist",
-              "# Channel order follows temporay.m3u; sources ranked Strong > Medium > Weak > Uncertain.",
-              "# Dead means HTTP 404/410 on all three repeated probes; uncertain sources are retained."]
+    output = ["#EXTM3U", "# PlayON verified all-server master playlist",
+              "# Channel order follows temporay.m3u; STRONG, MEDIUM and WEAK sources ranked by tier/latency.",
+              "# UNCERTAIN sources are quarantined in Unverified-PlayON.m3u for rechecking; confirmed DEAD sources are excluded."]
+    unverified_output = ["#EXTM3U", "# PlayON unverified source quarantine",
+                         "# UNCERTAIN means 0/3 successful probes without confirmed HTTP 404/410 on all three probes.",
+                         "# Recheck these sources before promoting them into the verified playlist."]
     tested_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")}
-    output_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN")}
+    output_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK")}
+    unverified_url_count = 0
+    unverified_channel_count = 0
     kept_urls = 0
     channels_with_three_sources = 0
     channels_with_fewer_than_three_sources = 0
     for key in ordered_keys:
         channel = grouped[key]
         results = tested.get(key, [])
-        # AynaOTT is the preferred first server only when it passes all 3 probes.
-        # Other sources remain ranked by tier and latency as fallbacks.
-        def is_ayna_strong(result):
+        # AynaOTT is a protected candidate at every non-dead tier, not only STRONG.
+        # This prevents a faster third-party candidate (for example Akash Go) from
+        # displacing an otherwise usable AynaOTT URL during the three-source cap.
+        def is_ayna(result):
             server = (result.get("server") or "").casefold()
-            return result.get("tier") == "STRONG" and ("aynaott" in server or "ayna" in server)
+            return "aynaott" in server or "ayna" in server
 
+        tier_order = ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"]
         results.sort(key=lambda x: (
-            ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"].index(x["tier"]),
-            0 if is_ayna_strong(x) else 1,
+            tier_order.index(x["tier"]),
+            0 if is_ayna(x) else 1,
             x["median_ms"] if x["median_ms"] is not None else 10**12
         ))
         for result in results:
             tested_tier_counts[result["tier"]] += 1
 
-        viable = [r for r in results if r["tier"] != "DEAD"]
-        # Prefer one source from each requested tier: Strong, Medium, then Weak/Uncertain.
+        # UNCERTAIN sources are never promoted into the verified master playlist.
+        # Keep them in a separate quarantine playlist so later runs can recheck them.
+        uncertain = [r for r in results if r["tier"] == "UNCERTAIN"]
+        if uncertain:
+            unverified_channel_count += 1
+            unverified_output.append(channel["extinf"])
+            for result in uncertain:
+                unverified_url_count += 1
+                unverified_output.append(
+                    f"#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server={safe(result['server'])}"
+                )
+                unverified_output.append(f"#PLAYON-SOURCE:{safe(result['server'])}|{result['url']}")
+
+        viable = [r for r in results if r["tier"] in ("STRONG", "MEDIUM", "WEAK")]
+        # Keep the best available AynaOTT source at any verified tier (STRONG,
+        # MEDIUM or WEAK), then fill remaining slots by tier and latency.
+        # Confirmed DEAD and UNCERTAIN sources are never kept in the verified list.
         selected = []
-        for preferred in ("STRONG", "MEDIUM"):
-            match = next((r for r in viable if r["tier"] == preferred and r not in selected), None)
-            if match:
-                selected.append(match)
-        third = next((r for r in viable if r["tier"] in ("WEAK", "UNCERTAIN") and r not in selected), None)
-        if third:
-            selected.append(third)
-        # If a tier is unavailable, fill remaining slots with the next best tested source.
+        ayna_source = next((r for r in viable if is_ayna(r)), None)
+        if ayna_source:
+            selected.append(ayna_source)
         for result in viable:
             if len(selected) >= 3:
                 break
             if result not in selected:
                 selected.append(result)
+        # Protect AynaOTT's inclusion without sacrificing tier-first playback order:
+        # every STRONG source remains ahead of MEDIUM/WEAK sources.
+        selected.sort(key=lambda x: (
+            tier_order.index(x["tier"]),
+            0 if is_ayna(x) else 1,
+            x["median_ms"] if x["median_ms"] is not None else 10**12
+        ))
 
         if len(selected) == 3:
             channels_with_three_sources += 1
@@ -284,8 +314,15 @@ def main():
             output.append(f"#PLAYON-SOURCE:{safe(result['server'])}|{result['url']}")
 
     if kept_urls == 0:
+        if unverified_url_count:
+            UNVERIFIED_OUT.write_text("\n".join(unverified_output) + "\n", encoding="utf-8")
+            raise SystemExit(
+                "No verified sources passed. Uncertain sources were quarantined; "
+                "existing PlayON.m3u was preserved."
+            )
         raise SystemExit("All sources failed or were dead; refusing to replace PlayON.m3u.")
     OUT.write_text("\n".join(output) + "\n", encoding="utf-8")
+    UNVERIFIED_OUT.write_text("\n".join(unverified_output) + "\n", encoding="utf-8")
     report = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "channel_count": sum(bool(tested.get(k)) and any(r["tier"] != "DEAD" for r in tested[k]) for k in ordered_keys),
@@ -293,11 +330,14 @@ def main():
         "channels_in_temporay_order": sum(k in order for k in ordered_keys),
         "channels_without_kept_sources": sum(not any(r["tier"] != "DEAD" for r in tested.get(k, [])) for k in ordered_keys),
         "tested_urls": len(jobs), "kept_urls": kept_urls,
+        "unverified_urls_quarantined": unverified_url_count,
+        "unverified_channels_quarantined": unverified_channel_count,
+        "unverified_playlist": "Unverified-PlayON.m3u",
         "channels_with_three_sources": channels_with_three_sources,
         "channels_with_fewer_than_three_sources": channels_with_fewer_than_three_sources,
         "output_tier_counts": output_tier_counts, "tested_tier_counts": tested_tier_counts,
         "dead_removed": tested_tier_counts["DEAD"],
-        "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
+        "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3. Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times; UNCERTAIN sources are excluded from PlayON.m3u and retained in Unverified-PlayON.m3u for rechecking. Verified output has one EXTINF per channel and up to three PLAYON-SOURCE directives. The best AynaOTT source is protected at verified tiers STRONG/MEDIUM/WEAK when available; remaining slots use tier then median latency. Confirmed DEAD sources are excluded.",
         "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
         "temporary_playlist_sources_included": True
     }
