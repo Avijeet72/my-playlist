@@ -1,33 +1,33 @@
 {
-  "generated_at_utc": "2026-12-25T21:29:42.456868+00:00",
+  "generated_at_utc": "2026-12-25T22:55:20.566481+00:00",
   "target_note": "Compared temporay-before-rank-20261225-175657-UTC.m3u against all configured active server playlists. No removed channels found; scanning alternatives for all unique channels across configured servers.",
   "discovery_scope": [
     "Bangladesh",
     "India"
   ],
   "discovery_method": "GitHub public repository search sorted by most recently updated; results are leads, not verified or endorsed sources.",
-  "missing_channels_detected": 3926,
+  "missing_channels_detected": 4987,
   "repositories_discovered": 336,
   "target_server_playlists": [
     {
       "server": "PlayON",
       "file": "Active-PlayON.m3u",
-      "channels": 689
+      "channels": 688
     },
     {
       "server": "TV Chit",
       "file": "Tvchit-active.m3u",
-      "channels": 576
+      "channels": 579
     },
     {
       "server": "Bypass 3",
       "file": "Bypass-3-active.m3u",
-      "channels": 741
+      "channels": 744
     },
     {
       "server": "Neoxinic",
       "file": "neoxinic-active.m3u",
-      "channels": 496
+      "channels": 492
     },
     {
       "server": "FreeHunter",
@@ -37,22 +37,57 @@
     {
       "server": "Rokonip",
       "file": "Rokonip-active.m3u",
-      "channels": 909
+      "channels": 908
     },
     {
       "server": "Bulutindia",
       "file": "Bulutindia-active.m3u",
-      "channels": 699
+      "channels": 700
     },
     {
       "server": "AynaOTT",
       "file": "AynaOTT-active.m3u",
-      "channels": 124
+      "channels": 127
     },
     {
       "server": "Doubo Bangla",
       "file": "Doubo-Bangla-active.m3u",
       "channels": 23
+    },
+    {
+      "server": "Doubo India",
+      "file": "Doubo-India-active.m3u",
+      "channels": 726
+    },
+    {
+      "server": "Dearbulut India",
+      "file": "Dearbulut-India-active.m3u",
+      "channels": 667
+    },
+    {
+      "server": "Dearbulut Bangladesh",
+      "file": "Dearbulut-Bangladesh-active.m3u",
+      "channels": 11
+    },
+    {
+      "server": "DuckKota India",
+      "file": "DuckKota-India-active.m3u",
+      "channels": 696
+    },
+    {
+      "server": "DuckKota Bangladesh",
+      "file": "DuckKota-Bangladesh-active.m3u",
+      "channels": 12
+    },
+    {
+      "server": "Tunnabri BDIX",
+      "file": "Tunnabri-BDIX-active.m3u",
+      "channels": 108
+    },
+    {
+      "server": "Mrgify Clean BDIX",
+      "file": "Mrgify-Clean-BDIX-active.m3u",
+      "channels": 110
     },
     {
       "server": "Temporary current playlist",
@@ -61,41 +96,6 @@
     }
   ],
   "target_server_playlist_errors": [
-    {
-      "source": "Doubo India",
-      "file": "Doubo-India-active.m3u",
-      "reason": "file_not_found"
-    },
-    {
-      "source": "Dearbulut India",
-      "file": "Dearbulut-India-active.m3u",
-      "reason": "file_not_found"
-    },
-    {
-      "source": "Dearbulut Bangladesh",
-      "file": "Dearbulut-Bangladesh-active.m3u",
-      "reason": "file_not_found"
-    },
-    {
-      "source": "DuckKota India",
-      "file": "DuckKota-India-active.m3u",
-      "reason": "file_not_found"
-    },
-    {
-      "source": "DuckKota Bangladesh",
-      "file": "DuckKota-Bangladesh-active.m3u",
-      "reason": "file_not_found"
-    },
-    {
-      "source": "Tunnabri BDIX",
-      "file": "Tunnabri-BDIX-active.m3u",
-      "reason": "file_not_found"
-    },
-    {
-      "source": "Mrgify Clean BDIX",
-      "file": "Mrgify-Clean-BDIX-active.m3u",
-      "reason": "file_not_found"
-    },
     {
       "source": "EITV",
       "file": "EITV-active.m3u",
@@ -2309,7 +2309,7 @@
   ],
   "playlist_files_scanned": 500,
   "candidate_count": 300,
-  "probe_passed_count": 245,
+  "probe_passed_count": 250,
   "candidates": [
     {
       "channel": "ATN Bangla",
@@ -2371,9 +2371,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Channel 52",
@@ -2387,9 +2387,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Channel 52",
@@ -2467,9 +2467,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Somoy TV",
@@ -2563,9 +2563,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "ValueError",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Cricket Gold",
@@ -2579,9 +2579,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "ValueError",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Cricket Gold",
@@ -2662,22 +2662,6 @@
       "probe_passed": true,
       "probe_result": "manifest_and_child_responded",
       "approval_status": "PENDING_MANUAL_REVIEW"
-    },
-    {
-      "channel": "Golf Channel",
-      "candidate_channel": "Golf Channel",
-      "candidate_tvg_id": "GolfChannel.cz@SD",
-      "stream_url": "http://45.167.1.136:8000/play/a05s",
-      "source_repository": "saeidrahmanbd/BDIX-IPTV",
-      "source_countries": [
-        "Bangladesh",
-        "India"
-      ],
-      "source_file": "IPTV-Playlist.m3u",
-      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "ValueError",
-      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Sports First TV",
@@ -2835,9 +2819,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Rongeen TV",
@@ -2867,9 +2851,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Rongeen TV",
@@ -3475,9 +3459,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Punjabi Hits KB",
@@ -3715,9 +3699,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_500",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Ananda TV KB",
@@ -4211,9 +4195,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Q TV KB",
@@ -4563,9 +4547,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "9X Tashan (1080p)",
@@ -5336,6 +5320,54 @@
       "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
+      "channel": "Mahaa Max KB",
+      "candidate_channel": "Mahaa Max",
+      "candidate_tvg_id": "MahaaMax.in",
+      "stream_url": "https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_403",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Mahaa Max KB",
+      "candidate_channel": "Mahaa Max",
+      "candidate_tvg_id": "MahaaMax.in",
+      "stream_url": "https://cdn.pishow.tv/ott/live/1147/master.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "Mahaa Max KB",
+      "candidate_channel": "Mahaa Max",
+      "candidate_tvg_id": "MahaaMax.in",
+      "stream_url": "https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
       "channel": "Apna Punjab TV (India) (576p)",
       "candidate_channel": "Apna Punjab TV (India)",
       "candidate_tvg_id": "ApnaPunjabTV.in@SD",
@@ -5827,9 +5859,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "DD Punjabi (504p)",
@@ -6072,6 +6104,54 @@
       "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
+      "channel": "Gangaur TV (1080p)",
+      "candidate_channel": "Gangaur TV",
+      "candidate_tvg_id": "GangaurTV.in@SD",
+      "stream_url": "https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "Gangaur TV (1080p)",
+      "candidate_channel": "Gangaur TV",
+      "candidate_tvg_id": "GangaurTV.in@SD",
+      "stream_url": "https://cdn.pishow.tv/ott/live/1221/master.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "Gangaur TV (1080p)",
+      "candidate_channel": "Gangaur TV",
+      "candidate_tvg_id": "GangaurTV.in@SD",
+      "stream_url": "https://mumt04.tangotv.in/m18aqlK4GANGAURTV/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
       "channel": "GTC Punjabi (1080p)",
       "candidate_channel": "GTC Punjabi",
       "candidate_tvg_id": "GTCPunjabi.in@SD",
@@ -6198,38 +6278,6 @@
       "probe_passed": true,
       "probe_result": "manifest_and_child_responded",
       "approval_status": "PENDING_MANUAL_REVIEW"
-    },
-    {
-      "channel": "Oli TV (1080p)",
-      "candidate_channel": "Oli TV",
-      "candidate_tvg_id": "OliTV.in@SD",
-      "stream_url": "https://live.olidigital.in/olitv/olitv/index.m3u8",
-      "source_repository": "saeidrahmanbd/BDIX-IPTV",
-      "source_countries": [
-        "Bangladesh",
-        "India"
-      ],
-      "source_file": "IPTV-Playlist.m3u",
-      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
-    },
-    {
-      "channel": "Oli TV (1080p)",
-      "candidate_channel": "Oli TV",
-      "candidate_tvg_id": "OliTV.in@SD",
-      "stream_url": "https://hlslive.olidigital.in/olitv/olitv/index.m3u8",
-      "source_repository": "saeidrahmanbd/BDIX-IPTV",
-      "source_countries": [
-        "Bangladesh",
-        "India"
-      ],
-      "source_file": "IPTV-Playlist.m3u",
-      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "One Paschima (400p)",
@@ -6787,9 +6835,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Rongeen TV (720p)",
@@ -6836,7 +6884,7 @@
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
       "probe_passed": false,
-      "probe_result": "http_404",
+      "probe_result": "ValueError",
       "approval_status": "DO_NOT_APPROVE"
     },
     {
@@ -6916,7 +6964,7 @@
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
       "probe_passed": false,
-      "probe_result": "http_404",
+      "probe_result": "ValueError",
       "approval_status": "DO_NOT_APPROVE"
     },
     {
@@ -7062,54 +7110,6 @@
       "probe_passed": false,
       "probe_result": "ValueError",
       "approval_status": "DO_NOT_APPROVE"
-    },
-    {
-      "channel": "Tarang Music (720p)",
-      "candidate_channel": "Tarang Music",
-      "candidate_tvg_id": "TarangMusic.in@SD",
-      "stream_url": "https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8",
-      "source_repository": "saeidrahmanbd/BDIX-IPTV",
-      "source_countries": [
-        "Bangladesh",
-        "India"
-      ],
-      "source_file": "IPTV-Playlist.m3u",
-      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
-    },
-    {
-      "channel": "Tarang TV (720p)",
-      "candidate_channel": "Tarang TV",
-      "candidate_tvg_id": "TarangTV.in@SD",
-      "stream_url": "https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8",
-      "source_repository": "saeidrahmanbd/BDIX-IPTV",
-      "source_countries": [
-        "Bangladesh",
-        "India"
-      ],
-      "source_file": "IPTV-Playlist.m3u",
-      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
-    },
-    {
-      "channel": "Telugu One (1080p)",
-      "candidate_channel": "Telugu One",
-      "candidate_tvg_id": "TeluguOne.in@HD",
-      "stream_url": "https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8",
-      "source_repository": "saeidrahmanbd/BDIX-IPTV",
-      "source_countries": [
-        "Bangladesh",
-        "India"
-      ],
-      "source_file": "IPTV-Playlist.m3u",
-      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
     }
   ],
   "skipped_sources": [
