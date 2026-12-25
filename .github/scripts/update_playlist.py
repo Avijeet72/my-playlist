@@ -406,13 +406,13 @@ def process_tiered_source(item):
     if item.get("exclude_drm", False):
         eligible_entries = []
         for entry in entries:
-            entry_text = "\\n".join(entry)
+            entry_text = "\n".join(entry)
             url = stream_url(entry) or ""
             has_drm_markers = re.search(
-                r"#KODIPROP|#KID\\s*:|#KEY\\s*:|license_key|clearkey",
+                r"#KODIPROP|#KID\s*:|#KEY\s*:|license_key|clearkey",
                 entry_text, re.IGNORECASE
             ) is not None
-            is_dash = re.search(r"\\.mpd(?:$|[?#])", url, re.IGNORECASE) is not None
+            is_dash = re.search(r"\.mpd(?:$|[?#])", url, re.IGNORECASE) is not None
             if has_drm_markers or is_dash or not url:
                 excluded_entries.append(entry)
             else:
