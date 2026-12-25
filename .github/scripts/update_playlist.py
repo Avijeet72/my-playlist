@@ -23,7 +23,7 @@ USER_AGENT = "PlayON-Playlist-Monitor/2.0"
 def fetch(url, headers=None, timeout=TIMEOUT):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
     with urllib.request.urlopen(req, timeout=timeout) as response:
-        return response.status, response.read(256 * 1024), response.headers.get("Content-Type", "")
+        return response.status, response.read(8 * 1024 * 1024), response.headers.get("Content-Type", "")
 
 
 # Private playlists in this repository are already present after actions/checkout.
@@ -38,7 +38,7 @@ def fetch_source(url, headers=None, timeout=TIMEOUT):
         if normalized.startswith("..") or os.path.isabs(normalized):
             raise ValueError("Invalid local playlist source path")
         with open(normalized, "rb") as source_file:
-            return 200, source_file.read(256 * 1024), "application/vnd.apple.mpegurl"
+            return 200, source_file.read(8 * 1024 * 1024), "application/vnd.apple.mpegurl"
     return fetch(url, headers=headers, timeout=timeout)
 
 
@@ -335,6 +335,7 @@ def process_playon_source(item):
         "output": output_file,
         "unverified_output": QUARANTINE_FILE,
         "total_checked": len(entries),
+        "excluded_drm_dash_or_url_less": len(excluded_entries),
         "active": len(active_entries),
         "unverified": len(quarantine_entries),
         "dead_removed": len(dead_entries),
@@ -397,6 +398,28 @@ def process_tiered_source(item):
     header, entries = parse_playlist(source_text)
     if not entries:
         raise RuntimeError(f"{name} source contains no EXTINF entries: {source_url}")
+
+    # Exclude DRM/ClearKey, DASH/MPD, and URL-less items for opted-in feeds.
+    excluded_entries = []
+    if item.get("exclude_drm", False):
+        eligible_entries = []
+        for entry in entries:
+            entry_text = "\\n".join(entry)
+            url = stream_url(entry) or ""
+            has_drm_markers = re.search(
+                r"#KODIPROP|#KID\\s*:|#KEY\\s*:|license_key|clearkey",
+                entry_text, re.IGNORECASE
+            ) is not None
+            is_dash = re.search(r"\\.mpd(?:$|[?#])", url, re.IGNORECASE) is not None
+            if has_drm_markers or is_dash or not url:
+                excluded_entries.append(entry)
+            else:
+                eligible_entries.append(entry)
+        entries = eligible_entries
+        if not entries:
+            raise RuntimeError(
+                f"{name}: all entries excluded as DRM/DASH/URL-less; existing outputs were preserved."
+            )
 
     # Recheck prior uncertain entries even if they temporarily disappear upstream.
     if os.path.exists(unverified_file):
