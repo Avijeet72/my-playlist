@@ -24,7 +24,12 @@ def norm(s):
     return re.sub(r"[\W_]+", "", (s or "").casefold(), flags=re.UNICODE)
 
 def channel_key(meta):
-    return norm(meta.get("tvg-name") or meta.get("display") or meta.get("tvg-id"))
+    # Stable tvg-id wins; normalized name is a fallback only when ID is absent.
+    tvg_id = (meta.get("tvg-id") or "").strip().casefold()
+    if tvg_id:
+        return "id:" + tvg_id
+    name = norm(meta.get("tvg-name") or meta.get("display"))
+    return "name:" + name if name else ""
 
 def parse_temp(text):
     rows, ext = [], None
