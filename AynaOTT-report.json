@@ -1,11 +1,11 @@
 {
   "name": "AynaOTT",
-  "checked_at_utc": "2026-12-25T18:51:42.689760+00:00",
+  "checked_at_utc": "2026-12-25T19:18:33.096544+00:00",
   "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/main/aynaott.m3u",
   "output": "AynaOTT-active.m3u",
   "total": 235,
-  "active": 131,
-  "unavailable": 104,
+  "active": 128,
+  "unavailable": 107,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -95,14 +95,6 @@
     },
     {
       "channel": "News India 24x7",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Republic TV Bharat",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sadhna Prime News",
       "reason": "http_404"
     },
     {
@@ -202,6 +194,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Network 10",
+      "reason": "http_404"
+    },
+    {
       "channel": "News Time Bangla",
       "reason": "http_404"
     },
@@ -211,6 +207,10 @@
     },
     {
       "channel": "Republic Bangla",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sangeet Bangla",
       "reason": "http_404"
     },
     {
@@ -258,8 +258,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "Dangal",
+      "reason": "http_404"
+    },
+    {
       "channel": "Dhamaal",
       "reason": "URLError"
+    },
+    {
+      "channel": "Goldmines Bollywood",
+      "reason": "http_404"
     },
     {
       "channel": "Hi Dost",
@@ -291,6 +299,10 @@
     },
     {
       "channel": "Shemaroo TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Taaza TV",
       "reason": "http_404"
     },
     {
@@ -395,18 +407,6 @@
     },
     {
       "channel": "Eman Channel",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Geo ENT",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Hum TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Quran",
       "reason": "http_404"
     }
   ]

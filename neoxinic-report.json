@@ -1,17 +1,17 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-25T18:42:21.975538+00:00",
+  "checked_at_utc": "2026-12-25T19:08:26.499565+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 498,
-  "unavailable": 16,
+  "active": 499,
+  "unavailable": 15,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Oli TV",
-      "reason": "http_403"
+      "channel": "IBC 24",
+      "reason": "URLError"
     },
     {
       "channel": "9 Plus News",
@@ -50,19 +50,15 @@
       "reason": "http_404"
     },
     {
+      "channel": "Media Today News HD",
+      "reason": "http_404"
+    },
+    {
       "channel": "MediBizTV",
       "reason": "TimeoutError"
     },
     {
-      "channel": "Sana Plus",
-      "reason": "http_404"
-    },
-    {
       "channel": "Steelbird Music",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Tabbar Hits",
       "reason": "http_404"
     },
     {

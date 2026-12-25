@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-25T18:40:58.785612+00:00",
+  "checked_at_utc": "2026-12-25T19:06:49.995902+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 740,
-  "unavailable": 61,
+  "active": 744,
+  "unavailable": 57,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -16,6 +16,10 @@
     {
       "channel": "Colors Bangla Cinema",
       "reason": "http_403"
+    },
+    {
+      "channel": "Deepto TV HD",
+      "reason": "http_404"
     },
     {
       "channel": "Jalsha Bangla BD",
@@ -42,6 +46,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "ticker News",
+      "reason": "http_404"
+    },
+    {
       "channel": "Star Gold Select HD",
       "reason": "http_403"
     },
@@ -54,31 +62,15 @@
       "reason": "http_400"
     },
     {
-      "channel": "Tunes 6",
-      "reason": "http_404"
+      "channel": "Gangaur",
+      "reason": "URLError"
     },
     {
       "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
     {
-      "channel": "Tabbar Hits",
-      "reason": "http_404"
-    },
-    {
-      "channel": "HBO Hits",
-      "reason": "empty_response"
-    },
-    {
       "channel": "Star Movies Select",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
       "reason": "http_403"
     },
     {
@@ -98,10 +90,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Discovery World Brazil",
-      "reason": "http_403"
-    },
-    {
       "channel": "Amazing Discoveries TV",
       "reason": "http_404"
     },
@@ -112,10 +100,6 @@
     {
       "channel": "Trace UK",
       "reason": "http_403"
-    },
-    {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
     },
     {
       "channel": "XITE Hits",

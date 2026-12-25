@@ -1,19 +1,19 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-25T18:36:59.870094+00:00",
+  "checked_at_utc": "2026-12-25T19:03:24.527137+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
   "unverified_output": "Unverified-PlayON.m3u",
   "total_checked": 701,
-  "active": 695,
-  "unverified": 6,
-  "dead_removed": 0,
+  "active": 697,
+  "unverified": 3,
+  "dead_removed": 1,
   "tier_counts": {
-    "STRONG": 660,
-    "MEDIUM": 35,
-    "WEAK": 6,
+    "STRONG": 656,
+    "MEDIUM": 41,
+    "WEAK": 3,
     "UNCERTAIN": 0,
-    "DEAD": 0
+    "DEAD": 1
   },
   "workers": 40,
   "timeout_seconds_per_request": 6,
@@ -23,7 +23,7 @@
   "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
   "unverified_samples": [
     {
-      "channel": "USA TV",
+      "channel": "Discovery Turbo",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "channel": "CNBC TV",
+      "channel": "Gujarat First KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -43,46 +43,27 @@
       ]
     },
     {
-      "channel": "World Punjabi TV KB",
+      "channel": "Rozana Spokesman KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
         "http_404",
         "ok",
         "http_404"
-      ]
-    },
-    {
-      "channel": "Sach Bedhadak KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_404",
-        "ok",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "10 TV KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_404",
-        "ok",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "Velicham TV KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_404",
-        "http_404",
-        "ok"
       ]
     }
   ],
-  "dead_samples": [],
+  "dead_samples": [
+    {
+      "channel": "Media Today News HD KB",
+      "tier": "DEAD",
+      "successes": 0,
+      "details": [
+        "http_404",
+        "http_404",
+        "http_404"
+      ]
+    }
+  ],
   "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
 }

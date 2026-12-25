@@ -1,6 +1,6 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-25T18:38:05.342694+00:00",
+  "checked_at_utc": "2026-12-25T19:04:49.677657+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
@@ -10,6 +10,10 @@
   "retry_attempts": 3,
   "unavailable_samples": [
     {
+      "channel": "Gangaur TV (1080p)",
+      "reason": "URLError"
+    },
+    {
       "channel": "KTV Bangla (720p)",
       "reason": "http_404"
     },
@@ -18,11 +22,11 @@
       "reason": "TimeoutError"
     },
     {
-      "channel": "Oli TV (1080p)",
-      "reason": "http_403"
+      "channel": "Steelbird Music (720p) [Not 24/7]",
+      "reason": "http_404"
     },
     {
-      "channel": "Steelbird Music (720p) [Not 24/7]",
+      "channel": "Swatantra TV (1080p)",
       "reason": "http_404"
     },
     {
@@ -46,11 +50,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "OM TV (576p)",
-      "reason": "http_403"
+      "channel": "Asianet HD (720p)",
+      "reason": "http_404"
     },
     {
-      "channel": "Asianet HD (720p)",
+      "channel": "BRK News (720p)",
       "reason": "http_404"
     },
     {
@@ -62,16 +66,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Asian News (1080p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "DD Yadagiri (576p)",
       "reason": "http_404"
     },
     {
       "channel": "KBP Times (1080p)",
-      "reason": "http_404"
+      "reason": "URLError"
     },
     {
       "channel": "Rupasi Bangla (720p)",

@@ -1,0 +1,21 @@
+{
+  "name": "Doubo Bangla",
+  "checked_at_utc": "2026-12-25T19:18:43.564607+00:00",
+  "source": "https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/languages/ben.m3u",
+  "output": "Doubo-Bangla-active.m3u",
+  "total": 25,
+  "active": 23,
+  "unavailable": 2,
+  "workers": 20,
+  "retry_attempts": 3,
+  "unavailable_samples": [
+    {
+      "channel": "Travelxp 4K HDR (2160p) [Geo-blocked]",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Travelxp HD (1080p) [Geo-blocked]",
+      "reason": "http_503"
+    }
+  ]
+}
