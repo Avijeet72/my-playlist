@@ -265,6 +265,13 @@ def main():
                 break
             if result not in selected:
                 selected.append(result)
+        # Protect AynaOTT's inclusion without sacrificing tier-first playback order:
+        # every STRONG source remains ahead of MEDIUM/WEAK/UNCERTAIN sources.
+        selected.sort(key=lambda x: (
+            tier_order.index(x["tier"]),
+            0 if is_ayna(x) else 1,
+            x["median_ms"] if x["median_ms"] is not None else 10**12
+        ))
 
         if len(selected) == 3:
             channels_with_three_sources += 1
