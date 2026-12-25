@@ -1,15 +1,15 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-25T09:42:09.334600+00:00
-- Target channels across configured servers: 20
+- Generated: 2026-12-25T17:02:24.006148+00:00
+- Target channels across configured servers: 27
 - Repositories discovered: 336
 - Repositories selected for scan: 220
 - Playlist-file scan limit: 500
 - Candidate probe limit: 300
 - Configured target playlists loaded: 9
 - Playlist files scanned: 500
-- Candidate URLs: 124
-- Passed initial HTTP/HLS probe: 35
+- Candidate URLs: 140
+- Passed initial HTTP/HLS probe: 41
 
 Target identification: Compared temporay-current-backup-20261223.m3u against all configured active server playlists.
 
@@ -1164,27 +1164,19 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
-## DD Kashir (504p)
-- Candidate channel: DD Kashir
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Kashir (504p)
-- Candidate channel: DD Kashir
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/16/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
 ## Zainabia Channel
 - Candidate channel: Zainabia Channel
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## NAN TV
+- Candidate channel: NAN TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
@@ -1212,11 +1204,59 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
+## DD Yadagiri (576p)
+- Candidate channel: DD Yadagiri
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## DD Yadagiri (576p)
+- Candidate channel: DD Yadagiri
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://cdn.pishow.tv/ott/live/21/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## DD Yadagiri (576p)
+- Candidate channel: DD Yadagiri
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://fta.ektv.in/live/678/master.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
 ## India Talkies (360p)
 - Candidate channel: India Talkies
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://samitaorigin.tangotv.in/INDIATALKIES/SAMITAORIGIN/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Spondon (1080p)
+- Candidate channel: Spondon
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://mumt05.tangotv.in/87NeALx2SPONDON/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Spondon (1080p)
+- Candidate channel: Spondon
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Spondon (1080p)
+- Candidate channel: Spondon
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f13c5ec-ea4e-4a11-aebe-c03654daf4bd/index.m3u8
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
@@ -1324,12 +1364,20 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## DD Kashir (504p)
-- Candidate channel: DD Kashir
+## BIG TV (720p)
+- Candidate channel: BIG TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/248/master.m3u8
-- Probe: FAILED (http_404)
+- Stream URL: https://cdn.pishow.tv/ott/live/1059/master.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Spondon (1080p)
+- Candidate channel: Spondon
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u
+- Stream URL: https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8
+- Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
 
 ## Movies Now
@@ -1364,6 +1412,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
 
+## NTV UAE HD (720p)
+- Candidate channel: NTV UAE HD (720p)
+- Repository: iptv-org/iptv
+- Playlist file: https://github.com/iptv-org/iptv/blob/master/streams/ae.m3u
+- Stream URL: https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
 ## BeiN Sports 1
 - Candidate channel: Bein Sports 1
 - Repository: abusaeeidx/Mrgify-BDIX-IPTV
@@ -1388,6 +1444,30 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
+## Aamar Bangla (720p)
+- Candidate channel: Aamar Bangla (720p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Bharat AtoZ (720p)
+- Candidate channel: Bharat AtoZ (720p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://live.ekamraott.com/4tv/bharata2z/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Globe TV (720p)
+- Candidate channel: Globe TV (720p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
 ## Puthiya Thalaimurai (576p)
 - Candidate channel: Puthiya Thalaimurai (576p)
 - Repository: gnaidu05/Iptv
@@ -1401,6 +1481,30 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: gnaidu05/Iptv
 - Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
 - Stream URL: https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## Disney International HD (1080p)
+- Candidate channel: Disney International HD (1080p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india-active-http.m3u
+- Stream URL: http://58.147.140.106:8000/play/a0bi/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Malappuram Cable Vision (1080p)
+- Candidate channel: Malappuram Cable Vision (1080p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india-active-http.m3u
+- Stream URL: http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Disney International HD (1080p)
+- Candidate channel: Disney International HD (1080p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india-geo.m3u
+- Stream URL: http://202.70.146.135:8000/play/a04p/index.m3u8
 - Probe: FAILED (http_403)
 - Approval: DO_NOT_APPROVE
 
@@ -1428,6 +1532,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
+## Disney International HD (1080p)
+- Candidate channel: Disney International HD (1080p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: http://149.71.34.166:8002/play/a01p/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
 ## MediBizTV (720p)
 - Candidate channel: MediBizTV (720p)
 - Repository: gnaidu05/Iptv
@@ -1444,22 +1556,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Hosanna TV Hindi
-- Candidate channel: Hosanna TV Hindi
-- Repository: gnaidu05/Iptv
-- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
-- Stream URL: https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Hosanna TV Hindi
-- Candidate channel: Hosanna TV Hindi (720p)
-- Repository: gnaidu05/Iptv
-- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
-- Stream URL: https://mumbai-edge.smartplaytv.in/HosannaTV/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
 ## 9 Plus News (1080p)
 - Candidate channel: 9 Plus News (1080p)
 - Repository: gnaidu05/Iptv
@@ -1468,13 +1564,29 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Pradesh24 Gujarati (1080p)
-- Candidate channel: Pradesh24 Gujarati (1080p)
+## BIG TV (720p)
+- Candidate channel: BIG TV (720p)
 - Repository: gnaidu05/Iptv
 - Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
-- Stream URL: https://stream2.livebox.co.in/pradesh24hls/live.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Stream URL: https://cdn-1.pishow.tv/live/1059/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## BIG TV (720p)
+- Candidate channel: BIG TV (1080p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://stream.ottlive.co.in/bigtv/index.m3u8
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## DD Yadagiri (576p)
+- Candidate channel: DD Yadagiri (576p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://cdn-1.pishow.tv/live/21/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## BeiN Sports 2
 - Candidate channel: BeIN Sports 2
@@ -1588,6 +1700,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
+## NAN TV
+- Candidate channel: Nan TV
+- Repository: sarsx3/aladin430
+- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/television-bd.m3u
+- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nantv.stream/tracks-v1a1/mono.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
 ## Zainabia Channel
 - Candidate channel: Zainabia Channel
 - Repository: CybermanXD/zio-tv-via-livetgtv
@@ -1620,11 +1740,19 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (ValueError)
 - Approval: DO_NOT_APPROVE
 
-## DD Kashir (504p)
-- Candidate channel: DD Kashir (504p)
+## Aamar Bangla (720p)
+- Candidate channel: Aamar Bangla (720p)
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/Tv 6.m3u
+- Stream URL: http://115.187.41.216:8080/hls/amarbangla/index.m3u8
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## Aamar Bangla (720p)
+- Candidate channel: Aamar Bangla (720p)
 - Repository: sarsx3/tv-api
 - Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8#skym3u.dev
+- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8#skym3u.dev
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
@@ -1665,7 +1793,7 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: sarsx3/tv-api
 - Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u
 - Stream URL: https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-- Probe: PASSED (http_200_nonempty_response)
+- Probe: PASSED (http_206_nonempty_response)
 - Approval: PENDING_MANUAL_REVIEW
 
 ## BeiN Sports 2
@@ -1673,7 +1801,7 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: sarsx3/tv-api
 - Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u
 - Stream URL: https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-- Probe: PASSED (http_200_nonempty_response)
+- Probe: PASSED (http_206_nonempty_response)
 - Approval: PENDING_MANUAL_REVIEW
 
 ## BeiN Sports 3
@@ -1681,7 +1809,7 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: sarsx3/tv-api
 - Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u
 - Stream URL: https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-- Probe: PASSED (http_200_nonempty_response)
+- Probe: PASSED (http_206_nonempty_response)
 - Approval: PENDING_MANUAL_REVIEW
 
 ## Sun Bangla
@@ -1737,7 +1865,7 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: azamstv00-cpu/Public_Iptv_Channels
 - Playlist file: https://github.com/azamstv00-cpu/Public_Iptv_Channels/blob/main/personal.m3u8
 - Stream URL: https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-- Probe: PASSED (http_200_nonempty_response)
+- Probe: PASSED (http_206_nonempty_response)
 - Approval: PENDING_MANUAL_REVIEW
 
 ## Sun Bangla
@@ -1825,7 +1953,7 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: wizakorhd/iptv
 - Playlist file: https://github.com/wizakorhd/iptv/blob/main/playlist-english-intl.m3u
 - Stream URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
-- Probe: FAILED (TimeoutError)
+- Probe: FAILED (ValueError)
 - Approval: DO_NOT_APPROVE
 
 ## BeiN Sports 1
@@ -1892,14 +2020,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## DD Kashir (504p)
-- Candidate channel: DD Kashir
-- Repository: TariqueRahman/bangladesh-iptv-live-tv
-- Playlist file: https://github.com/TariqueRahman/bangladesh-iptv-live-tv/blob/main/South_Asian_Live_TV_US.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index_3.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
 ## Sun Bangla
 - Candidate channel: SUN BANGLA
 - Repository: vraomoturi/smartiptv-playlist
@@ -1945,6 +2065,14 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: vraomoturi/smartiptv-playlist
 - Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/06-09-2020 AMARNETTV LIVE IPTV.m3u
 - Stream URL: http://iptvthunder.thunderbd.com:25461/roarzone/roarzone/61
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## NAN TV
+- Candidate channel: NAN TV
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/11.m3u
+- Stream URL: http://iptvbd.jagobd.com:1931/c5V6mmMyX7RpbEU9Mi8xNy8yMDEOGIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PT0mdFsaWRtaW51aiPhnPTI/nantv.stream/chunks.m3u8
 - Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
 
