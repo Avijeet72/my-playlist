@@ -1,51 +1,51 @@
 {
-  "generated_at_utc": "2026-12-25T13:15:03.002668+00:00",
-  "channel_count": 2536,
-  "candidate_channel_count": 2541,
+  "generated_at_utc": "2026-12-25T17:07:09.608902+00:00",
+  "channel_count": 1012,
+  "candidate_channel_count": 1016,
   "channels_in_temporay_order": 998,
-  "channels_without_kept_sources": 5,
-  "tested_urls": 2806,
-  "kept_urls": 2788,
-  "channels_with_three_sources": 29,
-  "channels_with_fewer_than_three_sources": 2507,
+  "channels_without_kept_sources": 4,
+  "tested_urls": 1108,
+  "kept_urls": 1096,
+  "channels_with_three_sources": 3,
+  "channels_with_fewer_than_three_sources": 1009,
   "output_tier_counts": {
-    "STRONG": 2531,
-    "MEDIUM": 121,
-    "WEAK": 16,
-    "UNCERTAIN": 120
+    "STRONG": 932,
+    "MEDIUM": 39,
+    "WEAK": 9,
+    "UNCERTAIN": 116
   },
   "tested_tier_counts": {
-    "STRONG": 2539,
-    "MEDIUM": 121,
-    "WEAK": 16,
-    "UNCERTAIN": 122,
-    "DEAD": 8
+    "STRONG": 935,
+    "MEDIUM": 39,
+    "WEAK": 9,
+    "UNCERTAIN": 118,
+    "DEAD": 7
   },
-  "dead_removed": 8,
+  "dead_removed": 7,
   "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
   "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
   "temporary_playlist_sources_included": true,
   "primary_override_policy": "For the four configured channels, AynaOTT is first unless all three probes return HTTP 404/410. Existing sources remain ranked as backups.",
   "pinned_primary_status": {
-    "Ekattor TV": {
+    "Ekattor HD": {
       "url": "https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8",
-      "tier": "STRONG",
-      "selected_as_primary": true
-    },
-    "Channel I": {
-      "url": "https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8",
       "tier": "MEDIUM",
       "selected_as_primary": true
     },
-    "Maasranga TV": {
+    "Channel i": {
+      "url": "https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8",
+      "tier": "STRONG",
+      "selected_as_primary": true
+    },
+    "Maasranga": {
       "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8",
       "tier": "STRONG",
       "selected_as_primary": true
     },
-    "Channel 9 HD": {
+    "Channel 9": {
       "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8",
-      "tier": "MEDIUM",
-      "selected_as_primary": true
+      "tier": "DEAD",
+      "selected_as_primary": false
     }
   }
 }
