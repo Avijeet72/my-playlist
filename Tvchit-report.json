@@ -1,11 +1,11 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-25T21:22:51.146997+00:00",
+  "checked_at_utc": "2026-12-25T21:56:33.806036+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 579,
-  "unavailable": 15,
+  "active": 578,
+  "unavailable": 16,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -42,6 +42,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Sony KAL Hindi (1080p)",
+      "reason": "http_416"
+    },
+    {
       "channel": "NAN TV",
       "reason": "http_404"
     },
@@ -50,7 +54,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "BRK News (720p)",
+      "channel": "Hosanna TV Hindi",
       "reason": "http_404"
     },
     {
@@ -62,11 +66,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "DD Yadagiri (576p)",
+      "channel": "KBP Times (1080p)",
       "reason": "http_404"
     },
     {
-      "channel": "KBP Times (1080p)",
+      "channel": "Prime News (1080p)",
       "reason": "http_404"
     }
   ]

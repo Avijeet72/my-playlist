@@ -1,11 +1,11 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-25T21:25:58.219921+00:00",
+  "checked_at_utc": "2026-12-25T21:59:45.586850+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 492,
-  "unavailable": 22,
+  "active": 490,
+  "unavailable": 24,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -38,10 +38,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Argus News",
-      "reason": "http_404"
-    },
-    {
       "channel": "Asian News",
       "reason": "http_404"
     },
@@ -54,7 +50,19 @@
       "reason": "http_404"
     },
     {
+      "channel": "Big TV 24x7",
+      "reason": "http_404"
+    },
+    {
       "channel": "Ind 24",
+      "reason": "http_404"
+    },
+    {
+      "channel": "India Daily Live",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Kasargod Vision",
       "reason": "http_404"
     },
     {
@@ -70,15 +78,15 @@
       "reason": "TimeoutError"
     },
     {
-      "channel": "Pratham Khabar 24x7",
+      "channel": "Munsif TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "R Plus Gold",
       "reason": "http_404"
     },
     {
       "channel": "Sach Bedhadak",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sadvidya TV",
       "reason": "http_404"
     },
     {
@@ -90,11 +98,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Zainabia Channel",
+      "channel": "TV7 Bharat",
       "reason": "http_404"
     },
     {
-      "channel": "Zingabad",
+      "channel": "Zainabia Channel",
       "reason": "http_404"
     }
   ]

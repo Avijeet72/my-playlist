@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-25T21:33:36.331591+00:00",
+  "checked_at_utc": "2026-12-25T22:05:30.206305+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 700,
-  "unavailable": 72,
+  "active": 704,
+  "unavailable": 68,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -24,6 +24,10 @@
     {
       "channel": "9XM",
       "reason": "http_502"
+    },
+    {
+      "channel": "Aaj Ki Khabar",
+      "reason": "http_404"
     },
     {
       "channel": "Anand Wari TV",
@@ -74,10 +78,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Gujarat First",
-      "reason": "http_404"
-    },
-    {
       "channel": "Janam TV",
       "reason": "http_403"
     },
@@ -99,7 +99,7 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Mojo TV",
@@ -142,14 +142,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Prameya News7",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Raj News Kannada",
-      "reason": "http_404"
-    },
-    {
       "channel": "RDX Goa",
       "reason": "http_401"
     },
@@ -160,10 +152,6 @@
     {
       "channel": "Sadhna Plus News",
       "reason": "http_403"
-    },
-    {
-      "channel": "Sadvidya TV",
-      "reason": "http_404"
     },
     {
       "channel": "Sahana News",
@@ -214,14 +202,6 @@
       "reason": "http_503"
     },
     {
-      "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TV5 Kannada",
-      "reason": "http_404"
-    },
-    {
       "channel": "VCV",
       "reason": "http_404"
     },
@@ -256,6 +236,10 @@
     {
       "channel": "Zee Telugu",
       "reason": "http_404"
+    },
+    {
+      "channel": "Bhakti Play",
+      "reason": "http_504"
     },
     {
       "channel": "Parvasi TV",

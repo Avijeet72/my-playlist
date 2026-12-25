@@ -1,19 +1,19 @@
 {
   "name": "Mrgify Clean BDIX",
-  "checked_at_utc": "2026-12-25T21:53:10.947196+00:00",
+  "checked_at_utc": "2026-12-25T22:25:29.653024+00:00",
   "source": "https://raw.githubusercontent.com/ashik4u/mrgify-clean/main/playlist.m3u",
   "output": "Mrgify-Clean-BDIX-active.m3u",
   "unverified_output": "Mrgify-Clean-BDIX-Unverified.m3u",
   "total_checked": 311,
-  "active": 110,
+  "active": 109,
   "unverified": 115,
-  "dead_removed": 86,
+  "dead_removed": 87,
   "tier_counts": {
-    "STRONG": 100,
-    "MEDIUM": 10,
+    "STRONG": 103,
+    "MEDIUM": 6,
     "WEAK": 0,
     "UNCERTAIN": 115,
-    "DEAD": 86
+    "DEAD": 87
   },
   "workers": 20,
   "timeout_seconds_per_request": 6,

@@ -1,19 +1,19 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-25T21:21:42.537358+00:00",
+  "checked_at_utc": "2026-12-25T21:55:20.602110+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
   "unverified_output": "Unverified-PlayON.m3u",
   "total_checked": 695,
-  "active": 688,
-  "unverified": 6,
-  "dead_removed": 1,
+  "active": 686,
+  "unverified": 7,
+  "dead_removed": 2,
   "tier_counts": {
-    "STRONG": 656,
-    "MEDIUM": 32,
-    "WEAK": 6,
+    "STRONG": 652,
+    "MEDIUM": 34,
+    "WEAK": 7,
     "UNCERTAIN": 0,
-    "DEAD": 1
+    "DEAD": 2
   },
   "workers": 40,
   "timeout_seconds_per_request": 6,
@@ -23,7 +23,7 @@
   "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
   "unverified_samples": [
     {
-      "channel": "Golf Channel",
+      "channel": "NTV Telugu KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -33,7 +33,17 @@
       ]
     },
     {
-      "channel": "Mahaa Bhakti KB",
+      "channel": "NTV Europe",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_500",
+        "http_500",
+        "ok"
+      ]
+    },
+    {
+      "channel": "Darshan 24 KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -43,7 +53,7 @@
       ]
     },
     {
-      "channel": "Republic Kannada KB",
+      "channel": "NK TV Bangla KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -53,7 +63,7 @@
       ]
     },
     {
-      "channel": "BVG KB",
+      "channel": "The Voice TV KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -63,17 +73,17 @@
       ]
     },
     {
-      "channel": "Top News Marathi KB",
+      "channel": "Velicham TV KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
         "http_404",
-        "ok",
-        "http_404"
+        "http_404",
+        "ok"
       ]
     },
     {
-      "channel": "Mahotsav TV KB",
+      "channel": "PMC Telugu KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -86,6 +96,16 @@
   "dead_samples": [
     {
       "channel": "Ananda Barta KB",
+      "tier": "DEAD",
+      "successes": 0,
+      "details": [
+        "http_404",
+        "http_404",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "ANB News KB",
       "tier": "DEAD",
       "successes": 0,
       "details": [

@@ -1,11 +1,11 @@
 {
   "name": "AynaOTT",
-  "checked_at_utc": "2026-12-25T21:35:45.383528+00:00",
+  "checked_at_utc": "2026-12-25T22:07:37.292044+00:00",
   "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/main/aynaott.m3u",
   "output": "AynaOTT-active.m3u",
   "total": 235,
-  "active": 127,
-  "unavailable": 108,
+  "active": 128,
+  "unavailable": 107,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -92,10 +92,6 @@
     {
       "channel": "LIFE TIME",
       "reason": "http_403"
-    },
-    {
-      "channel": "News 1 India",
-      "reason": "http_404"
     },
     {
       "channel": "News India 24x7",
@@ -407,6 +403,10 @@
     },
     {
       "channel": "Channel Win",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Eman Channel",
       "reason": "http_404"
     }
   ]

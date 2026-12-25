@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-25T21:24:29.375590+00:00",
+  "checked_at_utc": "2026-12-25T21:58:16.361630+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 744,
-  "unavailable": 57,
+  "active": 740,
+  "unavailable": 61,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -16,6 +16,10 @@
     {
       "channel": "Colors Bangla Cinema",
       "reason": "http_403"
+    },
+    {
+      "channel": "DTV USA",
+      "reason": "http_404"
     },
     {
       "channel": "Jalsha Bangla BD",
@@ -58,8 +62,16 @@
       "reason": "http_400"
     },
     {
+      "channel": "Aaj ki Khabar",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bharat AtoZ",
       "reason": "http_404"
+    },
+    {
+      "channel": "HBO Hits",
+      "reason": "empty_response"
     },
     {
       "channel": "Star Movies Select",
@@ -92,6 +104,10 @@
     {
       "channel": "Trace UK",
       "reason": "http_403"
+    },
+    {
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
     },
     {
       "channel": "XITE Hits",
@@ -235,7 +251,7 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     }
   ]
 }

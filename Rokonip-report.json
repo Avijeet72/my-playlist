@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-25T21:29:55.974368+00:00",
+  "checked_at_utc": "2026-12-25T22:03:05.076568+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 908,
-  "unavailable": 143,
+  "active": 911,
+  "unavailable": 140,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -48,6 +48,10 @@
     {
       "channel": "Desh TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Ekushey TV",
+      "reason": "http_404"
     },
     {
       "channel": "G-Series",
@@ -104,10 +108,6 @@
     {
       "channel": "Kolkata TV",
       "reason": "http_403"
-    },
-    {
-      "channel": "KTV Bangla",
-      "reason": "http_404"
     },
     {
       "channel": "Ananda Barta",
@@ -178,7 +178,7 @@
       "reason": "http_403"
     },
     {
-      "channel": "Tunes 6",
+      "channel": "TNP News",
       "reason": "http_404"
     },
     {
@@ -239,7 +239,7 @@
     },
     {
       "channel": "NACTV",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "channel": "TV Direct 13",
@@ -272,10 +272,6 @@
     {
       "channel": "Investigation Discovery HD",
       "reason": "http_403"
-    },
-    {
-      "channel": "PBS America",
-      "reason": "http_404"
     },
     {
       "channel": "Amazing Discoveries TV",
@@ -316,10 +312,6 @@
     {
       "channel": "Mi Musica Popular",
       "reason": "URLError"
-    },
-    {
-      "channel": "Metaleitor TV",
-      "reason": "http_403"
     },
     {
       "channel": "Mi Musica Romantica",
@@ -407,6 +399,14 @@
     },
     {
       "channel": "ZICO TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Arabica TV",
+      "reason": "http_500"
+    },
+    {
+      "channel": "AFN TV",
       "reason": "http_404"
     }
   ]
