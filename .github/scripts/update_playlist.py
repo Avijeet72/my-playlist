@@ -26,6 +26,22 @@ def fetch(url, headers=None, timeout=TIMEOUT):
         return response.status, response.read(256 * 1024), response.headers.get("Content-Type", "")
 
 
+# Private playlists in this repository are already present after actions/checkout.
+# Read those files from the checkout instead of unauthenticated raw.githubusercontent.com.
+PRIVATE_REPO_RAW_PREFIX = "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/"
+
+
+def fetch_source(url, headers=None, timeout=TIMEOUT):
+    if url.startswith(PRIVATE_REPO_RAW_PREFIX):
+        relative_path = urllib.parse.unquote(url[len(PRIVATE_REPO_RAW_PREFIX):].split("?", 1)[0])
+        normalized = os.path.normpath(relative_path)
+        if normalized.startswith("..") or os.path.isabs(normalized):
+            raise ValueError("Invalid local playlist source path")
+        with open(normalized, "rb") as source_file:
+            return 200, source_file.read(256 * 1024), "application/vnd.apple.mpegurl"
+    return fetch(url, headers=headers, timeout=timeout)
+
+
 def parse_playlist(text):
     lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
     entries, pending, header = [], [], "#EXTM3U"
@@ -200,7 +216,7 @@ def process_playon_source(item):
     source_error = "unknown"
     for attempt in range(5):
         try:
-            status, raw, _ = fetch(source_url)
+            status, raw, _ = fetch_source(source_url)
             if 200 <= status < 300 and raw:
                 break
             source_error = f"HTTP {status}"
@@ -362,7 +378,7 @@ def process_source(item):
     status = 0
     for attempt in range(5):
         try:
-            status, raw, _ = fetch(source_url)
+            status, raw, _ = fetch_source(source_url)
             if 200 <= status < 300 and raw:
                 break
             source_error = f"HTTP {status}"
