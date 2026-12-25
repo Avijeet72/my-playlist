@@ -1,10 +1,10 @@
 # PlayON Backup Server 4 Report
 
-- Generated UTC: 2026-12-25T19:47:14.650619+00:00
+- Generated UTC: 2026-12-25T19:55:32.048182+00:00
 - Qualification: every included URL passed 3/3 attempts
-- Channels: 523
-- Passed stream URLs: 558
-- Channels with multiple passed URLs: 34
+- Channels: 527
+- Passed stream URLs: 559
+- Channels with multiple passed URLs: 30
 
 ## Playlist
 - `backupserver4.m3u`: one channel entry per normalized channel name, with all fully passed URLs grouped as ordered PlayON source entries.
