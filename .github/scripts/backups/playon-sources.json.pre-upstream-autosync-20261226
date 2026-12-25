@@ -1,0 +1,68 @@
+{
+  "playlists": [
+    {
+      "name": "PlayON",
+      "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
+      "output_file": "Active-PlayON.m3u",
+      "report_file": "playlist-report.json"
+    },
+    {
+      "name": "TV Chit",
+      "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
+      "output_file": "Tvchit-active.m3u",
+      "report_file": "Tvchit-report.json"
+    },
+    {
+      "name": "Bypass 3",
+      "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
+      "output_file": "Bypass-3-active.m3u",
+      "report_file": "Bypass-3-report.json"
+    },
+    {
+      "name": "Neoxinic",
+      "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
+      "output_file": "neoxinic-active.m3u",
+      "report_file": "neoxinic-report.json"
+    },
+    {
+      "name": "FreeHunter",
+      "source_url": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
+      "output_file": "FreeHunter-active.m3u",
+      "report_file": "FreeHunter-report.json"
+    },
+    {
+      "name": "Rokonip",
+      "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
+      "output_file": "Rokonip-active.m3u",
+      "report_file": "Rokonip-report.json"
+    },
+    {
+      "name": "Bulutindia",
+      "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
+      "output_file": "Bulutindia-active.m3u",
+      "report_file": "Bulutindia-report.json"
+    },
+    {
+      "name": "AynaOTT",
+      "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/main/aynaott.m3u",
+      "output_file": "AynaOTT-active.m3u",
+      "report_file": "AynaOTT-report.json"
+    },
+    {
+      "name": "Doubo Bangla",
+      "source_url": "https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/languages/ben.m3u",
+      "output_file": "Doubo-Bangla-active.m3u",
+      "unverified_file": "Doubo-Bangla-Unverified.m3u",
+      "report_file": "Doubo-Bangla-report.json",
+      "validation_mode": "three_pass"
+    },
+    {
+      "name": "Doubo India",
+      "source_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "output_file": "Doubo-India-active.m3u",
+      "unverified_file": "Doubo-India-Unverified.m3u",
+      "report_file": "Doubo-India-report.json",
+      "validation_mode": "three_pass"
+    }
+  ]
+}
