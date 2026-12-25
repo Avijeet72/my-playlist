@@ -274,6 +274,6 @@ def main():
         "- All sources remain candidates pending manual playback and permission review.",
         "- No source playlist or active temporay.m3u is modified.",""]
     MD.write_text("\n".join(md),encoding="utf-8")
-    print(f"Done: {len(sources)} sources; {len(entries)} entries; {len(all_unique)} unique URLs; {len(passed)} passed; {len(channels)} grouped channels; {multi} multi-source.")
+    print(f"Done: {len(sources)} sources; {len(entries)} entries; {len(all_unique_urls)} unique URLs; {len(passed)} passed; {len(channels)} grouped channels; {multi} multi-source.")
 
 if __name__=="__main__": main()
