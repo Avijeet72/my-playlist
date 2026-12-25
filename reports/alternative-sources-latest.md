@@ -1,15 +1,15 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-25T19:40:59.310589+00:00
-- Target channels across configured servers: 3925
+- Generated: 2026-12-25T20:16:26.743247+00:00
+- Target channels across configured servers: 3926
 - Repositories discovered: 336
 - Repositories selected for scan: 220
 - Playlist-file scan limit: 500
 - Candidate probe limit: 300
-- Configured target playlists loaded: 9
+- Configured target playlists loaded: 10
 - Playlist files scanned: 500
 - Candidate URLs: 300
-- Passed initial HTTP/HLS probe: 245
+- Passed initial HTTP/HLS probe: 251
 
 Target identification: Compared temporay-before-rank-20261225-175657-UTC.m3u against all configured active server playlists. No removed channels found; scanning alternatives for all unique channels across configured servers.
 
@@ -1193,16 +1193,16 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Cricket Gold
 - Candidate channel: Cricket Gold
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Cricket Gold
 - Candidate channel: Cricket Gold
@@ -1217,8 +1217,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## FIFA+
 - Candidate channel: FIFA+
@@ -1257,8 +1257,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Xtrem Sports
 - Candidate channel: Xtrem Sports
@@ -1345,8 +1345,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Rongeen TV
 - Candidate channel: Rongeen TV
@@ -1385,8 +1385,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## World War TV
 - Candidate channel: World War TV
@@ -1425,16 +1425,16 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://app.ncare.live/live-orgin/deentv.stream/playlist.m3u8
-- Probe: FAILED (http_500)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Deen TV
 - Candidate channel: Deen TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Islam TV
 - Candidate channel: Islam TV
@@ -2193,8 +2193,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## 9X Tashan (1080p)
 - Candidate channel: 9X Tashan
@@ -2417,8 +2417,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://mumt05.tangotv.in/87NeALx2BHOJPURICINEMA/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Bhojpuri Cinema (720p)
 - Candidate channel: Bhojpuri Cinema
@@ -2577,30 +2577,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Mahaa Max KB
-- Candidate channel: Mahaa Max
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8
-- Probe: FAILED (http_403)
-- Approval: DO_NOT_APPROVE
-
-## Mahaa Max KB
-- Candidate channel: Mahaa Max
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/1147/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Mahaa Max KB
-- Candidate channel: Mahaa Max
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
@@ -2972,30 +2948,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
-## Gangaur TV (1080p)
-- Candidate channel: Gangaur TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Gangaur TV (1080p)
-- Candidate channel: Gangaur TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/1221/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Gangaur TV (1080p)
-- Candidate channel: Gangaur TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4GANGAURTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
 ## GTC Punjabi (1080p)
 - Candidate channel: GTC Punjabi
 - Repository: saeidrahmanbd/BDIX-IPTV
@@ -3059,6 +3011,22 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stream URL: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
+
+## Oli TV (1080p)
+- Candidate channel: Oli TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://live.olidigital.in/olitv/olitv/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Oli TV (1080p)
+- Candidate channel: Oli TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://hlslive.olidigital.in/olitv/olitv/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## One Paschima (400p)
 - Candidate channel: One Paschima
@@ -3353,15 +3321,15 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Rongeen TV (720p)
 - Candidate channel: Rongeen TV
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://stream.ottlive.co.in/rongeentv/index.m3u8
-- Probe: FAILED (http_404)
+- Probe: FAILED (ValueError)
 - Approval: DO_NOT_APPROVE
 
 ## Safari TV (480p) [Not 24/7]
@@ -3385,8 +3353,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Sana Plus (1080p)
 - Candidate channel: Sana Plus
@@ -3465,6 +3433,38 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## TamilVision-TV (1080p)
+- Candidate channel: TamilVision-TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://live.cmr24.fm/TVI/HD/chunks.m3u8
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## Tarang Music (720p)
+- Candidate channel: Tarang Music
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Tarang TV (720p)
+- Candidate channel: Tarang TV
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Telugu One (1080p)
+- Candidate channel: Telugu One
+- Repository: saeidrahmanbd/BDIX-IPTV
+- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
+- Stream URL: https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
