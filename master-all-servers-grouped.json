@@ -1,6 +1,6 @@
 {
   "format": "playon-multisource-v1",
-  "generated_at_utc": "2026-12-25T06:22:42.482163+00:00",
+  "generated_at_utc": "2026-12-25T07:41:57.482843+00:00",
   "candidate_only": true,
   "matching": "exact normalized tvg-name or channel name; no fuzzy matching",
   "channels": [
@@ -115,46 +115,6 @@
       "source_count": 1
     },
     {
-      "name": "Iqra Bangla",
-      "tvg_name": "Iqra Bangla",
-      "tvg_id": "019de785-3c08-74f1-942b-3613fd2d61cf",
-      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
-      "group": "Bangla",
-      "sources": [
-        {
-          "server": "PlayON",
-          "also_found_on": [
-            "PlayON",
-            "AynaOTT",
-            "Temporary current playlist"
-          ],
-          "url": "https://tvsen5.aynaott.com/iqrabangla/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        },
-        {
-          "server": "Temporary current playlist",
-          "also_found_on": [
-            "Temporary current playlist"
-          ],
-          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 2,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "019de785-3c08-74f1-942b-3613fd2d61cf"
-      ],
-      "source_names": [
-        "Iqra Bangla"
-      ],
-      "source_count": 2
-    },
-    {
       "name": "MADANI TV",
       "tvg_name": "MADANI TV",
       "tvg_id": "019de785-3c17-7ee9-9f97-7bc4e8bd84e7",
@@ -180,6 +140,35 @@
       ],
       "source_names": [
         "MADANI TV"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Somoy TV",
+      "tvg_name": "Somoy TV",
+      "tvg_id": "019de785-393f-770a-ab0d-525a2d2a00dc",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "Bangla",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "AynaOTT",
+            "Temporary current playlist"
+          ],
+          "url": "https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "019de785-393f-770a-ab0d-525a2d2a00dc"
+      ],
+      "source_names": [
+        "Somoy TV"
       ],
       "source_count": 1
     },
@@ -358,15 +347,27 @@
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
+        },
+        {
+          "server": "Rokonip",
+          "also_found_on": [
+            "Rokonip"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW"
         }
       ],
       "alternate_tvg_ids": [
-        "019de785-3b88-7be1-b385-a9648ad6a2cd"
+        "019de785-3b88-7be1-b385-a9648ad6a2cd",
+        "BloombergTV.us"
       ],
       "source_names": [
         "Bloomberg TV"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "name": "CNBC TV",
@@ -992,35 +993,6 @@
       "source_count": 2
     },
     {
-      "name": "Rongeen TV",
-      "tvg_name": "Rongeen TV",
-      "tvg_id": "019de785-39ad-7bd5-95f1-d0704eb7f985",
-      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
-      "group": "Indian Bangla",
-      "sources": [
-        {
-          "server": "PlayON",
-          "also_found_on": [
-            "PlayON",
-            "AynaOTT",
-            "Temporary current playlist"
-          ],
-          "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "019de785-39ad-7bd5-95f1-d0704eb7f985"
-      ],
-      "source_names": [
-        "Rongeen TV"
-      ],
-      "source_count": 1
-    },
-    {
       "name": "TV9 Bangla",
       "tvg_name": "TV9 Bangla",
       "tvg_id": "019de785-399f-7d6a-9f41-dc7f834b3300",
@@ -1120,6 +1092,35 @@
       ],
       "source_names": [
         "Animal Planet HD"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "AXS",
+      "tvg_name": "AXS",
+      "tvg_id": "019de785-3bec-7c6d-aa44-9cee1291ec86",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "English",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "AynaOTT",
+            "Temporary current playlist"
+          ],
+          "url": "https://tvsen6.aynaott.com/axs/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "019de785-3bec-7c6d-aa44-9cee1291ec86"
+      ],
+      "source_names": [
+        "AXS"
       ],
       "source_count": 1
     },
@@ -1384,35 +1385,6 @@
       "source_count": 1
     },
     {
-      "name": "TBS",
-      "tvg_name": "TBS",
-      "tvg_id": "019de785-3c2d-78b8-a288-e6198a7d344c",
-      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
-      "group": "English",
-      "sources": [
-        {
-          "server": "PlayON",
-          "also_found_on": [
-            "PlayON",
-            "AynaOTT",
-            "Temporary current playlist"
-          ],
-          "url": "https://tvsen6.aynaott.com/tbs/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "019de785-3c2d-78b8-a288-e6198a7d344c"
-      ],
-      "source_names": [
-        "TBS"
-      ],
-      "source_count": 1
-    },
-    {
       "name": "Travel Channel",
       "tvg_name": "Travel Channel",
       "tvg_id": "019de785-3be0-7c5b-ad73-e7b18ab18245",
@@ -1429,18 +1401,6 @@
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
-        },
-        {
-          "server": "AynaOTT",
-          "also_found_on": [
-            "AynaOTT",
-            "Temporary current playlist"
-          ],
-          "url": "https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 2,
-          "approval_status": "PENDING_MANUAL_REVIEW"
         }
       ],
       "alternate_tvg_ids": [
@@ -1449,7 +1409,7 @@
       "source_names": [
         "Travel Channel"
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "name": "Travel XP",
@@ -1643,6 +1603,35 @@
       "source_count": 1
     },
     {
+      "name": "Discovery Family",
+      "tvg_name": "Discovery Family",
+      "tvg_id": "019de785-3a1c-7a97-a58d-01d956ebcfe9",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "Kids",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "AynaOTT",
+            "Temporary current playlist"
+          ],
+          "url": "https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "019de785-3a1c-7a97-a58d-01d956ebcfe9"
+      ],
+      "source_names": [
+        "Discovery Family"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "TVCARiB Kids & Teens",
       "tvg_name": "TVCARiB Kids & Teens",
       "tvg_id": "019de785-3a28-7902-88ee-0f42afbc7d50",
@@ -1775,7 +1764,7 @@
           ],
           "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "http_206_nonempty_response",
+          "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
         }
@@ -1991,6 +1980,63 @@
       ],
       "source_names": [
         "Republic TV KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "DD News KB",
+      "tvg_name": "DD News KB",
+      "tvg_id": "DDNews.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "Neoxinic",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "DDNews.in"
+      ],
+      "source_names": [
+        "DD News KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "DD Sports KB",
+      "tvg_name": "DD Sports KB",
+      "tvg_id": "DDSports.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "Sports",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "DDSports.in"
+      ],
+      "source_names": [
+        "DD Sports KB"
       ],
       "source_count": 1
     },
@@ -2858,6 +2904,36 @@
       ],
       "source_names": [
         "DD India KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "DD Kisan KB",
+      "tvg_name": "DD Kisan KB",
+      "tvg_id": "DDKisan.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "Education",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Neoxinic",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "DDKisan.in"
+      ],
+      "source_names": [
+        "DD Kisan KB"
       ],
       "source_count": 1
     },
@@ -3823,6 +3899,97 @@
       ],
       "source_names": [
         "Madani Channel Bangla KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Mahaa Bhakti KB",
+      "tvg_name": "Mahaa Bhakti KB",
+      "tvg_id": "MahaaBhakti.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "IPTV",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "Neoxinic",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "MahaaBhakti.in"
+      ],
+      "source_names": [
+        "Mahaa Bhakti KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Mahaa Max KB",
+      "tvg_name": "Mahaa Max KB",
+      "tvg_id": "MahaaMax.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "Entertainment",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Neoxinic",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "MahaaMax.in"
+      ],
+      "source_names": [
+        "Mahaa Max KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Mahaa News KB",
+      "tvg_name": "Mahaa News KB",
+      "tvg_id": "MahaaNews.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Neoxinic",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "MahaaNews.in"
+      ],
+      "source_names": [
+        "Mahaa News KB"
       ],
       "source_count": 1
     },
@@ -4965,6 +5132,34 @@
       "source_count": 1
     },
     {
+      "name": "Prime9 News KB",
+      "tvg_name": "Prime9 News KB",
+      "tvg_id": "Prime9News.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "Prime9News.in"
+      ],
+      "source_names": [
+        "Prime9 News KB"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "PTC Punjabi Gold KB",
       "tvg_name": "PTC Punjabi Gold KB",
       "tvg_id": "PTCPunjabiGold.in",
@@ -5225,6 +5420,34 @@
       ],
       "source_names": [
         "Rozana Spokesman KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "RT India KB",
+      "tvg_name": "RT India KB",
+      "tvg_id": "RTIndia.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "RTIndia.in"
+      ],
+      "source_names": [
+        "RT India KB"
       ],
       "source_count": 1
     },
@@ -6057,7 +6280,7 @@
           ],
           "url": "https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
+          "probe_detail": "http_206_nonempty_response",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
         }
@@ -6379,7 +6602,7 @@
           ],
           "url": "https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "http_206_nonempty_response",
+          "probe_detail": "http_200_nonempty_response",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
         }
@@ -6566,6 +6789,38 @@
       "source_count": 1
     },
     {
+      "name": "ZB Cartoon KB",
+      "tvg_name": "ZB Cartoon KB",
+      "tvg_id": "ZBCartoon.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "Kids",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Neoxinic",
+            "FreeHunter",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "ZBCartoon.in"
+      ],
+      "source_names": [
+        "ZB Cartoon KB"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "ZB Cinema KB",
       "tvg_name": "ZB Cinema KB",
       "tvg_id": "ZBCinema.in",
@@ -6681,67 +6936,6 @@
       ],
       "source_names": [
         "Zee News KB"
-      ],
-      "source_count": 1
-    },
-    {
-      "name": "Zodiak TV KB",
-      "tvg_name": "Zodiak TV KB",
-      "tvg_id": "ZodiakTV.in",
-      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
-      "group": "Entertainment",
-      "sources": [
-        {
-          "server": "PlayON",
-          "also_found_on": [
-            "PlayON",
-            "TV Chit",
-            "Bulutindia",
-            "Temporary current playlist"
-          ],
-          "url": "https://ranacable.duckdns.org/ZodiakTv/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "ZodiakTV.in"
-      ],
-      "source_names": [
-        "Zodiak TV KB"
-      ],
-      "source_count": 1
-    },
-    {
-      "name": "Peppers TV KB",
-      "tvg_name": "Peppers TV KB",
-      "tvg_id": "PeppersTV.in",
-      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
-      "group": "Music",
-      "sources": [
-        {
-          "server": "PlayON",
-          "also_found_on": [
-            "PlayON",
-            "TV Chit",
-            "Neoxinic",
-            "Bulutindia",
-            "Temporary current playlist"
-          ],
-          "url": "https://cdn.pishow.tv/ott/live/1383/master.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "PeppersTV.in"
-      ],
-      "source_names": [
-        "Peppers TV KB"
       ],
       "source_count": 1
     },
@@ -6945,6 +7139,37 @@
       ],
       "source_names": [
         "Aastha Telugu KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Adhyatm TV KB",
+      "tvg_name": "Adhyatm TV KB",
+      "tvg_id": "AdhyatmTV.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "Music",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Neoxinic",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "AdhyatmTV.in"
+      ],
+      "source_names": [
+        "Adhyatm TV KB"
       ],
       "source_count": 1
     },
@@ -7553,6 +7778,35 @@
       ],
       "source_names": [
         "Dangal TV KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "DD Madhya Pradesh KB",
+      "tvg_name": "DD Madhya Pradesh KB",
+      "tvg_id": "DDMadhyaPradesh.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "IPTV",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Neoxinic"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "DDMadhyaPradesh.in"
+      ],
+      "source_names": [
+        "DD Madhya Pradesh KB"
       ],
       "source_count": 1
     },
@@ -8487,39 +8741,6 @@
       "source_count": 1
     },
     {
-      "name": "Mh 1 Music KB",
-      "tvg_name": "Mh 1 Music KB",
-      "tvg_id": "Mh1Music.in",
-      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
-      "group": "Music",
-      "sources": [
-        {
-          "server": "PlayON",
-          "also_found_on": [
-            "PlayON",
-            "TV Chit",
-            "Bypass 3",
-            "Neoxinic",
-            "Rokonip",
-            "Bulutindia",
-            "Temporary current playlist"
-          ],
-          "url": "https://livestream.jswk.online/playlisttest/live/playlist.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "Mh1Music.in"
-      ],
-      "source_names": [
-        "Mh 1 Music KB"
-      ],
-      "source_count": 1
-    },
-    {
       "name": "Mirror Now KB",
       "tvg_name": "Mirror Now KB",
       "tvg_id": "MirrorNow.in",
@@ -8635,36 +8856,6 @@
       "source_count": 1
     },
     {
-      "name": "Nation News KB",
-      "tvg_name": "Nation News KB",
-      "tvg_id": "NationNews.in",
-      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
-      "group": "News",
-      "sources": [
-        {
-          "server": "PlayON",
-          "also_found_on": [
-            "PlayON",
-            "Neoxinic",
-            "Bulutindia",
-            "Temporary current playlist"
-          ],
-          "url": "https://server.playontv.in/nationnews/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "NationNews.in"
-      ],
-      "source_names": [
-        "Nation News KB"
-      ],
-      "source_count": 1
-    },
-    {
       "name": "NDTV 24x7 KB",
       "tvg_name": "NDTV 24x7 KB",
       "tvg_id": "NDTV24x7.in",
@@ -8753,6 +8944,38 @@
       ],
       "source_names": [
         "News TV India KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Northeast Live KB",
+      "tvg_name": "Northeast Live KB",
+      "tvg_id": "NortheastLive.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Bypass 3",
+            "Rokonip",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "NortheastLive.in"
+      ],
+      "source_names": [
+        "Northeast Live KB"
       ],
       "source_count": 1
     },
@@ -9147,9 +9370,9 @@
       "source_count": 1
     },
     {
-      "name": "Raatdin Bangla KB",
-      "tvg_name": "Raatdin Bangla KB",
-      "tvg_id": "RaatdinBangla.in",
+      "name": "Republic Kannada KB",
+      "tvg_name": "Republic Kannada KB",
+      "tvg_id": "RepublicKannada.in",
       "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
       "group": "News",
       "sources": [
@@ -9157,11 +9380,12 @@
           "server": "PlayON",
           "also_found_on": [
             "PlayON",
+            "TV Chit",
             "Neoxinic",
             "Bulutindia",
             "Temporary current playlist"
           ],
-          "url": "https://server.playontv.in/raatdinbangla/index.m3u8",
+          "url": "https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -9169,10 +9393,42 @@
         }
       ],
       "alternate_tvg_ids": [
-        "RaatdinBangla.in"
+        "RepublicKannada.in"
       ],
       "source_names": [
-        "Raatdin Bangla KB"
+        "Republic Kannada KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Rongeen TV KB",
+      "tvg_name": "Rongeen TV KB",
+      "tvg_id": "RongeenTV.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "IPTV",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Bypass 3",
+            "Rokonip",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "RongeenTV.in"
+      ],
+      "source_names": [
+        "Rongeen TV KB"
       ],
       "source_count": 1
     },
@@ -10540,6 +10796,37 @@
       "source_count": 1
     },
     {
+      "name": "ZillarBarta News KB",
+      "tvg_name": "ZillarBarta News KB",
+      "tvg_id": "ZillarBartaNews.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Neoxinic",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://server.zillarbarta.com/zillarbarta/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "ZillarBartaNews.in"
+      ],
+      "source_names": [
+        "ZillarBarta News KB"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "Zoom KB",
       "tvg_name": "Zoom KB",
       "tvg_id": "Zoom.in",
@@ -11112,37 +11399,6 @@
       "source_count": 1
     },
     {
-      "name": "Bhakti Sagar KB",
-      "tvg_name": "Bhakti Sagar KB",
-      "tvg_id": "BhaktiSagar.in",
-      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
-      "group": "IPTV",
-      "sources": [
-        {
-          "server": "PlayON",
-          "also_found_on": [
-            "PlayON",
-            "TV Chit",
-            "Neoxinic",
-            "Bulutindia",
-            "Temporary current playlist"
-          ],
-          "url": "https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "BhaktiSagar.in"
-      ],
-      "source_names": [
-        "Bhakti Sagar KB"
-      ],
-      "source_count": 1
-    },
-    {
       "name": "BVG KB",
       "tvg_name": "BVG KB",
       "tvg_id": "BVG.in",
@@ -11235,36 +11491,6 @@
       "source_count": 1
     },
     {
-      "name": "City Vision Kannur KB",
-      "tvg_name": "City Vision Kannur KB",
-      "tvg_id": "CityVisionKannur.in",
-      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
-      "group": "Entertainment",
-      "sources": [
-        {
-          "server": "PlayON",
-          "also_found_on": [
-            "PlayON",
-            "Neoxinic",
-            "Bulutindia",
-            "Temporary current playlist"
-          ],
-          "url": "https://live.skystream.in/live/citykannurcity/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "CityVisionKannur.in"
-      ],
-      "source_names": [
-        "City Vision Kannur KB"
-      ],
-      "source_count": 1
-    },
-    {
       "name": "Colors Cineplex KB",
       "tvg_name": "Colors Cineplex KB",
       "tvg_id": "ColorsCineplex.in",
@@ -11293,6 +11519,66 @@
       ],
       "source_names": [
         "Colors Cineplex KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "CVR Health KB",
+      "tvg_name": "CVR Health KB",
+      "tvg_id": "CVRHealth.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "Lifestyle",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "CVRHealth.in"
+      ],
+      "source_names": [
+        "CVR Health KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "CVR News KB",
+      "tvg_name": "CVR News KB",
+      "tvg_id": "CVRNews.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "CVRNews.in"
+      ],
+      "source_names": [
+        "CVR News KB"
       ],
       "source_count": 1
     },
@@ -13104,37 +13390,6 @@
       "source_count": 1
     },
     {
-      "name": "Lokshahi News KB",
-      "tvg_name": "Lokshahi News KB",
-      "tvg_id": "LokshahiNews.in",
-      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
-      "group": "News",
-      "sources": [
-        {
-          "server": "PlayON",
-          "also_found_on": [
-            "PlayON",
-            "TV Chit",
-            "Neoxinic",
-            "Bulutindia",
-            "Temporary current playlist"
-          ],
-          "url": "https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "LokshahiNews.in"
-      ],
-      "source_names": [
-        "Lokshahi News KB"
-      ],
-      "source_count": 1
-    },
-    {
       "name": "Madha TV KB",
       "tvg_name": "Madha TV KB",
       "tvg_id": "MadhaTV.in",
@@ -13451,6 +13706,39 @@
       ],
       "source_names": [
         "Mantavya News KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Mastiii KB",
+      "tvg_name": "Mastiii KB",
+      "tvg_id": "Mastiii.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "Music",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Bypass 3",
+            "Neoxinic",
+            "Rokonip",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "Mastiii.in"
+      ],
+      "source_names": [
+        "Mastiii KB"
       ],
       "source_count": 1
     },
@@ -14989,6 +15277,37 @@
       "source_count": 1
     },
     {
+      "name": "Sadhna TV KB",
+      "tvg_name": "Sadhna TV KB",
+      "tvg_id": "SadhnaTV.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "IPTV",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Neoxinic",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumt05.tangotv.in/87NeALx2SADHNATV/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "SadhnaTV.in"
+      ],
+      "source_names": [
+        "Sadhna TV KB"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "Safari TV KB",
       "tvg_name": "Safari TV KB",
       "tvg_id": "SafariTV.in",
@@ -15122,6 +15441,33 @@
       ],
       "source_names": [
         "Sangeet Bhojpuri KB"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Sankara TV KB",
+      "tvg_name": "Sankara TV KB",
+      "tvg_id": "SankaraTV.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "IPTV",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "SankaraTV.in"
+      ],
+      "source_names": [
+        "Sankara TV KB"
       ],
       "source_count": 1
     },
@@ -16586,7 +16932,7 @@
           ],
           "url": "https://aasthaott.akamaized.net/110923/smil:bhajan.smil/playlist.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
+          "probe_detail": "http_206_nonempty_response",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
         }
@@ -17418,35 +17764,6 @@
       "source_count": 1
     },
     {
-      "name": "MSNBC News",
-      "tvg_name": "MSNBC News",
-      "tvg_id": "019efa45-e0fb-7703-b852-f19226e91f76",
-      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
-      "group": "News",
-      "sources": [
-        {
-          "server": "PlayON",
-          "also_found_on": [
-            "PlayON",
-            "AynaOTT",
-            "Temporary current playlist"
-          ],
-          "url": "https://tvsen6.aynaott.com/msnbcxfdsthsdth/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "019efa45-e0fb-7703-b852-f19226e91f76"
-      ],
-      "source_names": [
-        "MSNBC News"
-      ],
-      "source_count": 1
-    },
-    {
       "name": "Anand TV KB",
       "tvg_name": "Anand TV KB",
       "tvg_id": "AnandTV.in",
@@ -17562,6 +17879,36 @@
       ],
       "source_names": [
         "HGTV"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "10 TV KB",
+      "tvg_name": "10 TV KB",
+      "tvg_id": "10TV.in",
+      "logo": "https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "PlayON",
+          "also_found_on": [
+            "PlayON",
+            "TV Chit",
+            "Neoxinic",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/10TV/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "10TV.in"
+      ],
+      "source_names": [
+        "10 TV KB"
       ],
       "source_count": 1
     },
@@ -17772,31 +18119,6 @@
       ],
       "alternate_tvg_ids": [
         "AngelTV.in@India"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "Arputhar Yesu TV (720p)",
-      "tvg_name": "Arputhar Yesu TV (720p)",
-      "tvg_id": "ArputharYesuTV.in@SD",
-      "logo": "",
-      "group": "Uncategorized",
-      "sources": [
-        {
-          "server": "TV Chit",
-          "also_found_on": [
-            "TV Chit"
-          ],
-          "url": "https://arputharyesutv.arputharyesutv.com/live/md/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "ArputharYesuTV.in@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -18519,6 +18841,33 @@
       "source_count": 1
     },
     {
+      "name": "Divyavani TV (576p)",
+      "tvg_name": "Divyavani TV (576p)",
+      "tvg_id": "DivyavaniTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Divya_Vani.png",
+      "group": "Religious",
+      "sources": [
+        {
+          "server": "TV Chit",
+          "also_found_on": [
+            "TV Chit",
+            "Neoxinic",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/Divyavani/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "DivyavaniTV.in@SD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "DocuBay TV (1080p)",
       "tvg_name": "DocuBay TV (1080p)",
       "tvg_id": "DocuBayTV.in@SD",
@@ -18761,34 +19110,6 @@
       "source_count": 1
     },
     {
-      "name": "Gangaur TV (1080p)",
-      "tvg_name": "Gangaur TV (1080p)",
-      "tvg_id": "GangaurTV.in@SD",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Gangaur.png",
-      "group": "Entertainment",
-      "sources": [
-        {
-          "server": "TV Chit",
-          "also_found_on": [
-            "TV Chit",
-            "Bypass 3",
-            "Bulutindia",
-            "Temporary current playlist"
-          ],
-          "url": "https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "GangaurTV.in@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
       "name": "Gospel TV India (720p)",
       "tvg_name": "Gospel TV India (720p)",
       "tvg_id": "GospelTVIndia.in@SD",
@@ -18915,32 +19236,6 @@
       ],
       "alternate_tvg_ids": [
         "HebronTV.in@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "HNN 24x7 (576p)",
-      "tvg_name": "HNN 24x7 (576p)",
-      "tvg_id": "HNN24x7.in@SD",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/HNN24x7.png",
-      "group": "News",
-      "sources": [
-        {
-          "server": "TV Chit",
-          "also_found_on": [
-            "TV Chit",
-            "Temporary current playlist"
-          ],
-          "url": "https://ott.livelegitpro.in:9899/hnnnews/hnnnews/tracks-v1/index.fmp4.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "HNN24x7.in@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -19639,32 +19934,6 @@
       "source_count": 1
     },
     {
-      "name": "Oli TV (1080p)",
-      "tvg_name": "Oli TV (1080p)",
-      "tvg_id": "OliTV.in@SD",
-      "logo": "https://i.ibb.co/XfvTQyJn/main-removebg-preview.png",
-      "group": "Entertainment",
-      "sources": [
-        {
-          "server": "TV Chit",
-          "also_found_on": [
-            "TV Chit",
-            "Temporary current playlist"
-          ],
-          "url": "https://live.olidigital.in/olitv/olitv/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "OliTV.in@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
       "name": "One Paschima (400p)",
       "tvg_name": "One Paschima (400p)",
       "tvg_id": "OnePaschima.in@SD",
@@ -20112,6 +20381,34 @@
       "source_count": 1
     },
     {
+      "name": "RT India (1080p)",
+      "tvg_name": "RT India (1080p)",
+      "tvg_id": "RTIndia.in@HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "TV Chit",
+          "also_found_on": [
+            "TV Chit",
+            "Neoxinic",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://rt-india.rttv.com/dvr/rtindia/playlist.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "RTIndia.in@HD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "Sadhna Plus News (720p)",
       "tvg_name": "Sadhna Plus News (720p)",
       "tvg_id": "SadhnaPlusNews.in@SD",
@@ -20187,6 +20484,34 @@
       ],
       "alternate_tvg_ids": [
         "SakshiTV.in@SD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
+      "name": "Sana Plus (1080p)",
+      "tvg_name": "Sana Plus (1080p)",
+      "tvg_id": "SanaPlus.in@SD",
+      "logo": "https://i.imgur.com/N6tKUZv.png",
+      "group": "Music",
+      "sources": [
+        {
+          "server": "TV Chit",
+          "also_found_on": [
+            "TV Chit",
+            "Bypass 3",
+            "Rokonip",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "SanaPlus.in@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -20531,6 +20856,32 @@
       ],
       "alternate_tvg_ids": [
         "SVBC3.in@SD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
+      "name": "Swatantra TV (1080p)",
+      "tvg_name": "Swatantra TV (1080p)",
+      "tvg_id": "SwatantraTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Swatantra_News.png",
+      "group": "News",
+      "sources": [
+        {
+          "server": "TV Chit",
+          "also_found_on": [
+            "TV Chit",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "SwatantraTV.in@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -20929,6 +21280,33 @@
       "source_count": 1
     },
     {
+      "name": "Unique TV (576p)",
+      "tvg_name": "Unique TV (576p)",
+      "tvg_id": "UniqueTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
+      "group": "Entertainment;Kids",
+      "sources": [
+        {
+          "server": "TV Chit",
+          "also_found_on": [
+            "TV Chit",
+            "Neoxinic",
+            "Bulutindia"
+          ],
+          "url": "https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "UniqueTV.in@SD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "V6 News (576p)",
       "tvg_name": "V6 News (576p)",
       "tvg_id": "V6News.in@SD",
@@ -20997,7 +21375,7 @@
           ],
           "url": "https://aasthaott.akamaized.net/110923/smil:vedic.smil/playlist.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "http_206_nonempty_response",
+          "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
         }
@@ -21170,11 +21548,11 @@
       "source_count": 1
     },
     {
-      "name": "IBC Bakthi (1080p)",
-      "tvg_name": "IBC Bakthi (1080p)",
-      "tvg_id": "IBCBakthi.uk@SD",
-      "logo": "https://i.imgur.com/ZNEz5Wx.png",
-      "group": "Religious",
+      "name": "ETV Telugu USA (720p)",
+      "tvg_name": "ETV Telugu USA (720p)",
+      "tvg_id": "ETVTelugu.in@USA",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ETV_TELUGU/images/LOGO_HD/image.png",
+      "group": "Entertainment",
       "sources": [
         {
           "server": "TV Chit",
@@ -21182,7 +21560,7 @@
             "TV Chit",
             "Temporary current playlist"
           ],
-          "url": "https://ibc.massstream.net/IBC2/index.m3u8",
+          "url": "https://livegeorouus.akamaized.net/100823/etvhd_2500/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -21190,25 +21568,26 @@
         }
       ],
       "alternate_tvg_ids": [
-        "IBCBakthi.uk@SD"
+        "ETVTelugu.in@USA"
       ],
       "source_names": [],
       "source_count": 1
     },
     {
-      "name": "IBC Tamil (1080p)",
-      "tvg_name": "IBC Tamil (1080p)",
-      "tvg_id": "IBCTamil.uk@SD",
-      "logo": "https://i.imgur.com/uVt9vBa.png",
+      "name": "ATN Bangla UK (576p)",
+      "tvg_name": "ATN Bangla UK (576p)",
+      "tvg_id": "ATNBanglaUK.uk@SD",
+      "logo": "https://i.imgur.com/vFpjggf.png",
       "group": "General",
       "sources": [
         {
           "server": "TV Chit",
           "also_found_on": [
             "TV Chit",
-            "Temporary current playlist"
+            "Bypass 3",
+            "Rokonip"
           ],
-          "url": "https://ibc.massstream.net/IBC/index.m3u8",
+          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -21216,7 +21595,7 @@
         }
       ],
       "alternate_tvg_ids": [
-        "IBCTamil.uk@SD"
+        "ATNBanglaUK.uk@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -21451,6 +21830,18 @@
           "approval_status": "PENDING_MANUAL_REVIEW"
         },
         {
+          "server": "Bypass 3",
+          "also_found_on": [
+            "Bypass 3",
+            "Rokonip"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/Network10/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        },
+        {
           "server": "Bulutindia",
           "also_found_on": [
             "Bulutindia"
@@ -21458,7 +21849,7 @@
           "url": "https://network10.livebox.co.in/network10outhls/live.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
-          "priority": 2,
+          "priority": 3,
           "approval_status": "PENDING_MANUAL_REVIEW"
         },
         {
@@ -21469,19 +21860,20 @@
           "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
-          "priority": 3,
+          "priority": 4,
           "approval_status": "PENDING_MANUAL_REVIEW"
         }
       ],
       "alternate_tvg_ids": [
         "Network10.in@SD",
+        "239",
         "Network10.in",
         "019de785-3a38-7452-8cf2-98336ef120ff"
       ],
       "source_names": [
         "Network 10"
       ],
-      "source_count": 3
+      "source_count": 4
     },
     {
       "name": "News 1 India (396p)",
@@ -22936,31 +23328,6 @@
       "source_count": 1
     },
     {
-      "name": "MKN Marathi (576p)",
-      "tvg_name": "MKN Marathi (576p)",
-      "tvg_id": "MKNMarathi.in@SD",
-      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0021LWE6.png?lock=720x540",
-      "group": "News",
-      "sources": [
-        {
-          "server": "TV Chit",
-          "also_found_on": [
-            "TV Chit"
-          ],
-          "url": "https://mumt04.tangotv.in/m18aqlK4MKNNEWSHINDI/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "MKNMarathi.in@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
       "name": "Moon TV (576p)",
       "tvg_name": "Moon TV (576p)",
       "tvg_id": "MoonTV.in@SD",
@@ -23278,6 +23645,32 @@
       ],
       "alternate_tvg_ids": [
         "ThanthiTV.in@SD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
+      "name": "BRK News (720p)",
+      "tvg_name": "BRK News (720p)",
+      "tvg_id": "BRKNews.in@SD",
+      "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/brk-news.png",
+      "group": "News",
+      "sources": [
+        {
+          "server": "TV Chit",
+          "also_found_on": [
+            "TV Chit",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/BRKNEWS/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "BRKNews.in@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -23826,31 +24219,6 @@
       "source_count": 1
     },
     {
-      "name": "All Time Movies (576p)",
-      "tvg_name": "All Time Movies (576p)",
-      "tvg_id": "AllTimeMovies.in@SD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ALL_TIME_MOVIES/images/LOGO_HD/image.png",
-      "group": "Movies",
-      "sources": [
-        {
-          "server": "TV Chit",
-          "also_found_on": [
-            "TV Chit"
-          ],
-          "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "AllTimeMovies.in@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
       "name": "Gyandarshan HD (576p)",
       "tvg_name": "Gyandarshan HD (576p)",
       "tvg_id": "Gyandarshan.in@HD",
@@ -23988,6 +24356,42 @@
       "source_count": 1
     },
     {
+      "name": "Munsif TV (576p)",
+      "tvg_name": "Munsif TV (576p)",
+      "tvg_id": "MunsifTV.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MUNSIF_TV/images/LOGO_HD/LOGO_HD_image.png",
+      "group": "News",
+      "sources": [
+        {
+          "server": "TV Chit",
+          "also_found_on": [
+            "TV Chit"
+          ],
+          "url": "https://live1.ottlive.co.in/munsiftv/munsiftv/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        },
+        {
+          "server": "Temporary current playlist",
+          "also_found_on": [
+            "Temporary current playlist"
+          ],
+          "url": "https://fta.ektv.in/live/598/master.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "MunsifTV.in@SD"
+      ],
+      "source_names": [],
+      "source_count": 2
+    },
+    {
       "name": "News Daily 24 (576p)",
       "tvg_name": "News Daily 24 (576p)",
       "tvg_id": "NewsDaily24.in@SD",
@@ -24091,33 +24495,6 @@
       ],
       "alternate_tvg_ids": [
         "ShemarooJosh.in@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "VTV News (576p)",
-      "tvg_name": "VTV News (576p)",
-      "tvg_id": "VTVNews.in@SD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VTV_GUJARATI/images/LOGO_HD/image.png",
-      "group": "News",
-      "sources": [
-        {
-          "server": "TV Chit",
-          "also_found_on": [
-            "TV Chit",
-            "Bulutindia",
-            "Temporary current playlist"
-          ],
-          "url": "https://live1.ottlive.co.in/vtvgujarati/vtvgujarati/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "VTVNews.in@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -24470,31 +24847,6 @@
       ],
       "alternate_tvg_ids": [
         "ManoranjanMovies.in@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "News Marathi 24x7 (720p)",
-      "tvg_name": "News Marathi 24x7 (720p)",
-      "tvg_id": "NewsMarathi24x7.in@SD",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/cb84d7f7e19bcbfb9b6d664e7fb2adee.png",
-      "group": "News",
-      "sources": [
-        {
-          "server": "TV Chit",
-          "also_found_on": [
-            "TV Chit"
-          ],
-          "url": "https://live1.ottlive.co.in/newsmarathi/newsmarathi/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "NewsMarathi24x7.in@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -24994,6 +25346,57 @@
       "source_count": 1
     },
     {
+      "name": "Shakthi TV (576p)",
+      "tvg_name": "Shakthi TV (576p)",
+      "tvg_id": "ShakthiTV.lk@SD",
+      "logo": "https://i.imgur.com/RX6IwK8.png",
+      "group": "Undefined",
+      "sources": [
+        {
+          "server": "TV Chit",
+          "also_found_on": [
+            "TV Chit",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "ShakthiTV.lk@SD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
+      "name": "Sai TV (576p)",
+      "tvg_name": "Sai TV (576p)",
+      "tvg_id": "SaiTV.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAI_TV/images/LOGO_HD/image.png",
+      "group": "Undefined",
+      "sources": [
+        {
+          "server": "TV Chit",
+          "also_found_on": [
+            "TV Chit"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/SaiTV/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "SaiTV.in@SD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "Star Bharat (United Kingdom) (576p)",
       "tvg_name": "Star Bharat (United Kingdom) (576p)",
       "tvg_id": "StarBharat.uk@SD",
@@ -25286,57 +25689,6 @@
       "source_count": 1
     },
     {
-      "name": "Ananda TV HD",
-      "tvg_name": "Ananda TV HD",
-      "tvg_id": "ANANDATV.bd",
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ananda_tv.png",
-      "group": "Bangla",
-      "sources": [
-        {
-          "server": "Bypass 3",
-          "also_found_on": [
-            "Bypass 3",
-            "Rokonip"
-          ],
-          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "ANANDATV.bd"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "Bangla+ HD",
-      "tvg_name": "Bangla+ HD",
-      "tvg_id": "BanglaPlusHD",
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bangla_plus_hd.png",
-      "group": "Bangla",
-      "sources": [
-        {
-          "server": "Bypass 3",
-          "also_found_on": [
-            "Bypass 3"
-          ],
-          "url": "https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "BanglaPlusHD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
       "name": "BTV HD",
       "tvg_name": "BTV HD",
       "tvg_id": "btv.bd",
@@ -25531,6 +25883,33 @@
       "source_count": 1
     },
     {
+      "name": "Deepto TV HD",
+      "tvg_name": "Deepto TV HD",
+      "tvg_id": "deeptotv.bd",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deepto_tv_hd.png",
+      "group": "Bangla",
+      "sources": [
+        {
+          "server": "Bypass 3",
+          "also_found_on": [
+            "Bypass 3",
+            "Rokonip",
+            "AynaOTT"
+          ],
+          "url": "https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "deeptotv.bd"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "DTV USA",
       "tvg_name": "DTV USA",
       "tvg_id": "ibtv.us",
@@ -25552,32 +25931,6 @@
       ],
       "alternate_tvg_ids": [
         "ibtv.us"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "Global TV HD",
-      "tvg_name": "Global TV HD",
-      "tvg_id": "GLOBALTV.bd",
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/global_television_bd.png",
-      "group": "Bangla",
-      "sources": [
-        {
-          "server": "Bypass 3",
-          "also_found_on": [
-            "Bypass 3",
-            "Rokonip"
-          ],
-          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "GLOBALTV.bd"
       ],
       "source_names": [],
       "source_count": 1
@@ -25649,6 +26002,31 @@
         "Khushboo Bangla"
       ],
       "source_count": 2
+    },
+    {
+      "name": "Music Bangla",
+      "tvg_name": "Music Bangla",
+      "tvg_id": "MUSICBANGLA",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_bengali_beats.png",
+      "group": "Bangla",
+      "sources": [
+        {
+          "server": "Bypass 3",
+          "also_found_on": [
+            "Bypass 3"
+          ],
+          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "MUSICBANGLA"
+      ],
+      "source_names": [],
+      "source_count": 1
     },
     {
       "name": "Nexus TV HD",
@@ -26051,32 +26429,6 @@
       ],
       "alternate_tvg_ids": [
         "MPlus.sa"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "Rana Cable Tv",
-      "tvg_name": "Rana Cable Tv",
-      "tvg_id": "LETV.us@SD",
-      "logo": "https://raw.githubusercontent.com/saemon068/iptv-auto-scraper/refs/heads/main/ranacablelgo/Picsart_26-07-03_17-41-59-483.png",
-      "group": "Bangla",
-      "sources": [
-        {
-          "server": "Bypass 3",
-          "also_found_on": [
-            "Bypass 3",
-            "Rokonip"
-          ],
-          "url": "https://ranacable.duckdns.org/RanaCableTV/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "LETV.us@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -26701,13 +27053,27 @@
           "probe_detail": "hls_manifest_child_responded",
           "priority": 2,
           "approval_status": "PENDING_MANUAL_REVIEW"
+        },
+        {
+          "server": "AynaOTT",
+          "also_found_on": [
+            "AynaOTT"
+          ],
+          "url": "https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 3,
+          "approval_status": "PENDING_MANUAL_REVIEW"
         }
       ],
       "alternate_tvg_ids": [
-        "DWNews.de"
+        "DWNews.de",
+        "019de785-3b86-739c-ae1e-0e7c43b5b36d"
       ],
-      "source_names": [],
-      "source_count": 2
+      "source_names": [
+        "DW News"
+      ],
+      "source_count": 3
     },
     {
       "name": "CBS News",
@@ -27130,32 +27496,6 @@
       ],
       "alternate_tvg_ids": [
         "TOIGlobal.in"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "ticker News",
-      "tvg_name": "ticker News",
-      "tvg_id": "tickerNews.au",
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ticker_news.png",
-      "group": "International News",
-      "sources": [
-        {
-          "server": "Bypass 3",
-          "also_found_on": [
-            "Bypass 3",
-            "Rokonip"
-          ],
-          "url": "https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "tickerNews.au"
       ],
       "source_names": [],
       "source_count": 1
@@ -27912,6 +28252,32 @@
       "source_count": 1
     },
     {
+      "name": "DD Bharati",
+      "tvg_name": "DD Bharati",
+      "tvg_id": "DDBharati.in",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_bharati.png",
+      "group": "India",
+      "sources": [
+        {
+          "server": "Bypass 3",
+          "also_found_on": [
+            "Bypass 3",
+            "Rokonip"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/DDBharathi/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "DDBharati.in"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "DD Chhattisgarh",
       "tvg_name": "DD Chhattisgarh",
       "tvg_id": "DDChhattisgarh.in",
@@ -28356,16 +28722,28 @@
           "probe_detail": "hls_manifest_child_responded",
           "priority": 2,
           "approval_status": "PENDING_MANUAL_REVIEW"
+        },
+        {
+          "server": "AynaOTT",
+          "also_found_on": [
+            "AynaOTT"
+          ],
+          "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 3,
+          "approval_status": "PENDING_MANUAL_REVIEW"
         }
       ],
       "alternate_tvg_ids": [
         "Goldmines.in",
-        "Goldmines.in@SD"
+        "Goldmines.in@SD",
+        "019de785-3a55-70ed-9fa1-e0459e2294dc"
       ],
       "source_names": [
         "Goldmines"
       ],
-      "source_count": 2
+      "source_count": 3
     },
     {
       "name": "Bollywood Classic",
@@ -28765,13 +29143,27 @@
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
+        },
+        {
+          "server": "Neoxinic",
+          "also_found_on": [
+            "Neoxinic"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW"
         }
       ],
       "alternate_tvg_ids": [
-        "7SMusic.in"
+        "7SMusic.in",
+        "7SMusic.in@SD"
       ],
-      "source_names": [],
-      "source_count": 1
+      "source_names": [
+        "7S Music"
+      ],
+      "source_count": 2
     },
     {
       "name": "Deewana HD",
@@ -28821,6 +29213,32 @@
       ],
       "alternate_tvg_ids": [
         "DesiChannel"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
+      "name": "DS9 Music",
+      "tvg_name": "DS9 Music",
+      "tvg_id": "MPlus.sa",
+      "logo": "http://casomsapi.smartmobiletv.in/uploads/channels/channel-logo-C2005-1770460644.png",
+      "group": "India",
+      "sources": [
+        {
+          "server": "Bypass 3",
+          "also_found_on": [
+            "Bypass 3",
+            "Rokonip"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/Ds9music/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "MPlus.sa"
       ],
       "source_names": [],
       "source_count": 1
@@ -29732,33 +30150,6 @@
       "source_count": 1
     },
     {
-      "name": "Bharat AtoZ",
-      "tvg_name": "Bharat AtoZ",
-      "tvg_id": "BharatAtoZ.in",
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bharat_atoz.png",
-      "group": "India",
-      "sources": [
-        {
-          "server": "Bypass 3",
-          "also_found_on": [
-            "Bypass 3",
-            "Neoxinic",
-            "Bulutindia"
-          ],
-          "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "BharatAtoZ.in"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
       "name": "Hindi Khabar",
       "tvg_name": "Hindi Khabar",
       "tvg_id": "HindiKhabar.in",
@@ -30000,7 +30391,7 @@
           ],
           "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678-b/ndtv24x7/masterb_720p@3.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
+          "probe_detail": "http_206_nonempty_response",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
         },
@@ -31610,6 +32001,32 @@
       "source_count": 2
     },
     {
+      "name": "HBO Sur ²",
+      "tvg_name": "HBO Sur ²",
+      "tvg_id": "HBOAsia.sg",
+      "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica-mediano.png",
+      "group": "Movies",
+      "sources": [
+        {
+          "server": "Bypass 3",
+          "also_found_on": [
+            "Bypass 3",
+            "Rokonip"
+          ],
+          "url": "http://45.188.229.33:8000/play/a12r/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "HBOAsia.sg"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "HBO+ Latin America",
       "tvg_name": "HBO+ Latin America",
       "tvg_id": "HBOPlusLatinAmerica.us",
@@ -32922,6 +33339,58 @@
       "source_count": 1
     },
     {
+      "name": "BBC Earth",
+      "tvg_name": "BBC Earth",
+      "tvg_id": "BBCEarth",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bbc_earth.png",
+      "group": "Educational",
+      "sources": [
+        {
+          "server": "Bypass 3",
+          "also_found_on": [
+            "Bypass 3",
+            "Rokonip"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/BBCEarth/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "BBCEarth"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
+      "name": "Love Nature HD",
+      "tvg_name": "Love Nature HD",
+      "tvg_id": "LoveNatureHD.docu",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/love_nature_hd.png",
+      "group": "Educational",
+      "sources": [
+        {
+          "server": "Bypass 3",
+          "also_found_on": [
+            "Bypass 3",
+            "Rokonip"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "LoveNatureHD.docu"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "Sky Nature",
       "tvg_name": "Sky Nature",
       "tvg_id": "SkyNature.docu",
@@ -33154,6 +33623,43 @@
       ],
       "source_names": [],
       "source_count": 1
+    },
+    {
+      "name": "Wild Earth",
+      "tvg_name": "Wild Earth",
+      "tvg_id": "WildEarth",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/wild_earth.png",
+      "group": "Educational",
+      "sources": [
+        {
+          "server": "Bypass 3",
+          "also_found_on": [
+            "Bypass 3",
+            "Rokonip"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/wildearth/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        },
+        {
+          "server": "Temporary current playlist",
+          "also_found_on": [
+            "Temporary current playlist"
+          ],
+          "url": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "WildEarth"
+      ],
+      "source_names": [],
+      "source_count": 2
     },
     {
       "name": "Wild Flix Hindi",
@@ -35408,32 +35914,6 @@
       "source_count": 1
     },
     {
-      "name": "Radio Zona 90.3",
-      "tvg_name": "Radio Zona 90.3",
-      "tvg_id": "RadioZona903.cl@SD",
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/radio_zona_903.png",
-      "group": "Music",
-      "sources": [
-        {
-          "server": "Bypass 3",
-          "also_found_on": [
-            "Bypass 3",
-            "Rokonip"
-          ],
-          "url": "https://live.tvcontrolcp.com:8081/radiozona/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "RadioZona903.cl@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
       "name": "Retromusica Television",
       "tvg_name": "Retromusica Television",
       "tvg_id": "RetromusicaTelevision.cl@SD",
@@ -35741,6 +36221,32 @@
       ],
       "alternate_tvg_ids": [
         "custom.vip-tv-aw-music"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
+      "name": "Vision Television",
+      "tvg_name": "Vision Television",
+      "tvg_id": "VisionTelevision.mx@SD",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/vision_television.png",
+      "group": "Music",
+      "sources": [
+        {
+          "server": "Bypass 3",
+          "also_found_on": [
+            "Bypass 3",
+            "Rokonip"
+          ],
+          "url": "https://cloudvideo.servers10.com:8081/8016/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "VisionTelevision.mx@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -38832,32 +39338,6 @@
       "source_count": 2
     },
     {
-      "name": "Canal 33 Madrid",
-      "tvg_name": "Canal 33 Madrid",
-      "tvg_id": "Canal33Madrid.es@SD",
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/canal_33_madrid.png",
-      "group": "International",
-      "sources": [
-        {
-          "server": "Bypass 3",
-          "also_found_on": [
-            "Bypass 3",
-            "Rokonip"
-          ],
-          "url": "https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "Canal33Madrid.es@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
       "name": "Cape Town TV",
       "tvg_name": "Cape Town TV",
       "tvg_id": "CapeTownTV.za@SD",
@@ -39991,32 +40471,6 @@
       "source_count": 1
     },
     {
-      "name": "TV Johaniter",
-      "tvg_name": "TV Johaniter",
-      "tvg_id": "Ani.ru@SD",
-      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tv_johaniter.png",
-      "group": "International",
-      "sources": [
-        {
-          "server": "Bypass 3",
-          "also_found_on": [
-            "Bypass 3",
-            "Rokonip"
-          ],
-          "url": "https://protokolldns.xyz/johaniterweb44547dsd/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "Ani.ru@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
       "name": "TVRI World",
       "tvg_name": "TVRI World",
       "tvg_id": "TVRIWorld",
@@ -40861,34 +41315,6 @@
       "source_count": 1
     },
     {
-      "name": "IBC 24",
-      "tvg_name": "IBC 24",
-      "tvg_id": "IBC24.in@SD",
-      "logo": "",
-      "group": "News",
-      "sources": [
-        {
-          "server": "Neoxinic",
-          "also_found_on": [
-            "Neoxinic",
-            "Bulutindia"
-          ],
-          "url": "https://ott-prasar.ibc24.in/livestream.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "IBC24.in@SD"
-      ],
-      "source_names": [
-        "IBC 24"
-      ],
-      "source_count": 1
-    },
-    {
       "name": "KCL TV",
       "tvg_name": "KCL TV",
       "tvg_id": "KCLTV.in@SD",
@@ -41111,42 +41537,27 @@
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "Aastha.in@SD"
-      ],
-      "source_names": [
-        "Aastha"
-      ],
-      "source_count": 1
-    },
-    {
-      "name": "ABP Majha",
-      "tvg_name": "ABP Majha",
-      "tvg_id": "ABPMajha.in@SD",
-      "logo": "https://dtil.tmsimg.com/assets/s142521_ld_h15_aa.png?lock=720x540",
-      "group": "News",
-      "sources": [
+        },
         {
           "server": "Neoxinic",
           "also_found_on": [
             "Neoxinic"
           ],
-          "url": "https://mumt05.tangotv.in/87NeALx2ABPMAJHA/index.m3u8",
+          "url": "https://mumbai-edge.smartplaytv.in/Aastha/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
+          "priority": 2,
           "approval_status": "PENDING_MANUAL_REVIEW"
         }
       ],
       "alternate_tvg_ids": [
-        "ABPMajha.in@SD"
+        "Aastha.in@SD",
+        "Aastha.in@HD"
       ],
       "source_names": [
-        "ABP Majha"
+        "Aastha"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "name": "ABP Sanjha",
@@ -41399,15 +41810,27 @@
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
+        },
+        {
+          "server": "Rokonip",
+          "also_found_on": [
+            "Rokonip"
+          ],
+          "url": "https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW"
         }
       ],
       "alternate_tvg_ids": [
-        "BHIChannel.in@SD"
+        "BHIChannel.in@SD",
+        "BHI Channel"
       ],
       "source_names": [
         "BHI Channel"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "name": "BRK News",
@@ -41605,7 +42028,7 @@
     {
       "name": "DD National",
       "tvg_name": "DD National",
-      "tvg_id": "DDNational.in@SD",
+      "tvg_id": "DDNational.in@HD",
       "logo": "https://i.imgur.com/MohlE5B.png",
       "group": "Entertainment",
       "sources": [
@@ -41613,9 +42036,9 @@
           "server": "Neoxinic",
           "also_found_on": [
             "Neoxinic",
-            "Temporary current playlist"
+            "Bulutindia"
           ],
-          "url": "https://cdn.pishow.tv/ott/live/11/master.m3u8",
+          "url": "https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -41623,7 +42046,7 @@
         }
       ],
       "alternate_tvg_ids": [
-        "DDNational.in@SD"
+        "DDNational.in@HD"
       ],
       "source_names": [
         "DD National"
@@ -41740,6 +42163,35 @@
       ],
       "source_names": [
         "Fast1"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Globe TV",
+      "tvg_name": "Globe TV",
+      "tvg_id": "GlobeTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Globe_TV.png",
+      "group": "News",
+      "sources": [
+        {
+          "server": "Neoxinic",
+          "also_found_on": [
+            "Neoxinic",
+            "Bulutindia",
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "GlobeTV.in@SD"
+      ],
+      "source_names": [
+        "Globe TV"
       ],
       "source_count": 1
     },
@@ -42044,6 +42496,33 @@
       "source_count": 1
     },
     {
+      "name": "Joy TV",
+      "tvg_name": "Joy TV",
+      "tvg_id": "JoyTV.in@SD",
+      "logo": "https://joytvchennai.org/wp-content/uploads/2026/04/cropped-512.png",
+      "group": "Culture",
+      "sources": [
+        {
+          "server": "Neoxinic",
+          "also_found_on": [
+            "Neoxinic"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/JoyTV/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "JoyTV.in@SD"
+      ],
+      "source_names": [
+        "Joy TV"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "Kairali Arabia",
       "tvg_name": "Kairali Arabia",
       "tvg_id": "KairaliArabia.in@SD",
@@ -42154,35 +42633,6 @@
       ],
       "source_names": [
         "Kasargod Vision"
-      ],
-      "source_count": 1
-    },
-    {
-      "name": "KBP Times",
-      "tvg_name": "KBP Times",
-      "tvg_id": "KBPTimes.in@SD",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png",
-      "group": "News",
-      "sources": [
-        {
-          "server": "Neoxinic",
-          "also_found_on": [
-            "Neoxinic",
-            "Bulutindia",
-            "Temporary current playlist"
-          ],
-          "url": "https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "KBPTimes.in@SD"
-      ],
-      "source_names": [
-        "KBP Times"
       ],
       "source_count": 1
     },
@@ -42446,33 +42896,6 @@
       ],
       "source_names": [
         "Media Vision Live TV"
-      ],
-      "source_count": 1
-    },
-    {
-      "name": "Media9",
-      "tvg_name": "Media9",
-      "tvg_id": "Media9.in@SD",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png",
-      "group": "News",
-      "sources": [
-        {
-          "server": "Neoxinic",
-          "also_found_on": [
-            "Neoxinic"
-          ],
-          "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3a24ad7f-632f-47f2-acdd-6409bd2e9ec2/playlist.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "Media9.in@SD"
-      ],
-      "source_names": [
-        "Media9"
       ],
       "source_count": 1
     },
@@ -42905,6 +43328,34 @@
       "source_count": 1
     },
     {
+      "name": "News Live",
+      "tvg_name": "News Live",
+      "tvg_id": "NewsLive.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143595_ld_h15_aa.png?lock=720x540",
+      "group": "News",
+      "sources": [
+        {
+          "server": "Neoxinic",
+          "also_found_on": [
+            "Neoxinic",
+            "Bulutindia"
+          ],
+          "url": "https://prideeast.thelegitpro.in/newslive/newslive/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "NewsLive.in@SD"
+      ],
+      "source_names": [
+        "News Live"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "News Nation 81",
       "tvg_name": "News Nation 81",
       "tvg_id": "NewsNation81.in@SD",
@@ -43012,6 +43463,33 @@
       ],
       "source_names": [
         "Nireekshana TV"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "NKR TV Kannada",
+      "tvg_name": "NKR TV Kannada",
+      "tvg_id": "NKRTVKannada.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png",
+      "group": "General",
+      "sources": [
+        {
+          "server": "Neoxinic",
+          "also_found_on": [
+            "Neoxinic"
+          ],
+          "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bd25b31b-5ce2-453d-a544-d073555d85f3/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "NKRTVKannada.in@SD"
+      ],
+      "source_names": [
+        "NKR TV Kannada"
       ],
       "source_count": 1
     },
@@ -43858,6 +44336,61 @@
       "source_count": 1
     },
     {
+      "name": "TV7 Bharat",
+      "tvg_name": "TV7 Bharat",
+      "tvg_id": "TV7Bharat.in@SD",
+      "logo": "https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "Neoxinic",
+          "also_found_on": [
+            "Neoxinic",
+            "Bulutindia"
+          ],
+          "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "TV7Bharat.in@SD"
+      ],
+      "source_names": [
+        "TV7 Bharat"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "TV7 National",
+      "tvg_name": "TV7 National",
+      "tvg_id": "TV7National.in@SD",
+      "logo": "https://d3jnkp3lrs2hd5.cloudfront.net/images/100x100/52ac91e7-2c9d-415b-a63f-fb41413105ff.jpg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "Neoxinic",
+          "also_found_on": [
+            "Neoxinic"
+          ],
+          "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/05ceedc9-7ebd-4417-ba99-654f805a6b9a/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "TV7National.in@SD"
+      ],
+      "source_names": [
+        "TV7 National"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "Valam TV Dayro",
       "tvg_name": "Valam TV Dayro",
       "tvg_id": "ValamTVDayro.in@SD",
@@ -43884,45 +44417,6 @@
         "Valam TV Dayro"
       ],
       "source_count": 1
-    },
-    {
-      "name": "Velicham TV",
-      "tvg_name": "Velicham TV",
-      "tvg_id": "VelichamTV.in@SD",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Velicham_Tv.png",
-      "group": "News",
-      "sources": [
-        {
-          "server": "Neoxinic",
-          "also_found_on": [
-            "Neoxinic"
-          ],
-          "url": "https://mumt05.tangotv.in/87NeALx2VALICHAMPLUS/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        },
-        {
-          "server": "Bulutindia",
-          "also_found_on": [
-            "Bulutindia"
-          ],
-          "url": "https://cdn.pishow.tv/ott/live/461/master.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 2,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "VelichamTV.in@SD",
-        "VelichamTV.in"
-      ],
-      "source_names": [
-        "Velicham TV"
-      ],
-      "source_count": 2
     },
     {
       "name": "Wayanad Vision Movies",
@@ -44099,29 +44593,6 @@
             "FreeHunter"
           ],
           "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "123TV (480p)",
-      "tvg_name": "123TV (480p)",
-      "tvg_id": "",
-      "logo": "https://i.imgur.com/xXGeZms.png",
-      "group": "Kids",
-      "sources": [
-        {
-          "server": "FreeHunter",
-          "also_found_on": [
-            "FreeHunter"
-          ],
-          "url": "http://200.59.191.177:8000/play/a0lb/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -44688,10 +45159,10 @@
       "source_count": 1
     },
     {
-      "name": "Discovery Kids Latin America (1080p)",
-      "tvg_name": "Discovery Kids Latin America (1080p)",
+      "name": "DeParinti.ro (576p)",
+      "tvg_name": "DeParinti.ro (576p)",
       "tvg_id": "",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+      "logo": "https://assets.antenaplay.ro/2023/11/21/EO57SfnF8caVPEaQFs4Z.png",
       "group": "Kids",
       "sources": [
         {
@@ -44699,7 +45170,7 @@
           "also_found_on": [
             "FreeHunter"
           ],
-          "url": "http://181.224.200.5:2277/play/a00o/index.m3u8",
+          "url": "https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -44792,29 +45263,6 @@
             "FreeHunter"
           ],
           "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "Disney Channel Latin America Center (1080p)",
-      "tvg_name": "Disney Channel Latin America Center (1080p)",
-      "tvg_id": "",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
-      "group": "Kids",
-      "sources": [
-        {
-          "server": "FreeHunter",
-          "also_found_on": [
-            "FreeHunter"
-          ],
-          "url": "http://181.78.8.199:8000/play/a0dn/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -45495,6 +45943,29 @@
       "source_count": 1
     },
     {
+      "name": "Nick Jr. (Italy) (720p)",
+      "tvg_name": "Nick Jr. (Italy) (720p)",
+      "tvg_id": "",
+      "logo": "https://i.imgur.com/6p3eFgf.png",
+      "group": "Kids",
+      "sources": [
+        {
+          "server": "FreeHunter",
+          "also_found_on": [
+            "FreeHunter"
+          ],
+          "url": "http://102.129.186.182:81/nick/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "Nick Jr. (United States) (720p)",
       "tvg_name": "Nick Jr. (United States) (720p)",
       "tvg_id": "",
@@ -45841,29 +46312,6 @@
       "source_count": 1
     },
     {
-      "name": "Sat 7 Kids (1080p)",
-      "tvg_name": "Sat 7 Kids (1080p)",
-      "tvg_id": "",
-      "logo": "https://i.imgur.com/M0ik0i2.png",
-      "group": "Kids",
-      "sources": [
-        {
-          "server": "FreeHunter",
-          "also_found_on": [
-            "FreeHunter"
-          ],
-          "url": "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
       "name": "Skwad Play (1080p)",
       "tvg_name": "Skwad Play (1080p)",
       "tvg_id": "",
@@ -46095,6 +46543,29 @@
       "source_count": 1
     },
     {
+      "name": "Tooncast SouthAmerica (480p)",
+      "tvg_name": "Tooncast SouthAmerica (480p)",
+      "tvg_id": "",
+      "logo": "https://i.imgur.com/3yXRbQy.png",
+      "group": "Kids",
+      "sources": [
+        {
+          "server": "FreeHunter",
+          "also_found_on": [
+            "FreeHunter"
+          ],
+          "url": "http://190.61.42.218:9000/play/a06i/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "TraLaLa DSN",
       "tvg_name": "TraLaLa DSN",
       "tvg_id": "",
@@ -46130,29 +46601,6 @@
             "FreeHunter"
           ],
           "url": "https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "TRT Diyanet Cocuk (720p)",
-      "tvg_name": "TRT Diyanet Cocuk (720p)",
-      "tvg_id": "",
-      "logo": "https://i.imgur.com/8PmXz9t.png",
-      "group": "Kids",
-      "sources": [
-        {
-          "server": "FreeHunter",
-          "also_found_on": [
-            "FreeHunter"
-          ],
-          "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -46717,6 +47165,31 @@
       ],
       "alternate_tvg_ids": [
         "TheQIndia.us"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
+      "name": "The Q TV",
+      "tvg_name": "The Q TV",
+      "tvg_id": "TheQTV.in",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_q_tv.png",
+      "group": "India",
+      "sources": [
+        {
+          "server": "Rokonip",
+          "also_found_on": [
+            "Rokonip"
+          ],
+          "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8?e=1784102596&u=ee5437a7-c16b-4700-b317-a41b77d5cba9",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "TheQTV.in"
       ],
       "source_names": [],
       "source_count": 1
@@ -48316,31 +48789,6 @@
       "source_count": 1
     },
     {
-      "name": "Setanta Sports 3",
-      "tvg_name": "Setanta Sports 3",
-      "tvg_id": "SetantaSports3.ge@SD",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013",
-      "group": "Sports",
-      "sources": [
-        {
-          "server": "Rokonip",
-          "also_found_on": [
-            "Rokonip"
-          ],
-          "url": "http://85.117.61.84/setanta3/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "SetantaSports3.ge@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
       "name": "Setanta Sports+ 2",
       "tvg_name": "Setanta Sports+ 2",
       "tvg_id": "SetantaSport.sports",
@@ -48552,6 +49000,31 @@
       ],
       "alternate_tvg_ids": [
         "Futbol.tj@SD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
+      "name": "INFO SPORTS 1",
+      "tvg_name": "INFO SPORTS 1",
+      "tvg_id": "Sport.sk@SD",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sport.png",
+      "group": "Sports",
+      "sources": [
+        {
+          "server": "Rokonip",
+          "also_found_on": [
+            "Rokonip"
+          ],
+          "url": "http://99.27.51.147:8080/Infosport/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "Sport.sk@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -48995,7 +49468,7 @@
           ],
           "url": "https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index_1.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "http_206_nonempty_response",
+          "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
         }
@@ -49522,6 +49995,31 @@
       "source_count": 1
     },
     {
+      "name": "Tennis Channel 2",
+      "tvg_name": "Tennis Channel 2",
+      "tvg_id": "TennisChannel2.us@SD",
+      "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tennis_channel_2.png",
+      "group": "Sports",
+      "sources": [
+        {
+          "server": "Rokonip",
+          "also_found_on": [
+            "Rokonip"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "TennisChannel2.us@SD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "Tennis TV Classics",
       "tvg_name": "Tennis TV Classics",
       "tvg_id": "Tennis TV Classics",
@@ -49921,6 +50419,33 @@
       "source_count": 1
     },
     {
+      "name": "Bhakthi TV",
+      "tvg_name": "Bhakthi TV",
+      "tvg_id": "BhakthiTV.in",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/6/61/Bhakthi_TV_logo.jpg",
+      "group": "Religious",
+      "sources": [
+        {
+          "server": "Bulutindia",
+          "also_found_on": [
+            "Bulutindia"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/BhakthiTv/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "BhakthiTV.in"
+      ],
+      "source_names": [
+        "Bhakthi TV"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "Bhakti Dhara",
       "tvg_name": "Bhakti Dhara",
       "tvg_id": "BhaktiDhara.in",
@@ -49965,13 +50490,52 @@
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW"
+        },
+        {
+          "server": "AynaOTT",
+          "also_found_on": [
+            "AynaOTT"
+          ],
+          "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW"
         }
       ],
       "alternate_tvg_ids": [
-        "BharatSamachar.in"
+        "BharatSamachar.in",
+        "019de785-3a41-744d-9181-46d6365a8432"
       ],
       "source_names": [
         "Bharat Samachar"
+      ],
+      "source_count": 2
+    },
+    {
+      "name": "Channel Divya",
+      "tvg_name": "Channel Divya",
+      "tvg_id": "ChannelDivya.in",
+      "logo": "https://dtil.tmsimg.com/assets/s143010_ld_h15_aa.png?lock=720x540",
+      "group": "Religious",
+      "sources": [
+        {
+          "server": "Bulutindia",
+          "also_found_on": [
+            "Bulutindia"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/channeldivya/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "ChannelDivya.in"
+      ],
+      "source_names": [
+        "Channel Divya"
       ],
       "source_count": 1
     },
@@ -50543,6 +51107,33 @@
       "source_count": 1
     },
     {
+      "name": "Mercy TV",
+      "tvg_name": "Mercy TV",
+      "tvg_id": "MercyTV.in",
+      "logo": "https://i.imgur.com/klNH4tV.png",
+      "group": "Religious",
+      "sources": [
+        {
+          "server": "Bulutindia",
+          "also_found_on": [
+            "Bulutindia"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/MercyTV/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "MercyTV.in"
+      ],
+      "source_names": [
+        "Mercy TV"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "Mh 1 News",
       "tvg_name": "Mh 1 News",
       "tvg_id": "Mh1News.in",
@@ -50570,10 +51161,10 @@
       "source_count": 1
     },
     {
-      "name": "Mirror Now",
-      "tvg_name": "Mirror Now",
-      "tvg_id": "MirrorNow.in",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/TIMESPLAY/LIVECHANNEL/6904ba4139f3b175376a61df/images/LOGO_HD/LOGO_HD_urHxV45Q__MirrorNow1_1.png",
+      "name": "Munsif TV",
+      "tvg_name": "Munsif TV",
+      "tvg_id": "MunsifTV.in",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Munsif_TV.png",
       "group": "News",
       "sources": [
         {
@@ -50581,7 +51172,7 @@
           "also_found_on": [
             "Bulutindia"
           ],
-          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/MirrorNow.m3u8",
+          "url": "https://mumbai-edge.smartplaytv.in/munsiftv/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -50589,37 +51180,10 @@
         }
       ],
       "alternate_tvg_ids": [
-        "MirrorNow.in"
+        "MunsifTV.in"
       ],
       "source_names": [
-        "Mirror Now"
-      ],
-      "source_count": 1
-    },
-    {
-      "name": "Moon TV",
-      "tvg_name": "Moon TV",
-      "tvg_id": "MoonTV.in",
-      "logo": "https://i.imgur.com/3l25EZI.png",
-      "group": "News",
-      "sources": [
-        {
-          "server": "Bulutindia",
-          "also_found_on": [
-            "Bulutindia"
-          ],
-          "url": "https://samitaorigin.tangotv.in/MOONTV/SAMITAORIGIN/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "MoonTV.in"
-      ],
-      "source_names": [
-        "Moon TV"
+        "Munsif TV"
       ],
       "source_count": 1
     },
@@ -50944,6 +51508,33 @@
       ],
       "source_names": [
         "Puthiya Thalaimurai"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Rengoni",
+      "tvg_name": "Rengoni",
+      "tvg_id": "Rengoni.in",
+      "logo": "https://dtil.tmsimg.com/assets/s143722_ld_h15_aa.png?lock=720x540",
+      "group": "Undefined",
+      "sources": [
+        {
+          "server": "Bulutindia",
+          "also_found_on": [
+            "Bulutindia"
+          ],
+          "url": "https://mumt05.tangotv.in/87NeALx2RENGONI/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "Rengoni.in"
+      ],
+      "source_names": [
+        "Rengoni"
       ],
       "source_count": 1
     },
@@ -51300,6 +51891,33 @@
       "source_count": 1
     },
     {
+      "name": "TV5 News",
+      "tvg_name": "TV5 News",
+      "tvg_id": "TV5News.in",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/TV5%20News.png",
+      "group": "News",
+      "sources": [
+        {
+          "server": "Bulutindia",
+          "also_found_on": [
+            "Bulutindia"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/TV5Telugu/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "TV5News.in"
+      ],
+      "source_names": [
+        "TV5 News"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "UP NOW",
       "tvg_name": "UP NOW",
       "tvg_id": "UPNOW.in",
@@ -51323,6 +51941,33 @@
       ],
       "source_names": [
         "UP NOW"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "V6 News",
+      "tvg_name": "V6 News",
+      "tvg_id": "V6News.in",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/V6%20News.png",
+      "group": "News",
+      "sources": [
+        {
+          "server": "Bulutindia",
+          "also_found_on": [
+            "Bulutindia"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/V6News/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "V6News.in"
+      ],
+      "source_names": [
+        "V6 News"
       ],
       "source_count": 1
     },
@@ -51435,6 +52080,33 @@
       "source_count": 1
     },
     {
+      "name": "Velicham TV",
+      "tvg_name": "Velicham TV",
+      "tvg_id": "VelichamTV.in",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Velicham_Tv.png",
+      "group": "News",
+      "sources": [
+        {
+          "server": "Bulutindia",
+          "also_found_on": [
+            "Bulutindia"
+          ],
+          "url": "https://cdn.pishow.tv/ott/live/461/master.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "VelichamTV.in"
+      ],
+      "source_names": [
+        "Velicham TV"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "Vision",
       "tvg_name": "Vision",
       "tvg_id": "Vision.in",
@@ -51485,60 +52157,6 @@
       ],
       "source_names": [
         "Sivan Temple TV"
-      ],
-      "source_count": 1
-    },
-    {
-      "name": "Vii MEDIA",
-      "tvg_name": "Vii MEDIA",
-      "tvg_id": "ViiMEDIA.in",
-      "logo": "https://yt3.googleusercontent.com/UYTVPDOHTs9b-v1h2pAUHC_e8I_QRTUITTutft_5hOGC2YLL2-jtgD0xaSWZGOfWjmXKjL3AexE=s1200",
-      "group": "General",
-      "sources": [
-        {
-          "server": "Bulutindia",
-          "also_found_on": [
-            "Bulutindia"
-          ],
-          "url": "https://viimediacdn.wiseplayout.com/viimedia/master.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "ViiMEDIA.in"
-      ],
-      "source_names": [
-        "Vii MEDIA"
-      ],
-      "source_count": 1
-    },
-    {
-      "name": "Kerala Today TV",
-      "tvg_name": "Kerala Today TV",
-      "tvg_id": "KeralaTodayTV.in",
-      "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
-      "group": "Entertainment",
-      "sources": [
-        {
-          "server": "Bulutindia",
-          "also_found_on": [
-            "Bulutindia"
-          ],
-          "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "KeralaTodayTV.in"
-      ],
-      "source_names": [
-        "Kerala Today TV"
       ],
       "source_count": 1
     },
@@ -51785,6 +52403,34 @@
       ],
       "source_names": [
         "ATN News"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Bangla TV",
+      "tvg_name": "Bangla TV",
+      "tvg_id": "019de785-3974-7dc3-8710-4c1947b08deb",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8fd7517559098b744a0595d094228d8d_playmist_bangla_tv_400x400.jpg",
+      "group": "Bangla",
+      "sources": [
+        {
+          "server": "AynaOTT",
+          "also_found_on": [
+            "AynaOTT",
+            "Temporary current playlist"
+          ],
+          "url": "https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "019de785-3974-7dc3-8710-4c1947b08deb"
+      ],
+      "source_names": [
+        "Bangla TV"
       ],
       "source_count": 1
     },
@@ -52118,44 +52764,6 @@
       "source_count": 1
     },
     {
-      "name": "Global TV",
-      "tvg_name": "Global TV",
-      "tvg_id": "019de785-3980-7029-a5ea-c1e27b34c6d7",
-      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e58bddfe000aa3e5df9f7c2e90416d90_playmist_global_tv_400x400.jpg",
-      "group": "Bangla",
-      "sources": [
-        {
-          "server": "AynaOTT",
-          "also_found_on": [
-            "AynaOTT"
-          ],
-          "url": "https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        },
-        {
-          "server": "Temporary current playlist",
-          "also_found_on": [
-            "Temporary current playlist"
-          ],
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 2,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "019de785-3980-7029-a5ea-c1e27b34c6d7"
-      ],
-      "source_names": [
-        "Global TV"
-      ],
-      "source_count": 2
-    },
-    {
       "name": "Independent TV",
       "tvg_name": "Independent TV",
       "tvg_id": "019de785-396a-7e3b-ae50-1d20c8ce2323",
@@ -52331,34 +52939,6 @@
       "source_count": 1
     },
     {
-      "name": "NTV",
-      "tvg_name": "NTV",
-      "tvg_id": "019de785-3955-7c15-983a-4bc06362816a",
-      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg",
-      "group": "Bangla",
-      "sources": [
-        {
-          "server": "AynaOTT",
-          "also_found_on": [
-            "AynaOTT",
-            "Temporary current playlist"
-          ],
-          "url": "https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "019de785-3955-7c15-983a-4bc06362816a"
-      ],
-      "source_names": [
-        "NTV"
-      ],
-      "source_count": 1
-    },
-    {
       "name": "SA TV",
       "tvg_name": "SA TV",
       "tvg_id": "019de785-396c-7f21-9261-2bd1e5230130",
@@ -52438,6 +53018,34 @@
       ],
       "source_names": [
         "Thikana"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Amc",
+      "tvg_name": "Amc",
+      "tvg_id": "019f400c-f681-70a8-a70f-9858e64716be",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_9db50b3bbf28a42f76b50d120b2e1db0_playmist_amc_400x400.jpg",
+      "group": "News",
+      "sources": [
+        {
+          "server": "AynaOTT",
+          "also_found_on": [
+            "AynaOTT",
+            "Temporary current playlist"
+          ],
+          "url": "https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "019f400c-f681-70a8-a70f-9858e64716be"
+      ],
+      "source_names": [
+        "Amc"
       ],
       "source_count": 1
     },
@@ -52716,6 +53324,33 @@
       "source_count": 1
     },
     {
+      "name": "TheQ",
+      "tvg_name": "TheQ",
+      "tvg_id": "019de785-3b53-76ae-be98-097222da30c8",
+      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_2f34bf2892467c32fab2ed18bc782c53_playmist_theq_400x400.jpg",
+      "group": "Hindi",
+      "sources": [
+        {
+          "server": "AynaOTT",
+          "also_found_on": [
+            "AynaOTT"
+          ],
+          "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "019de785-3b53-76ae-be98-097222da30c8"
+      ],
+      "source_names": [
+        "TheQ"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "LAFF TV",
       "tvg_name": "LAFF TV",
       "tvg_id": "019de785-3bd7-7f2e-bd91-7b0fca28970f",
@@ -52794,34 +53429,6 @@
       ],
       "source_names": [
         "RDS Social TV"
-      ],
-      "source_count": 1
-    },
-    {
-      "name": "TLC HD",
-      "tvg_name": "TLC HD",
-      "tvg_id": "019de785-3bd1-7502-8aaf-aca55d0c6489",
-      "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_7c9578433e8f6ab63736a08edef56644_playmist_tlc_hd_400x400.jpg",
-      "group": "English",
-      "sources": [
-        {
-          "server": "AynaOTT",
-          "also_found_on": [
-            "AynaOTT",
-            "Temporary current playlist"
-          ],
-          "url": "https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "019de785-3bd1-7502-8aaf-aca55d0c6489"
-      ],
-      "source_names": [
-        "TLC HD"
       ],
       "source_count": 1
     },
@@ -52926,6 +53533,31 @@
       "alternate_tvg_ids": [],
       "source_names": [
         "Maasranga"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Global TV",
+      "tvg_name": "Global TV",
+      "tvg_id": "",
+      "logo": "https://i.postimg.cc/SRL4zWbX/20250529-105303.png",
+      "group": "Bangla",
+      "sources": [
+        {
+          "server": "Temporary current playlist",
+          "also_found_on": [
+            "Temporary current playlist"
+          ],
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [],
+      "source_names": [
+        "Global TV"
       ],
       "source_count": 1
     },
@@ -53051,6 +53683,31 @@
       "alternate_tvg_ids": [],
       "source_names": [
         "Sony Ten 5"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Iqra Bangla",
+      "tvg_name": "Iqra Bangla",
+      "tvg_id": "",
+      "logo": "https://i.postimg.cc/qqLNkFLg/20250531-104940.png",
+      "group": "Islamic",
+      "sources": [
+        {
+          "server": "Temporary current playlist",
+          "also_found_on": [
+            "Temporary current playlist"
+          ],
+          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [],
+      "source_names": [
+        "Iqra Bangla"
       ],
       "source_count": 1
     },
@@ -53201,6 +53858,31 @@
       "alternate_tvg_ids": [],
       "source_names": [
         "News 21"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "A Sports HD",
+      "tvg_name": "A Sports HD",
+      "tvg_id": "",
+      "logo": "https://i.postimg.cc/ZqbZdnHq/20251002-225834.png",
+      "group": "Sports",
+      "sources": [
+        {
+          "server": "Temporary current playlist",
+          "also_found_on": [
+            "Temporary current playlist"
+          ],
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [],
+      "source_names": [
+        "A Sports HD"
       ],
       "source_count": 1
     },
@@ -53549,6 +54231,31 @@
       "source_count": 1
     },
     {
+      "name": "Manoranjan TV (720p)",
+      "tvg_name": "Manoranjan TV (720p)",
+      "tvg_id": "ManoranjanTV.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MANORANJAN_TV/images/LOGO_HD/image.png",
+      "group": "Entertainment",
+      "sources": [
+        {
+          "server": "Temporary current playlist",
+          "also_found_on": [
+            "Temporary current playlist"
+          ],
+          "url": "https://cdn.pishow.tv/ott/live/1013/master.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "ManoranjanTV.in@SD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "USA TODAY",
       "tvg_name": "USA TODAY",
       "tvg_id": "",
@@ -53630,29 +54337,6 @@
             "Temporary current playlist"
           ],
           "url": "https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "WildEarth",
-      "tvg_name": "WildEarth",
-      "tvg_id": "",
-      "logo": "https://i.imgur.com/Vhv5gjN.png",
-      "group": "Documentary",
-      "sources": [
-        {
-          "server": "Temporary current playlist",
-          "also_found_on": [
-            "Temporary current playlist"
-          ],
-          "url": "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -54633,10 +55317,10 @@
       "source_count": 1
     },
     {
-      "name": "Munsif TV (576p)",
-      "tvg_name": "Munsif TV (576p)",
-      "tvg_id": "MunsifTV.in@SD",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Munsif_TV.png",
+      "name": "Velicham TV (576p)",
+      "tvg_name": "Velicham TV (576p)",
+      "tvg_id": "VelichamTV.in@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/e/e4/Logo_of_Velicham_TV.png",
       "group": "News",
       "sources": [
         {
@@ -54644,7 +55328,7 @@
           "also_found_on": [
             "Temporary current playlist"
           ],
-          "url": "https://fta.ektv.in/live/598/master.m3u8",
+          "url": "https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -54652,32 +55336,7 @@
         }
       ],
       "alternate_tvg_ids": [
-        "MunsifTV.in@SD"
-      ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "Bhakti Play (1080p)",
-      "tvg_name": "Bhakti Play (1080p)",
-      "tvg_id": "BhaktiPlay.in@SD",
-      "logo": "https://bhaktiplay.com/images/icons/logo.png",
-      "group": "Religious",
-      "sources": [
-        {
-          "server": "Temporary current playlist",
-          "also_found_on": [
-            "Temporary current playlist"
-          ],
-          "url": "https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [
-        "BhaktiPlay.in@SD"
+        "VelichamTV.in@SD"
       ],
       "source_names": [],
       "source_count": 1
@@ -54733,6 +55392,31 @@
       "source_count": 1
     },
     {
+      "name": "News Adda (720p)",
+      "tvg_name": "News Adda (720p)",
+      "tvg_id": "NewsAdda.in@SD",
+      "logo": "https://yt3.googleusercontent.com/P0cbg1fLI_EaEjNvXmZFVY12temn0DLW9Ii-8WUHuYlqFVpzGJBI_ITGHdHRmdmpeJSIpjrmPKw=s900-c-k-c0x00ffffff-no-rj",
+      "group": "News",
+      "sources": [
+        {
+          "server": "Temporary current playlist",
+          "also_found_on": [
+            "Temporary current playlist"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/NewsAdda/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW"
+        }
+      ],
+      "alternate_tvg_ids": [
+        "NewsAdda.in@SD"
+      ],
+      "source_names": [],
+      "source_count": 1
+    },
+    {
       "name": "Republic Bharat (576p)",
       "tvg_name": "Republic Bharat (576p)",
       "tvg_id": "RepublicBharat.in@SD",
@@ -54754,29 +55438,6 @@
       "alternate_tvg_ids": [
         "RepublicBharat.in@SD"
       ],
-      "source_names": [],
-      "source_count": 1
-    },
-    {
-      "name": "Shirdi Sai Baba Temple (Live Darshan)",
-      "tvg_name": "Shirdi Sai Baba Temple (Live Darshan)",
-      "tvg_id": "",
-      "logo": "https://sai.org.in/sites/default/files/logo_0.gif",
-      "group": "Devotional",
-      "sources": [
-        {
-          "server": "Temporary current playlist",
-          "also_found_on": [
-            "Temporary current playlist"
-          ],
-          "url": "https://aura-proxy.gnaidu05.workers.dev/sai",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW"
-        }
-      ],
-      "alternate_tvg_ids": [],
       "source_names": [],
       "source_count": 1
     },
