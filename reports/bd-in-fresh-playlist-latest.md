@@ -1,32 +1,32 @@
 # Bangladesh + India Fresh Multi-Source Playlist
 
-- Generated UTC: 2026-12-25T20:22:24.021317+00:00
-- Raw entries scanned: 5825
-- Entries identified as Bangladesh/India: 2620
-- Entries without explicit country metadata: 3205
-- Unique country URLs found/tested: 1369/1369
+- Generated UTC: 2026-12-25T22:52:30.101800+00:00
+- Raw entries scanned: 8163
+- Entries identified as Bangladesh/India: 4020
+- Entries without explicit country metadata: 4143
+- Unique country URLs found/tested: 1492/1492
 - URLs over test cap: 0
-- Grouped channels with at least one passing source: 1180
-- Channels with multiple sources: 132
-- Strong / Medium / Weak source URLs: 1269 / 67 / 6
+- Grouped channels with at least one passing source: 1221
+- Channels with multiple sources: 194
+- Strong / Medium / Weak source URLs: 1384 / 60 / 21
 
 ## Source playlists
-- PlayON (Active-PlayON.m3u): LOADED; entries: 689
-- TV Chit (Tvchit-active.m3u): LOADED; entries: 576
-- Bypass 3 (Bypass-3-active.m3u): LOADED; entries: 741
-- Neoxinic (neoxinic-active.m3u): LOADED; entries: 496
+- PlayON (Active-PlayON.m3u): LOADED; entries: 686
+- TV Chit (Tvchit-active.m3u): LOADED; entries: 580
+- Bypass 3 (Bypass-3-active.m3u): LOADED; entries: 740
+- Neoxinic (neoxinic-active.m3u): LOADED; entries: 490
 - FreeHunter (FreeHunter-active.m3u): LOADED; entries: 141
-- Rokonip (Rokonip-active.m3u): LOADED; entries: 909
-- Bulutindia (Bulutindia-active.m3u): LOADED; entries: 699
-- AynaOTT (AynaOTT-active.m3u): LOADED; entries: 124
-- Doubo Bangla (Doubo-Bangla-active.m3u): LOADED; entries: 23
-- Doubo India (Doubo-India-active.m3u): MISSING; entries: 0
-- Dearbulut India (Dearbulut-India-active.m3u): MISSING; entries: 0
-- Dearbulut Bangladesh (Dearbulut-Bangladesh-active.m3u): MISSING; entries: 0
-- DuckKota India (DuckKota-India-active.m3u): MISSING; entries: 0
-- DuckKota Bangladesh (DuckKota-Bangladesh-active.m3u): MISSING; entries: 0
-- Tunnabri BDIX (Tunnabri-BDIX-active.m3u): MISSING; entries: 0
-- Mrgify Clean BDIX (Mrgify-Clean-BDIX-active.m3u): MISSING; entries: 0
+- Rokonip (Rokonip-active.m3u): LOADED; entries: 911
+- Bulutindia (Bulutindia-active.m3u): LOADED; entries: 701
+- AynaOTT (AynaOTT-active.m3u): LOADED; entries: 127
+- Doubo Bangla (Doubo-Bangla-active.m3u): LOADED; entries: 22
+- Doubo India (Doubo-India-active.m3u): LOADED; entries: 730
+- Dearbulut India (Dearbulut-India-active.m3u): LOADED; entries: 670
+- Dearbulut Bangladesh (Dearbulut-Bangladesh-active.m3u): LOADED; entries: 12
+- DuckKota India (DuckKota-India-active.m3u): LOADED; entries: 703
+- DuckKota Bangladesh (DuckKota-Bangladesh-active.m3u): LOADED; entries: 11
+- Tunnabri BDIX (Tunnabri-BDIX-active.m3u): LOADED; entries: 109
+- Mrgify Clean BDIX (Mrgify-Clean-BDIX-active.m3u): LOADED; entries: 109
 - EITV (EITV-active.m3u): MISSING; entries: 0
 - NAFI-TV (NAFI-TV-active.m3u): MISSING; entries: 0
 - IPTVmax (IPTVmax-active.m3u): MISSING; entries: 0
@@ -61,7 +61,7 @@
 - Zaman IPTV Active (Zaman-Active.m3u): MISSING; entries: 0
 - iptv-org Global (iptv-org-Global-active.m3u): MISSING; entries: 0
 - Temporary current playlist (temporay.m3u): LOADED; entries: 1176
-- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 251
+- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 245
 
 ## Tier policy
 - STRONG: 3 of 3 HTTP/HLS probes passed.
