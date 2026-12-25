@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-25T05:43:16.502902+00:00",
+  "checked_at_utc": "2026-12-25T10:34:26.101961+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 747,
-  "unavailable": 54,
+  "active": 744,
+  "unavailable": 57,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -14,8 +14,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "Channel Europe",
-      "reason": "URLError"
+      "channel": "Bangla+ HD",
+      "reason": "http_404"
     },
     {
       "channel": "Colors Bangla Cinema",
@@ -38,15 +38,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "SNB Cinema",
-      "reason": "http_404"
-    },
-    {
       "channel": "Sun Bangla HD",
       "reason": "http_404"
     },
     {
+      "channel": "SGCN Music",
+      "reason": "http_416"
+    },
+    {
       "channel": "RCTV Sangbad",
+      "reason": "http_404"
+    },
+    {
+      "channel": "ticker News",
       "reason": "http_404"
     },
     {
@@ -58,12 +62,16 @@
       "reason": "http_403"
     },
     {
-      "channel": "SRK Live Movies",
+      "channel": "9X Jhakaas",
+      "reason": "http_400"
+    },
+    {
+      "channel": "Aaj ki Khabar",
       "reason": "http_404"
     },
     {
-      "channel": "9X Jhakaas",
-      "reason": "http_400"
+      "channel": "Bharat AtoZ",
+      "reason": "http_404"
     },
     {
       "channel": "Star Movies Select",
@@ -94,10 +102,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Play TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "SCTV11",
       "reason": "IncompleteRead"
     },
@@ -114,12 +118,24 @@
       "reason": "http_403"
     },
     {
+      "channel": "Metaleitor TV",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Radio Punto 9",
+      "reason": "http_404"
+    },
+    {
       "channel": "Teleritmo",
       "reason": "http_403"
     },
     {
       "channel": "Trace Ayiti",
       "reason": "http_403"
+    },
+    {
+      "channel": "Union TV",
+      "reason": "http_404"
     },
     {
       "channel": "BIZ Music",
@@ -136,10 +152,6 @@
     {
       "channel": "Generations TV",
       "reason": "http_302"
-    },
-    {
-      "channel": "Kronehit",
-      "reason": "http_404"
     },
     {
       "channel": "Rouge TV",
@@ -223,7 +235,7 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     }
   ]
 }

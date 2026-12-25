@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-25T05:48:08.269671+00:00",
+  "checked_at_utc": "2026-12-25T10:39:39.259532+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 912,
-  "unavailable": 139,
+  "active": 915,
+  "unavailable": 136,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,10 +26,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Bangla+ HD",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bijoy TV",
       "reason": "http_403"
     },
@@ -40,10 +36,6 @@
     {
       "channel": "BTV Chattogram",
       "reason": "http_403"
-    },
-    {
-      "channel": "Channel Europe",
-      "reason": "URLError"
     },
     {
       "channel": "Channel i",
@@ -90,16 +82,16 @@
       "reason": "http_404"
     },
     {
-      "channel": "SNB Cinema",
-      "reason": "http_404"
-    },
-    {
       "channel": "Sun Bangla HD",
       "reason": "http_404"
     },
     {
       "channel": "Thikana Television",
       "reason": "http_403"
+    },
+    {
+      "channel": "SGCN Music",
+      "reason": "http_416"
     },
     {
       "channel": "DBC News HD",
@@ -170,10 +162,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "SRK Live Movies",
-      "reason": "http_404"
-    },
-    {
       "channel": "Zing",
       "reason": "http_403"
     },
@@ -184,6 +172,10 @@
     {
       "channel": "9X Tashan",
       "reason": "http_403"
+    },
+    {
+      "channel": "TV7 National",
+      "reason": "http_404"
     },
     {
       "channel": "Discover Pakistan",
@@ -243,14 +235,10 @@
     },
     {
       "channel": "NACTV",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     },
     {
       "channel": "TV Direct 13",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Discovery Channel",
       "reason": "URLError"
     },
     {
@@ -294,10 +282,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Play TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "SCTV11",
       "reason": "IncompleteRead"
     },
@@ -320,6 +304,10 @@
     {
       "channel": "Mi Musica Reggaeton",
       "reason": "URLError"
+    },
+    {
+      "channel": "Metaleitor TV",
+      "reason": "http_403"
     },
     {
       "channel": "Mi Musica Romantica",
@@ -408,6 +396,18 @@
     {
       "channel": "Arabica TV",
       "reason": "http_500"
+    },
+    {
+      "channel": "Finest TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Trace Naija",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Mziki",
+      "reason": "http_403"
     }
   ]
 }

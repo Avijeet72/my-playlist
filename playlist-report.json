@@ -1,19 +1,19 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-25T05:40:09.389814+00:00",
+  "checked_at_utc": "2026-12-25T10:31:02.443884+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
   "unverified_output": "Unverified-PlayON.m3u",
-  "total_checked": 708,
+  "total_checked": 707,
   "active": 697,
-  "unverified": 10,
-  "dead_removed": 1,
+  "unverified": 5,
+  "dead_removed": 5,
   "tier_counts": {
-    "STRONG": 667,
-    "MEDIUM": 30,
-    "WEAK": 8,
-    "UNCERTAIN": 2,
-    "DEAD": 1
+    "STRONG": 654,
+    "MEDIUM": 43,
+    "WEAK": 5,
+    "UNCERTAIN": 0,
+    "DEAD": 5
   },
   "workers": 40,
   "timeout_seconds_per_request": 6,
@@ -23,17 +23,7 @@
   "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
   "unverified_samples": [
     {
-      "channel": "NFL Network",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_404",
-        "ok",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "Shri Shyam TV KB",
+      "channel": "Lokmat Bharat KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -43,17 +33,17 @@
       ]
     },
     {
-      "channel": "BHI Channel KB",
+      "channel": "Mahaa Max KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
-        "http_404",
         "ok",
+        "http_404",
         "http_404"
       ]
     },
     {
-      "channel": "News Leader KB",
+      "channel": "Ultimate TV KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -63,69 +53,69 @@
       ]
     },
     {
-      "channel": "Velicham TV KB",
+      "channel": "NDTV 24x7 KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_503",
+        "ok",
+        "http_503"
+      ]
+    },
+    {
+      "channel": "Zee Marathi HD KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
         "ok",
-        "http_404",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "PMC Telugu KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_404",
-        "ok",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "NAN TV KB",
-      "tier": "UNCERTAIN",
-      "successes": 0,
-      "details": [
-        "http_404",
-        "http_404",
-        "http_500"
-      ]
-    },
-    {
-      "channel": "ZB Music KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_404",
-        "ok",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "NK TV Bangla KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_404",
-        "ok",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "Kannur Vision KB",
-      "tier": "UNCERTAIN",
-      "successes": 0,
-      "details": [
-        "URLError",
-        "URLError",
-        "URLError"
+        "http_503",
+        "http_503"
       ]
     }
   ],
   "dead_samples": [
     {
-      "channel": "Manoranjan TV KB",
+      "channel": "DD Bangla KB",
+      "tier": "DEAD",
+      "successes": 0,
+      "details": [
+        "http_404",
+        "http_404",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "DD Yadagiri KB",
+      "tier": "DEAD",
+      "successes": 0,
+      "details": [
+        "http_404",
+        "http_404",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "DY 365 KB",
+      "tier": "DEAD",
+      "successes": 0,
+      "details": [
+        "http_404",
+        "http_404",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "News Leader KB",
+      "tier": "DEAD",
+      "successes": 0,
+      "details": [
+        "http_404",
+        "http_404",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "NAN TV KB",
       "tier": "DEAD",
       "successes": 0,
       "details": [

@@ -1,14 +1,18 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-25T05:44:48.085073+00:00",
+  "checked_at_utc": "2026-12-25T10:36:05.132710+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 499,
-  "unavailable": 15,
+  "active": 495,
+  "unavailable": 19,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "IBC 24",
+      "reason": "URLError"
+    },
     {
       "channel": "9 Plus News",
       "reason": "http_404"
@@ -30,11 +34,19 @@
       "reason": "http_502"
     },
     {
-      "channel": "Bharat24",
+      "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
     {
-      "channel": "Gujarat First",
+      "channel": "Fast1",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Globe TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Goldmines",
       "reason": "http_404"
     },
     {
@@ -42,19 +54,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "Manoranjan TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "MediBizTV",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "News Tamil 24x7",
       "reason": "http_404"
     },
     {
-      "channel": "Sadvidya TV",
+      "channel": "NSC9 News",
       "reason": "http_404"
     },
     {
-      "channel": "SRK TV",
+      "channel": "R Plus Gold",
       "reason": "http_404"
     },
     {
@@ -63,6 +75,10 @@
     },
     {
       "channel": "The Movie Club",
+      "reason": "http_404"
+    },
+    {
+      "channel": "TV7 Bharat",
       "reason": "http_404"
     },
     {

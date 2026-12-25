@@ -1,16 +1,20 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-25T05:41:25.664936+00:00",
+  "checked_at_utc": "2026-12-25T10:32:28.373991+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 580,
-  "unavailable": 14,
+  "active": 576,
+  "unavailable": 18,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Kannur Vision (1080p)",
+      "channel": "Aamar Bangla (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Gangaur TV (1080p)",
       "reason": "URLError"
     },
     {
@@ -34,6 +38,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Kanshi TV (720p) [Not 24/7]",
+      "reason": "URLError"
+    },
+    {
       "channel": "Sony KAL Hindi (1080p)",
       "reason": "http_416"
     },
@@ -42,11 +50,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Asianet HD (720p)",
+      "channel": "MKN Marathi (576p)",
       "reason": "http_404"
     },
     {
-      "channel": "Hosanna TV Hindi",
+      "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
     {
@@ -58,11 +66,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "KBP Times (1080p)",
+      "channel": "BIG TV (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Pradesh24 Gujarati (1080p)",
+      "channel": "DD Yadagiri (576p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "NDTV India (720p)",
+      "reason": "http_416"
+    },
+    {
+      "channel": "Falak TV",
       "reason": "http_404"
     }
   ]
