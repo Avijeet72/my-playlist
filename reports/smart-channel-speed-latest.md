@@ -1,15 +1,15 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-25T22:02:35.558037+00:00
+- Generated UTC: 2026-12-25T22:33:31.162162+00:00
 - Configured playlists: 50
-- Playlist entries: 5141
-- Unique URLs found: 3917
+- Playlist entries: 7693
+- Unique URLs found: 5371
 - URLs tested: 2500
-- Fully passed (3/3): 1301
-- Partially passed: 293
-- Failed: 906
-- Channels found: 1930
-- Channels with multiple testable sources: 149
+- Fully passed (3/3): 1114
+- Partially passed: 87
+- Failed: 1299
+- Channels found: 1679
+- Channels with multiple testable sources: 140
 
 ## Source loading
 - **PlayON** (Active-PlayON.m3u): LOAD_FAILED; entries 0
@@ -29,24 +29,24 @@
 - **Tunnabri BDIX** (Tunnabri-BDIX-active.m3u): LOADED; entries 214
 - **Mrgify Clean BDIX** (Mrgify-Clean-BDIX-active.m3u): LOADED; entries 211
 - **EITV** (EITV-active.m3u): LOADED; entries 196
-- **NAFI-TV** (NAFI-TV-active.m3u): LOAD_FAILED; entries 0
-- **IPTVmax** (IPTVmax-active.m3u): LOAD_FAILED; entries 0
-- **Azam Public IPTV** (Azam-Public-active.m3u8): LOAD_FAILED; entries 0
-- **SonyLiv** (SonyLiv-active.m3u): LOAD_FAILED; entries 0
+- **NAFI-TV** (NAFI-TV-active.m3u): LOADED; entries 94
+- **IPTVmax** (IPTVmax-active.m3u): LOADED; entries 403
+- **Azam Public IPTV** (Azam-Public-active.m3u8): LOADED; entries 31
+- **SonyLiv** (SonyLiv-active.m3u): LOADED; entries 0
 - **SRHADY Telegram Playlist** (SRHADY-Telegram-active.m3u): LOADED; entries 0
 - **Aladin Television BD** (Aladin-BD-active.m3u): LOADED; entries 236
 - **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOADED; entries 121
-- **Aladin HK TV** (Aladin-HK-active.m3u): LOAD_FAILED; entries 0
-- **Aladin SM IPTV** (Aladin-SM-active.m3u): LOAD_FAILED; entries 0
+- **Aladin HK TV** (Aladin-HK-active.m3u): LOADED; entries 213
+- **Aladin SM IPTV** (Aladin-SM-active.m3u): LOADED; entries 224
 - **World IPTV Bangladesh** (World-IPTV-BD-active.m3u): LOADED; entries 21
 - **World IPTV India** (World-IPTV-IN-active.m3u): LOADED; entries 307
 - **Slava TV** (Slava-TV-active.m3u8): LOADED; entries 185
 - **Rokon IPTV Upstream** (Rokon-IPTV-Upstream-active.m3u): LOADED; entries 261
-- **SHIPTV** (SHIPTV-active.m3u): LOAD_FAILED; entries 0
-- **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOAD_FAILED; entries 0
+- **SHIPTV** (SHIPTV-active.m3u): LOADED; entries 302
+- **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOADED; entries 394
 - **MRM3UK Auto Playlist** (MRM3UK-Auto-active.m3u): LOADED; entries 1
 - **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries 256
-- **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOAD_FAILED; entries 0
+- **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries 200
 - **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries 160
 - **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries 152
 - **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOADED; entries 288
@@ -55,45 +55,45 @@
 - **Buddy Roku All** (Buddy-Roku-active.m3u): LOADED; entries 141
 - **Buddy Samsung All** (Buddy-Samsung-active.m3u): LOADED; entries 215
 - **Buddy Tubi All** (Buddy-Tubi-active.m3u): LOADED; entries 177
-- **Mrbotrx VIP** (Mrbotrx-VIP-active.m3u8): LOAD_FAILED; entries 0
-- **Mrbotrx All Free TV** (Mrbotrx-AllFree-active.m3u): LOAD_FAILED; entries 0
+- **Mrbotrx VIP** (Mrbotrx-VIP-active.m3u8): LOADED; entries 162
+- **Mrbotrx All Free TV** (Mrbotrx-AllFree-active.m3u): LOADED; entries 259
 - **Masumbill BD IPTV** (Masumbill-BD-active.m3u): LOADED; entries 312
-- **gnaidu India Active** (gnaidu-India-active.m3u): LOAD_FAILED; entries 0
+- **gnaidu India Active** (gnaidu-India-active.m3u): LOADED; entries 270
 - **Zaman IPTV Active** (Zaman-Active.m3u): LOADED; entries 259
 - **iptv-org Global** (iptv-org-Global-active.m3u): LOAD_FAILED; entries 0
 - **Temporary current playlist** (temporay.m3u): LOAD_FAILED; entries 0
 
 ## Fastest measured sources (first 30)
-- **Zee 24 Ghanta** — Mahdiridoy IPTV: 100.0% success; median 18.0 ms; rank 1 for this channel.
-- **NDTV Good Times** — Rokon IPTV Upstream: 100.0% success; median 19.2 ms; rank 1 for this channel.
-- **Ayush TV (576p)** — Doubo India: 100.0% success; median 20.4 ms; rank 1 for this channel.
-- **CNA International** — Rokon IPTV Upstream: 100.0% success; median 22.8 ms; rank 1 for this channel.
-- **Zee 24 Ghanta** — Mahdiridoy IPTV: 100.0% success; median 22.9 ms; rank 2 for this channel.
-- **Asianet HD (1080p)** — Doubo India: 100.0% success; median 23.2 ms; rank 1 for this channel.
-- **CNA** — Aladin Television BD: 100.0% success; median 23.2 ms; rank 1 for this channel.
-- **Zoom🌀** — Aladin Television BD: 100.0% success; median 23.7 ms; rank 1 for this channel.
-- **Asianet Movies (396p)** — Doubo India: 100.0% success; median 24.4 ms; rank 1 for this channel.
-- **DD Sports** — EITV: 100.0% success; median 24.4 ms; rank 1 for this channel.
-- **Bharat Samachar** — DuckKota India: 100.0% success; median 25.9 ms; rank 1 for this channel.
-- **Kappa TV (576p)** — World IPTV India: 100.0% success; median 25.9 ms; rank 1 for this channel.
-- **Disha TV (396p)** — Doubo India: 100.0% success; median 26.0 ms; rank 1 for this channel.
-- **Jai Maharashtra (576p)** — World IPTV India: 100.0% success; median 27.2 ms; rank 1 for this channel.
-- **Star Maa Movies** — Rokon IPTV Upstream: 100.0% success; median 27.3 ms; rank 1 for this channel.
-- **ABP Ganga (1080p)** — Doubo India: 100.0% success; median 27.4 ms; rank 1 for this channel.
-- **Jantantra TV (576p)** — World IPTV India: 100.0% success; median 27.5 ms; rank 1 for this channel.
-- **PBS Kids Alaska (1080p)** — FreeHunter: 100.0% success; median 27.9 ms; rank 1 for this channel.
-- **Insync (576p)** — World IPTV India: 100.0% success; median 28.2 ms; rank 1 for this channel.
-- **PBS Kids Hawaii (720p)** — FreeHunter: 100.0% success; median 28.4 ms; rank 1 for this channel.
-- **Bansal News (576p)** — DuckKota India: 100.0% success; median 28.6 ms; rank 1 for this channel.
-- **India Voice (576p)** — World IPTV India: 100.0% success; median 29.1 ms; rank 1 for this channel.
-- **PBS Kids (720p)** — FreeHunter: 100.0% success; median 29.2 ms; rank 1 for this channel.
-- **PBS Kids Mountain (1080p)** — FreeHunter: 100.0% success; median 29.3 ms; rank 1 for this channel.
-- **Kanak News (576p)** — World IPTV India: 100.0% success; median 30.1 ms; rank 1 for this channel.
-- **CNBC** — Rokon IPTV Upstream: 100.0% success; median 30.2 ms; rank 1 for this channel.
-- **Knowledge Network (720p) [Geo-blocked]** — FreeHunter: 100.0% success; median 30.3 ms; rank 1 for this channel.
-- **PBS Kids Pacific (1080p)** — FreeHunter: 100.0% success; median 30.3 ms; rank 1 for this channel.
-- **ABP Ananda (1080p)** — Doubo Bangla: 100.0% success; median 30.8 ms; rank 1 for this channel.
-- **Dhool TV (576p)** — Doubo India: 100.0% success; median 30.8 ms; rank 1 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 14.1 ms; rank 1 for this channel.
+- **Premier Sports 1** — NAFI-TV: 100.0% success; median 15.7 ms; rank 1 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 15.8 ms; rank 1 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 19.4 ms; rank 2 for this channel.
+- **MNX HD** — EITV: 100.0% success; median 21.2 ms; rank 1 for this channel.
+- **Ayush TV (576p)** — Doubo India: 100.0% success; median 24.4 ms; rank 1 for this channel.
+- **Asianet HD (1080p)** — Doubo India: 100.0% success; median 24.7 ms; rank 1 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 25.0 ms; rank 3 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 25.8 ms; rank 1 for this channel.
+- **MNX HD** — EITV: 100.0% success; median 27.0 ms; rank 2 for this channel.
+- **DD Tripura** — Rokon IPTV Upstream: 100.0% success; median 27.9 ms; rank 1 for this channel.
+- **Wion** — AynaOTT: 100.0% success; median 28.2 ms; rank 1 for this channel.
+- **Cartoon Network Latin America Brazil (720p) [Geo-blocked]** — FreeHunter: 100.0% success; median 28.3 ms; rank 1 for this channel.
+- **Disney Channel Latin America (1080p)** — FreeHunter: 100.0% success; median 28.8 ms; rank 1 for this channel.
+- **DD Sports** — EITV: 100.0% success; median 29.1 ms; rank 1 for this channel.
+- **Star Jalsha HD (720p)** — Doubo Bangla: 100.0% success; median 29.4 ms; rank 1 for this channel.
+- **Zee Bangla HD** — Aladin Eamin TV: 100.0% success; median 29.4 ms; rank 1 for this channel.
+- **CBS News** — Rokon IPTV Upstream: 100.0% success; median 29.7 ms; rank 1 for this channel.
+- **FIFA+** — EITV: 100.0% success; median 30.6 ms; rank 1 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 30.8 ms; rank 2 for this channel.
+- **Discovery Kids Latin America Brazil (720p) [Geo-blocked]** — FreeHunter: 100.0% success; median 31.0 ms; rank 1 for this channel.
+- **Asianet Movies (396p)** — Doubo India: 100.0% success; median 31.3 ms; rank 1 for this channel.
+- **DD Bangla** — AynaOTT: 100.0% success; median 31.3 ms; rank 1 for this channel.
+- **Zee 24 Ghanta** — Doubo Bangla: 100.0% success; median 31.9 ms; rank 1 for this channel.
+- **Zee 24 Ghanta** — Aladin Television BD: 100.0% success; median 32.4 ms; rank 2 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 32.6 ms; rank 4 for this channel.
+- **TSN AQ 2** — NAFI-TV: 100.0% success; median 32.6 ms; rank 1 for this channel.
+- **PPA Tour: Cary-Quarterfinals #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=2be100252a42be3a17d29c93e28eaacc:07c5e72df3602e9652dd06d839776e72** — NAFI-TV: 100.0% success; median 33.3 ms; rank 1 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 33.8 ms; rank 5 for this channel.
+- **Insync (576p)** — World IPTV India: 100.0% success; median 35.0 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
