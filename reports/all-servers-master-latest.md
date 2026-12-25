@@ -1,31 +1,31 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-25T11:13:39.881352+00:00
+- Generated UTC: 2026-12-25T17:02:52.359840+00:00
 - Configured sources: 9
-- Source entries: 5609
-- Bangladesh/India discovery candidates loaded: 35
-- Unique URLs found: 2553
-- URLs tested: 2553
+- Source entries: 41
+- Bangladesh/India discovery candidates loaded: 41
+- Unique URLs found: 41
+- URLs tested: 41
 - URLs over test cap: 0
-- Passed initial HTTP/HLS probe: 2169
-- Failed: 160
-- Uncertain: 224
+- Passed initial HTTP/HLS probe: 39
+- Failed: 1
+- Uncertain: 1
 - Skipped private/local: 0
-- Grouped channels: 2021
-- Channels with multiple sources: 123
-- Sources retained in grouped output: 2169
+- Grouped channels: 19
+- Channels with multiple sources: 10
+- Sources retained in grouped output: 39
 
 ## Per-server scan
-- **PlayON** (Active-PlayON.m3u): LOADED; entries: 697
-- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 576
-- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 744
-- **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 495
-- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 139
-- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 915
-- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 700
-- **AynaOTT** (AynaOTT-active.m3u): LOADED; entries: 131
-- **Temporary current playlist** (temporay.m3u): LOADED; entries: 1177
-- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 35
+- **PlayON** (Active-PlayON.m3u): LOAD_FAILED; entries: 0
+- **TV Chit** (Tvchit-active.m3u): LOAD_FAILED; entries: 0
+- **Bypass 3** (Bypass-3-active.m3u): LOAD_FAILED; entries: 0
+- **Neoxinic** (neoxinic-active.m3u): LOAD_FAILED; entries: 0
+- **FreeHunter** (FreeHunter-active.m3u): LOAD_FAILED; entries: 0
+- **Rokonip** (Rokonip-active.m3u): LOAD_FAILED; entries: 0
+- **Bulutindia** (Bulutindia-active.m3u): LOAD_FAILED; entries: 0
+- **AynaOTT** (AynaOTT-active.m3u): LOAD_FAILED; entries: 0
+- **Temporary current playlist** (temporay.m3u): LOAD_FAILED; entries: 0
+- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 41
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
