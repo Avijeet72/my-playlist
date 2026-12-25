@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: playon-playlist-updater
+  group: playon-playlist-updater-v2
   queue: max
   cancel-in-progress: false
 
