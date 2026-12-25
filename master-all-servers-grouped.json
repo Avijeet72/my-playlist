@@ -1,6 +1,6 @@
 {
   "format": "playon-multisource-v1",
-  "generated_at_utc": "2026-12-25T19:42:17.780472+00:00",
+  "generated_at_utc": "2026-12-25T19:51:21.381977+00:00",
   "candidate_only": true,
   "matching": "exact normalized tvg-name or channel name; no fuzzy matching",
   "channels": [
@@ -171,42 +171,6 @@
         "Iqra Bangla"
       ],
       "source_count": 2
-    },
-    {
-      "name": "Madani TV",
-      "tvg_name": "Madani TV",
-      "tvg_id": "MadaniTV.sa",
-      "logo": "",
-      "group": "Bangladesh Discovery Candidate",
-      "sources": [
-        {
-          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
-          "also_found_on": [
-            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
-          ],
-          "url": "https://tvsen3.aynaott.com/z24qLsqV/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW",
-          "discovery_source": {
-            "countries": [
-              "Bangladesh",
-              "India"
-            ],
-            "repository": "saeidrahmanbd/BDIX-IPTV",
-            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-            "approval_status": "PENDING_MANUAL_REVIEW"
-          }
-        }
-      ],
-      "alternate_tvg_ids": [
-        "MadaniTV.sa"
-      ],
-      "source_names": [
-        "Madani TV"
-      ],
-      "source_count": 1
     },
     {
       "name": "Bahrain Sports 1",
@@ -536,7 +500,7 @@
           "also_found_on": [
             "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
           ],
-          "url": "https://fta.ektv.in/live/202/master.m3u8",
+          "url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -556,7 +520,7 @@
           "also_found_on": [
             "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
           ],
-          "url": "https://mumbai-edge.smartplaytv.in/RongeenTV/index.m3u8",
+          "url": "https://fta.ektv.in/live/202/master.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 2,
@@ -835,6 +799,42 @@
         "Deen TV"
       ],
       "source_count": 2
+    },
+    {
+      "name": "Islam TV",
+      "tvg_name": "Islam TV",
+      "tvg_id": "019de785-3c04-7852-b09a-dbcacbe4740e",
+      "logo": "",
+      "group": "Bangladesh Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [
+        "019de785-3c04-7852-b09a-dbcacbe4740e"
+      ],
+      "source_names": [
+        "Islam TV"
+      ],
+      "source_count": 1
     },
     {
       "name": "Asianet",
@@ -1392,10 +1392,30 @@
           "also_found_on": [
             "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
           ],
-          "url": "https://livingindiaottlive.akamaized.net/punjabihits/index.m3u8",
+          "url": "https://legitpro.co.in/punjabihits/punjabihits/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://livingindiaottlive.akamaized.net/punjabihits/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 2,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {
             "countries": [
@@ -1414,7 +1434,7 @@
       "source_names": [
         "Punjabi Hits"
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "name": "Punjabi Shorts",
@@ -1599,42 +1619,6 @@
         "YRF Music"
       ],
       "source_count": 2
-    },
-    {
-      "name": "ZB Cartoon",
-      "tvg_name": "ZB Cartoon",
-      "tvg_id": "ZBCartoon.in",
-      "logo": "",
-      "group": "Bangladesh Discovery Candidate",
-      "sources": [
-        {
-          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
-          "also_found_on": [
-            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
-          ],
-          "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW",
-          "discovery_source": {
-            "countries": [
-              "Bangladesh",
-              "India"
-            ],
-            "repository": "saeidrahmanbd/BDIX-IPTV",
-            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-            "approval_status": "PENDING_MANUAL_REVIEW"
-          }
-        }
-      ],
-      "alternate_tvg_ids": [
-        "ZBCartoon.in"
-      ],
-      "source_names": [
-        "ZB Cartoon"
-      ],
-      "source_count": 1
     },
     {
       "name": "ZB Cinema",
@@ -2134,6 +2118,26 @@
             "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
             "approval_status": "PENDING_MANUAL_REVIEW"
           }
+        },
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 5,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
         }
       ],
       "alternate_tvg_ids": [
@@ -2142,7 +2146,7 @@
       "source_names": [
         "Zoom"
       ],
-      "source_count": 4
+      "source_count": 5
     },
     {
       "name": "DD Mizoram",
@@ -2458,7 +2462,7 @@
           ],
           "url": "https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "http_206_nonempty_response",
+          "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {
@@ -2696,30 +2700,10 @@
           "also_found_on": [
             "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
           ],
-          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/tracks-v1a1/mono.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 2,
-          "approval_status": "PENDING_MANUAL_REVIEW",
-          "discovery_source": {
-            "countries": [
-              "Bangladesh",
-              "India"
-            ],
-            "repository": "saeidrahmanbd/BDIX-IPTV",
-            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-            "approval_status": "PENDING_MANUAL_REVIEW"
-          }
-        },
-        {
-          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
-          "also_found_on": [
-            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
-          ],
           "url": "https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
-          "priority": 3,
+          "priority": 2,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {
             "countries": [
@@ -2738,7 +2722,7 @@
       "source_names": [
         "Movie Bangla"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "name": "9X Jhakaas",
@@ -3372,10 +3356,30 @@
           "also_found_on": [
             "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
           ],
-          "url": "https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8",
+          "url": "https://mumt05.tangotv.in/87NeALx2BHOJPURICINEMA/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 5,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 6,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {
             "countries": [
@@ -3394,7 +3398,7 @@
       "source_names": [
         "Bhojpuri Cinema"
       ],
-      "source_count": 5
+      "source_count": 6
     },
     {
       "name": "Boogle Bollywood",
@@ -4522,26 +4526,6 @@
             "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
             "approval_status": "PENDING_MANUAL_REVIEW"
           }
-        },
-        {
-          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
-          "also_found_on": [
-            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
-          ],
-          "url": "https://mumbai-edge.smartplaytv.in/ddodiya/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 3,
-          "approval_status": "PENDING_MANUAL_REVIEW",
-          "discovery_source": {
-            "countries": [
-              "Bangladesh",
-              "India"
-            ],
-            "repository": "saeidrahmanbd/BDIX-IPTV",
-            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-            "approval_status": "PENDING_MANUAL_REVIEW"
-          }
         }
       ],
       "alternate_tvg_ids": [
@@ -4550,7 +4534,7 @@
       "source_names": [
         "DD Odia"
       ],
-      "source_count": 3
+      "source_count": 2
     },
     {
       "name": "DD Punjabi",
@@ -5237,42 +5221,6 @@
       ],
       "source_names": [
         "MTV India"
-      ],
-      "source_count": 1
-    },
-    {
-      "name": "One Paschima",
-      "tvg_name": "One Paschima",
-      "tvg_id": "OnePaschima.in@SD",
-      "logo": "",
-      "group": "Bangladesh Discovery Candidate",
-      "sources": [
-        {
-          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
-          "also_found_on": [
-            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
-          ],
-          "url": "https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW",
-          "discovery_source": {
-            "countries": [
-              "Bangladesh",
-              "India"
-            ],
-            "repository": "saeidrahmanbd/BDIX-IPTV",
-            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-            "approval_status": "PENDING_MANUAL_REVIEW"
-          }
-        }
-      ],
-      "alternate_tvg_ids": [
-        "OnePaschima.in@SD"
-      ],
-      "source_names": [
-        "One Paschima"
       ],
       "source_count": 1
     },

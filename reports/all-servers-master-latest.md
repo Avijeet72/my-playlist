@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-25T19:42:17.780472+00:00
-- Configured sources: 10
+- Generated UTC: 2026-12-25T19:51:21.381977+00:00
+- Configured sources: 17
 - Source entries: 245
 - Bangladesh/India discovery candidates loaded: 245
 - Unique URLs found: 231
 - URLs tested: 231
 - URLs over test cap: 0
-- Passed initial HTTP/HLS probe: 226
-- Failed: 5
+- Passed initial HTTP/HLS probe: 225
+- Failed: 6
 - Uncertain: 0
 - Skipped private/local: 0
-- Grouped channels: 113
-- Channels with multiple sources: 60
-- Sources retained in grouped output: 226
+- Grouped channels: 111
+- Channels with multiple sources: 61
+- Sources retained in grouped output: 225
 
 ## Per-server scan
 - **PlayON** (Active-PlayON.m3u): LOAD_FAILED; entries: 0
@@ -25,6 +25,13 @@
 - **Bulutindia** (Bulutindia-active.m3u): LOAD_FAILED; entries: 0
 - **AynaOTT** (AynaOTT-active.m3u): LOAD_FAILED; entries: 0
 - **Doubo Bangla** (Doubo-Bangla-active.m3u): LOAD_FAILED; entries: 0
+- **Doubo India** (Doubo-India-active.m3u): LOAD_FAILED; entries: 0
+- **Dearbulut India** (Dearbulut-India-active.m3u): LOAD_FAILED; entries: 0
+- **Dearbulut Bangladesh** (Dearbulut-Bangladesh-active.m3u): LOAD_FAILED; entries: 0
+- **DuckKota India** (DuckKota-India-active.m3u): LOAD_FAILED; entries: 0
+- **DuckKota Bangladesh** (DuckKota-Bangladesh-active.m3u): LOAD_FAILED; entries: 0
+- **Tunnabri BDIX** (Tunnabri-BDIX-active.m3u): LOAD_FAILED; entries: 0
+- **Mrgify Clean BDIX** (Mrgify-Clean-BDIX-active.m3u): LOAD_FAILED; entries: 0
 - **Temporary current playlist** (temporay.m3u): LOAD_FAILED; entries: 0
 - **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 245
 
