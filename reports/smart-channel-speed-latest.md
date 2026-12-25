@@ -1,13 +1,13 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-25T18:25:40.866745+00:00
+- Generated UTC: 2026-12-25T18:54:10.294646+00:00
 - Configured playlists: 9
 - Playlist entries: 383
 - Unique URLs found: 382
 - URLs tested: 382
-- Fully passed (3/3): 216
-- Partially passed: 29
-- Failed: 137
+- Fully passed (3/3): 215
+- Partially passed: 34
+- Failed: 133
 - Channels found: 381
 - Channels with multiple testable sources: 0
 
@@ -23,36 +23,36 @@
 - **Temporary current playlist** (temporay.m3u): LOAD_FAILED; entries 0
 
 ## Fastest measured sources (first 30)
-- **Wion** — AynaOTT: 100.0% success; median 31.0 ms; rank 1 for this channel.
-- **PBS Kids (720p)** — FreeHunter: 100.0% success; median 32.3 ms; rank 1 for this channel.
-- **PBS Kids Alaska (1080p)** — FreeHunter: 100.0% success; median 32.9 ms; rank 1 for this channel.
-- **MeTV Toons** — FreeHunter: 100.0% success; median 35.0 ms; rank 1 for this channel.
-- **Super Simple Songs (1080p)** — FreeHunter: 100.0% success; median 35.3 ms; rank 1 for this channel.
-- **Baby Shark TV (1080p)** — FreeHunter: 100.0% success; median 39.1 ms; rank 1 for this channel.
-- **PBS Kids Mountain (1080p)** — FreeHunter: 100.0% success; median 41.5 ms; rank 1 for this channel.
-- **Sky News Weather** — AynaOTT: 100.0% success; median 42.8 ms; rank 1 for this channel.
-- **PBS Kids Hawaii (720p)** — FreeHunter: 100.0% success; median 43.6 ms; rank 1 for this channel.
-- **Adventure Earth** — AynaOTT: 100.0% success; median 44.0 ms; rank 1 for this channel.
-- **Ninja Kidz TV (1080p)** — FreeHunter: 100.0% success; median 44.1 ms; rank 1 for this channel.
-- **BabyFirst (720p)** — FreeHunter: 100.0% success; median 48.3 ms; rank 1 for this channel.
-- **Weather SPY** — AynaOTT: 100.0% success; median 49.4 ms; rank 1 for this channel.
-- **DD Bangla** — AynaOTT: 100.0% success; median 51.5 ms; rank 1 for this channel.
-- **Cartoon Network (United States) [Not 24/7;Geo-blocked]** — FreeHunter: 100.0% success; median 54.0 ms; rank 1 for this channel.
-- **Cartoonito HD (720p)** — FreeHunter: 100.0% success; median 60.0 ms; rank 1 for this channel.
-- **Mr Bean Animated (1080p)** — FreeHunter: 100.0% success; median 60.6 ms; rank 1 for this channel.
-- **Enter 10 Bangla** — AynaOTT: 100.0% success; median 61.6 ms; rank 1 for this channel.
-- **TRT Diyanet Cocuk (720p)** — FreeHunter: 100.0% success; median 74.2 ms; rank 1 for this channel.
-- **FIFA+** — AynaOTT: 100.0% success; median 103.6 ms; rank 1 for this channel.
-- **Lego Channel (1080p)** — FreeHunter: 100.0% success; median 113.0 ms; rank 1 for this channel.
-- **DeParinti.ro (576p)** — FreeHunter: 100.0% success; median 114.0 ms; rank 1 for this channel.
-- **TG Junior (720p)** — FreeHunter: 100.0% success; median 114.7 ms; rank 1 for this channel.
-- **pocket.watch (1080p)** — FreeHunter: 100.0% success; median 115.5 ms; rank 1 for this channel.
-- **HappyKids (1080p)** — FreeHunter: 100.0% success; median 121.7 ms; rank 1 for this channel.
-- **Kartoon Channel! (1080p)** — FreeHunter: 100.0% success; median 148.2 ms; rank 1 for this channel.
-- **Ryan and Friends (1080p)** — FreeHunter: 100.0% success; median 152.4 ms; rank 1 for this channel.
-- **TVOKids (720p)** — FreeHunter: 100.0% success; median 156.2 ms; rank 1 for this channel.
-- **OAN** — AynaOTT: 100.0% success; median 158.3 ms; rank 1 for this channel.
-- **Teletubbies (720p)** — FreeHunter: 100.0% success; median 173.5 ms; rank 1 for this channel.
+- **Wion** — AynaOTT: 100.0% success; median 55.0 ms; rank 1 for this channel.
+- **DD Bangla** — AynaOTT: 100.0% success; median 57.1 ms; rank 1 for this channel.
+- **Kidoodle.TV (1080p)** — FreeHunter: 100.0% success; median 57.3 ms; rank 1 for this channel.
+- **Program Promo** — FreeHunter: 100.0% success; median 60.0 ms; rank 1 for this channel.
+- **Cartoon Network Latin America Brazil (720p) [Geo-blocked]** — FreeHunter: 100.0% success; median 60.9 ms; rank 1 for this channel.
+- **Disney Channel Latin America (1080p)** — FreeHunter: 100.0% success; median 64.3 ms; rank 1 for this channel.
+- **Discovery Kids Latin America Brazil (720p) [Geo-blocked]** — FreeHunter: 100.0% success; median 65.6 ms; rank 1 for this channel.
+- **PBS Kids Mountain (1080p)** — FreeHunter: 100.0% success; median 79.4 ms; rank 1 for this channel.
+- **PBS Kids Alaska (1080p)** — FreeHunter: 100.0% success; median 79.8 ms; rank 1 for this channel.
+- **MeTV Toons** — FreeHunter: 100.0% success; median 80.5 ms; rank 1 for this channel.
+- **BabyFirst (720p)** — FreeHunter: 100.0% success; median 82.1 ms; rank 1 for this channel.
+- **Baby Shark TV (1080p)** — FreeHunter: 100.0% success; median 82.2 ms; rank 1 for this channel.
+- **PBS Kids (720p)** — FreeHunter: 100.0% success; median 82.4 ms; rank 1 for this channel.
+- **PBS Kids Pacific (1080p)** — FreeHunter: 100.0% success; median 84.8 ms; rank 1 for this channel.
+- **Knowledge Network (720p) [Geo-blocked]** — FreeHunter: 100.0% success; median 85.4 ms; rank 1 for this channel.
+- **PBS Kids Hawaii (720p)** — FreeHunter: 100.0% success; median 85.8 ms; rank 1 for this channel.
+- **Adventure Earth** — AynaOTT: 100.0% success; median 86.7 ms; rank 1 for this channel.
+- **FIFA+** — AynaOTT: 100.0% success; median 89.9 ms; rank 1 for this channel.
+- **Mr Bean Animated (1080p)** — FreeHunter: 100.0% success; median 91.6 ms; rank 1 for this channel.
+- **Ninja Kidz TV (1080p)** — FreeHunter: 100.0% success; median 92.0 ms; rank 1 for this channel.
+- **Super Simple Songs (1080p)** — FreeHunter: 100.0% success; median 92.1 ms; rank 1 for this channel.
+- **Boing (Italy) HD (1080p)** — FreeHunter: 100.0% success; median 95.8 ms; rank 1 for this channel.
+- **Weather SPY** — AynaOTT: 100.0% success; median 95.8 ms; rank 1 for this channel.
+- **Mr Bean Live Action (1080p)** — FreeHunter: 100.0% success; median 98.9 ms; rank 1 for this channel.
+- **Boomerang (Thailand)** — FreeHunter: 100.0% success; median 105.5 ms; rank 1 for this channel.
+- **DeParinti.ro (576p)** — FreeHunter: 100.0% success; median 105.5 ms; rank 1 for this channel.
+- **Sky News Weather** — AynaOTT: 100.0% success; median 112.0 ms; rank 1 for this channel.
+- **Cartoon Network (United States) [Not 24/7;Geo-blocked]** — FreeHunter: 100.0% success; median 114.0 ms; rank 1 for this channel.
+- **Disney Channel (United States) (720p)** — FreeHunter: 100.0% success; median 116.9 ms; rank 1 for this channel.
+- **Cartoonito HD (720p)** — FreeHunter: 100.0% success; median 120.9 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
