@@ -1,27 +1,27 @@
 {
-  "generated_at_utc": "2026-12-25T19:44:37.929887+00:00",
-  "channel_count": 1007,
-  "candidate_channel_count": 1014,
+  "generated_at_utc": "2026-12-25T19:55:36.652283+00:00",
+  "channel_count": 1082,
+  "candidate_channel_count": 1088,
   "channels_in_temporay_order": 997,
-  "channels_without_kept_sources": 7,
-  "tested_urls": 1108,
-  "kept_urls": 1092,
-  "channels_with_three_sources": 5,
-  "channels_with_fewer_than_three_sources": 1002,
+  "channels_without_kept_sources": 6,
+  "tested_urls": 1277,
+  "kept_urls": 1241,
+  "channels_with_three_sources": 28,
+  "channels_with_fewer_than_three_sources": 1054,
   "output_tier_counts": {
-    "STRONG": 911,
-    "MEDIUM": 58,
-    "WEAK": 10,
-    "UNCERTAIN": 113
+    "STRONG": 1066,
+    "MEDIUM": 63,
+    "WEAK": 5,
+    "UNCERTAIN": 107
   },
   "tested_tier_counts": {
-    "STRONG": 914,
-    "MEDIUM": 59,
-    "WEAK": 10,
-    "UNCERTAIN": 115,
-    "DEAD": 10
+    "STRONG": 1093,
+    "MEDIUM": 64,
+    "WEAK": 5,
+    "UNCERTAIN": 108,
+    "DEAD": 7
   },
-  "dead_removed": 10,
+  "dead_removed": 7,
   "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
   "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
   "temporary_playlist_sources_included": true,
@@ -34,7 +34,7 @@
     },
     "Channel i": {
       "url": "https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8",
-      "tier": "STRONG",
+      "tier": "MEDIUM",
       "selected_as_primary": true
     },
     "Maasranga": {
