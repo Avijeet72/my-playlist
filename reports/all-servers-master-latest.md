@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-25T20:13:52.561471+00:00
+- Generated UTC: 2026-12-25T20:17:11.870712+00:00
 - Configured sources: 17
-- Source entries: 245
-- Bangladesh/India discovery candidates loaded: 245
-- Unique URLs found: 231
-- URLs tested: 231
+- Source entries: 251
+- Bangladesh/India discovery candidates loaded: 251
+- Unique URLs found: 235
+- URLs tested: 235
 - URLs over test cap: 0
-- Passed initial HTTP/HLS probe: 224
-- Failed: 3
-- Uncertain: 4
+- Passed initial HTTP/HLS probe: 233
+- Failed: 2
+- Uncertain: 0
 - Skipped private/local: 0
-- Grouped channels: 112
-- Channels with multiple sources: 60
-- Sources retained in grouped output: 224
+- Grouped channels: 117
+- Channels with multiple sources: 59
+- Sources retained in grouped output: 233
 
 ## Per-server scan
 - **PlayON** (Active-PlayON.m3u): LOAD_FAILED; entries: 0
@@ -33,7 +33,7 @@
 - **Tunnabri BDIX** (Tunnabri-BDIX-active.m3u): LOAD_FAILED; entries: 0
 - **Mrgify Clean BDIX** (Mrgify-Clean-BDIX-active.m3u): LOAD_FAILED; entries: 0
 - **Temporary current playlist** (temporay.m3u): LOAD_FAILED; entries: 0
-- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 245
+- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 251
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
