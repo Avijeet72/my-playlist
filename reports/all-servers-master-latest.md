@@ -1,30 +1,31 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-24T23:20:41.774847+00:00
+- Generated UTC: 2026-12-25T03:00:08.080291+00:00
 - Configured sources: 9
-- Source entries: 5593
-- Bangladesh/India discovery candidates loaded: 0
-- Unique URLs found: 2535
-- URLs tested: 2535
+- Source entries: 5624
+- Bangladesh/India discovery candidates loaded: 30
+- Unique URLs found: 2558
+- URLs tested: 2558
 - URLs over test cap: 0
-- Passed initial HTTP/HLS probe: 2145
-- Failed: 159
-- Uncertain: 231
+- Passed initial HTTP/HLS probe: 2160
+- Failed: 172
+- Uncertain: 226
 - Skipped private/local: 0
-- Grouped channels: 2014
-- Channels with multiple sources: 115
-- Sources retained in grouped output: 2145
+- Grouped channels: 2013
+- Channels with multiple sources: 124
+- Sources retained in grouped output: 2160
 
 ## Per-server scan
-- **PlayON** (Active-PlayON.m3u): LOADED; entries: 701
-- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 576
-- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 743
-- **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 498
-- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 139
-- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 909
-- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 704
-- **AynaOTT** (AynaOTT-active.m3u): LOADED; entries: 134
-- **Temporary current playlist** (temporay.m3u): LOADED; entries: 1189
+- **PlayON** (Active-PlayON.m3u): LOADED; entries: 700
+- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 581
+- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 744
+- **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 500
+- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 141
+- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 907
+- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 703
+- **AynaOTT** (AynaOTT-active.m3u): LOADED; entries: 130
+- **Temporary current playlist** (temporay.m3u): LOADED; entries: 1188
+- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 30
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
