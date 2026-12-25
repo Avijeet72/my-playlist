@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-25T19:25:22.613178+00:00",
+  "checked_at_utc": "2026-12-25T21:24:29.375590+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 740,
-  "unavailable": 61,
+  "active": 744,
+  "unavailable": 57,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -38,6 +38,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Ananda Barta",
+      "reason": "http_404"
+    },
+    {
       "channel": "RCTV Sangbad",
       "reason": "http_404"
     },
@@ -54,27 +58,11 @@
       "reason": "http_400"
     },
     {
-      "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
     {
-      "channel": "Dunya News",
-      "reason": "http_404"
-    },
-    {
       "channel": "Star Movies Select",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
       "reason": "http_403"
     },
     {
@@ -92,10 +80,6 @@
     {
       "channel": "Animal Planet",
       "reason": "http_404"
-    },
-    {
-      "channel": "Discovery World Brazil",
-      "reason": "http_403"
     },
     {
       "channel": "Amazing Discoveries TV",
@@ -158,10 +142,6 @@
       "reason": "http_302"
     },
     {
-      "channel": "Albania Music",
-      "reason": "http_404"
-    },
-    {
       "channel": "Rouge TV",
       "reason": "http_302"
     },
@@ -216,6 +196,10 @@
     {
       "channel": "Arabica TV",
       "reason": "http_500"
+    },
+    {
+      "channel": "AFN TV",
+      "reason": "http_404"
     },
     {
       "channel": "Finest TV",

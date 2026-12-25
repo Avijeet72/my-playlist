@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-25T19:30:13.464072+00:00",
+  "checked_at_utc": "2026-12-25T21:29:55.974368+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 906,
-  "unavailable": 145,
+  "active": 908,
+  "unavailable": 143,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -106,6 +106,14 @@
       "reason": "http_403"
     },
     {
+      "channel": "KTV Bangla",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Ananda Barta",
+      "reason": "http_404"
+    },
+    {
       "channel": "Sky News",
       "reason": "http_403"
     },
@@ -124,10 +132,6 @@
     {
       "channel": "CGTN",
       "reason": "http_403"
-    },
-    {
-      "channel": "ticker News",
-      "reason": "http_404"
     },
     {
       "channel": "CP 24",
@@ -174,11 +178,7 @@
       "reason": "http_403"
     },
     {
-      "channel": "TNP News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Manoranjan Grand",
+      "channel": "Tunes 6",
       "reason": "http_404"
     },
     {
@@ -188,10 +188,6 @@
     {
       "channel": "SEE TV",
       "reason": "URLError"
-    },
-    {
-      "channel": "Dunya News",
-      "reason": "http_404"
     },
     {
       "channel": "GNN",
@@ -215,14 +211,6 @@
     },
     {
       "channel": "Star Movies Select",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
       "reason": "http_403"
     },
     {
@@ -278,16 +266,16 @@
       "reason": "http_403"
     },
     {
-      "channel": "Discovery World Brazil",
-      "reason": "http_403"
-    },
-    {
       "channel": "Sony BBC Earth HD",
       "reason": "http_403"
     },
     {
       "channel": "Investigation Discovery HD",
       "reason": "http_403"
+    },
+    {
+      "channel": "PBS America",
+      "reason": "http_404"
     },
     {
       "channel": "Amazing Discoveries TV",
@@ -304,10 +292,6 @@
     {
       "channel": "Music Information Channel",
       "reason": "http_404"
-    },
-    {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
     },
     {
       "channel": "XITE",
@@ -332,6 +316,10 @@
     {
       "channel": "Mi Musica Popular",
       "reason": "URLError"
+    },
+    {
+      "channel": "Metaleitor TV",
+      "reason": "http_403"
     },
     {
       "channel": "Mi Musica Romantica",
@@ -408,6 +396,18 @@
     {
       "channel": "Trace Vanilla Islands",
       "reason": "http_403"
+    },
+    {
+      "channel": "TVM 3",
+      "reason": "http_302"
+    },
+    {
+      "channel": "TVM3",
+      "reason": "http_302"
+    },
+    {
+      "channel": "ZICO TV",
+      "reason": "http_404"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "name": "Doubo India",
+  "checked_at_utc": "2026-12-25T21:40:26.323191+00:00",
+  "source": "https://iptv-org.github.io/iptv/countries/in.m3u",
+  "output": "Doubo-India-active.m3u",
+  "unverified_output": "Doubo-India-Unverified.m3u",
+  "total_checked": 827,
+  "active": 726,
+  "unverified": 63,
+  "dead_removed": 38,
+  "tier_counts": {
+    "STRONG": 701,
+    "MEDIUM": 25,
+    "WEAK": 7,
+    "UNCERTAIN": 56,
+    "DEAD": 38
+  },
+  "workers": 20,
+  "timeout_seconds_per_request": 6,
+  "probe_attempts_per_source": 3,
+  "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+  "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+  "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+  "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+}

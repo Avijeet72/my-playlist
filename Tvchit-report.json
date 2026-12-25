@@ -1,14 +1,18 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-25T19:22:02.937251+00:00",
+  "checked_at_utc": "2026-12-25T21:22:51.146997+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 577,
-  "unavailable": 17,
+  "active": 579,
+  "unavailable": 15,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "Ananda Barta (720p)",
+      "reason": "http_404"
+    },
     {
       "channel": "KTV Bangla (720p)",
       "reason": "http_404"
@@ -19,7 +23,7 @@
     },
     {
       "channel": "Oli TV (1080p)",
-      "reason": "http_403"
+      "reason": "http_404"
     },
     {
       "channel": "Steelbird Music (720p) [Not 24/7]",
@@ -38,23 +42,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Sony KAL Hindi (1080p)",
-      "reason": "http_416"
-    },
-    {
       "channel": "NAN TV",
       "reason": "http_404"
-    },
-    {
-      "channel": "OM TV (576p)",
-      "reason": "http_403"
     },
     {
       "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Hosanna TV Hindi",
+      "channel": "BRK News (720p)",
       "reason": "http_404"
     },
     {
@@ -71,10 +67,6 @@
     },
     {
       "channel": "KBP Times (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Rupasi Bangla (720p)",
       "reason": "http_404"
     }
   ]

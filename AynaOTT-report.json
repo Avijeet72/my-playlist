@@ -1,11 +1,11 @@
 {
   "name": "AynaOTT",
-  "checked_at_utc": "2026-12-25T19:36:31.310145+00:00",
+  "checked_at_utc": "2026-12-25T21:35:45.383528+00:00",
   "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/main/aynaott.m3u",
   "output": "AynaOTT-active.m3u",
   "total": 235,
-  "active": 124,
-  "unavailable": 111,
+  "active": 127,
+  "unavailable": 108,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -42,6 +42,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Independent TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Millennium TV",
       "reason": "http_404"
     },
@@ -66,15 +70,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Aljazeera News",
-      "reason": "http_404"
-    },
-    {
       "channel": "ANB News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bharat Samachar",
       "reason": "http_404"
     },
     {
@@ -98,11 +94,11 @@
       "reason": "http_403"
     },
     {
-      "channel": "News India 24x7",
+      "channel": "News 1 India",
       "reason": "http_404"
     },
     {
-      "channel": "Republic TV Bharat",
+      "channel": "News India 24x7",
       "reason": "http_404"
     },
     {
@@ -206,10 +202,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Network 10",
-      "reason": "http_404"
-    },
-    {
       "channel": "News Time Bangla",
       "reason": "http_404"
     },
@@ -219,10 +211,6 @@
     },
     {
       "channel": "Republic Bangla",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sangeet Bangla",
       "reason": "http_404"
     },
     {
@@ -243,6 +231,10 @@
     },
     {
       "channel": "9x Jhakaas",
+      "reason": "http_404"
+    },
+    {
+      "channel": "9X Tashan",
       "reason": "http_404"
     },
     {
@@ -282,10 +274,6 @@
       "reason": "URLError"
     },
     {
-      "channel": "Goldmines Bollywood",
-      "reason": "http_404"
-    },
-    {
       "channel": "Hi Dost",
       "reason": "http_404"
     },
@@ -311,10 +299,6 @@
     },
     {
       "channel": "Rplus Gold",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Shemaroo TV",
       "reason": "http_404"
     },
     {
@@ -408,6 +392,22 @@
     {
       "channel": "Kids TV",
       "reason": "http_503"
+    },
+    {
+      "channel": "SKY CINEMA ANIMATION",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Teen Nick",
+      "reason": "http_403"
+    },
+    {
+      "channel": "TVC Arabic Kids",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Channel Win",
+      "reason": "http_404"
     }
   ]
 }

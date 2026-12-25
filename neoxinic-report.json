@@ -1,17 +1,17 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-25T19:26:48.146210+00:00",
+  "checked_at_utc": "2026-12-25T21:25:58.219921+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 496,
-  "unavailable": 18,
+  "active": 492,
+  "unavailable": 22,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
       "channel": "Oli TV",
-      "reason": "http_403"
+      "reason": "http_404"
     },
     {
       "channel": "9 Plus News",
@@ -34,15 +34,23 @@
       "reason": "http_502"
     },
     {
+      "channel": "Ananda Barta",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Argus News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Asian News",
+      "reason": "http_404"
+    },
+    {
       "channel": "B4U Bhojpuri",
       "reason": "http_404"
     },
     {
       "channel": "Bharat AtoZ",
-      "reason": "http_404"
-    },
-    {
-      "channel": "IN 24 News",
       "reason": "http_404"
     },
     {
@@ -59,10 +67,18 @@
     },
     {
       "channel": "MediBizTV",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "Pratham Khabar 24x7",
       "reason": "http_404"
     },
     {
-      "channel": "News Leader",
+      "channel": "Sach Bedhadak",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sadvidya TV",
       "reason": "http_404"
     },
     {
@@ -74,11 +90,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Vande Bharat News",
+      "channel": "Zainabia Channel",
       "reason": "http_404"
     },
     {
-      "channel": "Zainabia Channel",
+      "channel": "Zingabad",
       "reason": "http_404"
     }
   ]
