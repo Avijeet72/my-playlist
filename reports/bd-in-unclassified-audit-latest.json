@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-25T05:43:25.459324+00:00",
-  "unclassified_entry_count": 3227,
-  "unique_normalized_names": 1750,
+  "generated_at_utc": "2026-12-25T10:22:57.146287+00:00",
+  "unclassified_entry_count": 3226,
+  "unique_normalized_names": 1747,
   "review_candidates_with_country_clues": 355,
   "country_assignment_policy": "Review hints only. No country is assigned from group-title or hostname clues.",
   "review_candidates": [
@@ -6204,26 +6204,6 @@
       ]
     },
     {
-      "name": "Hosanna TV Hindi",
-      "entry_count": 1,
-      "groups": {
-        "Religious": 1
-      },
-      "servers": [
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "HosannaTV.in@Hindi"
-      ],
-      "languages": [],
-      "hosts": [
-        "ktismaservers.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
       "name": "India News Gujarati (576p)",
       "entry_count": 1,
       "groups": {
@@ -6742,6 +6722,26 @@
       ],
       "hosts": [
         "samitaorigin.tangotv.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "MKN Marathi (576p)",
+      "entry_count": 1,
+      "groups": {
+        "News": 1
+      },
+      "servers": [
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "MKNMarathi.in@SD"
+      ],
+      "languages": [],
+      "hosts": [
+        "mumt04.tangotv.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -8127,6 +8127,30 @@
       "review_hints": []
     },
     {
+      "name": "Channel 52",
+      "entry_count": 5,
+      "groups": {
+        "Bangla": 5
+      },
+      "servers": [
+        "AynaOTT",
+        "Bypass 3",
+        "PlayON",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019f9d1e-903a-70f7-b217-aabdbdc97163",
+        "Channel52"
+      ],
+      "languages": [],
+      "hosts": [
+        "str24.l9574.com",
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "COURT TV",
       "entry_count": 5,
       "groups": {
@@ -8584,29 +8608,6 @@
         "brat-samsung-us.amagi.tv",
         "d14l10e3k15i6k.cloudfront.net",
         "streams2.sofast.tv"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Channel 52",
-      "entry_count": 4,
-      "groups": {
-        "Bangla": 4
-      },
-      "servers": [
-        "AynaOTT",
-        "Bypass 3",
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019f9d1e-903a-70f7-b217-aabdbdc97163",
-        "Channel52"
-      ],
-      "languages": [],
-      "hosts": [
-        "str24.l9574.com",
-        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -9254,30 +9255,6 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
-    },
-    {
-      "name": "NFL Network",
-      "entry_count": 4,
-      "groups": {
-        "News": 3,
-        "Sports": 1
-      },
-      "servers": [
-        "AynaOTT",
-        "PlayON",
-        "Rokonip",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-39ef-748a-9af9-aa3d3f488760",
-        "NFLNetwork.us"
-      ],
-      "languages": [],
-      "hosts": [
-        "ac-009.live.p7s1video.net",
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
     },
     {
       "name": "PTC Music (720p)",
@@ -10488,6 +10465,26 @@
       "review_hints": []
     },
     {
+      "name": "EPIX TV",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bbb-7b94-89d6-5aaa3a3706aa"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "ETV Cinema HD (1080p)",
       "entry_count": 3,
       "groups": {
@@ -10822,6 +10819,46 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
+    },
+    {
+      "name": "HGTV",
+      "entry_count": 3,
+      "groups": {
+        "English": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3bbd-7236-a103-7ffd2858e328"
+      ],
+      "languages": [],
+      "hosts": [
+        "tvsen3.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Hindi Movie Classic 24",
+      "entry_count": 3,
+      "groups": {
+        "Hindi": 3
+      },
+      "servers": [
+        "AynaOTT",
+        "PlayON",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3b6b-7874-988b-5d148182b02d"
+      ],
+      "languages": [],
+      "hosts": [
+        "vods2.aynaott.com"
+      ],
+      "review_hints": []
     },
     {
       "name": "HISTORY TV",
@@ -11581,6 +11618,29 @@
       "review_hints": []
     },
     {
+      "name": "NFL Network",
+      "entry_count": 3,
+      "groups": {
+        "Sports": 1,
+        "News": 2
+      },
+      "servers": [
+        "AynaOTT",
+        "Rokonip",
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-39ef-748a-9af9-aa3d3f488760",
+        "NFLNetwork.us"
+      ],
+      "languages": [],
+      "hosts": [
+        "ac-009.live.p7s1video.net",
+        "tvsen6.aynaott.com"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "NTV Europe",
       "entry_count": 3,
       "groups": {
@@ -12060,6 +12120,31 @@
       "hosts": [
         "d26idhjf0y1p2g.cloudfront.net",
         "d2lk5u59tns74c.cloudfront.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Shemaroo TV (720p)",
+      "entry_count": 3,
+      "groups": {
+        "Entertainment": 2,
+        "Hindi": 1
+      },
+      "servers": [
+        "AynaOTT",
+        "Temporary current playlist",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "019de785-3b4e-7660-b080-94ffb2a86b05",
+        "ShemarooTV.in@SD"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "hosts": [
+        "airtelapp.shemaroo.com",
+        "tvsen3.aynaott.com"
       ],
       "review_hints": []
     },
@@ -19343,25 +19428,6 @@
       "review_hints": []
     },
     {
-      "name": "EPIX TV",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "PlayON",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bbb-7b94-89d6-5aaa3a3706aa"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Escape TV",
       "entry_count": 2,
       "groups": {
@@ -20071,6 +20137,27 @@
       "languages": [],
       "hosts": [
         "a-cdn.klowdtv.com"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Gangaur TV (1080p)",
+      "entry_count": 2,
+      "groups": {
+        "Entertainment": 2
+      },
+      "servers": [
+        "Temporary current playlist",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "GangaurTV.in@SD"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "hosts": [
+        "pbgangaur.wiseplayout.com"
       ],
       "review_hints": []
     },
@@ -20825,25 +20912,6 @@
       "review_hints": []
     },
     {
-      "name": "HGTV",
-      "entry_count": 2,
-      "groups": {
-        "English": 2
-      },
-      "servers": [
-        "AynaOTT",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3bbd-7236-a103-7ffd2858e328"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Hi Dost! (720p)",
       "entry_count": 2,
       "groups": {
@@ -20971,25 +21039,6 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
-    },
-    {
-      "name": "Hindi Movie Classic 24",
-      "entry_count": 2,
-      "groups": {
-        "Hindi": 2
-      },
-      "servers": [
-        "AynaOTT",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3b6b-7874-988b-5d148182b02d"
-      ],
-      "languages": [],
-      "hosts": [
-        "vods2.aynaott.com"
-      ],
-      "review_hints": []
     },
     {
       "name": "History",
@@ -22430,27 +22479,6 @@
       "review_hints": []
     },
     {
-      "name": "KBP Times (1080p)",
-      "entry_count": 2,
-      "groups": {
-        "News": 2
-      },
-      "servers": [
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "KBPTimes.in@SD"
-      ],
-      "languages": [
-        "Hindi"
-      ],
-      "hosts": [
-        "kbpnews.cloud"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "KC2",
       "entry_count": 2,
       "groups": {
@@ -22578,25 +22606,6 @@
       "review_hints": []
     },
     {
-      "name": "Kids TV",
-      "entry_count": 2,
-      "groups": {
-        "Kids": 2
-      },
-      "servers": [
-        "AynaOTT",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3a32-7736-87ef-a8588bdc159f"
-      ],
-      "languages": [],
-      "hosts": [
-        "origin5.mediacdn.ru"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Kiss Kiss Italia TV",
       "entry_count": 2,
       "groups": {
@@ -22698,25 +22707,6 @@
       "review_hints": []
     },
     {
-      "name": "Kronehit",
-      "entry_count": 2,
-      "groups": {
-        "Music": 2
-      },
-      "servers": [
-        "Bypass 3",
-        "Rokonip"
-      ],
-      "tvg_ids": [
-        "KronehitHD"
-      ],
-      "languages": [],
-      "hosts": [
-        "bitcdn-kronehit.bitmovin.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "KTN News",
       "entry_count": 2,
       "groups": {
@@ -22751,6 +22741,25 @@
       "languages": [],
       "hosts": [
         "streams2.sofast.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Latin Zone TV",
+      "entry_count": 2,
+      "groups": {
+        "Music": 2
+      },
+      "servers": [
+        "Bypass 3",
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "LatinZone.us@SD"
+      ],
+      "languages": [],
+      "hosts": [
+        "cdn.streamingcpanel.com"
       ],
       "review_hints": []
     },
@@ -23412,30 +23421,6 @@
       ]
     },
     {
-      "name": "Manoranjan TV",
-      "entry_count": 2,
-      "groups": {
-        "Hindi": 1,
-        "Entertainment": 1
-      },
-      "servers": [
-        "AynaOTT",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "019de785-3b7b-7f49-8f57-6c8fdcb2ee40",
-        "ManoranjanTV.in@SD"
-      ],
-      "languages": [
-        "Hindi"
-      ],
-      "hosts": [
-        "cdn.pishow.tv",
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Mantavya News (576p)",
       "entry_count": 2,
       "groups": {
@@ -23756,6 +23741,25 @@
       ],
       "hosts": [
         "5dd3981940faa.streamlock.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Metaleitor TV",
+      "entry_count": 2,
+      "groups": {
+        "Music": 2
+      },
+      "servers": [
+        "Bypass 3",
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "MetaleitorTV.us@SD"
+      ],
+      "languages": [],
+      "hosts": [
+        "vs20.live.opencaster.com"
       ],
       "review_hints": []
     },
@@ -24460,27 +24464,6 @@
       ],
       "hosts": [
         "cdn.pishow.tv"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "NAN TV",
-      "entry_count": 2,
-      "groups": {
-        "News": 2
-      },
-      "servers": [
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "NANTV.bd@SD"
-      ],
-      "languages": [
-        "Bengali"
-      ],
-      "hosts": [
-        "app.ncare.live"
       ],
       "review_hints": []
     },
@@ -28907,27 +28890,6 @@
       "review_hints": []
     },
     {
-      "name": "Shemaroo TV (720p)",
-      "entry_count": 2,
-      "groups": {
-        "Entertainment": 2
-      },
-      "servers": [
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "ShemarooTV.in@SD"
-      ],
-      "languages": [
-        "Hindi"
-      ],
-      "hosts": [
-        "airtelapp.shemaroo.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Shemaroo Umang (720p)",
       "entry_count": 2,
       "groups": {
@@ -33171,24 +33133,6 @@
       "review_hints": []
     },
     {
-      "name": "Aljazeera News",
-      "entry_count": 1,
-      "groups": {
-        "News": 1
-      },
-      "servers": [
-        "AynaOTT"
-      ],
-      "tvg_ids": [
-        "019de785-3b82-7f2d-a547-3c57eaa3dc10"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen5.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "American Crimes",
       "entry_count": 1,
       "groups": {
@@ -33697,22 +33641,6 @@
       "review_hints": []
     },
     {
-      "name": "Balapan International (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "Kids": 1
-      },
-      "servers": [
-        "FreeHunter"
-      ],
-      "tvg_ids": [],
-      "languages": [],
-      "hosts": [
-        "live-3.otcnet.ru"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Bangla Jago (720p)",
       "entry_count": 1,
       "groups": {
@@ -33733,6 +33661,24 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
+    },
+    {
+      "name": "Bangla+ HD",
+      "entry_count": 1,
+      "groups": {
+        "Bangla": 1
+      },
+      "servers": [
+        "Bypass 3"
+      ],
+      "tvg_ids": [
+        "BanglaPlusHD"
+      ],
+      "languages": [],
+      "hosts": [
+        "live-stream.utkalbongo.com"
+      ],
+      "review_hints": []
     },
     {
       "name": "BBC Earth US",
@@ -35027,24 +34973,6 @@
       "review_hints": []
     },
     {
-      "name": "Dangal",
-      "entry_count": 1,
-      "groups": {
-        "Hindi": 1
-      },
-      "servers": [
-        "AynaOTT"
-      ],
-      "tvg_ids": [
-        "019de785-3a5f-738e-b2e2-f6110c5e8c09"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen3.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Dateline 24/7",
       "entry_count": 1,
       "groups": {
@@ -35245,24 +35173,6 @@
       ],
       "hosts": [
         "cable91tataplay.akamaized.net"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Dhinchaak",
-      "entry_count": 1,
-      "groups": {
-        "Hindi": 1
-      },
-      "servers": [
-        "AynaOTT"
-      ],
-      "tvg_ids": [
-        "019de785-3b69-786a-a331-847da93e5d3d"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -36267,20 +36177,18 @@
       "review_hints": []
     },
     {
-      "name": "Gangaur TV (1080p)",
+      "name": "Gangaur",
       "entry_count": 1,
       "groups": {
-        "Entertainment": 1
+        "India": 1
       },
       "servers": [
-        "Temporary current playlist"
+        "Bypass 3"
       ],
       "tvg_ids": [
-        "GangaurTV.in@SD"
+        "gangaur"
       ],
-      "languages": [
-        "Hindi"
-      ],
+      "languages": [],
       "hosts": [
         "pbgangaur.wiseplayout.com"
       ],
@@ -36379,24 +36287,6 @@
       "languages": [],
       "hosts": [
         "tvsen3.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Goldmines Bollywood",
-      "entry_count": 1,
-      "groups": {
-        "Hindi": 1
-      },
-      "servers": [
-        "AynaOTT"
-      ],
-      "tvg_ids": [
-        "019efa45-e724-7ca0-90fd-8a837b01220c"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
       ],
       "review_hints": []
     },
@@ -36871,26 +36761,6 @@
         "asia.mslivestream.net"
       ],
       "review_hints": []
-    },
-    {
-      "name": "Hosanna TV Hindi",
-      "entry_count": 1,
-      "groups": {
-        "Religious": 1
-      },
-      "servers": [
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "HosannaTV.in@Hindi"
-      ],
-      "languages": [],
-      "hosts": [
-        "ktismaservers.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
     },
     {
       "name": "HSTV (720p)",
@@ -37385,6 +37255,26 @@
       ]
     },
     {
+      "name": "KBP Times (1080p)",
+      "entry_count": 1,
+      "groups": {
+        "News": 1
+      },
+      "servers": [
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "KBPTimes.in@SD"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "hosts": [
+        "kbpnews.cloud"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "KCL TV (720p)",
       "entry_count": 1,
       "groups": {
@@ -37465,6 +37355,24 @@
       "review_hints": []
     },
     {
+      "name": "Kids TV",
+      "entry_count": 1,
+      "groups": {
+        "Kids": 1
+      },
+      "servers": [
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "019de785-3a32-7736-87ef-a8588bdc159f"
+      ],
+      "languages": [],
+      "hosts": [
+        "origin5.mediacdn.ru"
+      ],
+      "review_hints": []
+    },
+    {
       "name": "KidsFlix (1080p) [Not 24/7]",
       "entry_count": 1,
       "groups": {
@@ -37541,6 +37449,24 @@
       "languages": [],
       "hosts": [
         "5d658d7e9f562.streamlock.net"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Kronehit",
+      "entry_count": 1,
+      "groups": {
+        "Music": 1
+      },
+      "servers": [
+        "Rokonip"
+      ],
+      "tvg_ids": [
+        "KronehitHD"
+      ],
+      "languages": [],
+      "hosts": [
+        "bitcdn-kronehit.bitmovin.com"
       ],
       "review_hints": []
     },
@@ -37633,24 +37559,6 @@
       ],
       "hosts": [
         "yuppnimrestreammum.akamaized.net"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Latin Zone TV",
-      "entry_count": 1,
-      "groups": {
-        "Music": 1
-      },
-      "servers": [
-        "Bypass 3"
-      ],
-      "tvg_ids": [
-        "LatinZone.us@SD"
-      ],
-      "languages": [],
-      "hosts": [
-        "cdn.streamingcpanel.com"
       ],
       "review_hints": []
     },
@@ -37929,6 +37837,26 @@
       "languages": [],
       "hosts": [
         "103.175.73.12"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Manoranjan TV (720p)",
+      "entry_count": 1,
+      "groups": {
+        "Entertainment": 1
+      },
+      "servers": [
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "ManoranjanTV.in@SD"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "hosts": [
+        "cdn.pishow.tv"
       ],
       "review_hints": []
     },
@@ -38261,6 +38189,26 @@
       "review_hints": []
     },
     {
+      "name": "MKN Marathi (576p)",
+      "entry_count": 1,
+      "groups": {
+        "News": 1
+      },
+      "servers": [
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "MKNMarathi.in@SD"
+      ],
+      "languages": [],
+      "hosts": [
+        "mumt04.tangotv.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
       "name": "MMA TV",
       "entry_count": 1,
       "groups": {
@@ -38575,6 +38523,26 @@
       "languages": [],
       "hosts": [
         "namdhari.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "NAN TV",
+      "entry_count": 1,
+      "groups": {
+        "News": 1
+      },
+      "servers": [
+        "Temporary current playlist"
+      ],
+      "tvg_ids": [
+        "NANTV.bd@SD"
+      ],
+      "languages": [
+        "Bengali"
+      ],
+      "hosts": [
+        "app.ncare.live"
       ],
       "review_hints": []
     },
@@ -40447,24 +40415,6 @@
       "review_hints": []
     },
     {
-      "name": "Republic TV Bharat",
-      "entry_count": 1,
-      "groups": {
-        "News": 1
-      },
-      "servers": [
-        "AynaOTT"
-      ],
-      "tvg_ids": [
-        "019de785-3a3c-71e5-8c69-161f0f895a02"
-      ],
-      "languages": [],
-      "hosts": [
-        "tvsen6.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Retro Music TV",
       "entry_count": 1,
       "groups": {
@@ -40645,24 +40595,6 @@
       "review_hints": [
         "stream hostname uses .in domain"
       ]
-    },
-    {
-      "name": "SCTV11",
-      "entry_count": 1,
-      "groups": {
-        "Music": 1
-      },
-      "servers": [
-        "Bypass 3"
-      ],
-      "tvg_ids": [
-        "SCTV11.us"
-      ],
-      "languages": [],
-      "hosts": [
-        "vtvgolive-sctvdrm.vtvdigital.vn"
-      ],
-      "review_hints": []
     },
     {
       "name": "SEC Network",
@@ -41797,22 +41729,6 @@
       "review_hints": []
     },
     {
-      "name": "Tiguerito TV (720p) [Not 24/7]",
-      "entry_count": 1,
-      "groups": {
-        "Kids": 1
-      },
-      "servers": [
-        "FreeHunter"
-      ],
-      "tvg_ids": [],
-      "languages": [],
-      "hosts": [
-        "ss2.tvrdomi.com"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "Times Now (720p) [Geo-blocked]",
       "entry_count": 1,
       "groups": {
@@ -42089,6 +42005,22 @@
       "languages": [],
       "hosts": [
         "tv-trtcocuk.medya.trt.com.tr"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "TRT Diyanet Cocuk (720p)",
+      "entry_count": 1,
+      "groups": {
+        "Kids": 1
+      },
+      "servers": [
+        "FreeHunter"
+      ],
+      "tvg_ids": [],
+      "languages": [],
+      "hosts": [
+        "tv-trtdiyanetcocuk.medya.trt.com.tr"
       ],
       "review_hints": []
     },
@@ -42373,6 +42305,24 @@
       ],
       "hosts": [
         "all3media-international-undercoverboss-1-au.samsung.wurl.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Union TV",
+      "entry_count": 1,
+      "groups": {
+        "Music": 1
+      },
+      "servers": [
+        "Bypass 3"
+      ],
+      "tvg_ids": [
+        "iontv.us"
+      ],
+      "languages": [],
+      "hosts": [
+        "tigocloud.desdeparaguay.net"
       ],
       "review_hints": []
     },

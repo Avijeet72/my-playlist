@@ -1,26 +1,26 @@
 # Bangladesh + India Fresh Multi-Source Playlist
 
-- Generated UTC: 2026-12-25T05:43:25.238436+00:00
-- Raw entries scanned: 5603
-- Entries identified as Bangladesh/India: 2376
-- Entries without explicit country metadata: 3227
-- Unique country URLs found/tested: 1276/1276
+- Generated UTC: 2026-12-25T10:22:56.861861+00:00
+- Raw entries scanned: 5601
+- Entries identified as Bangladesh/India: 2375
+- Entries without explicit country metadata: 3226
+- Unique country URLs found/tested: 1277/1277
 - URLs over test cap: 0
-- Grouped channels with at least one passing source: 1123
-- Channels with multiple sources: 110
-- Strong / Medium / Weak source URLs: 1177 / 64 / 11
+- Grouped channels with at least one passing source: 1119
+- Channels with multiple sources: 106
+- Strong / Medium / Weak source URLs: 1184 / 49 / 10
 
 ## Source playlists
-- PlayON (Active-PlayON.m3u): LOADED; entries: 700
-- TV Chit (Tvchit-active.m3u): LOADED; entries: 581
-- Bypass 3 (Bypass-3-active.m3u): LOADED; entries: 744
-- Neoxinic (neoxinic-active.m3u): LOADED; entries: 500
-- FreeHunter (FreeHunter-active.m3u): LOADED; entries: 141
-- Rokonip (Rokonip-active.m3u): LOADED; entries: 907
-- Bulutindia (Bulutindia-active.m3u): LOADED; entries: 703
-- AynaOTT (AynaOTT-active.m3u): LOADED; entries: 130
+- PlayON (Active-PlayON.m3u): LOADED; entries: 697
+- TV Chit (Tvchit-active.m3u): LOADED; entries: 580
+- Bypass 3 (Bypass-3-active.m3u): LOADED; entries: 747
+- Neoxinic (neoxinic-active.m3u): LOADED; entries: 499
+- FreeHunter (FreeHunter-active.m3u): LOADED; entries: 140
+- Rokonip (Rokonip-active.m3u): LOADED; entries: 912
+- Bulutindia (Bulutindia-active.m3u): LOADED; entries: 700
+- AynaOTT (AynaOTT-active.m3u): LOADED; entries: 125
 - Temporary current playlist (temporay.m3u): LOADED; entries: 1188
-- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 9
+- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 13
 
 ## Tier policy
 - STRONG: 3 of 3 HTTP/HLS probes passed.
