@@ -226,7 +226,7 @@ def main():
 
     ordered_keys = sorted(grouped, key=lambda k: (order.get(k, 10**9), k))
     output = ["#EXTM3U", "# PlayON all-server master playlist",
-              "# Channel order follows temporay.m3u; sources ranked Strong > Medium > Weak > Uncertain.",
+              "# Channel order follows temporay.m3u; sources ranked by tier/latency with one non-dead AynaOTT candidate protected when available.",
               "# Dead means HTTP 404/410 on all three repeated probes; uncertain sources are retained."]
     tested_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")}
     output_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN")}
@@ -236,31 +236,30 @@ def main():
     for key in ordered_keys:
         channel = grouped[key]
         results = tested.get(key, [])
-        # AynaOTT is the preferred first server only when it passes all 3 probes.
-        # Other sources remain ranked by tier and latency as fallbacks.
-        def is_ayna_strong(result):
+        # AynaOTT is a protected candidate at every non-dead tier, not only STRONG.
+        # This prevents a faster third-party candidate (for example Akash Go) from
+        # displacing an otherwise usable AynaOTT URL during the three-source cap.
+        def is_ayna(result):
             server = (result.get("server") or "").casefold()
-            return result.get("tier") == "STRONG" and ("aynaott" in server or "ayna" in server)
+            return "aynaott" in server or "ayna" in server
 
+        tier_order = ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"]
         results.sort(key=lambda x: (
-            ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"].index(x["tier"]),
-            0 if is_ayna_strong(x) else 1,
+            tier_order.index(x["tier"]),
+            0 if is_ayna(x) else 1,
             x["median_ms"] if x["median_ms"] is not None else 10**12
         ))
         for result in results:
             tested_tier_counts[result["tier"]] += 1
 
         viable = [r for r in results if r["tier"] != "DEAD"]
-        # Prefer one source from each requested tier: Strong, Medium, then Weak/Uncertain.
+        # Keep the best available AynaOTT source as a protected candidate, even
+        # when it is MEDIUM, WEAK, or UNCERTAIN. Then fill remaining slots with
+        # the best tier/latency-ranked alternatives. Confirmed DEAD is never kept.
         selected = []
-        for preferred in ("STRONG", "MEDIUM"):
-            match = next((r for r in viable if r["tier"] == preferred and r not in selected), None)
-            if match:
-                selected.append(match)
-        third = next((r for r in viable if r["tier"] in ("WEAK", "UNCERTAIN") and r not in selected), None)
-        if third:
-            selected.append(third)
-        # If a tier is unavailable, fill remaining slots with the next best tested source.
+        ayna_source = next((r for r in viable if is_ayna(r)), None)
+        if ayna_source:
+            selected.append(ayna_source)
         for result in viable:
             if len(selected) >= 3:
                 break
@@ -297,7 +296,7 @@ def main():
         "channels_with_fewer_than_three_sources": channels_with_fewer_than_three_sources,
         "output_tier_counts": output_tier_counts, "tested_tier_counts": tested_tier_counts,
         "dead_removed": tested_tier_counts["DEAD"],
-        "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
+        "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE directives. The best non-dead AynaOTT source is protected at every tier when available; remaining slots use tier then median latency. Confirmed DEAD sources are excluded.",
         "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
         "temporary_playlist_sources_included": True
     }
