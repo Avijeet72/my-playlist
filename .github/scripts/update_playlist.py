@@ -138,7 +138,9 @@ def validate_config(config):
                 raise ValueError(f"Playlist entry #{index} is missing '{key}'")
         if not re.match(r"^https?://", item["source_url"], re.I):
             raise ValueError(f"Playlist entry #{index} has an invalid source_url")
-        for key in ("output_file", "report_file"):
+        for key in ("output_file", "report_file", "unverified_file"):
+            if key == "unverified_file" and not item.get(key):
+                continue
             path = item[key]
             if os.path.basename(path) != path or path in (".", ".."):
                 raise ValueError(f"Use a filename only for '{key}' in entry #{index}")
@@ -361,9 +363,145 @@ def process_playon_source(item):
     )
     return [output_file, QUARANTINE_FILE, report_file]
 
+def process_tiered_source(item):
+    """Three-pass Strong/Medium/Weak/Uncertain/Dead scan for a separate source."""
+    name = item.get("name") or item["output_file"]
+    source_url = item["source_url"]
+    output_file = item["output_file"]
+    unverified_file = item["unverified_file"]
+    report_file = item["report_file"]
+
+    raw = b""
+    status = 0
+    source_error = "unknown"
+    for attempt in range(5):
+        try:
+            status, raw, _ = fetch_source(source_url)
+            if 200 <= status < 300 and raw:
+                break
+            source_error = f"HTTP {status}"
+        except urllib.error.HTTPError as exc:
+            source_error = f"HTTP {exc.code}"
+            if exc.code not in (408, 425, 429, 500, 502, 503, 504):
+                break
+        except Exception as exc:
+            source_error = f"{type(exc).__name__}: {exc}"
+        if attempt < 4:
+            time.sleep(min(2 ** attempt, 12))
+    if not 200 <= status < 300 or not raw:
+        raise RuntimeError(
+            f"Could not download {name} source {source_url} after 5 attempts ({source_error})"
+        )
+
+    source_text = raw.decode("utf-8-sig", errors="replace")
+    header, entries = parse_playlist(source_text)
+    if not entries:
+        raise RuntimeError(f"{name} source contains no EXTINF entries: {source_url}")
+
+    # Recheck prior uncertain entries even if they temporarily disappear upstream.
+    if os.path.exists(unverified_file):
+        with open(unverified_file, "r", encoding="utf-8-sig", errors="replace") as f:
+            _, previous_unverified = parse_playlist(f.read())
+        known = {stream_url(entry) for entry in entries if stream_url(entry)}
+        for entry in previous_unverified:
+            url = stream_url(entry)
+            if url and url not in known:
+                entries.append(entry)
+                known.add(url)
+
+    results = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(WORKERS, len(entries))) as pool:
+        futures = [pool.submit(check_one_three_pass, pair) for pair in enumerate(entries)]
+        for future in concurrent.futures.as_completed(futures):
+            idx, tier, details, successes, dead_count = future.result()
+            results[idx] = {
+                "tier": tier, "details": details,
+                "successes": successes, "dead_count": dead_count
+            }
+
+    active_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] in ("STRONG", "MEDIUM")
+    ]
+    unverified_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] in ("WEAK", "UNCERTAIN")
+    ]
+    dead_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] == "DEAD"
+    ]
+
+    minimum_active = max(1, int(len(entries) * 0.05))
+    if len(active_entries) == 0 or len(active_entries) < minimum_active:
+        raise RuntimeError(
+            f"Safety stop for {output_file}: only {len(active_entries)}/{len(entries)} "
+            "streams passed Strong/Medium. Existing Doubo outputs were not replaced."
+        )
+
+    active_output = header.rstrip() + "\n"
+    for entry in active_entries:
+        active_output += "\n".join(entry).rstrip() + "\n"
+
+    unverified_output = header.rstrip() + "\n"
+    for i, entry in enumerate(entries):
+        if results[i]["tier"] not in ("WEAK", "UNCERTAIN"):
+            continue
+        item_result = results[i]
+        reason = ";".join(item_result["details"]).replace("\r", " ").replace("\n", " ")[:240]
+        annotated = [line for line in entry if not line.lstrip().startswith("#PLAYON-STATUS:")]
+        ext_index = next((j for j, line in enumerate(annotated)
+                          if line.lstrip().startswith("#EXTINF")), None)
+        if ext_index is not None:
+            annotated.insert(
+                ext_index + 1,
+                f"#PLAYON-STATUS:{item_result['tier']}|success={item_result['successes']}/3|reason={reason}"
+            )
+        unverified_output += "\n".join(annotated).rstrip() + "\n"
+
+    with open(output_file, "w", encoding="utf-8", newline="\n") as f:
+        f.write(active_output)
+    with open(unverified_file, "w", encoding="utf-8", newline="\n") as f:
+        f.write(unverified_output)
+
+    tier_counts = {
+        tier: sum(1 for result in results.values() if result["tier"] == tier)
+        for tier in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")
+    }
+    report = {
+        "name": name,
+        "checked_at_utc": datetime.now(timezone.utc).isoformat(),
+        "source": source_url,
+        "output": output_file,
+        "unverified_output": unverified_file,
+        "total_checked": len(entries),
+        "active": len(active_entries),
+        "unverified": len(unverified_entries),
+        "dead_removed": len(dead_entries),
+        "tier_counts": tier_counts,
+        "workers": min(WORKERS, len(entries)),
+        "timeout_seconds_per_request": PLAYON_TIMEOUT,
+        "probe_attempts_per_source": RETRIES,
+        "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+        "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+        "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+        "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+    }
+    with open(report_file, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+
+    print(
+        f"{name}: checked {len(entries)}; Active {len(active_entries)}, "
+        f"Unverified {len(unverified_entries)}, Dead removed {len(dead_entries)}."
+    )
+    return [output_file, unverified_file, report_file]
+
+
 def process_source(item):
     if item.get("output_file") == "Active-PlayON.m3u":
         return process_playon_source(item)
+    if item.get("validation_mode") == "three_pass":
+        return process_tiered_source(item)
 
     name = item.get("name") or item["output_file"]
     source_url = item["source_url"]
