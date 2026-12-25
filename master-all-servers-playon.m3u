@@ -3,10 +3,7 @@
 # One EXTINF per channel; following PLAYON-SOURCE directives are ordered backup sources.
 # Requires explicit #PLAYON-SOURCE support in the PlayON parser.
 # Candidate-only: HTTP/HLS response is not playback or permission verification.
-#EXTINF:-1 tvg-id="ATNBangla.bd" tvg-name="ATN Bangla" group-title="Bangladesh Discovery Candidate",ATN Bangla
-#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Channel52.bd" tvg-name="Channel 52" group-title="Bangladesh Discovery Candidate",Channel 52
-#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://tvsen6.aynaott.com/channel52/index.m3u8
 #EXTINF:-1 tvg-id="IqraBangla.uk" tvg-name="Iqra Bangla" group-title="Bangladesh Discovery Candidate",Iqra Bangla
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://cd198.anystream.uk:9092/iqapp/iq53la/chunks.m3u8
@@ -15,8 +12,6 @@
 #EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-name="Bahrain Sports 1" group-title="Bangladesh Discovery Candidate",Bahrain Sports 1
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 tvg-id="CricketGold.au@SD" tvg-name="Cricket Gold" group-title="Bangladesh Discovery Candidate",Cricket Gold
-#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
-#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 #EXTINF:-1 tvg-id="custom.fifa" tvg-name="FIFA+" group-title="Bangladesh Discovery Candidate",FIFA+
@@ -24,8 +19,6 @@
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="GoalTV.in" tvg-name="Goal TV" group-title="Bangladesh Discovery Candidate",Goal TV
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
-#EXTINF:-1 tvg-id="SportsFirstTV.us" tvg-name="Sports First TV" group-title="Bangladesh Discovery Candidate",Sports First TV
-#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8
 #EXTINF:-1 tvg-id="XtremSports.es@SD" tvg-name="Xtrem Sports" group-title="Bangladesh Discovery Candidate",Xtrem Sports
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
 #EXTINF:-1 tvg-id="DDBangla.in@SD" tvg-name="DD Bangla" group-title="Bangladesh Discovery Candidate",DD Bangla
@@ -38,7 +31,6 @@
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://fta.ektv.in/live/202/master.m3u8
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://mumt05.tangotv.in/87NeALx2RONGEENTV/index.m3u8
-#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AdventureEarth.us" tvg-name="Adventure Earth" group-title="Bangladesh Discovery Candidate",Adventure Earth
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.in" tvg-name="Discovery Science" group-title="Bangladesh Discovery Candidate",Discovery Science
@@ -85,7 +77,6 @@
 #EXTINF:-1 tvg-id="NHTamilGold.in" tvg-name="NH Tamil Gold" group-title="Bangladesh Discovery Candidate",NH Tamil Gold
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf
 #EXTINF:-1 tvg-id="PunjabiHits.in" tvg-name="Punjabi Hits" group-title="Bangladesh Discovery Candidate",Punjabi Hits
-#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://livingindiaottlive.akamaized.net/punjabihits/index.m3u8
 #EXTINF:-1 tvg-id="PunjabiShorts.in" tvg-name="Punjabi Shorts" group-title="Bangladesh Discovery Candidate",Punjabi Shorts
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://vglivessai.akamaized.net/ptnr-yupptv/title-Punjabi_Shorts/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/27c3fd7a-b01f-4b00-ac03-557ac77acd47/index.m3u8
@@ -101,9 +92,6 @@
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://server.zillarbarta.com/zbcatun/video.m3u8
 #EXTINF:-1 tvg-id="ZBCinema.in" tvg-name="ZB Cinema" group-title="Bangladesh Discovery Candidate",ZB Cinema
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://server.zillarbarta.com/ZBCINEMA/index.m3u8
-#EXTINF:-1 tvg-id="AnandaTV.bd" tvg-name="Ananda TV" group-title="Bangladesh Discovery Candidate",Ananda TV
-#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8
-#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ColorsMENA.in" tvg-name="Colors MENA" group-title="Bangladesh Discovery Candidate",Colors MENA
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="E24.in" tvg-name="E24" group-title="Bangladesh Discovery Candidate",E24
@@ -139,6 +127,7 @@
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|http://103.175.73.12:8080/live/160/master.m3u8
 #EXTINF:-1 tvg-id="QTV.in" tvg-name="Q TV" group-title="Bangladesh Discovery Candidate",Q TV
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://fta.ektv.in/live/25/master.m3u8
+#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://samitaorigin.tangotv.in/THEQ/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="StudioYuva.in" tvg-name="Studio Yuva" group-title="Bangladesh Discovery Candidate",Studio Yuva
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://mumt01.tangotv.in/O5aw8Zn3STUDIOYUVA/index.m3u8
@@ -156,7 +145,6 @@
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="MovieBangla.bd" tvg-name="Movie Bangla" group-title="Bangladesh Discovery Candidate",Movie Bangla
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|http://alvetv.com/moviebanglatv/8080/index.m3u8
-#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/tracks-v1a1/mono.m3u8
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8
 #EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-name="9X Jhakaas" group-title="Bangladesh Discovery Candidate",9X Jhakaas
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://cdn.pishow.tv/ott/live/6/master.m3u8
@@ -210,6 +198,10 @@
 #EXTINF:-1 tvg-id="NTVEurope.bd" tvg-name="NTV Europe" group-title="Bangladesh Discovery Candidate",NTV Europe
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/live-orgin/ntvuk00332211.stream/chunks.m3u8
+#EXTINF:-1 tvg-id="new.hindi.movie.classic.24" tvg-name="Hindi Movie Classic 24" group-title="Bangladesh Discovery Candidate",Hindi Movie Classic 24
+#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://vods2.aynaott.com/hindimovies/index.m3u8
+#EXTINF:-1 tvg-id="BHI.Channel.in" tvg-name="BHI Channel" group-title="Bangladesh Discovery Candidate",BHI Channel
+#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
 #EXTINF:-1 tvg-id="ApnaPunjabTV.in@SD" tvg-name="Apna Punjab TV (India)" group-title="Bangladesh Discovery Candidate",Apna Punjab TV (India)
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="DDArunPrabha.in@SD" tvg-name="DD Arun Prabha" group-title="Bangladesh Discovery Candidate",DD Arun Prabha
@@ -273,6 +265,7 @@
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://d1qqzrxc7kpb0u.cloudfront.net/v1/50e3ae620bd6496cb3ac4294c877c36a/airtTA6RA.m3u8
 #EXTINF:-1 tvg-id="GTCPunjabi.in@SD" tvg-name="GTC Punjabi" group-title="Bangladesh Discovery Candidate",GTC Punjabi
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://gtc-yupp.vgcdn.net/vglive-sk-254807/index.m3u8
+#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8
 #EXTINF:-1 tvg-id="IndywoodTV.in@SD" tvg-name="Indywood TV" group-title="Bangladesh Discovery Candidate",Indywood TV
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
 #EXTINF:-1 tvg-id="KairaliTV.in@SD" tvg-name="Kairali TV" group-title="Bangladesh Discovery Candidate",Kairali TV
@@ -330,8 +323,6 @@
 #EXTINF:-1 tvg-id="SafariTV.in@SD" tvg-name="Safari TV" group-title="Bangladesh Discovery Candidate",Safari TV
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://mumt04.tangotv.in/m18aqlK4SAFARITV/index.m3u8
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://fta.ektv.in/live/410/master.m3u8
-#EXTINF:-1 tvg-id="SanaPlus.in@SD" tvg-name="Sana Plus" group-title="Bangladesh Discovery Candidate",Sana Plus
-#PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
 #EXTINF:-1 tvg-id="SanaTV.in@SD" tvg-name="Sana TV" group-title="Bangladesh Discovery Candidate",Sana TV
 #PLAYON-SOURCE:Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV|https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6d9e864-ec16-410a-804d-ccf8f720bfaa/index.m3u8
 #EXTINF:-1 tvg-id="ShemarooTV.in@SD" tvg-name="Shemaroo TV" group-title="Bangladesh Discovery Candidate",Shemaroo TV
