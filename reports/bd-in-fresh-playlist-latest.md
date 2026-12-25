@@ -1,14 +1,14 @@
 # Bangladesh + India Fresh Multi-Source Playlist
 
-- Generated UTC: 2026-12-25T03:06:12.248619+00:00
+- Generated UTC: 2026-12-25T05:43:25.238436+00:00
 - Raw entries scanned: 5603
 - Entries identified as Bangladesh/India: 2376
 - Entries without explicit country metadata: 3227
 - Unique country URLs found/tested: 1276/1276
 - URLs over test cap: 0
-- Grouped channels with at least one passing source: 1124
-- Channels with multiple sources: 104
-- Strong / Medium / Weak source URLs: 1171 / 65 / 7
+- Grouped channels with at least one passing source: 1123
+- Channels with multiple sources: 110
+- Strong / Medium / Weak source URLs: 1177 / 64 / 11
 
 ## Source playlists
 - PlayON (Active-PlayON.m3u): LOADED; entries: 700
