@@ -47,13 +47,39 @@ def load_primary_overrides():
             (item.get("primary_url", "").lower().startswith(("http://", "https://")))}
 
 def rank_and_select_sources(results):
+    # Preserve the builder's existing ranking for every channel without an
+    # explicit override. Only the four configured override channels are pinned.
+    pinned = next((r for r in results if r.get("pinned_primary") and r["tier"] != "DEAD"), None)
+    if not any(r.get("pinned_primary") for r in results):
+        results.sort(key=lambda x: (
+            ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"].index(x["tier"]),
+            0 if (x.get("tier") == "STRONG" and
+                  ("aynaott" in (x.get("server") or "").casefold() or
+                   "ayna" in (x.get("server") or "").casefold())) else 1,
+            x["median_ms"] if x["median_ms"] is not None else 10**12
+        ))
+        viable = [r for r in results if r["tier"] != "DEAD"]
+        selected = []
+        for tier in ("STRONG", "MEDIUM"):
+            match = next((r for r in viable if r["tier"] == tier and r not in selected), None)
+            if match:
+                selected.append(match)
+        third = next((r for r in viable if r["tier"] in ("WEAK", "UNCERTAIN") and r not in selected), None)
+        if third:
+            selected.append(third)
+        for result in viable:
+            if len(selected) >= 3:
+                break
+            if result not in selected:
+                selected.append(result)
+        return results, selected
+
     results.sort(key=lambda r: (
-        0 if r.get("pinned_primary") else 1,
+        0 if r.get("pinned_primary") and r["tier"] != "DEAD" else 1,
         ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"].index(r["tier"]),
         r["median_ms"] if r["median_ms"] is not None else 10**12
     ))
     viable = [r for r in results if r["tier"] != "DEAD"]
-    pinned = next((r for r in viable if r.get("pinned_primary")), None)
     selected = [pinned] if pinned else []
     for tier in ("STRONG", "MEDIUM"):
         match = next((r for r in viable if r["tier"] == tier and r not in selected), None)
