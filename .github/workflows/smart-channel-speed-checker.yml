@@ -10,8 +10,11 @@ on:
       - "*active.m3u"
   workflow_dispatch:
   schedule:
-    # Runs after source discovery and all-server grouping (India local approx :40 each hour).
-    - cron: "10 * * * *"
+    # Run after the hourly source updater; also scan when that updater succeeds.
+    - cron: "40 * * * *"
+  workflow_run:
+    workflows: ["PlayON Auto Playlist Updater"]
+    types: [completed]
 
 permissions:
   contents: write
@@ -22,6 +25,7 @@ concurrency:
 
 jobs:
   speed-check:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
