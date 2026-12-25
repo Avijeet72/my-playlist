@@ -1,0 +1,620 @@
+#!/usr/bin/env python3
+"""Build active-only M3U playlists from the sources in playon-sources.json."""
+import concurrent.futures
+import json
+import os
+import re
+import time
+import urllib.error
+import urllib.request
+import urllib.parse
+from datetime import datetime, timezone
+
+CONFIG_FILE = "playon-sources.json"
+MANIFEST_FILE = ".playon-generated-files.txt"
+WORKERS = 20
+TIMEOUT = 12
+PLAYON_WORKERS = 40
+PLAYON_TIMEOUT = 6
+RETRIES = 3
+USER_AGENT = "PlayON-Playlist-Monitor/2.0"
+
+
+def fetch(url, headers=None, timeout=TIMEOUT):
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=timeout) as response:
+        return response.status, response.read(256 * 1024), response.headers.get("Content-Type", "")
+
+
+# Private playlists in this repository are already present after actions/checkout.
+# Read those files from the checkout instead of unauthenticated raw.githubusercontent.com.
+PRIVATE_REPO_RAW_PREFIX = "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/"
+
+
+def fetch_source(url, headers=None, timeout=TIMEOUT):
+    if url.startswith(PRIVATE_REPO_RAW_PREFIX):
+        relative_path = urllib.parse.unquote(url[len(PRIVATE_REPO_RAW_PREFIX):].split("?", 1)[0])
+        normalized = os.path.normpath(relative_path)
+        if normalized.startswith("..") or os.path.isabs(normalized):
+            raise ValueError("Invalid local playlist source path")
+        with open(normalized, "rb") as source_file:
+            return 200, source_file.read(256 * 1024), "application/vnd.apple.mpegurl"
+    return fetch(url, headers=headers, timeout=timeout)
+
+
+def parse_playlist(text):
+    lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    entries, pending, header = [], [], "#EXTM3U"
+    for line in lines:
+        s = line.strip()
+        if not s:
+            continue
+        if s.startswith("#EXTM3U"):
+            header = line
+        elif s.startswith("#EXTINF"):
+            if pending:
+                entries.append(pending)
+            pending = [line]
+        elif pending:
+            pending.append(line)
+        elif s.startswith("#"):
+            continue
+    if pending:
+        entries.append(pending)
+    return header, entries
+
+
+def stream_url(entry):
+    for line in reversed(entry):
+        s = line.strip()
+        if s and not s.startswith("#"):
+            return s
+    return None
+
+
+def check_hls_child(playlist_url, body, timeout=TIMEOUT):
+    """Verify at least one referenced HLS child playlist or segment."""
+    text = body.decode("utf-8", errors="replace")
+    child = next((line.strip() for line in text.splitlines()
+                  if line.strip() and not line.lstrip().startswith("#")), None)
+    if not child:
+        return True, "hls_playlist_has_no_child"
+    child_url = urllib.parse.urljoin(playlist_url, child)
+    status, child_body, _ = fetch(child_url, {"Range": "bytes=0-65535"}, timeout=timeout)
+    if not 200 <= status < 300 or not child_body:
+        return False, f"hls_child_http_{status}" if status else "hls_child_empty"
+    if child_body.lstrip().startswith(b"#EXTM3U"):
+        child_text = child_body.decode("utf-8", errors="replace")
+        segment = next((line.strip() for line in child_text.splitlines()
+                        if line.strip() and not line.lstrip().startswith("#")), None)
+        if segment:
+            segment_url = urllib.parse.urljoin(child_url, segment)
+            seg_status, seg_body, _ = fetch(segment_url, {"Range": "bytes=0-65535"}, timeout=timeout)
+            if not 200 <= seg_status < 300 or not seg_body:
+                return False, f"hls_segment_http_{seg_status}" if seg_status else "hls_segment_empty"
+    return True, "ok"
+
+
+def check_one(item):
+    index, entry = item
+    url = stream_url(entry)
+    if not url or not re.match(r"^https?://", url, re.I):
+        return index, False, "missing_or_invalid_url"
+    last_error = "unknown"
+    for attempt in range(RETRIES):
+        try:
+            status, body, _ = fetch(url, {"Range": "bytes=0-65535"})
+            if not 200 <= status < 300:
+                last_error = f"http_{status}"
+            elif not body:
+                last_error = "empty_response"
+            elif body.lstrip().startswith(b"#EXTM3U"):
+                ok, reason = check_hls_child(url, body)
+                if ok:
+                    return index, True, "ok"
+                last_error = reason
+            else:
+                return index, True, "ok"
+        except urllib.error.HTTPError as exc:
+            last_error = f"http_{exc.code}"
+        except Exception as exc:
+            last_error = type(exc).__name__
+        if attempt + 1 < RETRIES:
+            time.sleep(1.2)
+    return index, False, last_error
+
+
+def validate_config(config):
+    playlists = config.get("playlists")
+    if not isinstance(playlists, list) or not playlists:
+        raise ValueError("playon-sources.json must contain a non-empty 'playlists' array")
+
+    used_paths = set()
+    for index, item in enumerate(playlists, 1):
+        if not isinstance(item, dict):
+            raise ValueError(f"Playlist entry #{index} must be an object")
+        for key in ("source_url", "output_file", "report_file"):
+            if not isinstance(item.get(key), str) or not item[key].strip():
+                raise ValueError(f"Playlist entry #{index} is missing '{key}'")
+        if not re.match(r"^https?://", item["source_url"], re.I):
+            raise ValueError(f"Playlist entry #{index} has an invalid source_url")
+        for key in ("output_file", "report_file", "unverified_file"):
+            if key == "unverified_file" and not item.get(key):
+                continue
+            path = item[key]
+            if os.path.basename(path) != path or path in (".", ".."):
+                raise ValueError(f"Use a filename only for '{key}' in entry #{index}")
+            if path in used_paths:
+                raise ValueError(f"Duplicate generated filename: {path}")
+            used_paths.add(path)
+    return playlists
+
+
+QUARANTINE_FILE = "Unverified-PlayON.m3u"
+
+def check_one_three_pass(item):
+    """Classify a PlayON URL only after three independent probe attempts."""
+    index, entry = item
+    url = stream_url(entry)
+    if not url or not re.match(r"^https?://", url, re.I):
+        return index, "UNCERTAIN", ["missing_or_invalid_url"] * RETRIES, 0, 0
+
+    details = []
+    successes = 0
+    dead_count = 0
+    for attempt in range(RETRIES):
+        try:
+            status, body, _ = fetch(url, {"Range": "bytes=0-65535"}, timeout=PLAYON_TIMEOUT)
+            if not 200 <= status < 300:
+                detail = f"http_{status}"
+                dead = status in (404, 410)
+                ok = False
+            elif not body:
+                detail, dead, ok = "empty_response", False, False
+            elif body.lstrip().startswith(b"#EXTM3U"):
+                ok, detail = check_hls_child(url, body, timeout=PLAYON_TIMEOUT)
+                dead = any(code in detail for code in ("http_404", "http_410"))
+            else:
+                ok, detail, dead = True, "ok", False
+        except urllib.error.HTTPError as exc:
+            detail = f"http_{exc.code}"
+            dead = exc.code in (404, 410)
+            ok = False
+        except Exception as exc:
+            detail = type(exc).__name__
+            dead = False
+            ok = False
+
+        details.append(detail)
+        if ok:
+            successes += 1
+        if dead:
+            dead_count += 1
+        if attempt + 1 < RETRIES:
+            time.sleep(0.35)
+
+    if successes == 3:
+        tier = "STRONG"
+    elif successes == 2:
+        tier = "MEDIUM"
+    elif successes == 1:
+        tier = "WEAK"
+    elif dead_count == RETRIES:
+        tier = "DEAD"
+    else:
+        tier = "UNCERTAIN"
+    return index, tier, details, successes, dead_count
+
+
+def process_playon_source(item):
+    """Keep only 3/3 and 2/3 sources active; retry quarantine entries every run."""
+    name = item.get("name") or item["output_file"]
+    source_url = item["source_url"]
+    output_file = item["output_file"]
+    report_file = item["report_file"]
+
+    raw = b""
+    status = 0
+    source_error = "unknown"
+    for attempt in range(5):
+        try:
+            status, raw, _ = fetch_source(source_url)
+            if 200 <= status < 300 and raw:
+                break
+            source_error = f"HTTP {status}"
+        except urllib.error.HTTPError as exc:
+            source_error = f"HTTP {exc.code}"
+            if exc.code not in (408, 425, 429, 500, 502, 503, 504):
+                break
+        except Exception as exc:
+            source_error = f"{type(exc).__name__}: {exc}"
+        if attempt < 4:
+            time.sleep(min(2 ** attempt, 12))
+    if not 200 <= status < 300 or not raw:
+        raise RuntimeError(
+            f"Could not download PlayON source {source_url} after 5 attempts ({source_error})"
+        )
+
+    source_text = raw.decode("utf-8-sig", errors="replace")
+    header, entries = parse_playlist(source_text)
+    if not entries:
+        raise RuntimeError(f"PlayON source contains no EXTINF entries: {source_url}")
+
+    # Recheck last run's quarantine alongside the current Active list.
+    # This prevents uncertain sources from being lost permanently.
+    if os.path.exists(QUARANTINE_FILE):
+        with open(QUARANTINE_FILE, "r", encoding="utf-8-sig", errors="replace") as f:
+            _, quarantined_previous = parse_playlist(f.read())
+        known = {stream_url(entry) for entry in entries if stream_url(entry)}
+        for entry in quarantined_previous:
+            url = stream_url(entry)
+            if url and url not in known:
+                entries.append(entry)
+                known.add(url)
+
+    if not entries:
+        raise RuntimeError("No PlayON entries available for validation.")
+
+    results = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=PLAYON_WORKERS) as pool:
+        futures = [pool.submit(check_one_three_pass, pair) for pair in enumerate(entries)]
+        for future in concurrent.futures.as_completed(futures):
+            idx, tier, details, successes, dead_count = future.result()
+            results[idx] = {
+                "tier": tier, "details": details,
+                "successes": successes, "dead_count": dead_count
+            }
+
+    active_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] in ("STRONG", "MEDIUM")
+    ]
+    quarantine_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] in ("WEAK", "UNCERTAIN")
+    ]
+    dead_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] == "DEAD"
+    ]
+
+    # Refuse to replace either list if the active result looks implausibly small.
+    minimum_active = max(1, int(len(entries) * 0.05))
+    if len(active_entries) == 0 or len(active_entries) < minimum_active:
+        raise RuntimeError(
+            f"Safety stop for {output_file}: only {len(active_entries)}/{len(entries)} "
+            "sources passed Strong/Medium. Existing Active and Unverified playlists were not replaced."
+        )
+
+    active_output = header.rstrip() + "\n"
+    for entry in active_entries:
+        active_output += "\n".join(entry).rstrip() + "\n"
+
+    quarantine_output = header.rstrip() + "\n"
+    for i, entry in enumerate(entries):
+        if results[i]["tier"] not in ("WEAK", "UNCERTAIN"):
+            continue
+        item_result = results[i]
+        reason = ";".join(item_result["details"]).replace("\r", " ").replace("\n", " ")[:240]
+        annotated = [line for line in entry if not line.lstrip().startswith("#PLAYON-STATUS:")]
+        ext_index = next((j for j, line in enumerate(annotated)
+                          if line.lstrip().startswith("#EXTINF")), None)
+        if ext_index is not None:
+            annotated.insert(
+                ext_index + 1,
+                f"#PLAYON-STATUS:{item_result['tier']}|success={item_result['successes']}/3|reason={reason}"
+            )
+        quarantine_output += "\n".join(annotated).rstrip() + "\n"
+
+    with open(output_file, "w", encoding="utf-8", newline="\n") as f:
+        f.write(active_output)
+    with open(QUARANTINE_FILE, "w", encoding="utf-8", newline="\n") as f:
+        f.write(quarantine_output)
+
+    tier_counts = {
+        tier: sum(1 for result in results.values() if result["tier"] == tier)
+        for tier in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")
+    }
+    def sample_for(indices):
+        samples = []
+        for i in indices[:100]:
+            channel = next((line.rsplit(",", 1)[-1] for line in entries[i]
+                            if line.startswith("#EXTINF")), "Unknown")
+            samples.append({
+                "channel": channel,
+                "tier": results[i]["tier"],
+                "successes": results[i]["successes"],
+                "details": results[i]["details"]
+            })
+        return samples
+
+    report = {
+        "name": name,
+        "checked_at_utc": datetime.now(timezone.utc).isoformat(),
+        "source": source_url,
+        "output": output_file,
+        "unverified_output": QUARANTINE_FILE,
+        "total_checked": len(entries),
+        "active": len(active_entries),
+        "unverified": len(quarantine_entries),
+        "dead_removed": len(dead_entries),
+        "tier_counts": tier_counts,
+        "workers": PLAYON_WORKERS,
+        "timeout_seconds_per_request": PLAYON_TIMEOUT,
+        "probe_attempts_per_source": RETRIES,
+        "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+        "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+        "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+        "unverified_samples": sample_for([
+            i for i in range(len(entries))
+            if results[i]["tier"] in ("WEAK", "UNCERTAIN")
+        ]),
+        "dead_samples": sample_for([
+            i for i in range(len(entries)) if results[i]["tier"] == "DEAD"
+        ]),
+        "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+    }
+    with open(report_file, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+
+    print(
+        f"{name}: checked {len(entries)}; Active {len(active_entries)}, "
+        f"Unverified {len(quarantine_entries)}, Dead removed {len(dead_entries)}."
+    )
+    return [output_file, QUARANTINE_FILE, report_file]
+
+def process_tiered_source(item):
+    """Three-pass Strong/Medium/Weak/Uncertain/Dead scan for a separate source."""
+    name = item.get("name") or item["output_file"]
+    source_url = item["source_url"]
+    output_file = item["output_file"]
+    unverified_file = item["unverified_file"]
+    report_file = item["report_file"]
+
+    raw = b""
+    status = 0
+    source_error = "unknown"
+    for attempt in range(5):
+        try:
+            status, raw, _ = fetch_source(source_url)
+            if 200 <= status < 300 and raw:
+                break
+            source_error = f"HTTP {status}"
+        except urllib.error.HTTPError as exc:
+            source_error = f"HTTP {exc.code}"
+            if exc.code not in (408, 425, 429, 500, 502, 503, 504):
+                break
+        except Exception as exc:
+            source_error = f"{type(exc).__name__}: {exc}"
+        if attempt < 4:
+            time.sleep(min(2 ** attempt, 12))
+    if not 200 <= status < 300 or not raw:
+        raise RuntimeError(
+            f"Could not download {name} source {source_url} after 5 attempts ({source_error})"
+        )
+
+    source_text = raw.decode("utf-8-sig", errors="replace")
+    header, entries = parse_playlist(source_text)
+    if not entries:
+        raise RuntimeError(f"{name} source contains no EXTINF entries: {source_url}")
+
+    # Recheck prior uncertain entries even if they temporarily disappear upstream.
+    if os.path.exists(unverified_file):
+        with open(unverified_file, "r", encoding="utf-8-sig", errors="replace") as f:
+            _, previous_unverified = parse_playlist(f.read())
+        known = {stream_url(entry) for entry in entries if stream_url(entry)}
+        for entry in previous_unverified:
+            url = stream_url(entry)
+            if url and url not in known:
+                entries.append(entry)
+                known.add(url)
+
+    results = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(WORKERS, len(entries))) as pool:
+        futures = [pool.submit(check_one_three_pass, pair) for pair in enumerate(entries)]
+        for future in concurrent.futures.as_completed(futures):
+            idx, tier, details, successes, dead_count = future.result()
+            results[idx] = {
+                "tier": tier, "details": details,
+                "successes": successes, "dead_count": dead_count
+            }
+
+    active_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] in ("STRONG", "MEDIUM")
+    ]
+    unverified_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] in ("WEAK", "UNCERTAIN")
+    ]
+    dead_entries = [
+        entry for i, entry in enumerate(entries)
+        if results[i]["tier"] == "DEAD"
+    ]
+
+    minimum_active = max(1, int(len(entries) * 0.05))
+    if len(active_entries) == 0 or len(active_entries) < minimum_active:
+        raise RuntimeError(
+            f"Safety stop for {output_file}: only {len(active_entries)}/{len(entries)} "
+            "streams passed Strong/Medium. Existing Doubo outputs were not replaced."
+        )
+
+    active_output = header.rstrip() + "\n"
+    for entry in active_entries:
+        active_output += "\n".join(entry).rstrip() + "\n"
+
+    unverified_output = header.rstrip() + "\n"
+    for i, entry in enumerate(entries):
+        if results[i]["tier"] not in ("WEAK", "UNCERTAIN"):
+            continue
+        item_result = results[i]
+        reason = ";".join(item_result["details"]).replace("\r", " ").replace("\n", " ")[:240]
+        annotated = [line for line in entry if not line.lstrip().startswith("#PLAYON-STATUS:")]
+        ext_index = next((j for j, line in enumerate(annotated)
+                          if line.lstrip().startswith("#EXTINF")), None)
+        if ext_index is not None:
+            annotated.insert(
+                ext_index + 1,
+                f"#PLAYON-STATUS:{item_result['tier']}|success={item_result['successes']}/3|reason={reason}"
+            )
+        unverified_output += "\n".join(annotated).rstrip() + "\n"
+
+    with open(output_file, "w", encoding="utf-8", newline="\n") as f:
+        f.write(active_output)
+    with open(unverified_file, "w", encoding="utf-8", newline="\n") as f:
+        f.write(unverified_output)
+
+    tier_counts = {
+        tier: sum(1 for result in results.values() if result["tier"] == tier)
+        for tier in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")
+    }
+    report = {
+        "name": name,
+        "checked_at_utc": datetime.now(timezone.utc).isoformat(),
+        "source": source_url,
+        "output": output_file,
+        "unverified_output": unverified_file,
+        "total_checked": len(entries),
+        "active": len(active_entries),
+        "unverified": len(unverified_entries),
+        "dead_removed": len(dead_entries),
+        "tier_counts": tier_counts,
+        "workers": min(WORKERS, len(entries)),
+        "timeout_seconds_per_request": PLAYON_TIMEOUT,
+        "probe_attempts_per_source": RETRIES,
+        "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+        "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+        "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+        "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+    }
+    with open(report_file, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+
+    print(
+        f"{name}: checked {len(entries)}; Active {len(active_entries)}, "
+        f"Unverified {len(unverified_entries)}, Dead removed {len(dead_entries)}."
+    )
+    return [output_file, unverified_file, report_file]
+
+
+def process_source(item):
+    if item.get("output_file") == "Active-PlayON.m3u":
+        return process_playon_source(item)
+    if item.get("validation_mode") == "three_pass":
+        return process_tiered_source(item)
+
+    name = item.get("name") or item["output_file"]
+    source_url = item["source_url"]
+    output_file = item["output_file"]
+    report_file = item["report_file"]
+
+    # Source playlist hosts can temporarily reject connections (for example
+    # HTTP 503 Backend.max_conn reached). Retry transient failures before
+    # marking this source failed; do not discard other successfully built sources.
+    source_error = "unknown"
+    raw = b""
+    status = 0
+    for attempt in range(5):
+        try:
+            status, raw, _ = fetch_source(source_url)
+            if 200 <= status < 300 and raw:
+                break
+            source_error = f"HTTP {status}"
+        except urllib.error.HTTPError as exc:
+            source_error = f"HTTP {exc.code}"
+            if exc.code not in (408, 425, 429, 500, 502, 503, 504):
+                break
+        except Exception as exc:
+            source_error = f"{type(exc).__name__}: {exc}"
+        if attempt < 4:
+            time.sleep(min(2 ** attempt, 12))
+    if not 200 <= status < 300 or not raw:
+        raise RuntimeError(
+            f"Could not download source playlist {source_url} after 5 attempts ({source_error})"
+        )
+
+    source = raw.decode("utf-8-sig", errors="replace")
+    header, entries = parse_playlist(source)
+    if not entries:
+        raise RuntimeError(f"Source playlist contains no EXTINF entries: {source_url}")
+
+    results = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = [pool.submit(check_one, pair) for pair in enumerate(entries)]
+        for future in concurrent.futures.as_completed(futures):
+            idx, active, reason = future.result()
+            results[idx] = (active, reason)
+
+    active_entries = [entry for i, entry in enumerate(entries) if results[i][0]]
+    unavailable = len(entries) - len(active_entries)
+
+    # Safety stop: never overwrite a known-good output if a source suddenly
+    # returns an implausibly low number of working channels.
+    minimum_active = max(1, int(len(entries) * 0.05))
+    if len(active_entries) == 0 or len(active_entries) < minimum_active:
+        raise RuntimeError(
+            f"Safety stop for {output_file}: only {len(active_entries)}/{len(entries)} streams passed. "
+            "Existing generated playlist was not replaced."
+        )
+
+    output = header.rstrip() + "\n"
+    for entry in active_entries:
+        output += "\n".join(entry).rstrip() + "\n"
+
+    with open(output_file, "w", encoding="utf-8", newline="\n") as f:
+        f.write(output)
+
+    report = {
+        "name": name,
+        "checked_at_utc": datetime.now(timezone.utc).isoformat(),
+        "source": source_url,
+        "output": output_file,
+        "total": len(entries),
+        "active": len(active_entries),
+        "unavailable": unavailable,
+        "workers": WORKERS,
+        "retry_attempts": RETRIES,
+        "unavailable_samples": [
+            {
+                "channel": next((line.rsplit(",", 1)[-1] for line in entries[i]
+                                 if line.startswith("#EXTINF")), "Unknown"),
+                "reason": results[i][1]
+            }
+            for i in range(len(entries)) if not results[i][0]
+        ][:100],
+    }
+    with open(report_file, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+
+    print(f"{name} -> {output_file}: checked {len(entries)}; "
+          f"{len(active_entries)} active, {unavailable} unavailable.")
+    return [output_file, report_file]
+
+
+def main():
+    with open(CONFIG_FILE, "r", encoding="utf-8") as f:
+        config = json.load(f)
+    playlists = validate_config(config)
+
+    generated_files = []
+    failures = []
+    for item in playlists:
+        try:
+            generated_files.extend(process_source(item))
+        except Exception as exc:
+            name = item.get("name") or item.get("output_file", "unknown playlist")
+            failures.append(f"{name}: {type(exc).__name__}: {exc}")
+            print(f"ERROR: {failures[-1]}")
+
+    # Workflow stages only files listed here, so adding a source never causes
+    # the original input playlists to be accidentally committed as outputs.
+    with open(MANIFEST_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(generated_files) + ("\n" if generated_files else ""))
+
+    if failures:
+        raise RuntimeError("One or more playlists failed:\n" + "\n".join(failures))
+    print(f"All {len(playlists)} configured playlists processed successfully.")
+
+
+if __name__ == "__main__":
+    main()
