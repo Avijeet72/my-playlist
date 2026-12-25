@@ -1,53 +1,53 @@
 {
-  "generated_at_utc": "2026-12-25T02:56:17.924456+00:00",
+  "generated_at_utc": "2026-12-25T05:48:32.881562+00:00",
   "target_note": "Compared temporay-current-backup-20261223.m3u against all configured active server playlists.",
   "discovery_scope": [
     "Bangladesh",
     "India"
   ],
   "discovery_method": "GitHub public repository search sorted by most recently updated; results are leads, not verified or endorsed sources.",
-  "missing_channels_detected": 20,
+  "missing_channels_detected": 18,
   "repositories_discovered": 336,
   "target_server_playlists": [
     {
       "server": "PlayON",
       "file": "Active-PlayON.m3u",
-      "channels": 701
+      "channels": 700
     },
     {
       "server": "TV Chit",
       "file": "Tvchit-active.m3u",
-      "channels": 576
+      "channels": 581
     },
     {
       "server": "Bypass 3",
       "file": "Bypass-3-active.m3u",
-      "channels": 743
+      "channels": 744
     },
     {
       "server": "Neoxinic",
       "file": "neoxinic-active.m3u",
-      "channels": 498
+      "channels": 500
     },
     {
       "server": "FreeHunter",
       "file": "FreeHunter-active.m3u",
-      "channels": 139
+      "channels": 141
     },
     {
       "server": "Rokonip",
       "file": "Rokonip-active.m3u",
-      "channels": 909
+      "channels": 907
     },
     {
       "server": "Bulutindia",
       "file": "Bulutindia-active.m3u",
-      "channels": 704
+      "channels": 703
     },
     {
       "server": "AynaOTT",
       "file": "AynaOTT-active.m3u",
-      "channels": 134
+      "channels": 130
     },
     {
       "server": "Temporary current playlist",
@@ -62,6 +62,19 @@
   "candidate_probe_limit": 300,
   "new_repository_discoveries": 150,
   "discovered_repositories": [
+    {
+      "repository": "AyushRao/Iptv-epgV2",
+      "url": "https://github.com/AyushRao/Iptv-epgV2",
+      "description": "Free auto-updated India & Worldwide IPTV EPG (XMLTV) — JioTV Go, Open-EPG India & 28 global regions. Updated every 12h.",
+      "last_updated": "2026-12-25T05:35:01Z",
+      "stars": 1,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
     {
       "repository": "Kamleshpaul/apna-tv",
       "url": "https://github.com/Kamleshpaul/apna-tv",
@@ -103,19 +116,6 @@
       ],
       "matched_queries": [
         "Bangladesh free live TV"
-      ]
-    },
-    {
-      "repository": "AyushRao/Iptv-epgV2",
-      "url": "https://github.com/AyushRao/Iptv-epgV2",
-      "description": "Free auto-updated India & Worldwide IPTV EPG (XMLTV) — JioTV Go, Open-EPG India & 28 global regions. Updated every 12h.",
-      "last_updated": "2026-12-24T09:33:45Z",
-      "stars": 1,
-      "countries": [
-        "India"
-      ],
-      "matched_queries": [
-        "iptv India"
       ]
     },
     {
@@ -2102,8 +2102,8 @@
     }
   ],
   "playlist_files_scanned": 500,
-  "candidate_count": 121,
-  "probe_passed_count": 30,
+  "candidate_count": 117,
+  "probe_passed_count": 27,
   "candidates": [
     {
       "channel": "Me Tv",
@@ -2117,9 +2117,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Sun Bangla",
@@ -2293,9 +2293,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Zainabia Channel",
@@ -2325,9 +2325,9 @@
       ],
       "source_file": "IPTV-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
     },
     {
       "channel": "Boishakhi TV",
@@ -2389,9 +2389,9 @@
       ],
       "source_file": "International-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Me Tv",
@@ -2534,7 +2534,7 @@
       "source_file": "International-Playlist.m3u",
       "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
       "probe_passed": false,
-      "probe_result": "URLError",
+      "probe_result": "http_403",
       "approval_status": "DO_NOT_APPROVE"
     },
     {
@@ -2681,32 +2681,6 @@
       "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
-      "channel": "R Plus (768p)",
-      "candidate_channel": "R Plus (768p)",
-      "candidate_tvg_id": "RPlus.in@SD",
-      "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8",
-      "source_repository": "gnaidu05/Iptv",
-      "source_countries": [],
-      "source_file": "playlists/aura.m3u",
-      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
-    },
-    {
-      "channel": "SVBC 3 (720p)",
-      "candidate_channel": "SVBC 3 (720p)",
-      "candidate_tvg_id": "SVBC3.in@SD",
-      "stream_url": "https://player.mslivestream.net/svbc/2e628d7e1b65d31254fd7705ff7ee64d.sdp/playlist.m3u8",
-      "source_repository": "gnaidu05/Iptv",
-      "source_countries": [],
-      "source_file": "playlists/aura.m3u",
-      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
-    },
-    {
       "channel": "Puthiya Thalaimurai (576p)",
       "candidate_channel": "Puthiya Thalaimurai (576p)",
       "candidate_tvg_id": "PuthiyaThalaimurai.in@SD",
@@ -2781,21 +2755,8 @@
       "source_file": "playlists/india.m3u",
       "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
       "probe_passed": false,
-      "probe_result": "TimeoutError",
+      "probe_result": "http_404",
       "approval_status": "DO_NOT_APPROVE"
-    },
-    {
-      "channel": "R Plus (768p)",
-      "candidate_channel": "R Plus (1080p)",
-      "candidate_tvg_id": "RPlus.in@SD",
-      "stream_url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8",
-      "source_repository": "gnaidu05/Iptv",
-      "source_countries": [],
-      "source_file": "playlists/india.m3u",
-      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Boishakhi TV",
@@ -3150,7 +3111,7 @@
       "source_file": "community/29-09-26_Link-1.m3u",
       "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u",
       "probe_passed": true,
-      "probe_result": "http_206_nonempty_response",
+      "probe_result": "http_200_nonempty_response",
       "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
@@ -3163,7 +3124,7 @@
       "source_file": "community/29-09-26_Link-1.m3u",
       "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u",
       "probe_passed": true,
-      "probe_result": "http_206_nonempty_response",
+      "probe_result": "http_200_nonempty_response",
       "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
@@ -3176,7 +3137,7 @@
       "source_file": "community/29-09-26_Link-1.m3u",
       "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u",
       "probe_passed": true,
-      "probe_result": "http_206_nonempty_response",
+      "probe_result": "http_200_nonempty_response",
       "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
@@ -3267,7 +3228,7 @@
       "source_file": "personal.m3u8",
       "source_file_url": "https://github.com/azamstv00-cpu/Public_Iptv_Channels/blob/main/personal.m3u8",
       "probe_passed": true,
-      "probe_result": "http_206_nonempty_response",
+      "probe_result": "http_200_nonempty_response",
       "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
@@ -3321,9 +3282,9 @@
       "source_countries": [],
       "source_file": "playlist.m3u",
       "source_file_url": "https://github.com/shiptv75/SHIPTV/blob/main/playlist.m3u",
-      "probe_passed": false,
-      "probe_result": "http_404",
-      "approval_status": "DO_NOT_APPROVE"
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "MatriBhumi TV",
@@ -3776,21 +3737,6 @@
       "probe_passed": false,
       "probe_result": "http_451",
       "approval_status": "DO_NOT_APPROVE"
-    },
-    {
-      "channel": "R Plus (768p)",
-      "candidate_channel": "R Plus (576p) - Backup",
-      "candidate_tvg_id": "RPlus.in@SD",
-      "stream_url": "https://mumt05.tangotv.in/87NeALx2RPLUS/index.m3u8",
-      "source_repository": "CaptainCo0L/iptv-curated",
-      "source_countries": [
-        "India"
-      ],
-      "source_file": "playlist.m3u",
-      "source_file_url": "https://github.com/CaptainCo0L/iptv-curated/blob/main/playlist.m3u",
-      "probe_passed": true,
-      "probe_result": "manifest_and_child_responded",
-      "approval_status": "PENDING_MANUAL_REVIEW"
     },
     {
       "channel": "Puthiya Thalaimurai (576p)",
