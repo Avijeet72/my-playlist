@@ -181,7 +181,14 @@ def main():
         if e["tvg_name"] and e["tvg_name"] not in c["_names"]: c["_names"].append(e["tvg_name"])
         if e["url"] not in c["_urls"]:
             c["_urls"].add(e["url"])
-            source_item = {"server":e["server"],"also_found_on":e["servers"],"url":e["url"],
+            # Preserve source identity when the exact same URL appears in multiple
+            # playlists. Prefer the explicit AynaOTT label so the downstream tuner can
+            # protect an AynaOTT candidate instead of silently relabelling it as PlayON.
+            source_server = next(
+                (name for name in e["servers"] if "aynaott" in name.casefold()),
+                e["server"]
+            )
+            source_item = {"server":source_server,"also_found_on":e["servers"],"url":e["url"],
                 "probe_status":e["probe"]["status"],"probe_detail":e["probe"]["detail"],
                 "priority":len(c["sources"])+1,"approval_status":e["approval_status"]}
             if e.get("discovery_source"):
