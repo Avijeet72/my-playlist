@@ -1,18 +1,14 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-25T10:36:05.132710+00:00",
+  "checked_at_utc": "2026-12-25T18:12:58.653295+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 495,
-  "unavailable": 19,
+  "active": 499,
+  "unavailable": 15,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "IBC 24",
-      "reason": "URLError"
-    },
     {
       "channel": "9 Plus News",
       "reason": "http_404"
@@ -34,19 +30,11 @@
       "reason": "http_502"
     },
     {
+      "channel": "B4U Bhojpuri",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bharat AtoZ",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Fast1",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Globe TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Goldmines",
       "reason": "http_404"
     },
     {
@@ -54,23 +42,19 @@
       "reason": "http_404"
     },
     {
+      "channel": "KBP Times",
+      "reason": "http_404"
+    },
+    {
       "channel": "MediBizTV",
       "reason": "TimeoutError"
     },
     {
-      "channel": "News Tamil 24x7",
-      "reason": "http_404"
-    },
-    {
-      "channel": "NSC9 News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "R Plus Gold",
-      "reason": "http_404"
-    },
-    {
       "channel": "Steelbird Music",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Suriya TV",
       "reason": "http_404"
     },
     {
@@ -78,11 +62,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "TV7 Bharat",
+      "channel": "Zainabia Channel",
       "reason": "http_404"
     },
     {
-      "channel": "Zainabia Channel",
+      "channel": "Zingabad",
       "reason": "http_404"
     }
   ]

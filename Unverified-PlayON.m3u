@@ -1,16 +1,10 @@
 #EXTM3U x-tvg-url="https://doubo.tv/epg/doubo.xml.gz"
-#EXTINF:-1 tvg-id="LokmatBharat.in" tvg-name="Lokmat Bharat KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Lokmat Bharat KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://stream.ottlive.co.in/lokmatbharat/index.m3u8
-#EXTINF:-1 tvg-id="MahaaMax.in" tvg-name="Mahaa Max KB" tvg-country="IN" group-title="Entertainment" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Mahaa Max KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
-https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
-#EXTINF:-1 tvg-id="UltimateTV.in" tvg-name="Ultimate TV KB" tvg-country="IN" group-title="Music" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Ultimate TV KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://stream.ottlive.co.in/utvtamil/index.m3u8
-#EXTINF:-1 tvg-id="NDTV24x7.in" tvg-name="NDTV 24x7 KB" tvg-country="IN" group-title="News" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",NDTV 24x7 KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_503;ok;http_503
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
-#EXTINF:-1 tvg-id="ZeeMarathi.in" tvg-name="Zee Marathi HD KB" tvg-country="IN" group-title="Entertainment" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Zee Marathi HD KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_503;http_503
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8
+#EXTINF:-1 tvg-id="DDNews.in" tvg-name="DD News KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",DD News KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
+#EXTINF:-1 tvg-id="TheVoiceTV.in" tvg-name="The Voice TV KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",The Voice TV KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
+#EXTINF:-1 tvg-id="LokshahiNews.in" tvg-name="Lokshahi News KB" tvg-country="IN" group-title="News" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Lokshahi News KB
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8

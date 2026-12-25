@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-25T10:39:39.259532+00:00",
+  "checked_at_utc": "2026-12-25T18:16:31.150788+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 915,
-  "unavailable": 136,
+  "active": 914,
+  "unavailable": 137,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -90,10 +90,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "SGCN Music",
-      "reason": "http_416"
-    },
-    {
       "channel": "DBC News HD",
       "reason": "http_403"
     },
@@ -174,7 +170,7 @@
       "reason": "http_403"
     },
     {
-      "channel": "TV7 National",
+      "channel": "Manoranjan Grand",
       "reason": "http_404"
     },
     {
@@ -270,6 +266,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Amazing Discoveries TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Trace Urban",
       "reason": "http_403"
     },
@@ -282,8 +282,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
+      "channel": "Vantage Music",
+      "reason": "http_404"
     },
     {
       "channel": "XITE",
@@ -306,8 +306,8 @@
       "reason": "URLError"
     },
     {
-      "channel": "Metaleitor TV",
-      "reason": "http_403"
+      "channel": "Mi Musica Popular",
+      "reason": "URLError"
     },
     {
       "channel": "Mi Musica Romantica",

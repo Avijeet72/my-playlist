@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-25T10:42:31.160183+00:00",
+  "checked_at_utc": "2026-12-25T18:21:01.113137+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 700,
-  "unavailable": 72,
+  "active": 707,
+  "unavailable": 65,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -24,6 +24,10 @@
     {
       "channel": "9XM",
       "reason": "http_502"
+    },
+    {
+      "channel": "ABN Andhra Jyoti",
+      "reason": "http_404"
     },
     {
       "channel": "Anand Wari TV",
@@ -46,20 +50,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "DD Chandana",
-      "reason": "http_404"
-    },
-    {
-      "channel": "DD Yadagiri",
-      "reason": "http_404"
-    },
-    {
       "channel": "Dharsan TV",
       "reason": "http_403"
-    },
-    {
-      "channel": "Dhoom Music",
-      "reason": "http_404"
     },
     {
       "channel": "Divya Bhajan",
@@ -78,23 +70,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Gangaur TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Globe TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "IBC 24",
-      "reason": "URLError"
-    },
-    {
       "channel": "Janam TV",
       "reason": "http_403"
     },
     {
       "channel": "KBC News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "KBP Times",
       "reason": "http_404"
     },
     {
@@ -110,10 +94,6 @@
       "reason": "TimeoutError"
     },
     {
-      "channel": "Mirror Now",
-      "reason": "http_503"
-    },
-    {
       "channel": "Mojo TV",
       "reason": "http_403"
     },
@@ -127,7 +107,7 @@
     },
     {
       "channel": "News State MP & CHG",
-      "reason": "http_404"
+      "reason": "http_504"
     },
     {
       "channel": "NH BollyFlix",
@@ -194,6 +174,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Suriyan TV",
+      "reason": "http_503"
+    },
+    {
       "channel": "Swadesh News",
       "reason": "http_403"
     },
@@ -211,10 +195,6 @@
     },
     {
       "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TV7 Bharat",
       "reason": "http_404"
     },
     {
@@ -254,10 +234,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Bhakti Play",
-      "reason": "http_504"
-    },
-    {
       "channel": "Parvasi TV",
       "reason": "http_404"
     },
@@ -270,7 +246,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Malappuram Cable Vision",
+      "channel": "Kerala Today TV",
       "reason": "http_404"
     },
     {
@@ -283,10 +259,6 @@
     },
     {
       "channel": "CC NET",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Lokmat Bharat",
       "reason": "http_404"
     },
     {

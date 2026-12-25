@@ -1,25 +1,21 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-25T10:32:28.373991+00:00",
+  "checked_at_utc": "2026-12-25T18:09:17.636885+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 576,
-  "unavailable": 18,
+  "active": 577,
+  "unavailable": 17,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Aamar Bangla (720p)",
+      "channel": "KTV Bangla (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Gangaur TV (1080p)",
-      "reason": "URLError"
-    },
-    {
       "channel": "MediBizTV (720p)",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Steelbird Music (720p) [Not 24/7]",
@@ -38,10 +34,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Kanshi TV (720p) [Not 24/7]",
-      "reason": "URLError"
-    },
-    {
       "channel": "Sony KAL Hindi (1080p)",
       "reason": "http_416"
     },
@@ -50,11 +42,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "MKN Marathi (576p)",
+      "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Asianet HD (720p)",
+      "channel": "Hosanna TV Hindi",
       "reason": "http_404"
     },
     {
@@ -66,7 +58,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "BIG TV (720p)",
+      "channel": "Asian News (1080p)",
       "reason": "http_404"
     },
     {
@@ -74,11 +66,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "NDTV India (720p)",
-      "reason": "http_416"
+      "channel": "KBP Times (1080p)",
+      "reason": "http_404"
     },
     {
-      "channel": "Falak TV",
+      "channel": "Rupasi Bangla (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "News Leader (576p)",
       "reason": "http_404"
     }
   ]

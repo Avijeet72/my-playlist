@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-25T10:34:26.101961+00:00",
+  "checked_at_utc": "2026-12-25T18:11:36.550428+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 744,
-  "unavailable": 57,
+  "active": 742,
+  "unavailable": 59,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -42,15 +42,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "SGCN Music",
-      "reason": "http_416"
-    },
-    {
       "channel": "RCTV Sangbad",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ticker News",
       "reason": "http_404"
     },
     {
@@ -66,11 +58,15 @@
       "reason": "http_400"
     },
     {
-      "channel": "Aaj ki Khabar",
+      "channel": "Tunes 6",
       "reason": "http_404"
     },
     {
       "channel": "Bharat AtoZ",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Lokmat Bharat",
       "reason": "http_404"
     },
     {
@@ -91,6 +87,10 @@
     },
     {
       "channel": "Animal Planet",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Amazing Discoveries TV",
       "reason": "http_404"
     },
     {
@@ -118,8 +118,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "Metaleitor TV",
-      "reason": "http_403"
+      "channel": "Mi Musica Popular",
+      "reason": "URLError"
     },
     {
       "channel": "Radio Punto 9",
@@ -135,6 +135,10 @@
     },
     {
       "channel": "Union TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "BRIDGE",
       "reason": "http_404"
     },
     {
@@ -232,6 +236,10 @@
     {
       "channel": "DBM TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "Kawanua TV",
+      "reason": "http_404"
     },
     {
       "channel": "MediBizTV",

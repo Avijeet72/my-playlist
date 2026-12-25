@@ -1,19 +1,19 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-25T10:31:02.443884+00:00",
+  "checked_at_utc": "2026-12-25T18:08:10.967157+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
   "unverified_output": "Unverified-PlayON.m3u",
-  "total_checked": 707,
-  "active": 697,
-  "unverified": 5,
-  "dead_removed": 5,
+  "total_checked": 702,
+  "active": 698,
+  "unverified": 3,
+  "dead_removed": 1,
   "tier_counts": {
-    "STRONG": 654,
-    "MEDIUM": 43,
-    "WEAK": 5,
+    "STRONG": 661,
+    "MEDIUM": 37,
+    "WEAK": 3,
     "UNCERTAIN": 0,
-    "DEAD": 5
+    "DEAD": 1
   },
   "workers": 40,
   "timeout_seconds_per_request": 6,
@@ -23,99 +23,39 @@
   "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
   "unverified_samples": [
     {
-      "channel": "Lokmat Bharat KB",
+      "channel": "DD News KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
         "http_404",
-        "http_404",
-        "ok"
-      ]
-    },
-    {
-      "channel": "Mahaa Max KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
         "ok",
-        "http_404",
         "http_404"
       ]
     },
     {
-      "channel": "Ultimate TV KB",
+      "channel": "The Voice TV KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
         "http_404",
+        "ok",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "Lokshahi News KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
         "http_404",
-        "ok"
-      ]
-    },
-    {
-      "channel": "NDTV 24x7 KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_503",
         "ok",
-        "http_503"
-      ]
-    },
-    {
-      "channel": "Zee Marathi HD KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "ok",
-        "http_503",
-        "http_503"
+        "http_404"
       ]
     }
   ],
   "dead_samples": [
     {
-      "channel": "DD Bangla KB",
-      "tier": "DEAD",
-      "successes": 0,
-      "details": [
-        "http_404",
-        "http_404",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "DD Yadagiri KB",
-      "tier": "DEAD",
-      "successes": 0,
-      "details": [
-        "http_404",
-        "http_404",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "DY 365 KB",
-      "tier": "DEAD",
-      "successes": 0,
-      "details": [
-        "http_404",
-        "http_404",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "News Leader KB",
-      "tier": "DEAD",
-      "successes": 0,
-      "details": [
-        "http_404",
-        "http_404",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "NAN TV KB",
+      "channel": "Darshana TV KB",
       "tier": "DEAD",
       "successes": 0,
       "details": [
