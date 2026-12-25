@@ -1,6 +1,6 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-25T20:48:06.327594+00:00
+- Generated: 2026-12-25T21:29:42.456868+00:00
 - Target channels across configured servers: 3926
 - Repositories discovered: 336
 - Repositories selected for scan: 220
@@ -9,7 +9,7 @@
 - Configured target playlists loaded: 10
 - Playlist files scanned: 500
 - Candidate URLs: 300
-- Passed initial HTTP/HLS probe: 246
+- Passed initial HTTP/HLS probe: 245
 
 Target identification: Compared temporay-before-rank-20261225-175657-UTC.m3u against all configured active server playlists. No removed channels found; scanning alternatives for all unique channels across configured servers.
 
@@ -1073,8 +1073,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_500)
+- Approval: DO_NOT_APPROVE
 
 ## ATN Bangla
 - Candidate channel: ATN Bangla
@@ -1097,8 +1097,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Channel 52
 - Candidate channel: Channel 52
@@ -1121,8 +1121,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8
-- Probe: FAILED (http_500)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Iqra Bangla
 - Candidate channel: Iqra Bangla
@@ -1193,16 +1193,16 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
 
 ## Cricket Gold
 - Candidate channel: Cricket Gold
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
 
 ## Cricket Gold
 - Candidate channel: Cricket Gold
@@ -1337,8 +1337,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://mumt05.tangotv.in/87NeALx2RONGEENTV/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Rongeen TV
 - Candidate channel: Rongeen TV
@@ -1353,7 +1353,7 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://stream.ottlive.co.in/rongeentv/index.m3u8
-- Probe: FAILED (http_404)
+- Probe: FAILED (ValueError)
 - Approval: DO_NOT_APPROVE
 
 ## Adventure Earth
@@ -1649,8 +1649,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
 ## Punjabi Hits KB
 - Candidate channel: Punjabi Hits
@@ -1769,8 +1769,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+- Probe: FAILED (http_500)
+- Approval: DO_NOT_APPROVE
 
 ## Ananda TV KB
 - Candidate channel: Ananda TV
@@ -2017,8 +2017,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Q TV KB
 - Candidate channel: Q TV
@@ -2561,8 +2561,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://vods2.aynaott.com/hindimovies/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## NFL Network
 - Candidate channel: NFL Network
@@ -2969,8 +2969,8 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
 
 ## Indywood TV (720p)
 - Candidate channel: Indywood TV
@@ -3369,7 +3369,7 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Repository: saeidrahmanbd/BDIX-IPTV
 - Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
 - Stream URL: https://stream.ottlive.co.in/sanaplus/index.m3u8
-- Probe: FAILED (ValueError)
+- Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
 ## Sana TV (1080p)
