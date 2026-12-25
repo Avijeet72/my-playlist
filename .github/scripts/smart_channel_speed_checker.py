@@ -109,10 +109,23 @@ def probe_repeated(url):
         if result["ok"] and result["latency_ms"] is not None:
             samples.append(result["latency_ms"])
     success = len(samples)
+    confirmed_dead_attempts = sum(
+        bool(re.search(r"(?:^|_)http_(?:404|410)$", detail))
+        for detail in details
+    )
+    classification = (
+        "STRONG" if success == REPEATS else
+        "MEDIUM" if success == 2 else
+        "WEAK" if success == 1 else
+        "DEAD" if confirmed_dead_attempts == REPEATS else
+        "UNCERTAIN"
+    )
     return url, {"attempts": REPEATS, "successes": success, "success_rate_pct": round(success / REPEATS * 100, 1),
                  "median_response_ms": round(statistics.median(samples), 1) if samples else None,
                  "best_response_ms": round(min(samples), 1) if samples else None,
                  "status": "PASSED" if success == REPEATS else "PARTIAL" if success else "FAILED",
+                 "classification": classification,
+                 "confirmed_dead_attempts": confirmed_dead_attempts,
                  "details": details}
 
 def norm(value):
@@ -132,14 +145,18 @@ def main():
     entries, source_status = [], []
     for src in sources:
         filename, server = src.get("output_file", ""), src.get("name", "Unnamed")
-        url = RAW + urllib.parse.quote(filename, safe="/")
+        # Scan the configured original source URL, not only the previously filtered
+        # active output. This lets the report detect dead and uncertain source links.
+        url = src.get("source_url") or (RAW + urllib.parse.quote(filename, safe="/"))
         try:
             _, body, _ = fetch(url)
             rows = parse_playlist(body, server)
             entries.extend(rows)
-            source_status.append({"server": server, "file": filename, "status": "LOADED", "entries": len(rows)})
+            source_status.append({"server": server, "file": filename, "source_url": url,
+                                  "status": "LOADED", "entries": len(rows)})
         except Exception as exc:
-            source_status.append({"server": server, "file": filename, "status": "LOAD_FAILED", "error": type(exc).__name__})
+            source_status.append({"server": server, "file": filename, "source_url": url,
+                                  "status": "LOAD_FAILED", "error": type(exc).__name__})
 
     unique = {}
     for row in entries:
@@ -190,11 +207,35 @@ def main():
     passed = sum(x["successes"] == REPEATS for x in tested)
     partial = sum(0 < x["successes"] < REPEATS for x in tested)
     failed = sum(x["successes"] == 0 for x in tested)
+    confirmed_dead = sum(x["classification"] == "DEAD" for x in tested)
+    unverified = sum(x["classification"] in ("WEAK", "UNCERTAIN") for x in tested)
+    dead_samples = [
+        {"url": row["url"], "channel": row["name"], "server": row["server"],
+         "details": results[row["url"]]["details"]}
+        for row in candidates if results[row["url"]]["classification"] == "DEAD"
+    ][:100]
+    unverified_samples = [
+        {"url": row["url"], "channel": row["name"], "server": row["server"],
+         "classification": results[row["url"]]["classification"],
+         "successes": results[row["url"]]["successes"],
+         "details": results[row["url"]]["details"]}
+        for row in candidates if results[row["url"]]["classification"] in ("WEAK", "UNCERTAIN")
+    ][:100]
     report = {"generated_at_utc": now, "candidate_only": True, "repeats_per_url": REPEATS,
               "timeout_seconds_per_request": TIMEOUT, "source_status": source_status,
               "playlist_entries": len(entries), "unique_urls_found": len(unique),
               "unique_urls_tested": len(candidates), "urls_over_test_limit": max(0, len(unique)-len(candidates)),
               "fully_passed": passed, "partially_passed": partial, "failed": failed,
+              "confirmed_dead_404_410_all_three_attempts": confirmed_dead,
+              "unverified_weak_or_uncertain": unverified,
+              "dead_samples": dead_samples, "unverified_samples": unverified_samples,
+              "classification_policy": {
+                  "STRONG": "3/3 successful HTTP/HLS probes",
+                  "MEDIUM": "2/3 successful probes",
+                  "WEAK": "1/3 successful probes",
+                  "DEAD": "HTTP 404 or 410 on all 3 attempts",
+                  "UNCERTAIN": "0/3 successful but not confirmed HTTP 404/410 on all attempts"
+              },
               "channels_found": len(groups), "channels_with_testable_sources": sum(bool(c["sources"]) for c in channels),
               "channels_with_multiple_sources": sum(len(c["sources"]) > 1 for c in channels),
               "ranked_candidate_file": OUT.name, "channels": channels,
@@ -290,7 +331,9 @@ def main():
     md += ["", "## Limitations"] + [f"- {x}" for x in report["limitations"]] + [
         "", "Only candidate outputs and reports are written. Active playlists, including temporay.m3u, are never modified.", ""]
     MD_OUT.write_text("\n".join(md), encoding="utf-8")
-    print(f"Completed: {len(candidates)} URLs tested; fully passed {passed}; partial {partial}; failed {failed}; channels {len(groups)}.")
+    print(f"Completed: {len(candidates)} raw-source URLs tested; Strong {sum(x['classification']=='STRONG' for x in tested)}; "
+          f"Medium {sum(x['classification']=='MEDIUM' for x in tested)}; Weak {sum(x['classification']=='WEAK' for x in tested)}; "
+          f"Dead confirmed {confirmed_dead}; Uncertain {sum(x['classification']=='UNCERTAIN' for x in tested)}; channels {len(groups)}.")
 
 if __name__ == "__main__":
     main()
