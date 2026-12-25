@@ -1,9 +1,9 @@
 # Bangladesh + India Unclassified Entry Audit
 
-- Generated UTC: 2026-12-24T22:52:09.419290+00:00
+- Generated UTC: 2026-12-25T03:06:12.497990+00:00
 - Unclassified entries: 3227
-- Unique normalized channel names: 1745
-- Names with review-only country clues: 353
+- Unique normalized channel names: 1750
+- Names with review-only country clues: 355
 
 ## Review candidates (not automatically classified)
 These clues only help manual review; they do not establish country.
@@ -26,6 +26,7 @@ These clues only help manual review; they do not establish country.
 - **Bharat Express (576p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **Bharat Samachar (576p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **Big TV 24x7 (1080p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
+- **BRK News (720p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **CVR Health (576p)** — 3 entries; groups: Lifestyle, Other; clues: stream hostname uses .in domain
 - **Darshan 24 (576p)** — 3 entries; groups: Religious, News; clues: stream hostname uses .in domain
 - **Enterr 10 Bangla (720p) [Not 24/7]** — 3 entries; groups: Entertainment; clues: stream hostname uses .in domain
@@ -54,7 +55,6 @@ These clues only help manual review; they do not establish country.
 - **Sadhna Plus News (720p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **Sai TV (576p)** — 3 entries; groups: Undefined, Religious; clues: stream hostname uses .in domain
 - **Shubhsandesh TV (720p) [Not 24/7]** — 3 entries; groups: Religious; clues: stream hostname uses .in domain
-- **Taaza TV (720p)** — 3 entries; groups: Undefined, Hindi, General; clues: stream hostname uses .in domain
 - **Tara TV** — 3 entries; groups: Bangla, News; clues: stream hostname uses .in domain
 - **Thanthi TV (576p)** — 3 entries; groups: News; clues: stream hostname uses .in domain
 - **Vanitha TV (576p)** — 3 entries; groups: Entertainment, Other; clues: stream hostname uses .in domain
@@ -85,7 +85,6 @@ These clues only help manual review; they do not establish country.
 - **Bharat Express** — 2 entries; groups: India; clues: stream hostname uses .in domain
 - **Bharat24 (576p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **BHI Channel** — 2 entries; groups: Bangla, News; clues: stream hostname uses .in domain
-- **BRK News (720p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **BSTV** — 2 entries; groups: Pakistan; clues: stream hostname uses .in domain
 - **BSTV (India) (720p)** — 2 entries; groups: India, News; clues: stream hostname uses .in domain
 - **BT TV (720p)** — 2 entries; groups: Uncategorized, News;Business; clues: stream hostname uses .in domain
@@ -224,6 +223,8 @@ These clues only help manual review; they do not establish country.
 - **Suriyan TV (576p)** — 2 entries; groups: Movies; clues: stream hostname uses .in domain
 - **Suvarna News (576p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **Swaraj Express SMBC (576p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
+- **Swatantra TV (1080p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
+- **Taaza TV (720p)** — 2 entries; groups: Undefined, General; clues: stream hostname uses .in domain
 - **Tamil Janam (576p)** — 2 entries; groups: News; clues: stream hostname uses .in domain
 - **Tarang Music (720p)** — 2 entries; groups: Music; clues: stream hostname uses .in domain
 - **Tarang TV (720p)** — 2 entries; groups: Entertainment; clues: stream hostname uses .in domain
@@ -256,7 +257,6 @@ These clues only help manual review; they do not establish country.
 - **Bangla Jago (720p)** — 1 entries; groups: News; clues: stream hostname uses .in domain
 - **C-10 (576p)** — 1 entries; groups: News; clues: stream hostname uses .in domain
 - **Chintpurni Live (720p)** — 1 entries; groups: Religious; clues: stream hostname uses .in domain
-- **City Channel HD (1080p)** — 1 entries; groups: Entertainment; clues: stream hostname uses .in domain
 
 ## Policy
 - No country is assigned from group-title or stream hostname clues alone.
