@@ -23,8 +23,58 @@ def attrs(line):
 def norm(s):
     return re.sub(r"[\W_]+", "", (s or "").casefold(), flags=re.UNICODE)
 
+def canonical_channel_name(value):
+    key = norm(value)
+    aliases = {
+        "ekattorhd": "ekattortv", "ekattortv": "ekattortv",
+        "maasranga": "maasranga", "maasrangatv": "maasranga",
+        "channel9": "channel9", "channel9hd": "channel9",
+        "channeli": "channeli",
+    }
+    return aliases.get(key, key)
+
 def channel_key(meta):
-    return norm(meta.get("tvg-name") or meta.get("display") or meta.get("tvg-id"))
+    return canonical_channel_name(meta.get("tvg-name") or meta.get("display") or meta.get("tvg-id"))
+
+def load_primary_overrides():
+    path = ROOT / "playon-primary-overrides.json"
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return {
+        canonical_channel_name(item.get("name", "")): item
+        for item in data.get("channels", [])
+        if canonical_channel_name(item.get("name", ""))
+        and item.get("primary_url", "").startswith(("http://", "https://"))
+    }
+
+def rank_and_select_sources(results):
+    # Preserve the current tier/latency ranking for all channels. Only an
+    # explicitly pinned source for the four configured channels goes first.
+    results.sort(key=lambda r: (
+        0 if r.get("pinned_primary") and r["tier"] != "DEAD" else 1,
+        ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"].index(r["tier"]),
+        0 if (r["tier"] == "STRONG" and
+              ("aynaott" in (r.get("server") or "").casefold() or
+               "ayna" in (r.get("server") or "").casefold())) else 1,
+        r["median_ms"] if r["median_ms"] is not None else 10**12
+    ))
+    viable = [r for r in results if r["tier"] != "DEAD"]
+    pinned = next((r for r in viable if r.get("pinned_primary")), None)
+    selected = [pinned] if pinned else []
+    for preferred in ("STRONG", "MEDIUM"):
+        match = next((r for r in viable if r["tier"] == preferred and r not in selected), None)
+        if match and len(selected) < 3:
+            selected.append(match)
+    third = next((r for r in viable if r["tier"] in ("WEAK", "UNCERTAIN") and r not in selected), None)
+    if third and len(selected) < 3:
+        selected.append(third)
+    for result in viable:
+        if len(selected) >= 3:
+            break
+        if result not in selected:
+            selected.append(result)
+    return results, selected
 
 def parse_temp(text):
     rows, ext = [], None
@@ -208,6 +258,24 @@ def main():
         if url not in seen:
             item["sources"].append({"server": "Temporary current playlist", "url": url})
 
+    # Add the four explicit AynaOTT URLs after collecting every existing source.
+    # They are pinned first, while existing sources remain eligible as backups.
+    for key, override in load_primary_overrides().items():
+        item = grouped.get(key)
+        if item is None:
+            continue
+        primary_url = override["primary_url"].strip()
+        existing = next((src for src in item["sources"] if src["url"].strip() == primary_url), None)
+        if existing:
+            existing["pinned_primary"] = True
+            existing["server"] = override.get("primary_server", "AynaOTT")
+        else:
+            item["sources"].append({
+                "server": override.get("primary_server", "AynaOTT"),
+                "url": primary_url,
+                "pinned_primary": True
+            })
+
     jobs = []
     for key, channel in grouped.items():
         for source in channel["sources"]:
@@ -231,41 +299,23 @@ def main():
     tested_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")}
     output_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN")}
     kept_urls = 0
+    pinned_primary_status = {}
     channels_with_three_sources = 0
     channels_with_fewer_than_three_sources = 0
     for key in ordered_keys:
         channel = grouped[key]
         results = tested.get(key, [])
-        # AynaOTT is the preferred first server only when it passes all 3 probes.
-        # Other sources remain ranked by tier and latency as fallbacks.
-        def is_ayna_strong(result):
-            server = (result.get("server") or "").casefold()
-            return result.get("tier") == "STRONG" and ("aynaott" in server or "ayna" in server)
-
-        results.sort(key=lambda x: (
-            ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"].index(x["tier"]),
-            0 if is_ayna_strong(x) else 1,
-            x["median_ms"] if x["median_ms"] is not None else 10**12
-        ))
+        results, selected = rank_and_select_sources(results)
         for result in results:
             tested_tier_counts[result["tier"]] += 1
 
-        viable = [r for r in results if r["tier"] != "DEAD"]
-        # Prefer one source from each requested tier: Strong, Medium, then Weak/Uncertain.
-        selected = []
-        for preferred in ("STRONG", "MEDIUM"):
-            match = next((r for r in viable if r["tier"] == preferred and r not in selected), None)
-            if match:
-                selected.append(match)
-        third = next((r for r in viable if r["tier"] in ("WEAK", "UNCERTAIN") and r not in selected), None)
-        if third:
-            selected.append(third)
-        # If a tier is unavailable, fill remaining slots with the next best tested source.
-        for result in viable:
-            if len(selected) >= 3:
-                break
-            if result not in selected:
-                selected.append(result)
+        pinned_result = next((r for r in results if r.get("pinned_primary")), None)
+        if pinned_result:
+            pinned_primary_status[channel["display"]] = {
+                "url": pinned_result["url"],
+                "tier": pinned_result["tier"],
+                "selected_as_primary": bool(selected and selected[0].get("pinned_primary"))
+            }
 
         if len(selected) == 3:
             channels_with_three_sources += 1
@@ -299,7 +349,9 @@ def main():
         "dead_removed": tested_tier_counts["DEAD"],
         "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
         "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
-        "temporary_playlist_sources_included": True
+        "temporary_playlist_sources_included": True,
+        "primary_override_policy": "For the four configured channels, AynaOTT is first unless all three probes return HTTP 404/410. Existing sources remain ranked as backups.",
+        "pinned_primary_status": pinned_primary_status
     }
     REPORT.parent.mkdir(exist_ok=True)
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
