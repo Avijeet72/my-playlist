@@ -1,11 +1,11 @@
 {
   "name": "AynaOTT",
-  "checked_at_utc": "2026-12-24T22:13:09.994802+00:00",
+  "checked_at_utc": "2026-12-25T02:49:02.174625+00:00",
   "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/a7c515004196ee3c9fb890d1cb6d3fe1915ab6c3/aynaott.m3u",
   "output": "AynaOTT-active.m3u",
   "total": 235,
-  "active": 134,
-  "unavailable": 101,
+  "active": 130,
+  "unavailable": 105,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,20 +26,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Channel 9",
-      "reason": "http_404"
-    },
-    {
       "channel": "Gazi TV",
       "reason": "http_404"
     },
     {
       "channel": "IBTV USA",
       "reason": "http_403"
-    },
-    {
-      "channel": "Independent TV",
-      "reason": "http_404"
     },
     {
       "channel": "Millennium TV",
@@ -194,6 +186,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Khushboo",
+      "reason": "http_404"
+    },
+    {
       "channel": "News Time Bangla",
       "reason": "http_404"
     },
@@ -203,6 +199,10 @@
     },
     {
       "channel": "Republic Bangla",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sangeet Bangla",
       "reason": "http_404"
     },
     {
@@ -222,11 +222,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "9x Jalwa",
+      "channel": "9x Jhakaas",
       "reason": "http_404"
     },
     {
-      "channel": "9x Jhakaas",
+      "channel": "9X Tashan",
       "reason": "http_404"
     },
     {
@@ -246,11 +246,19 @@
       "reason": "http_404"
     },
     {
+      "channel": "B4U Kadak",
+      "reason": "http_404"
+    },
+    {
       "channel": "B4u Music",
       "reason": "http_404"
     },
     {
       "channel": "Dabangg",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Dangal 2",
       "reason": "http_404"
     },
     {
@@ -279,6 +287,14 @@
     },
     {
       "channel": "Rplus Gold",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Shemaroo TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Taaza TV",
       "reason": "http_404"
     },
     {
@@ -319,6 +335,10 @@
     },
     {
       "channel": "Dream Turk",
+      "reason": "http_404"
+    },
+    {
+      "channel": "EPIX TV",
       "reason": "http_404"
     },
     {
@@ -366,10 +386,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Kids TV",
-      "reason": "http_503"
-    },
-    {
       "channel": "SKY CINEMA ANIMATION",
       "reason": "http_403"
     },
@@ -391,22 +407,6 @@
     },
     {
       "channel": "Hum TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Quran",
-      "reason": "http_404"
-    },
-    {
-      "channel": "RTV Islam",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sky Cinema Animation",
-      "reason": "http_403"
-    },
-    {
-      "channel": "SUNNAH",
       "reason": "http_404"
     }
   ]

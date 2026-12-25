@@ -1,19 +1,19 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-24T22:00:52.375526+00:00",
+  "checked_at_utc": "2026-12-25T02:35:54.476302+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
   "unverified_output": "Unverified-PlayON.m3u",
-  "total_checked": 717,
-  "active": 701,
-  "unverified": 10,
-  "dead_removed": 6,
+  "total_checked": 711,
+  "active": 700,
+  "unverified": 8,
+  "dead_removed": 3,
   "tier_counts": {
-    "STRONG": 666,
-    "MEDIUM": 35,
-    "WEAK": 9,
+    "STRONG": 669,
+    "MEDIUM": 31,
+    "WEAK": 7,
     "UNCERTAIN": 1,
-    "DEAD": 6
+    "DEAD": 3
   },
   "workers": 40,
   "timeout_seconds_per_request": 6,
@@ -23,7 +23,7 @@
   "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
   "unverified_samples": [
     {
-      "channel": "MSNBC News",
+      "channel": "Hindi Movie Classic 24",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "channel": "Anand TV KB",
+      "channel": "HGTV",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -43,27 +43,7 @@
       ]
     },
     {
-      "channel": "ANB News KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_404",
-        "http_404",
-        "ok"
-      ]
-    },
-    {
-      "channel": "Prime News KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_404",
-        "http_404",
-        "ok"
-      ]
-    },
-    {
-      "channel": "Headlines Tripura KB",
+      "channel": "PMC Telugu KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -73,7 +53,7 @@
       ]
     },
     {
-      "channel": "Powervision TV KB",
+      "channel": "10 TV KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
@@ -83,22 +63,32 @@
       ]
     },
     {
-      "channel": "News Leader KB",
+      "channel": "NAN TV KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
-        "http_404",
-        "http_404",
-        "ok"
+        "http_500",
+        "ok",
+        "http_500"
       ]
     },
     {
-      "channel": "DY 365 KB",
+      "channel": "ZB Music KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
-        "ok",
         "http_404",
+        "ok",
+        "http_404"
+      ]
+    },
+    {
+      "channel": "NK TV Bangla KB",
+      "tier": "WEAK",
+      "successes": 1,
+      "details": [
+        "http_404",
+        "ok",
         "http_404"
       ]
     },
@@ -111,21 +101,11 @@
         "URLError",
         "URLError"
       ]
-    },
-    {
-      "channel": "Velicham TV KB",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_404",
-        "http_404",
-        "ok"
-      ]
     }
   ],
   "dead_samples": [
     {
-      "channel": "Hindi Khabar KB",
+      "channel": "Live Times KB",
       "tier": "DEAD",
       "successes": 0,
       "details": [
@@ -135,7 +115,7 @@
       ]
     },
     {
-      "channel": "India Daily Live KB",
+      "channel": "JTBS Classic KB",
       "tier": "DEAD",
       "successes": 0,
       "details": [
@@ -145,37 +125,7 @@
       ]
     },
     {
-      "channel": "Spondon KB",
-      "tier": "DEAD",
-      "successes": 0,
-      "details": [
-        "http_404",
-        "http_404",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "SVBC 3 KB",
-      "tier": "DEAD",
-      "successes": 0,
-      "details": [
-        "http_404",
-        "http_404",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "Kasargod Vision KB",
-      "tier": "DEAD",
-      "successes": 0,
-      "details": [
-        "http_404",
-        "http_404",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "7X Music (1080p)",
+      "channel": "ABC News KB",
       "tier": "DEAD",
       "successes": 0,
       "details": [

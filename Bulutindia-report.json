@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-24T22:11:03.989257+00:00",
+  "checked_at_utc": "2026-12-25T02:46:59.526884+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 772,
-  "active": 704,
-  "unavailable": 68,
+  "active": 703,
+  "unavailable": 69,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -70,8 +70,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Gujarat First",
-      "reason": "http_404"
+      "channel": "Gangaur TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "IBC 24",
+      "reason": "URLError"
     },
     {
       "channel": "Janam TV",
@@ -91,7 +95,7 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     },
     {
       "channel": "Mojo TV",
@@ -126,16 +130,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "Oscar Movies Bhojpuri",
-      "reason": "http_404"
-    },
-    {
       "channel": "Pocket Films",
       "reason": "http_403"
-    },
-    {
-      "channel": "Prime News",
-      "reason": "http_404"
     },
     {
       "channel": "RDX Goa",
@@ -155,6 +151,10 @@
     },
     {
       "channel": "Sana Plus",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sandesh News",
       "reason": "http_404"
     },
     {
@@ -186,12 +186,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "SVBC 3",
-      "reason": "http_404"
-    },
-    {
       "channel": "Swadesh News",
       "reason": "http_403"
+    },
+    {
+      "channel": "Tabbar Hits",
+      "reason": "http_404"
     },
     {
       "channel": "Thanthi One",
@@ -206,7 +206,7 @@
       "reason": "http_503"
     },
     {
-      "channel": "TV45",
+      "channel": "Tunes 6",
       "reason": "http_404"
     },
     {
@@ -246,12 +246,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Bhakti Play",
-      "reason": "http_504"
-    },
-    {
       "channel": "Parvasi TV",
       "reason": "http_404"
+    },
+    {
+      "channel": "Vii MEDIA",
+      "reason": "URLError"
     },
     {
       "channel": "Kannur Vision",
@@ -264,6 +264,10 @@
     {
       "channel": "N Vision",
       "reason": "http_404"
+    },
+    {
+      "channel": "Periyar Vision",
+      "reason": "http_403"
     },
     {
       "channel": "Thanima",

@@ -1,17 +1,25 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-24T22:03:52.689337+00:00",
+  "checked_at_utc": "2026-12-25T02:39:00.954159+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 743,
-  "unavailable": 58,
+  "active": 744,
+  "unavailable": 57,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
       "channel": "Balurghat TV",
       "reason": "http_404"
+    },
+    {
+      "channel": "Bangla+ HD",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Channel Europe",
+      "reason": "URLError"
     },
     {
       "channel": "Colors Bangla Cinema",
@@ -62,8 +70,8 @@
       "reason": "http_400"
     },
     {
-      "channel": "India Daily Live",
-      "reason": "http_404"
+      "channel": "Gangaur",
+      "reason": "URLError"
     },
     {
       "channel": "MKN News",
@@ -106,19 +114,15 @@
       "reason": "http_403"
     },
     {
-      "channel": "HTV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Claro Musica TV",
-      "reason": "URLError"
-    },
-    {
       "channel": "Trace Brazuca",
       "reason": "http_403"
     },
     {
       "channel": "Trace Latina",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Metaleitor TV",
       "reason": "http_403"
     },
     {
@@ -142,20 +146,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "VIVA Russia",
-      "reason": "http_404"
-    },
-    {
       "channel": "Radio Norba TV",
       "reason": "http_404"
     },
     {
       "channel": "Generations TV",
       "reason": "http_302"
-    },
-    {
-      "channel": "Kronehit",
-      "reason": "http_404"
     },
     {
       "channel": "Rouge TV",
@@ -239,7 +235,7 @@
     },
     {
       "channel": "MediBizTV",
-      "reason": "http_404"
+      "reason": "TimeoutError"
     }
   ]
 }

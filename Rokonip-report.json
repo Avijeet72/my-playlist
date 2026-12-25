@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-24T22:08:38.918796+00:00",
+  "checked_at_utc": "2026-12-25T02:44:01.297109+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1051,
-  "active": 909,
-  "unavailable": 142,
+  "active": 907,
+  "unavailable": 144,
   "workers": 20,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,6 +26,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Bangla+ HD",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bijoy TV",
       "reason": "http_403"
     },
@@ -36,6 +40,14 @@
     {
       "channel": "BTV Chattogram",
       "reason": "http_403"
+    },
+    {
+      "channel": "Channel 52",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Channel Europe",
+      "reason": "URLError"
     },
     {
       "channel": "Channel i",
@@ -142,6 +154,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "The Q TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Zee TV",
       "reason": "http_404"
     },
@@ -176,10 +192,6 @@
     {
       "channel": "9X Tashan",
       "reason": "http_403"
-    },
-    {
-      "channel": "Deewana HD",
-      "reason": "TimeoutError"
     },
     {
       "channel": "MKN News",
@@ -298,20 +310,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
+    },
+    {
       "channel": "XITE",
       "reason": "http_403"
     },
     {
       "channel": "XITE Hits",
       "reason": "http_403"
-    },
-    {
-      "channel": "HTV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Claro Musica TV",
-      "reason": "URLError"
     },
     {
       "channel": "Trace Brazuca",
@@ -324,6 +332,10 @@
     {
       "channel": "Mi Musica Reggaeton",
       "reason": "URLError"
+    },
+    {
+      "channel": "Latin Zone TV",
+      "reason": "http_404"
     },
     {
       "channel": "Metaleitor TV",
@@ -351,10 +363,6 @@
     },
     {
       "channel": "Muz TV Uzbekistan",
-      "reason": "http_404"
-    },
-    {
-      "channel": "VIVA Russia",
       "reason": "http_404"
     },
     {
@@ -399,14 +407,6 @@
     },
     {
       "channel": "Trace Urban International HD",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Urban Southern Africa",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Vanilla Islands",
       "reason": "http_403"
     }
   ]
