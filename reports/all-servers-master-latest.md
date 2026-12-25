@@ -1,6 +1,6 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-25T19:01:41.459436+00:00
+- Generated UTC: 2026-12-25T19:04:11.272432+00:00
 - Configured sources: 9
 - Source entries: 41
 - Bangladesh/India discovery candidates loaded: 41
@@ -11,8 +11,8 @@
 - Failed: 2
 - Uncertain: 2
 - Skipped private/local: 0
-- Grouped channels: 17
-- Channels with multiple sources: 10
+- Grouped channels: 18
+- Channels with multiple sources: 9
 - Sources retained in grouped output: 37
 
 ## Per-server scan
