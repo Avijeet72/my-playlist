@@ -314,6 +314,12 @@ def main():
             output.append(f"#PLAYON-SOURCE:{safe(result['server'])}|{result['url']}")
 
     if kept_urls == 0:
+        if unverified_url_count:
+            UNVERIFIED_OUT.write_text("\n".join(unverified_output) + "\n", encoding="utf-8")
+            raise SystemExit(
+                "No verified sources passed. Uncertain sources were quarantined; "
+                "existing PlayON.m3u was preserved."
+            )
         raise SystemExit("All sources failed or were dead; refusing to replace PlayON.m3u.")
     OUT.write_text("\n".join(output) + "\n", encoding="utf-8")
     UNVERIFIED_OUT.write_text("\n".join(unverified_output) + "\n", encoding="utf-8")
