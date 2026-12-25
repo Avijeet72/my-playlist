@@ -55,6 +55,69 @@
       "unverified_file": "Doubo-Bangla-Unverified.m3u",
       "report_file": "Doubo-Bangla-report.json",
       "validation_mode": "three_pass"
+    },
+    {
+      "name": "Doubo India",
+      "source_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "output_file": "Doubo-India-active.m3u",
+      "unverified_file": "Doubo-India-Unverified.m3u",
+      "report_file": "Doubo-India-report.json",
+      "validation_mode": "three_pass",
+      "upstream_refresh": "daily"
+    },
+    {
+      "name": "Dearbulut India",
+      "source_url": "https://dearbulut.github.io/iptv/playlists/country/in.m3u",
+      "output_file": "Dearbulut-India-active.m3u",
+      "unverified_file": "Dearbulut-India-Unverified.m3u",
+      "report_file": "Dearbulut-India-report.json",
+      "validation_mode": "three_pass",
+      "upstream_refresh": "twice-daily"
+    },
+    {
+      "name": "Dearbulut Bangladesh",
+      "source_url": "https://dearbulut.github.io/iptv/playlists/country/bd.m3u",
+      "output_file": "Dearbulut-Bangladesh-active.m3u",
+      "unverified_file": "Dearbulut-Bangladesh-Unverified.m3u",
+      "report_file": "Dearbulut-Bangladesh-report.json",
+      "validation_mode": "three_pass",
+      "upstream_refresh": "twice-daily"
+    },
+    {
+      "name": "DuckKota India",
+      "source_url": "https://DuckKota.github.io/iptv/playlists/country/in.m3u",
+      "output_file": "DuckKota-India-active.m3u",
+      "unverified_file": "DuckKota-India-Unverified.m3u",
+      "report_file": "DuckKota-India-report.json",
+      "validation_mode": "three_pass",
+      "upstream_refresh": "every-6-hours"
+    },
+    {
+      "name": "DuckKota Bangladesh",
+      "source_url": "https://DuckKota.github.io/iptv/playlists/country/bd.m3u",
+      "output_file": "DuckKota-Bangladesh-active.m3u",
+      "unverified_file": "DuckKota-Bangladesh-Unverified.m3u",
+      "report_file": "DuckKota-Bangladesh-report.json",
+      "validation_mode": "three_pass",
+      "upstream_refresh": "every-6-hours"
+    },
+    {
+      "name": "Tunnabri BDIX",
+      "source_url": "https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u",
+      "output_file": "Tunnabri-BDIX-active.m3u",
+      "unverified_file": "Tunnabri-BDIX-Unverified.m3u",
+      "report_file": "Tunnabri-BDIX-report.json",
+      "validation_mode": "three_pass",
+      "upstream_refresh": "every-6-hours"
+    },
+    {
+      "name": "Mrgify Clean BDIX",
+      "source_url": "https://raw.githubusercontent.com/ashik4u/mrgify-clean/main/playlist.m3u",
+      "output_file": "Mrgify-Clean-BDIX-active.m3u",
+      "unverified_file": "Mrgify-Clean-BDIX-Unverified.m3u",
+      "report_file": "Mrgify-Clean-BDIX-report.json",
+      "validation_mode": "three_pass",
+      "upstream_refresh": "hourly"
     }
   ]
 }
