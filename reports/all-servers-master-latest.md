@@ -1,6 +1,6 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-26T16:05:59.254299+00:00
+- Generated UTC: 2026-12-26T16:41:24.751706+00:00
 - Configured sources: 50
 - Source entries: 18
 - Bangladesh/India discovery candidates loaded: 18
