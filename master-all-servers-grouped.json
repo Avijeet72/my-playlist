@@ -1,23 +1,22 @@
 {
   "format": "playon-multisource-v1",
-  "generated_at_utc": "2026-12-26T02:45:34.047628+00:00",
+  "generated_at_utc": "2026-12-26T03:00:14.891757+00:00",
   "candidate_only": true,
   "matching": "exact normalized tvg-name or channel name; no fuzzy matching",
   "channels": [
     {
-      "name": "Oli TV",
-      "tvg_name": "Oli TV",
-      "tvg_id": "OliTV.in@SD",
+      "name": "Me TV",
+      "tvg_name": "Me TV",
+      "tvg_id": "MeTV.bd",
       "logo": "",
       "group": "Bangladesh Discovery Candidate",
       "sources": [
         {
           "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
           "also_found_on": [
-            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
-            "Discovery Bangladesh: dhrubonai/Free-BD-IPTV"
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
           ],
-          "url": "https://live.olidigital.in/olitv/olitv/index.m3u8",
+          "url": "http://103.175.242.10:8080/metv/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -35,13 +34,317 @@
         {
           "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
           "also_found_on": [
-            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
-            "Discovery Unclassified: gnaidu05/Iptv"
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
           ],
-          "url": "https://hlslive.olidigital.in/olitv/olitv/index.m3u8",
+          "url": "https://iptvbd.live/metv1080/1080.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: nexonic-technologies/nexonic-iptv",
+          "also_found_on": [
+            "Discovery Unclassified: nexonic-technologies/nexonic-iptv"
+          ],
+          "url": "https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 3,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "nexonic-technologies/nexonic-iptv",
+            "source_file": "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/all.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: shiptv75/SHIPTV",
+          "also_found_on": [
+            "Discovery Unclassified: shiptv75/SHIPTV"
+          ],
+          "url": "https://iptvbd.live/metv1080/1080.m3u8#skym3u.dev",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 4,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "shiptv75/SHIPTV",
+            "source_file": "https://github.com/shiptv75/SHIPTV/blob/main/playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Bangladesh: shibli-mahmud/my-bdix-playlist",
+          "also_found_on": [
+            "Discovery Bangladesh: shibli-mahmud/my-bdix-playlist"
+          ],
+          "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/me_tv_2a43828e.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 5,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh"
+            ],
+            "repository": "shibli-mahmud/my-bdix-playlist",
+            "source_file": "https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [
+        "MeTV.bd",
+        "METV.bd",
+        "MeTV.us@SD"
+      ],
+      "source_names": [
+        "Me TV",
+        "ME TV",
+        "MeTV"
+      ],
+      "source_count": 5
+    },
+    {
+      "name": "beIN SPORTS 1",
+      "tvg_name": "beIN SPORTS 1",
+      "tvg_id": "custom.beinsports1",
+      "logo": "",
+      "group": "Bangladesh Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: sarsx3/tv-api",
+          "also_found_on": [
+            "Discovery Unclassified: sarsx3/tv-api"
+          ],
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "http_206_nonempty_response",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "sarsx3/tv-api",
+            "source_file": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: sarsx3/tv-api",
+          "also_found_on": [
+            "Discovery Unclassified: sarsx3/tv-api"
+          ],
+          "url": "https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8#skym3u.dev",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 3,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "sarsx3/tv-api",
+            "source_file": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-2.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: SC-MX02/IPTV-BD",
+          "also_found_on": [
+            "Discovery Unclassified: SC-MX02/IPTV-BD"
+          ],
+          "url": "https://streams2.sofast.tv/ptnr-yupptv/title-XTREM-SPORTS-ENG_yupptv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/b86c8b06bdb0fa06960f7e331f77c0aa/0.m3u8?ads.network_name=yupptv&ads.partner=yupptv",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 4,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "SC-MX02/IPTV-BD",
+            "source_file": "https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: SC-MX02/IPTV-BD",
+          "also_found_on": [
+            "Discovery Unclassified: SC-MX02/IPTV-BD"
+          ],
+          "url": "https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_1/tracks-v1a1/mono.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "http_200_nonempty_response",
+          "priority": 5,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "SC-MX02/IPTV-BD",
+            "source_file": "https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [
+        "custom.beinsports1"
+      ],
+      "source_names": [
+        "beIN SPORTS 1",
+        "Bein Sports 1"
+      ],
+      "source_count": 5
+    },
+    {
+      "name": "Matribhumi TV",
+      "tvg_name": "Matribhumi TV",
+      "tvg_id": "MatribhumiTV.bd",
+      "logo": "",
+      "group": "Bangladesh Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://live.playmax.live/matribhumi/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "http://live.playmax.live/matribhumi/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "http_206_nonempty_response",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 3,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: shiptv75/SHIPTV",
+          "also_found_on": [
+            "Discovery Unclassified: shiptv75/SHIPTV"
+          ],
+          "url": "https://live.playmax.live/matribhumi/index.m3u8#skym3u.dev",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 4,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "shiptv75/SHIPTV",
+            "source_file": "https://github.com/shiptv75/SHIPTV/blob/main/playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [
+        "MatribhumiTV.bd"
+      ],
+      "source_names": [
+        "Matribhumi TV"
+      ],
+      "source_count": 4
+    },
+    {
+      "name": "KTV Bangla",
+      "tvg_name": "KTV Bangla",
+      "tvg_id": "KTVBangla.in@SD",
+      "logo": "",
+      "group": "Bangladesh Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {
             "countries": [
@@ -55,12 +358,159 @@
         }
       ],
       "alternate_tvg_ids": [
-        "OliTV.in@SD"
+        "KTVBangla.in@SD"
       ],
       "source_names": [
-        "Oli TV"
+        "KTV Bangla"
       ],
-      "source_count": 2
+      "source_count": 1
+    },
+    {
+      "name": "DD Kashir",
+      "tvg_name": "DD Kashir",
+      "tvg_id": "DDKashir.in@SD",
+      "logo": "",
+      "group": "Bangladesh Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://cdn.pishow.tv/ott/live/16/master.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Bangladesh: TariqueRahman/bangladesh-iptv-live-tv",
+          "also_found_on": [
+            "Discovery Bangladesh: TariqueRahman/bangladesh-iptv-live-tv"
+          ],
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index_3.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 3,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh"
+            ],
+            "repository": "TariqueRahman/bangladesh-iptv-live-tv",
+            "source_file": "https://github.com/TariqueRahman/bangladesh-iptv-live-tv/blob/main/South_Asian_Live_TV_US.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [
+        "DDKashir.in@SD"
+      ],
+      "source_names": [
+        "DD Kashir"
+      ],
+      "source_count": 3
+    },
+    {
+      "name": "India Talkies",
+      "tvg_name": "India Talkies",
+      "tvg_id": "IndiaTalkies.in@SD",
+      "logo": "",
+      "group": "Bangladesh Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://samitaorigin.tangotv.in/INDIATALKIES/SAMITAORIGIN/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [
+        "IndiaTalkies.in@SD"
+      ],
+      "source_names": [
+        "India Talkies"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "TVC Arabic Kids",
+      "tvg_name": "TVC Arabic Kids",
+      "tvg_id": "custom.tvcarabickids",
+      "logo": "",
+      "group": "Bangladesh Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [
+        "custom.tvcarabickids"
+      ],
+      "source_names": [
+        "TVC Arabic Kids"
+      ],
+      "source_count": 1
     },
     {
       "name": "Ananda Barta",
@@ -99,6 +549,41 @@
       "source_count": 1
     },
     {
+      "name": "NTV UAE HD (720p)",
+      "tvg_name": "NTV UAE HD (720p)",
+      "tvg_id": "NTVUAEHD.ae@SD",
+      "logo": "",
+      "group": "Unclassified Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Unclassified: iptv-org/iptv",
+          "also_found_on": [
+            "Discovery Unclassified: iptv-org/iptv"
+          ],
+          "url": "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "iptv-org/iptv",
+            "source_file": "https://github.com/iptv-org/iptv/blob/master/streams/ae.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [
+        "NTVUAEHD.ae@SD"
+      ],
+      "source_names": [
+        "NTV UAE HD (720p)"
+      ],
+      "source_count": 1
+    },
+    {
       "name": "Desh TV",
       "tvg_name": "Desh TV",
       "tvg_id": "019de785-3976-7d3f-ba88-3ab13963f65d",
@@ -125,6 +610,44 @@
           }
         },
         {
+          "server": "Discovery Unclassified: sarsx3/tv-api",
+          "also_found_on": [
+            "Discovery Unclassified: sarsx3/tv-api"
+          ],
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/tracks-v1/mono.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "sarsx3/tv-api",
+            "source_file": "https://github.com/sarsx3/tv-api/blob/main/Tv 4.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: shiptv75/SHIPTV",
+          "also_found_on": [
+            "Discovery Unclassified: shiptv75/SHIPTV"
+          ],
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/tracks-v1a1/mono.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 3,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "shiptv75/SHIPTV",
+            "source_file": "https://github.com/shiptv75/SHIPTV/blob/main/playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
           "server": "Discovery Unclassified: shiptv75/SHIPTV",
           "also_found_on": [
             "Discovery Unclassified: shiptv75/SHIPTV"
@@ -132,7 +655,7 @@
           "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
-          "priority": 2,
+          "priority": 4,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {
             "countries": [
@@ -151,7 +674,7 @@
           "url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
-          "priority": 3,
+          "priority": 5,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {
             "countries": [
@@ -170,7 +693,7 @@
           "url": "https://global.ncare.live/live-orgin/deshtv.stream/playlist.m3u8",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "http_200_nonempty_response",
-          "priority": 4,
+          "priority": 6,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {
             "countries": [
@@ -189,11 +712,11 @@
         "Desh TV",
         "DeshTV"
       ],
-      "source_count": 4
+      "source_count": 6
     },
     {
-      "name": "Oli TV (1080p)",
-      "tvg_name": "Oli TV (1080p)",
+      "name": "Sun Bangla",
+      "tvg_name": "Sun Bangla",
       "tvg_id": "",
       "logo": "",
       "group": "Unclassified Discovery Candidate",
@@ -203,7 +726,40 @@
           "also_found_on": [
             "Discovery Unclassified: sarsx3/tv-api"
           ],
-          "url": "https://live.olidigital.in/olitv/olitv/index.m3u8#skym3u.dev",
+          "url": "https://live.shamim-iptv.workers.dev/SUNBANGLAHD.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "http_200_nonempty_response",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "sarsx3/tv-api",
+            "source_file": "https://github.com/sarsx3/tv-api/blob/main/Tv 4.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [],
+      "source_names": [
+        "Sun Bangla"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "DD Kashir (504p)",
+      "tvg_name": "DD Kashir (504p)",
+      "tvg_id": "",
+      "logo": "",
+      "group": "Unclassified Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Unclassified: sarsx3/tv-api",
+          "also_found_on": [
+            "Discovery Unclassified: sarsx3/tv-api"
+          ],
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8#skym3u.dev",
           "probe_status": "PASSED_INITIAL_PROBE",
           "probe_detail": "hls_manifest_child_responded",
           "priority": 1,
@@ -213,16 +769,193 @@
               "Unclassified"
             ],
             "repository": "sarsx3/tv-api",
-            "source_file": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-2.m3u",
+            "source_file": "https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u",
             "approval_status": "PENDING_MANUAL_REVIEW"
           }
         }
       ],
       "alternate_tvg_ids": [],
       "source_names": [
-        "Oli TV (1080p)"
+        "DD Kashir (504p)"
       ],
       "source_count": 1
+    },
+    {
+      "name": "KTV Bangla (720p)",
+      "tvg_name": "KTV Bangla (720p)",
+      "tvg_id": "",
+      "logo": "",
+      "group": "Unclassified Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Unclassified: sarsx3/tv-api",
+          "also_found_on": [
+            "Discovery Unclassified: sarsx3/tv-api"
+          ],
+          "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8#skym3u.dev",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "sarsx3/tv-api",
+            "source_file": "https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [],
+      "source_names": [
+        "KTV Bangla (720p)"
+      ],
+      "source_count": 1
+    },
+    {
+      "name": "Bein Sports 3",
+      "tvg_name": "Bein Sports 3",
+      "tvg_id": "beINSports3.qa",
+      "logo": "",
+      "group": "Unclassified Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Unclassified: sarsx3/tv-api",
+          "also_found_on": [
+            "Discovery Unclassified: sarsx3/tv-api"
+          ],
+          "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6124/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "sarsx3/tv-api",
+            "source_file": "https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: sarsx3/tv-api",
+          "also_found_on": [
+            "Discovery Unclassified: sarsx3/tv-api"
+          ],
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "http_206_nonempty_response",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "sarsx3/tv-api",
+            "source_file": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: azamstv00-cpu/Public_Iptv_Channels",
+          "also_found_on": [
+            "Discovery Unclassified: azamstv00-cpu/Public_Iptv_Channels"
+          ],
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "http_200_nonempty_response",
+          "priority": 3,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "azamstv00-cpu/Public_Iptv_Channels",
+            "source_file": "https://github.com/azamstv00-cpu/Public_Iptv_Channels/blob/main/personal.m3u8",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: SC-MX02/IPTV-BD",
+          "also_found_on": [
+            "Discovery Unclassified: SC-MX02/IPTV-BD"
+          ],
+          "url": "https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_3/tracks-v1a1/mono.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "http_200_nonempty_response",
+          "priority": 4,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "SC-MX02/IPTV-BD",
+            "source_file": "https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [
+        "beINSports3.qa"
+      ],
+      "source_names": [
+        "Bein Sports 3"
+      ],
+      "source_count": 4
+    },
+    {
+      "name": "Bein Sports 2",
+      "tvg_name": "Bein Sports 2",
+      "tvg_id": "",
+      "logo": "",
+      "group": "Unclassified Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Unclassified: sarsx3/tv-api",
+          "also_found_on": [
+            "Discovery Unclassified: sarsx3/tv-api"
+          ],
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "http_206_nonempty_response",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "sarsx3/tv-api",
+            "source_file": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: SC-MX02/IPTV-BD",
+          "also_found_on": [
+            "Discovery Unclassified: SC-MX02/IPTV-BD"
+          ],
+          "url": "https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_2/tracks-v1a1/mono.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "http_200_nonempty_response",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "SC-MX02/IPTV-BD",
+            "source_file": "https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/CustomPlaylist_1.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [],
+      "source_names": [
+        "Bein Sports 2"
+      ],
+      "source_count": 2
     }
   ],
   "important": "HTTP/HLS probe only, not actual playback, regional availability, startup speed, or redistribution permission. PlayON must parse #PLAYON-SOURCE and implement fallback before one-card multi-source behavior works."

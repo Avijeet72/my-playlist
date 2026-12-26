@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-26T02:45:34.047628+00:00
+- Generated UTC: 2026-12-26T03:00:14.891757+00:00
 - Configured sources: 50
-- Source entries: 13
-- Bangladesh/India discovery candidates loaded: 13
-- Unique URLs found: 11
-- URLs tested: 11
+- Source entries: 39
+- Bangladesh/India discovery candidates loaded: 39
+- Unique URLs found: 38
+- URLs tested: 38
 - URLs over test cap: 0
-- Passed initial HTTP/HLS probe: 8
-- Failed: 3
+- Passed initial HTTP/HLS probe: 37
+- Failed: 1
 - Uncertain: 0
 - Skipped private/local: 0
-- Grouped channels: 4
-- Channels with multiple sources: 2
-- Sources retained in grouped output: 8
+- Grouped channels: 15
+- Channels with multiple sources: 7
+- Sources retained in grouped output: 37
 
 ## Per-server scan
 - **PlayON** (Active-PlayON.m3u): LOAD_FAILED; entries: 0
@@ -66,7 +66,7 @@
 - **Zaman IPTV Active** (Zaman-Active.m3u): LOAD_FAILED; entries: 0
 - **iptv-org Global** (iptv-org-Global-active.m3u): LOAD_FAILED; entries: 0
 - **Temporary current playlist** (temporay.m3u): LOAD_FAILED; entries: 0
-- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 13
+- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 39
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
