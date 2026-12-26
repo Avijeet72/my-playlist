@@ -1,22 +1,36 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-26T09:43:59.496441+00:00
-- Target channels across configured servers: 5178
+- Generated: 2026-12-26T16:05:27.900748+00:00
+- Target channels across configured servers: 15
 - Repositories discovered: 336
 - Repositories selected for scan: 220
 - Playlist-file scan limit: 500
 - Candidate probe limit: 300
-- Configured target playlists loaded: 17
-- Playlist files scanned: 500
-- Candidate URLs: 300
-- Passed initial HTTP/HLS probe: 251
+- Configured target playlists loaded: 39
+- Playlist files scanned: 429
+- Candidate URLs: 105
+- Passed initial HTTP/HLS probe: 18
 
-Target identification: Compared temporay-before-rank-20261226-031414-UTC.m3u against all configured active server playlists. No removed channels found; scanning alternatives for all unique channels across configured servers.
+Target identification: Compared temporay-current-backup-20261223.m3u against all configured active server playlists.
 
 > Probe success is not a guarantee of full playback or authorization. Manual review is required. Nothing is pushed automatically.
 
 ## Newly discovered Bangladesh / India repositories
 These are repository leads, not verified stream sources. Check the repository's license, update workflow, and stream permissions before use.
+
+### shahriar-ahmed-seam/IPTV-lite
+- Countries matched: Bangladesh
+- Last repository update: 2026-12-26T13:12:41Z
+- Stars: 2
+- Description: তরঙ্গ (Tarango) — lightweight Bangla-first IPTV for Android TV boxes and phones, with stream checks and D-pad navigation.
+- Repository: https://github.com/shahriar-ahmed-seam/IPTV-lite
+
+### Mrbotrx/BDXI_KB
+- Countries matched: Bangladesh, India
+- Last repository update: 2026-12-26T12:51:41Z
+- Stars: 5
+- Description: 📺 BDXI_KB IPTV — Free M3U/M3U8 IPTV playlist for Bangladesh, India & international live TV channels. HLS streaming, IPTV playlist management and automatic updates for educational & testing purposes.
+- Repository: https://github.com/Mrbotrx/BDXI_KB
 
 ### time2shine/Rokon-IPTV
 - Countries matched: Bangladesh
@@ -143,13 +157,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 54
 - Description: 📺 Free IPTV Channels Database in JSON Format with Bangla, Sports, News, Kids, Movies, Music & International Live TV Streams.
 - Repository: https://github.com/istiakrahman15/iptv-api
-
-### shahriar-ahmed-seam/IPTV-lite
-- Countries matched: Bangladesh
-- Last repository update: 2026-12-22T01:55:03Z
-- Stars: 2
-- Description: তরঙ্গ (Tarango) — lightweight Bangla-first IPTV for Android TV boxes and phones, with stream checks and D-pad navigation.
-- Repository: https://github.com/shahriar-ahmed-seam/IPTV-lite
 
 ### Tahliluzzaman/Sportiva-bangladeshi-iptv
 - Countries matched: Bangladesh
@@ -486,13 +493,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 0
 - Description: none
 - Repository: https://github.com/precisionmanuf-netizen/indian-iptv-usa
-
-### Mrbotrx/BDXI_KB
-- Countries matched: Bangladesh, India
-- Last repository update: 2026-11-12T15:28:20Z
-- Stars: 4
-- Description: 📺 BDXI_KB IPTV — Free M3U/M3U8 IPTV playlist for Bangladesh, India & international live TV channels. HLS streaming, IPTV playlist management and automatic updates for educational & testing purposes.
-- Repository: https://github.com/Mrbotrx/BDXI_KB
 
 ### ashik4u/mrgify-clean
 - Countries matched: Bangladesh
@@ -1068,2405 +1068,845 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Description: M3U8 playlist of various live TV channels (Bangla, Hindi, Sports). Requires BDIX/specific ISP access.
 - Repository: https://github.com/taukir007/TV-Playlists
 
-## ATN Bangla
-- Candidate channel: ATN Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## ATN Bangla
-- Candidate channel: ATN Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen5.aynaott.com/atnbangla/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## ATN Bangla
-- Candidate channel: ATN Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Channel 52
-- Candidate channel: Channel 52
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Channel 52
-- Candidate channel: Channel 52
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/channel52/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Channel 52
-- Candidate channel: Channel 52
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel25usa.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Iqra Bangla
-- Candidate channel: Iqra Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Iqra Bangla
-- Candidate channel: Iqra Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cd198.anystream.uk:9092/iqapp/iq53la/chunks.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Iqra Bangla
-- Candidate channel: Iqra Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## MADANI TV
-- Candidate channel: Madani TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Somoy TV
-- Candidate channel: Somoy TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## Somoy TV
-- Candidate channel: Somoy TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Somoy TV
-- Candidate channel: Somoy TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Bahrain Sports 1
-- Candidate channel: Bahrain Sports 1
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## beIN SPORTS
-- Candidate channel: beIN SPORTS
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/beinsports/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Cricket Gold
-- Candidate channel: Cricket Gold
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Cricket Gold
-- Candidate channel: Cricket Gold
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Cricket Gold
-- Candidate channel: Cricket Gold
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Cricket Gold
-- Candidate channel: Cricket Gold
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## FIFA+
-- Candidate channel: FIFA+
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## FIFA+
-- Candidate channel: FIFA+
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Goal TV
-- Candidate channel: Goal TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Golf Channel
-- Candidate channel: Golf Channel
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://45.167.1.136:8000/play/a05s
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## Sports First TV
-- Candidate channel: Sports First TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Xtrem Sports
-- Candidate channel: Xtrem Sports
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Bangla
-- Candidate channel: DD Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Bangla
-- Candidate channel: DD Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.175.73.12:8080/live/197/197_0.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Bangla
-- Candidate channel: DD Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/37/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Bangla
-- Candidate channel: DD Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Bangla
-- Candidate channel: DD Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/197/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Rongeen TV
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Rongeen TV
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/202/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Rongeen TV
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumbai-edge.smartplaytv.in/RongeenTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Rongeen TV
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt05.tangotv.in/87NeALx2RONGEENTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Rongeen TV
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Rongeen TV
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://stream.ottlive.co.in/rongeentv/index.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## Adventure Earth
-- Candidate channel: Adventure Earth
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Discovery Science
-- Candidate channel: Discovery Science
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Nat Geo TV
-- Candidate channel: Nat Geo TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://iptv.prosto.tv:7000/ch83/video.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Wild TV
-- Candidate channel: Wild TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## World War TV
-- Candidate channel: World War TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Discovery Family
-- Candidate channel: Discovery Family
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## PBS Kids
-- Candidate channel: PBS Kids
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Deen TV
-- Candidate channel: Deen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Deen TV
-- Candidate channel: Deen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app.ncare.live/live-orgin/deentv.stream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Deen TV
-- Candidate channel: Deen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Islam TV
-- Candidate channel: Islam TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Aaryaa TV KB
-- Candidate channel: Aaryaa TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://stream.ottlive.co.in/aryatvtamil/index.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## Asianet HD KB
-- Candidate channel: Asianet
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Asianet HD KB
-- Candidate channel: Asianet
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ASIANETHD.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Asianet HD KB
-- Candidate channel: Asianet
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/AsianetHD.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Desi Channel KB
-- Candidate channel: Desi Channel
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livestream.unlimitedcdn.com/agm-dc/desi-channel/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Desi Channel KB
-- Candidate channel: Desi Channel
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://desichannel.kableone.com/desichannel/master.m3u8
-- Probe: FAILED (http_400)
-- Approval: DO_NOT_APPROVE
-
-## Desi Channel KB
-- Candidate channel: Desi Channel
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livestream.unlimitedcdn.com/agm-dc/desi-channel/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Cinema HD KB
-- Candidate channel: ETV Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Cinema HD KB
-- Candidate channel: ETV Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Cinema HD KB
-- Candidate channel: ETV Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d19no2mbkwydgn.cloudfront.net/v1/9f4a4268999d4404bcc570f313620c28/airtAOW5A.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Cinema HD KB
-- Candidate channel: ETV Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-5_cloud_in/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Comedy KB
-- Candidate channel: ETV Comedy
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cc-wie8j8y69d2uy.akamaized.net/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Comedy KB
-- Candidate channel: ETV Comedy
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Josh KB
-- Candidate channel: ETV Josh
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cc-uyh1ow5zouoio.akamaized.net/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Josh KB
-- Candidate channel: ETV Josh
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cc-uyh1ow5zouoio.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uyh1ow5zouoio/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Music KB
-- Candidate channel: ETV Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Music KB
-- Candidate channel: ETV Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Music KB
-- Candidate channel: ETV Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d7exlqr5z2drf.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_ABHIRUCHI_H264-5_cloud-in/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Music KB
-- Candidate channel: ETV Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Hindi Hits KB
-- Candidate channel: Hindi Hits
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Hindi Hits KB
-- Candidate channel: Hindi Hits
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://146.59.253.52:8080/hindihitshd/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Hindi Hits KB
-- Candidate channel: Hindi Hits
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt01.tangotv.in/O5aw8Zn3HINDIHITS/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## MNTV KB
-- Candidate channel: MNTV (Tamil)
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mntv.livebox.co.in/mntvhls/live.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## NH Tamil Gold KB
-- Candidate channel: NH Tamil Gold
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Punjabi Hits KB
-- Candidate channel: Punjabi Hits
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://stream.ottlive.co.in/punjabihits/index.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## Punjabi Hits KB
-- Candidate channel: Punjabi Hits
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Punjabi Hits KB
-- Candidate channel: Punjabi Hits
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livingindiaottlive.akamaized.net/punjabihits/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Punjabi Shorts KB
-- Candidate channel: Punjabi Shorts
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://vglivessai.akamaized.net/ptnr-yupptv/title-Punjabi_Shorts/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/27c3fd7a-b01f-4b00-ac03-557ac77acd47/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Punjabi Shorts KB
-- Candidate channel: Punjabi Shorts
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://gtc.ottlive.co.in/punjabshort/index.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## South Station KB
-- Candidate channel: South Station
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## South Station KB
-- Candidate channel: South Station
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://jmp2.uk/stvp-IN3800008CX
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Tolly TV KB
-- Candidate channel: Tolly TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/13b5735d-52c3-4be0-853d-e0ec0127e708/manifest.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Tolly TV KB
-- Candidate channel: Tolly TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## YRF Music KB
-- Candidate channel: YRF Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## YRF Music KB
-- Candidate channel: YRF Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## YRF Music KB
-- Candidate channel: YRF Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
-- Probe: FAILED (http_400)
-- Approval: DO_NOT_APPROVE
-
-## ZB Cartoon KB
-- Candidate channel: ZB Cartoon
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://server.zillarbarta.com/zbcatun/video.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ZB Cinema KB
-- Candidate channel: ZB Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://server.zillarbarta.com/ZBCINEMA/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Ananda TV KB
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8
-- Probe: FAILED (http_500)
-- Approval: DO_NOT_APPROVE
-
-## Ananda TV KB
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## Ananda TV KB
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Ananda TV KB
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Ananda TV KB
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/tracks-v1a1/mono.ts.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Ananda TV KB
-- Candidate channel: Ananda TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Colors MENA HD KB
-- Candidate channel: Colors MENA
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## E 24 KB
-- Candidate channel: E24
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## E 24 KB
-- Candidate channel: E24
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.175.73.12:8080/live/159/159_0.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## E 24 KB
-- Candidate channel: E24
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/159/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## E 24 KB
-- Candidate channel: E24
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## MK Six KB
-- Candidate channel: MK Six
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## MK Six KB
-- Candidate channel: MK Six
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/1253/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Shubh Cinema TV KB
-- Candidate channel: Shubh Cinema TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Shubh Cinema TV KB
-- Candidate channel: Shubh Cinema TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index_8.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Shubh Cinema TV KB
-- Candidate channel: Shubh Cinema TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/49/49_0.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Shubh Cinema TV KB
-- Candidate channel: Shubh Cinema TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8
-- Probe: FAILED (http_403)
-- Approval: DO_NOT_APPROVE
-
-## Shubh Cinema TV KB
-- Candidate channel: Shubh Cinema TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Wah Punjabi KB
-- Candidate channel: Wah Punjabi
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://yuppnimrestreammum.akamaized.net/181224/smil:wahpunjabi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Zoom KB
-- Candidate channel: Zoom
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Zoom KB
-- Candidate channel: Zoom
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://138.121.15.230:9002/ZOOM/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Zoom KB
-- Candidate channel: Zoom
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Zoom KB
-- Candidate channel: Zoom
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Zoom KB
-- Candidate channel: Zoom
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Mizoram KB
-- Candidate channel: DD Mizoram
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/eea48c6b61074052a2fa8532ff795ff1/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Goldmines Action KB
-- Candidate channel: Goldmines Action
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://samitaorigin.tangotv.in/GOLDMINESACTION/SAMITAORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Goldmines Action KB
-- Candidate channel: Goldmines Action
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt03.tangotv.in/Dsly5z3HGOLDMINESACTION/index.m3u8
-- Probe: FAILED (http_403)
-- Approval: DO_NOT_APPROVE
-
-## Goldmines Action KB
-- Candidate channel: Goldmines Action
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/584/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Insync KB
-- Candidate channel: Insync
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4INSYNC/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Insync KB
-- Candidate channel: Insync
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Insync KB
-- Candidate channel: Insync
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/160/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Insync KB
-- Candidate channel: Insync
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.175.73.12:8080/live/160/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Q TV KB
-- Candidate channel: Q TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/25/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Q TV KB
-- Candidate channel: Q TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: Shadmanislam/bdiptv
+- Playlist file: https://github.com/Shadmanislam/bdiptv/blob/master/BD IPTV.m3u
+- Stream URL: https://itpolly.iptv.digijadoo.net/live/movies_now/chunks.m3u8
 - Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
 
-## Q TV KB
-- Candidate channel: Q TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://samitaorigin.tangotv.in/THEQ/SAMITAORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Studio Yuva KB
-- Candidate channel: Studio Yuva
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt01.tangotv.in/O5aw8Zn3STUDIOYUVA/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Colors Rishtey Americas KB
-- Candidate channel: Colors Rishtey
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Colors Super KB
-- Candidate channel: Colors Super
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Kalaignar Murasu KB
-- Candidate channel: Kalaignar Murasu
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/murasu_nim_https/050522/murasu/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Kalaignar Murasu KB
-- Candidate channel: Kalaignar Murasu
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://segment.yuppcdn.net/050522/murasu/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Star Vijay KB
-- Candidate channel: Star Vijay
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## FGN Channel KB
-- Candidate channel: FGN Channel
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.175.73.12:8080/live/856/856_0.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## FGN Channel KB
-- Candidate channel: FGN Channel
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Movie Bangla KB
-- Candidate channel: Movie Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://alvetv.com/moviebanglatv/8080/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Movie Bangla KB
-- Candidate channel: Movie Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Movie Bangla KB
-- Candidate channel: Movie Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9X Jhakaas (1080p)
-- Candidate channel: 9X Jhakaas
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/6/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9X Jhakaas (1080p)
-- Candidate channel: 9X Jhakaas (1080p)
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9X Jhakaas (1080p)
-- Candidate channel: 9X Jhakaas
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
-- Probe: FAILED (http_502)
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: Shadmanislam/bdiptv
+- Playlist file: https://github.com/Shadmanislam/bdiptv/blob/master/BD IPTV.m3u
+- Stream URL: https://edge01.iptv.digijadoo.net/live/movies_now/chunks.m3u8
+- Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
 
-## 9X Jhakaas (1080p)
-- Candidate channel: 9X Jhakaas
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/ec26ed6c-3d9d-47d3-ac70-d23e781adbdf/0.m3u8
-- Probe: FAILED (http_400)
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: Shadmanislam/bdiptv
+- Playlist file: https://github.com/Shadmanislam/bdiptv/blob/master/BD IPTV.m3u
+- Stream URL: http://103.49.168.172:8081/ebox/in_movies_now/chunks.m3u8
+- Probe: FAILED (URLError)
 - Approval: DO_NOT_APPROVE
 
-## 9X Tashan (1080p)
-- Candidate channel: 9X Tashan
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/1613/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9X Tashan (1080p)
-- Candidate channel: 9X Tashan
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/178/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9X Tashan (1080p)
-- Candidate channel: 9X Tashan
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt01.tangotv.in/O5aw8Zn39XTASHAN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9X Tashan (1080p)
-- Candidate channel: 9X Tashan
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams.tangotv.in/9XTASHAN/ORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9X Tashan (1080p)
-- Candidate channel: 9X Tashan (1080p)
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9X Tashan (1080p)
-- Candidate channel: 9X Tashan
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9X Tashan (1080p)
-- Candidate channel: 9X Tashan
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8
-- Probe: FAILED (http_502)
+## NAN TV
+- Candidate channel: NAN TV (720p)
+- Repository: iptv-org/iptv
+- Playlist file: https://github.com/iptv-org/iptv/blob/master/streams/bd.m3u
+- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+- Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## 9XM (576p)
-- Candidate channel: 9XM
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
+## Aamar Bangla (720p)
+- Candidate channel: Aamar Bangla (720p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
-## 9XM (576p)
-- Candidate channel: 9XM
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.175.73.12:8080/live/155/155_0.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9XM (576p)
-- Candidate channel: 9XM
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/155/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9XM (576p)
-- Candidate channel: 9XM
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams.tangotv.in/9XM/ORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## 9XM (576p)
-- Candidate channel: 9XM
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8
-- Probe: FAILED (http_502)
+## News J (720p) [Not 24/7]
+- Candidate channel: News J (720p) [Not 24/7]
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://cdn.pishow.tv/ott/live/1279/master.m3u8
+- Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## 9XM (576p)
-- Candidate channel: 9XM
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://wiselp.wiseplayout.com/9XM/master.m3u8
-- Probe: FAILED (http_502)
+## Bharat AtoZ (720p)
+- Candidate channel: Bharat AtoZ (720p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://live.ekamraott.com/4tv/bharata2z/index.m3u8
+- Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Alankar TV (720p)
-- Candidate channel: Alankar TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
+## India Talkies (360p)
+- Candidate channel: India Talkies (360p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://samitaorigin.tangotv.in/INDIATALKIES/SAMITAORIGIN/index.m3u8
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
-## Alright! TV (1080p)
-- Candidate channel: Alright! TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3c7vdfq3tyeyw.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/v1/channel/ruskmedia/germane.m3u8
+## Movies Now HD (576p)
+- Candidate channel: Movies Now HD (576p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: http://27.124.71.27/Movies_Now/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Laxmi TV Gujarati (576p)
+- Candidate channel: Laxmi TV Gujarati (576p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: http://27.124.71.27/Sun_Bangla/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## MediBizTV (720p)
+- Candidate channel: MediBizTV (720p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
+- Probe: FAILED (TimeoutError)
+- Approval: DO_NOT_APPROVE
+
+## Zainabia Channel
+- Candidate channel: Zainabia Channel
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## 9 Plus News (1080p)
+- Candidate channel: 9 Plus News (1080p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://stream.ottlive.co.in/9plusnews/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## News J (720p) [Not 24/7]
+- Candidate channel: News J (720p) [Not 24/7]
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: https://cdn-3.pishow.tv/live/1279/master.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## News J (720p) [Not 24/7]
+- Candidate channel: News J (576p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u
+- Stream URL: http://51.75.127.199:3141/newsj/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: beIN SPORTS 1
+- Repository: Zaman-Topu/Ip-tv-Collection
+- Playlist file: https://github.com/Zaman-Topu/Ip-tv-Collection/blob/main/custom_playlist.m3u
+- Stream URL: https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
-## Amrita TV (720p)
-- Candidate channel: Amrita TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://ddash74r36xqp.cloudfront.net/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: masumbill/bdiptv
+- Playlist file: https://github.com/masumbill/bdiptv/blob/main/mix.m3u
+- Stream URL: http://103.182.170.32:8888/play/a01v
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
 
-## Amrita TV (720p)
-- Candidate channel: Amrita TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://ddash74r36xqp.cloudfront.net/master_2000.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+## BeiN Sports 1
+- Candidate channel: Bein Sports 1
+- Repository: masumbill/bdiptv
+- Playlist file: https://github.com/masumbill/bdiptv/blob/main/mix.m3u
+- Stream URL: http://103.161.153.165:8000/play/a03z/index.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
 
-## Amrita TV (720p)
-- Candidate channel: Amrita TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt07.tangotv.in/zHjX9OFlAMRITATV/index.m3u8
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: masumbill/bdiptv
+- Playlist file: https://github.com/masumbill/bdiptv/blob/main/mix.m3u
+- Stream URL: http://103.182.170.32:8888/play/a01n
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: masumbill/bdiptv
+- Playlist file: https://github.com/masumbill/bdiptv/blob/main/new.m3u
+- Stream URL: http://103.180.212.191:3500/live/1669.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: Bein Sports 1
+- Repository: tunnabri-ops/BDIX-IPTV
+- Playlist file: https://github.com/tunnabri-ops/BDIX-IPTV/blob/main/bdix/playlist.m3u
+- Stream URL: https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8
 - Probe: FAILED (http_403)
 - Approval: DO_NOT_APPROVE
 
-## Asianet Cinema (576p)
-- Candidate channel: Asianet Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://p-tr1.planetcast.in/asianet/master.m3u8
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: sarsx3/aladin430
+- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/eamin-tv.m3u
+- Stream URL: http://27.124.71.27/Sun_Bangla/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: sarsx3/aladin430
+- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/eamin-tv.m3u
+- Stream URL: http://27.124.71.27/Movies_Now/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: Bein Sports 1
+- Repository: sarsx3/aladin430
+- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/television-bd.m3u
+- Stream URL: http://27.124.71.27/beIN_Sports_1/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 2
+- Candidate channel: Bein Sports 2
+- Repository: sarsx3/aladin430
+- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/television-bd.m3u
+- Stream URL: http://27.124.71.27/beIN_Sports_2/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 3
+- Candidate channel: Bein Sports 3
+- Repository: sarsx3/aladin430
+- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/television-bd.m3u
+- Stream URL: http://27.124.71.27/beIN_Sports_3/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## NAN TV
+- Candidate channel: Nan TV
+- Repository: sarsx3/aladin430
+- Playlist file: https://github.com/sarsx3/aladin430/blob/main/playlists/television-bd.m3u
+- Stream URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nantv.stream/tracks-v1a1/mono.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Zainabia Channel
+- Candidate channel: Zainabia Channel
+- Repository: CybermanXD/zio-tv-via-livetgtv
+- Playlist file: https://github.com/CybermanXD/zio-tv-via-livetgtv/blob/main/playlists/hindi.m3u
+- Stream URL: https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8|User-Agent=ExoPlayerLib%2F2.19.1
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: Bein Sports 1
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u
+- Stream URL: https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+- Probe: PASSED (http_206_nonempty_response)
+- Approval: PENDING_MANUAL_REVIEW
+
+## BeiN Sports 2
+- Candidate channel: Bein Sports 2
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u
+- Stream URL: https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+- Probe: PASSED (http_206_nonempty_response)
+- Approval: PENDING_MANUAL_REVIEW
+
+## BeiN Sports 3
+- Candidate channel: Bein Sports 3
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u
+- Stream URL: https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+- Probe: PASSED (http_206_nonempty_response)
+- Approval: PENDING_MANUAL_REVIEW
+
+## BeiN Sports 3
+- Candidate channel: Bein Sports 3
+- Repository: azamstv00-cpu/Public_Iptv_Channels
+- Playlist file: https://github.com/azamstv00-cpu/Public_Iptv_Channels/blob/main/personal.m3u8
+- Stream URL: https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+- Probe: PASSED (http_206_nonempty_response)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: sanjoykb/-KB-TV-Playlist
+- Playlist file: https://github.com/sanjoykb/-KB-TV-Playlist/blob/main/Github Auto Update Channel.m3u
+- Stream URL: http://27.124.71.27/Sun_Bangla/tracks-v1a1/mono.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: sanjoykb/-KB-TV-Playlist
+- Playlist file: https://github.com/sanjoykb/-KB-TV-Playlist/blob/main/Github Auto Update Channel.m3u
+- Stream URL: http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3753.ts
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 3
+- Candidate channel: beIN SPORTS 3
+- Repository: sanjoykb/-KB-TV-Playlist
+- Playlist file: https://github.com/sanjoykb/-KB-TV-Playlist/blob/main/Github Auto Update Channel.m3u
+- Stream URL: http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/89342.ts
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 2
+- Candidate channel: Bein Sports 2
+- Repository: SC-MX02/IPTV-BD
+- Playlist file: https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/CustomPlaylist_1.m3u
+- Stream URL: https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_2/tracks-v1a1/mono.m3u8
+- Probe: PASSED (http_200_nonempty_response)
+- Approval: PENDING_MANUAL_REVIEW
+
+## BeiN Sports 1
+- Candidate channel: Bein Sports 1
+- Repository: SC-MX02/IPTV-BD
+- Playlist file: https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u
+- Stream URL: https://streams2.sofast.tv/ptnr-yupptv/title-XTREM-SPORTS-ENG_yupptv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/b86c8b06bdb0fa06960f7e331f77c0aa/0.m3u8?ads.network_name=yupptv&ads.partner=yupptv
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
-## Asianet Cinema (576p)
-- Candidate channel: Asianet Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2de7cj2i2iwkc.cloudfront.net/asianet/master.m3u8
+## BeiN Sports 1
+- Candidate channel: Bein Sports 1
+- Repository: SC-MX02/IPTV-BD
+- Playlist file: https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u
+- Stream URL: https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_1/tracks-v1a1/mono.m3u8
+- Probe: PASSED (http_200_nonempty_response)
+- Approval: PENDING_MANUAL_REVIEW
+
+## BeiN Sports 3
+- Candidate channel: Bein Sports 3
+- Repository: SC-MX02/IPTV-BD
+- Playlist file: https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u
+- Stream URL: https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_3/tracks-v1a1/mono.m3u8
+- Probe: PASSED (http_200_nonempty_response)
+- Approval: PENDING_MANUAL_REVIEW
+
+## BeiN Sports 2
+- Candidate channel: beIN Sports 2
+- Repository: shahriyarsojibhasan/SHAHRIYAR-LIVE-TV
+- Playlist file: https://github.com/shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/blob/main/SHAHRIYAR-LIVE-TV-APP.m3u
+- Stream URL: http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 3
+- Candidate channel: beIN Sports 3
+- Repository: shahriyarsojibhasan/SHAHRIYAR-LIVE-TV
+- Playlist file: https://github.com/shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/blob/main/SHAHRIYAR-LIVE-TV-APP.m3u
+- Stream URL: http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: beIN Sports 1
+- Repository: codewithrabbi/bdix-iptv
+- Playlist file: https://github.com/codewithrabbi/bdix-iptv/blob/main/channels.m3u8
+- Stream URL: https://andro.226503.xyz/checklist/androstreamlivebs1.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 2
+- Candidate channel: beIN Sports 2
+- Repository: codewithrabbi/bdix-iptv
+- Playlist file: https://github.com/codewithrabbi/bdix-iptv/blob/main/channels.m3u8
+- Stream URL: https://andro.226503.xyz/checklist/androstreamlivebs2.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 3
+- Candidate channel: beIN Sports 3
+- Repository: codewithrabbi/bdix-iptv
+- Playlist file: https://github.com/codewithrabbi/bdix-iptv/blob/main/channels.m3u8
+- Stream URL: https://andro.226503.xyz/checklist/androstreamlivebs3.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: beIN SPORTS 1
+- Repository: safiqsamir0-hash/IPTV-Playlist2
+- Playlist file: https://github.com/safiqsamir0-hash/IPTV-Playlist2/blob/main/IPTV-Playlist-clean.m3u
+- Stream URL: http://s.only4.tv/5588/index.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: beIN SPORTS 1
+- Repository: safiqsamir0-hash/IPTV-Playlist2
+- Playlist file: https://github.com/safiqsamir0-hash/IPTV-Playlist2/blob/main/IPTV-Playlist-clean.m3u
+- Stream URL: http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/30.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 2
+- Candidate channel: beIN SPORTS 2
+- Repository: safiqsamir0-hash/IPTV-Playlist2
+- Playlist file: https://github.com/safiqsamir0-hash/IPTV-Playlist2/blob/main/IPTV-Playlist-clean.m3u
+- Stream URL: http://190.83.9.222:8000/play/ca129
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 2
+- Candidate channel: beIN SPORTS 2
+- Repository: safiqsamir0-hash/IPTV-Playlist2
+- Playlist file: https://github.com/safiqsamir0-hash/IPTV-Playlist2/blob/main/IPTV-Playlist-clean.m3u
+- Stream URL: http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/31.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: SUN BANGLA
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/aurno-iptv.m3u
+- Stream URL: http://208.86.19.21/903.stream/tracks-v1a1/mono.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/iptv-bangla-m3u8.m3u
+- Stream URL: http://ddn.amrbd.com:8081/live/moviesnow/playlist.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/iptv-bangla-m3u8.m3u
+- Stream URL: http://103.135.208.14/live/ibox/bd/71.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/04-09-2020 AMARNETTV LIVE IPTV (1).m3u
+- Stream URL: https://timesnow.airtel.tv/live/MN_pull/master.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/09-09-2020 AMARNETTV LIVE IPTV.m3u
+- Stream URL: http://iptvthunder.thunderbd.com:25461/roarzone/roarzone/45
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## NAN TV
+- Candidate channel: NAN TV
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/11.m3u
+- Stream URL: http://iptvbd.jagobd.com:1931/c5V6mmMyX7RpbEU9Mi8xNy8yMDEOGIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PT0mdFsaWRtaW51aiPhnPTI/nantv.stream/chunks.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 3
+- Candidate channel: Bein Sports 3
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/12.m3u8
+- Stream URL: https://bsfg56mcq6q3gm54.ezcdn462.net:8443/hls/pebbq00tb0yx1.m3u8?s=_N2fIettf3UIEhU9v8r1JQ&e=1619129855
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 2
+- Candidate channel: Bein Sports 2
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/15.m3u
+- Stream URL: https://ki0xu8qbua47qmc.ezcdn462.net:8443/hls/0jq4u85g.m3u8?s=JryHJHASGGqW_5rkrGwwOg&e=1618780750
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 3
+- Candidate channel: Bein Sports 3
+- Repository: vraomoturi/smartiptv-playlist
+- Playlist file: https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/15.m3u
+- Stream URL: https://ki0xu8qbua47qmc.ezcdn462.net:8443/hls/pebbq00tb0yx1.m3u8?s=DwNH9eqtigdWin58NpYsqw&e=1618778760
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: Diljan707/new
+- Playlist file: https://github.com/Diljan707/new/blob/main/jio.m3u
+- Stream URL: https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Bangla_MOB/WDVLive/index.mpd
+- Probe: FAILED (http_451)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: Bein Sports 1
+- Repository: skmasum98/IPTV
+- Playlist file: https://github.com/skmasum98/IPTV/blob/master/ritu.m3u
+- Stream URL: http://cdn1.52dvb.xyz:80/5000/playlist.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 2
+- Candidate channel: Bein Sports 2
+- Repository: skmasum98/IPTV
+- Playlist file: https://github.com/skmasum98/IPTV/blob/master/ritu.m3u
+- Stream URL: http://cdn1.52dvb.xyz:80/5001/playlist.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 3
+- Candidate channel: Bein Sports 3
+- Repository: skmasum98/IPTV
+- Playlist file: https://github.com/skmasum98/IPTV/blob/master/ritu.m3u
+- Stream URL: http://cdn1.52dvb.xyz:80/5002/playlist.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: SUN Bangla
+- Repository: fahadskt/IPTV-Playlists
+- Playlist file: https://github.com/fahadskt/IPTV-Playlists/blob/main/Bd-tv-channel.m3u
+- Stream URL: https://streamingxfireflix.vercel.app/api/stream?id=245906.m3u8
+- Probe: FAILED (http_500)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: fahadskt/IPTV-Playlists
+- Playlist file: https://github.com/fahadskt/IPTV-Playlists/blob/main/bdcast.m3u
+- Stream URL: https://mhdtvplay.com/bdcast/hls/index.m3u8?id=909do5b0&e=.m3u8|Referer=https://mhdtvplay.com/bdcast/
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: fahadskt/IPTV-Playlists
+- Playlist file: https://github.com/fahadskt/IPTV-Playlists/blob/main/bdcast.m3u
+- Stream URL: https://mhdtvplay.com/bdcast/hls/index.m3u8?id=zz43df6d&e=.m3u8|Referer=https://mhdtvplay.com/bdcast/
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## NAN TV
+- Candidate channel: NAN TV
+- Repository: fahadskt/IPTV-Playlists
+- Playlist file: https://github.com/fahadskt/IPTV-Playlists/blob/main/bdcast.m3u
+- Stream URL: https://mhdtvplay.com/bdcast/hls/index.m3u8?id=1129f00b&e=.m3u8|Referer=https://mhdtvplay.com/bdcast/
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: fahadskt/IPTV-Playlists
+- Playlist file: https://github.com/fahadskt/IPTV-Playlists/blob/main/disto_tv.m3u
+- Stream URL: https://entezeetv.fun/bdcast/hls/index.m3u8?id=909do5b0&e=.m3u8|Referer=https://entezeetv.fun/bdcast//
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: fahadskt/IPTV-Playlists
+- Playlist file: https://github.com/fahadskt/IPTV-Playlists/blob/main/disto_tv.m3u
+- Stream URL: https://entezeetv.fun/bdcast/hls/index.m3u8?id=zz43df6d&e=.m3u8|Referer=https://entezeetv.fun/bdcast//
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: fahadskt/IPTV-Playlists
+- Playlist file: https://github.com/fahadskt/IPTV-Playlists/blob/main/jio-playlist.m3u
+- Stream URL: http://103.168.18.83/zan/app/live.php?id=1669&e=.m3u8
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: deep002993/india-IPTV-public-
+- Playlist file: https://github.com/deep002993/india-IPTV-public-/blob/main/jiotv_playlist.m3u
+- Stream URL: http://192.168.1.36:8086/live/1669.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Aamar Bangla (720p)
+- Candidate channel: Aamar Bangla (720p)
+- Repository: Rajebulalam/my-iptv-playlist-01
+- Playlist file: https://github.com/Rajebulalam/my-iptv-playlist-01/blob/main/Dadur indian.m3u
+- Stream URL: https://go.skym3u.top/live/aHR0cHM6Ly9hcHAubmNhcmUubGl2ZS9jM1Z5ZG1WeVg4UnBiRVU5TWk4eE55OHlNREUwR0lEVTZSZ3pRNk5UQWdkRW9hZUZ6YkY5MllXeElaVE8wVTBlek4xSXpNeWZ2Y0dWTVpFSkNURUZXZVZOM1BUT21kRnNhV1J0YVc1MWFpUGhuUFRJL2FtYXJiYW5nbGF0di5zdHJlYW0vcGxheWxpc3QubTN1OA.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## MediBizTV (720p)
+- Candidate channel: MediBizTV (720p)
+- Repository: Rajebulalam/my-iptv-playlist-01
+- Playlist file: https://github.com/Rajebulalam/my-iptv-playlist-01/blob/main/Dadur indian.m3u
+- Stream URL: https://go.skym3u.top/live/aHR0cHM6Ly80M3dyempucHFveGUtaGxzLWxpdmUud21uY2RuLm5ldC9tYXJpbmViaXp0dmxpdmUvbWFyaW5lYml6dHZsaXZlL3BsYXlsaXN0Lm0zdTg.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Zainabia Channel
+- Candidate channel: Zainabia Channel
+- Repository: Rajebulalam/my-iptv-playlist-01
+- Playlist file: https://github.com/Rajebulalam/my-iptv-playlist-01/blob/main/Dadur indian.m3u
+- Stream URL: https://go.skym3u.top/live/aHR0cHM6Ly96YWluYWJpYS5saXZlYm94LmNvLmluL1phaW5hYmlhQ2hhbm5lbGhscy9jaGFubmVsLm0zdTg.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## News J (720p) [Not 24/7]
+- Candidate channel: News J (720p) [Not 24/7]
+- Repository: Rajebulalam/my-iptv-playlist-01
+- Playlist file: https://github.com/Rajebulalam/my-iptv-playlist-01/blob/main/Dadur indian.m3u
+- Stream URL: https://go.skym3u.top/live/aHR0cHM6Ly9jZG4tMy5waXNob3cudHYvbGl2ZS8xMjc5L21hc3Rlci5tM3U4.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: MohammadKobirShah/Iptv.m3u
+- Playlist file: https://github.com/MohammadKobirShah/Iptv.m3u/blob/main/Iptv.m3u
+- Stream URL: https://port.yuvraj.fun/ch/173.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: Bein Sports 1
+- Repository: mahdiridoy/Tv
+- Playlist file: https://github.com/mahdiridoy/Tv/blob/main/mahdi_iptv.m3u8
+- Stream URL: https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8#skym3u.dev
 - Probe: PASSED (manifest_and_child_responded)
 - Approval: PENDING_MANUAL_REVIEW
 
-## Asianet Cinema (576p)
-- Candidate channel: Asianet Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://b-tr1.planetcast.in/asianet/master.m3u8
+## Aamar Bangla (720p)
+- Candidate channel: Aamar Bangla (720p)
+- Repository: mahdiridoy/Tv
+- Playlist file: https://github.com/mahdiridoy/Tv/blob/main/mahdi_iptv.m3u8
+- Stream URL: http://115.187.41.216:8080/hls/amarbangla/index.m3u8
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: Bein Sports 1
+- Repository: mahdiridoy/Tv
+- Playlist file: https://github.com/mahdiridoy/Tv/blob/main/ridoyiptv.m3u
+- Stream URL: https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8#skym3u.dev#skym3u.dev
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Aamar Bangla (720p)
+- Candidate channel: Aamar Bangla (720p)
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/03-10-26_Link-1 (1).m3u
+- Stream URL: http://115.187.41.216:8080/hls/amarbangla/index.m3u8#fb:M3U_World_4K
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/04-10-26_Link-2 (1).m3u
+- Stream URL: http://198.195.239.50:8095/MOVIES.NOW.HD/index.m3u8#fb:M3U_World_4K
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: beIN Sports 1
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/08-10-26_Link-2 (1).m3u
+- Stream URL: http://ua102.online24.pm:8222/1101/video.m3u8?token=350B326FB34F4B8#fb:M3U_World_4K
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 3
+- Candidate channel: Bein Sports 3
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/08-10-26_Link-2 (1).m3u
+- Stream URL: http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6124/index.m3u8#fb:M3U_World_4K
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## BeiN Sports 1
+- Candidate channel: beIN Sports 1
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/11-10-26_Link-2 (1).m3u
+- Stream URL: http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8#fb:M3U_World_4K
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/14-10-26_2 (1).m3u
+- Stream URL: http://27.124.71.27/Sun_Bangla/index.m3u8#fb:M3U_World_4K
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/1610261.m3u
+- Stream URL: http://103.135.253.32:8080/SUN-BANGLA/index.m3u8#fb:M3U_World_4K
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Movies Now
+- Candidate channel: Movies NOW
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/1610261.m3u
+- Stream URL: http://103.135.253.32:8080/MOVIES-NOW/index.m3u8#fb:M3U_World_4K
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: Bein Sports 1
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/27-09-26_Link-1.m3u
+- Stream URL: https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8#fb:M3U_World_4K
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## BeiN Sports 1
+- Candidate channel: beIN Sports 1
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/56655.m3u
+- Stream URL: http://ua102.online24.pm:8222/1101/video.m3u8?token=350B326FB34F4B8
+- Probe: FAILED (http_403)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 3
+- Candidate channel: Bein Sports 3
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/56655.m3u
+- Stream URL: http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6124/index.m3u8
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/5dzx_m3u.m3u8
+- Stream URL: http://180.94.28.28:8097//SUN-BANGLA/index.fmp4.m3u8
+- Probe: FAILED (URLError)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: ahan443/FAST-IPTV
+- Playlist file: https://github.com/ahan443/FAST-IPTV/blob/main/5dzx_m3u.m3u8
+- Stream URL: http://mag.king-4k.cc/C1645263A1D245C/1sFTVBSVCP/126098
 - Probe: FAILED (http_401)
 - Approval: DO_NOT_APPROVE
 
-## Asianet Movies (396p)
-- Candidate channel: Asianet Movies
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (1080p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (1080p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (1080p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/646/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (1080p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (1080p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt05.tangotv.in/87NeALx2BHOJPURICINEMA/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (1080p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (1080p)
-- Candidate channel: Bhojpuri Cinema (576p)
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/1033/master.m3u8
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/061226.m3u
+- Stream URL: http://27.124.71.27/Sun_Bangla/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Bhojpuri Cinema (720p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (720p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (720p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/646/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (720p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (720p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt05.tangotv.in/87NeALx2BHOJPURICINEMA/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (720p)
-- Candidate channel: Bhojpuri Cinema
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Bhojpuri Cinema (720p)
-- Candidate channel: Bhojpuri Cinema (576p)
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/1033/master.m3u8
+## BeiN Sports 1
+- Candidate channel: beIN SPORTS 1
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/061226.m3u
+- Stream URL: http://27.124.71.27/beIN_Sports_1/index.m3u8#fb:M3U_World_4K
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Bollygold (1080p)
-- Candidate channel: Bollygold
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://jmp2.uk/stvp-IN4000600Q
+## BeiN Sports 1
+- Candidate channel: beIN SPORTS 1
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/061226.m3u
+- Stream URL: http://err-ru.sulfat.li:8080/vod/allow_all_n.mp4/index.m3u8#fb:M3U_World_4K
+- Probe: PASSED (manifest_and_child_responded)
+- Approval: PENDING_MANUAL_REVIEW
+
+## BeiN Sports 2
+- Candidate channel: beIN SPORTS 2
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/061226.m3u
+- Stream URL: http://27.124.71.27/beIN_Sports_2/index.m3u8#fb:M3U_World_4K
 - Probe: FAILED (http_404)
 - Approval: DO_NOT_APPROVE
 
-## Boogle Bollywood (720p)
-- Candidate channel: Boogle Bollywood
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+## BeiN Sports 2
+- Candidate channel: beIN SPORTS 2
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/061226.m3u
+- Stream URL: http://190.83.9.222:8000/play/ca129#fb:M3U_World_4K
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
 
-## Dangal 2 (720p)
-- Candidate channel: Dangal 2
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+## BeiN Sports 3
+- Candidate channel: beIN SPORTS 3
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/061226.m3u
+- Stream URL: http://27.124.71.27/beIN_Sports_3/index.m3u8#fb:M3U_World_4K
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
-## Dangal 2 (720p)
-- Candidate channel: Dangal 2
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.175.73.12:8080/live/18/18_0.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+## BeiN Sports 3
+- Candidate channel: beIN SPORTS 3
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/061226.m3u
+- Stream URL: http://181.233.125.151:80/live/play/ZFVWMlQySXZMekI1YVVocVoyVklTVFpqVjBJMlRqSnNhWFExZDNJclNGTTBlbG92VVhCR2RIWm9kejA9/89342#fb:M3U_World_4K
+- Probe: FAILED (http_509)
+- Approval: DO_NOT_APPROVE
 
-## Dangal 2 (720p)
-- Candidate channel: Dangal 2
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/18/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
+## NAN TV
+- Candidate channel: NAN TV
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/061226.m3u
+- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8#fb:M3U_World_4K
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
 
-## Dangal 2 (720p)
-- Candidate channel: Dangal 2
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8
+## Zainabia Channel
+- Candidate channel: Zainabia Channel
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/081226.m3u
+- Stream URL: https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8#fb:M3U_World_4K
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 3
+- Candidate channel: beIN Sports 3
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/12112026.m3u
+- Stream URL: http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/89342.ts#fb:M3U_World_4K
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/161126.m3u
+- Stream URL: http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/152387.ts#fb:M3U_World_4K
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## Sun Bangla
+- Candidate channel: Sun Bangla
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/otherseller.m3u
+- Stream URL: http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/171455.ts
+- Probe: FAILED (http_401)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 1
+- Candidate channel: Bein Sports 1
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/otherseller.m3u
+- Stream URL: http://vca.easy747.com:80/live/0578694/1295K6K/1023969.ts
+- Probe: FAILED (ValueError)
+- Approval: DO_NOT_APPROVE
+
+## Movies Now
+- Candidate channel: Movies Now
+- Repository: ahan443/FreeHunter
+- Playlist file: https://github.com/ahan443/FreeHunter/blob/main/otherseller.m3u
+- Stream URL: http://filex.me:8080/live/03098001921RDB/03098001921RDB/113.ts
+- Probe: FAILED (http_429)
+- Approval: DO_NOT_APPROVE
+
+## BeiN Sports 3
+- Candidate channel: beIN SPORTS 3
+- Repository: sanjoykb/My-Playlist-2
+- Playlist file: https://github.com/sanjoykb/My-Playlist-2/blob/main/JSTORE_NEW (1).m3u
+- Stream URL: https://linearjitp-playback.astro.com.my/dash-wv/linear/2705/default_primary.mpd
 - Probe: FAILED (http_403)
 - Approval: DO_NOT_APPROVE
-
-## Dangal 2 (720p)
-- Candidate channel: Dangal 2
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams.tangotv.in/DANGAL2/ORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Dangal TV (720p)
-- Candidate channel: Dangal
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://live-dangal.akamaized.net/liveabr/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Dangal TV (720p)
-- Candidate channel: Dangal
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/1141/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Dangal TV (720p)
-- Candidate channel: Dangal
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/17/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Dangal TV (720p)
-- Candidate channel: Dangal
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://live-dangal.akamaized.net/liveabr/pub-iodang10p4al/live_720p/chunks.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Dangal TV (720p)
-- Candidate channel: Dangal
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4DANGAL/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Dangal TV (720p)
-- Candidate channel: Dangal
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams.tangotv.in/DANGAL/ORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Hindi Movie Classic 24
-- Candidate channel: Hindi Movie Classic 24
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://vods2.aynaott.com/hindimovies/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## NFL Network
-- Candidate channel: NFL Network
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://tvsen6.aynaott.com/nfl/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## BHI Channel KB
-- Candidate channel: BHI Channel
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## NTV Europe
-- Candidate channel: NTV Europe
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## NTV Europe
-- Candidate channel: NTV Europe
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/live-orgin/ntvuk00332211.stream/chunks.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Apna Punjab TV (India) (576p)
-- Candidate channel: Apna Punjab TV (India)
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Arun Prabha (360p)
-- Candidate channel: DD Arun Prabha
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/308556d9fd1246adb479ef012a39bbfe/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Assam (504p)
-- Candidate channel: DD Assam
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Assam (504p)
-- Candidate channel: DD Assam
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/672/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Bangla (504p)
-- Candidate channel: DD Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Bangla (504p)
-- Candidate channel: DD Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.175.73.12:8080/live/197/197_0.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Bangla (504p)
-- Candidate channel: DD Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/37/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Bangla (504p)
-- Candidate channel: DD Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Bangla (504p)
-- Candidate channel: DD Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/197/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Chandana (504p)
-- Candidate channel: DD Chandana
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/28/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Chandana (504p)
-- Candidate channel: DD Chandana
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/0c980455d2fb4b69bcc6235745ee6039/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Girnar (504p)
-- Candidate channel: DD Girnar
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/558fdb9aebb54bb5bbbf0ced03686148/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Girnar (504p)
-- Candidate channel: DD Girnar
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/368/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Goa (504p)
-- Candidate channel: DD Goa
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e5b9db1cc184406bb97159da2f120f91/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Goa (504p)
-- Candidate channel: DD Goa
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/367/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Haryana (504p)
-- Candidate channel: DD Haryana
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/950fc69666474351bde0a32b9600c804/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Haryana (504p)
-- Candidate channel: DD Haryana
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/580/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Himachal Pradesh (504p)
-- Candidate channel: DD Himachal Pradesh
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Himachal Pradesh (504p)
-- Candidate channel: DD Himachal Pradesh
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/575/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Jharkhand (504p)
-- Candidate channel: DD Jharkhand
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e8c3741f8c154d3185831f4e31777fb2/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Jharkhand (504p)
-- Candidate channel: DD Jharkhand
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/1617/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Kashir (504p)
-- Candidate channel: DD Kashir
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Kashir (504p)
-- Candidate channel: DD Kashir
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/16/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Malayalam (504p)
-- Candidate channel: DD Malayalam
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Malayalam (504p)
-- Candidate channel: DD Malayalam
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/680/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Manipur (504p)
-- Candidate channel: DD Manipur
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Meghalaya (504p)
-- Candidate channel: DD Meghalaya
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f81bc8d13dd49b484da35988abb8729/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Nagaland (504p)
-- Candidate channel: DD Nagaland
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Odia (504p)
-- Candidate channel: DD Odia
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ef4ea632b77a480ebd77106968aa99a9/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Odia (504p)
-- Candidate channel: DD Odia
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/384/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Odia (504p)
-- Candidate channel: DD Odia
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumbai-edge.smartplaytv.in/ddodiya/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Punjabi (504p)
-- Candidate channel: DD Punjabi
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Sahyadri (504p)
-- Candidate channel: DD Sahyadri
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/66dcc3ebe182447ba42837e746cf0c7c/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Sahyadri (504p)
-- Candidate channel: DD Sahyadri
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/187/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Saptagiri (504p)
-- Candidate channel: DD Saptagiri
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Saptagiri (504p)
-- Candidate channel: DD Saptagiri
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/22/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Tripura (504p)
-- Candidate channel: DD Tripura
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## DD Tripura (504p)
-- Candidate channel: DD Tripura
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index_3.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Epic Bhojpuri (576p)
-- Candidate channel: Epic Bhojpuri
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt01.tangotv.in/O5aw8Zn3EPICBHOJPURI/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Epic Bhojpuri (576p)
-- Candidate channel: Epic Bhojpuri
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/467/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Epic Music (576p)
-- Candidate channel: Epic Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Epic Music (576p)
-- Candidate channel: Epic Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Epic Music (576p)
-- Candidate channel: Epic Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/469/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Epic Music (576p)
-- Candidate channel: Epic Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://jmp2.uk/stvp-IN8000196E
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Epic Music (576p)
-- Candidate channel: Epic Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams.tangotv.in/EPICMUSIC/ORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## ETV Plus HD (1080p)
-- Candidate channel: ETV Plus
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d1qqzrxc7kpb0u.cloudfront.net/v1/50e3ae620bd6496cb3ac4294c877c36a/airtTA6RA.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Gangaur TV (1080p)
-- Candidate channel: Gangaur TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Gangaur TV (1080p)
-- Candidate channel: Gangaur TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/1221/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Gangaur TV (1080p)
-- Candidate channel: Gangaur TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4GANGAURTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## GTC Punjabi (1080p)
-- Candidate channel: GTC Punjabi
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://gtc-yupp.vgcdn.net/vglive-sk-254807/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## GTC Punjabi (1080p)
-- Candidate channel: GTC Punjabi
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.ottlive.co.in/gtcpunjabi/index.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## GTC Punjabi (1080p)
-- Candidate channel: GTC Punjabi
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Indywood TV (720p)
-- Candidate channel: Indywood TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Kairali TV (576p)
-- Candidate channel: Kairali TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams.tangotv.in/KAIRALI/ORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Kairali TV (576p)
-- Candidate channel: Kairali TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## KCM (1080p) [Geo-blocked]
-- Candidate channel: KCM India
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## KTV Bangla (720p)
-- Candidate channel: KTV Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## KTV Bangla (720p)
-- Candidate channel: KTV Bangla
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://stream.ottlive.co.in/ktvbangla/index.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## MTV
-- Candidate channel: MTV India
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## One Paschima (400p)
-- Candidate channel: One Paschima
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pasand TV (576p)
-- Candidate channel: Pasand TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt01.tangotv.in/O5aw8Zn3PASANDTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pasand TV (576p)
-- Candidate channel: Pasand TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pasand TV (576p)
-- Candidate channel: Pasand TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.175.73.12:8080/live/708/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pear TV (576p)
-- Candidate channel: Pear TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt01.tangotv.in/O5aw8Zn3PEARTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pear TV (576p)
-- Candidate channel: Pear TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/695/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pear TV (576p)
-- Candidate channel: Pear TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.175.73.12:8080/live/695/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pitaara (720p)
-- Candidate channel: Pitaara
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pitaara (720p)
-- Candidate channel: Pitaara
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index_5.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pitaara (720p)
-- Candidate channel: Pitaara
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3i5c1nmken8bh.cloudfront.net/Live/Pitaara_TV_SCTE/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pitaara (720p)
-- Candidate channel: Pitaara
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/352/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pitaara (720p)
-- Candidate channel: Pitaara
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4PITAARA/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pitaara (720p)
-- Candidate channel: Pitaara
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://pitaara-lg.vgcdn.net/v1/vglive-sk-326599/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pitaara (720p)
-- Candidate channel: Pitaara
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams.tangotv.in/PITAARA/ORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pitaara (720p)
-- Candidate channel: Pitaara
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-583798/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Pravasi Channel (1080p)
-- Candidate channel: Pravasi Channel
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## PTC Music (720p)
-- Candidate channel: PTC Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## PTC Music (720p)
-- Candidate channel: PTC Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/181/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## PTC Music (720p)
-- Candidate channel: PTC Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4PTCMUSIC/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## PTC Music (720p)
-- Candidate channel: PTC Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/1501/master.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## PTC Punjabi Gold (1080p)
-- Candidate channel: PTC Punjabi Gold
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## PTC Punjabi Gold (1080p)
-- Candidate channel: PTC Punjabi Gold
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/176/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## PTC Punjabi Gold (1080p)
-- Candidate channel: PTC Punjabi Gold
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4PTCPUNJABIGOLD/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## PTC Punjabi Gold (1080p)
-- Candidate channel: PTC Punjabi Gold
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams.tangotv.in/PTCPUNJABIGOLD/ORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Public Movies (576p)
-- Candidate channel: Public Movies
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Public Movies (576p)
-- Candidate channel: Public Movies
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/239/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Public Movies (576p)
-- Candidate channel: Public Movies
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: http://103.175.73.12:8080/live/239/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Puthuyugam TV (576p)
-- Candidate channel: Puthuyugam TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Qello Concerts by Stingray (1080p)
-- Candidate channel: Qello Concerts by Stingray
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Raj Digital Plus (1080p)
-- Candidate channel: Raj Digital Plus
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Raj Musix Tamil (1080p)
-- Candidate channel: Raj Musix Tamil
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Raj TV (1080p)
-- Candidate channel: Raj TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Rongeen TV (720p)
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Rongeen TV (720p)
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/202/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Rongeen TV (720p)
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumbai-edge.smartplaytv.in/RongeenTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Rongeen TV (720p)
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt05.tangotv.in/87NeALx2RONGEENTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Rongeen TV (720p)
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Rongeen TV (720p)
-- Candidate channel: Rongeen TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://stream.ottlive.co.in/rongeentv/index.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## Safari TV (480p) [Not 24/7]
-- Candidate channel: Safari TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt04.tangotv.in/m18aqlK4SAFARITV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Safari TV (480p) [Not 24/7]
-- Candidate channel: Safari TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/410/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Sana TV (1080p)
-- Candidate channel: Sana TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6d9e864-ec16-410a-804d-ccf8f720bfaa/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Sana TV (1080p)
-- Candidate channel: Sana TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://galaxyott.live/hls/sanatv.m3u8
-- Probe: FAILED (http_404)
-- Approval: DO_NOT_APPROVE
-
-## Shemaroo TV (720p)
-- Candidate channel: Shemaroo TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://cdn.pishow.tv/ott/live/230/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Shemaroo TV (720p)
-- Candidate channel: Shemaroo TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Shemaroo TV (720p)
-- Candidate channel: Shemaroo TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://fta.ektv.in/live/274/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Shemaroo TV (720p)
-- Candidate channel: Shemaroo TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://mumt06.tangotv.in/qYyB8fXVSHEMAROOTV/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Shemaroo TV (720p)
-- Candidate channel: Shemaroo TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://streams.tangotv.in/SHEMAROOTV/ORIGIN/index.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Stingray DJAZZ (1080p)
-- Candidate channel: Stingray DJAZZ
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## TamilVision-TV (1080p)
-- Candidate channel: TamilVision-TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://live.cmr24.fm/TVI/HD/chunks.m3u8
-- Probe: FAILED (ValueError)
-- Approval: DO_NOT_APPROVE
-
-## Tarang Music (720p)
-- Candidate channel: Tarang Music
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Tarang TV (720p)
-- Candidate channel: Tarang TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
-
-## Telugu One (1080p)
-- Candidate channel: Telugu One
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8
-- Probe: PASSED (manifest_and_child_responded)
-- Approval: PENDING_MANUAL_REVIEW
 
 ## Sources requiring manual endpoint review
 - https://doubo.tv/en/playlists/: website_or_topic_requires_manual_playlist_endpoint_review
@@ -3474,12 +1914,54 @@ These are repository leads, not verified stream sources. Check the repository's 
 - https://github.com/topics/tv-channels: website_or_topic_requires_manual_playlist_endpoint_review
 
 ## Scan errors
-- {'repository': 'Shahgwaseem/WORLD-HOME-TV', 'reason': 'HTTPError'}
-- {'repository': 'precisionmanuf-netizen/indian-iptv-service-guide', 'reason': 'HTTPError'}
-- {'repository': 'salmansmt24-cell/bdix-iptv-portal', 'reason': 'HTTPError'}
-- {'repository': 'rajasekharburri/india-global-iptv', 'reason': 'HTTPError'}
-- {'repository': 'vikranth1845/Iptv-india', 'reason': 'HTTPError'}
-- {'repository': 'godwinabraham314-create/india-iptv-playlist', 'reason': 'HTTPError'}
-- {'repository': 'vickyraj0315/Indian-iptv', 'reason': 'HTTPError'}
-- {'repository': 'laymantitu/ajwadmuntaha', 'reason': 'HTTPError'}
+- {'repository': 'saeidrahmanbd/BDIX-IPTV', 'file': 'IPTV-Playlist.m3u', 'reason': 'HTTPError'}
+- {'repository': 'saeidrahmanbd/BDIX-IPTV', 'file': 'International-Playlist.m3u', 'reason': 'HTTPError'}
+- {'repository': 'iptv-org/iptv', 'file': 'streams/ad.m3u', 'reason': 'HTTPError'}
+- {'repository': 'iptv-org/iptv', 'file': 'streams/ag.m3u', 'reason': 'HTTPError'}
+- {'repository': 'iptv-org/iptv', 'file': 'streams/am.m3u', 'reason': 'HTTPError'}
+- {'repository': 'iptv-org/iptv', 'file': 'streams/ao.m3u', 'reason': 'HTTPError'}
+- {'repository': 'iptv-org/iptv', 'file': 'streams/at.m3u', 'reason': 'HTTPError'}
+- {'repository': 'iptv-org/iptv', 'file': 'streams/aw.m3u', 'reason': 'HTTPError'}
+- {'repository': 'iptv-org/iptv', 'file': 'streams/ba_morescreens.m3u', 'reason': 'HTTPError'}
+- {'repository': 'iptv-org/iptv', 'file': 'streams/bg.m3u', 'reason': 'HTTPError'}
+- {'repository': 'iptv-org/iptv', 'file': 'streams/bh.m3u', 'reason': 'HTTPError'}
+- {'repository': 'iptv-org/iptv', 'file': 'streams/bi.m3u', 'reason': 'HTTPError'}
+- {'repository': 'Free-TV/IPTV', 'file': 'playlists/playlist_andorra.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'Free-TV/IPTV', 'file': 'playlists/playlist_argentina.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'Free-TV/IPTV', 'file': 'playlists/playlist_azerbaijan.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'Free-TV/IPTV', 'file': 'playlists/playlist_belarus.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'Free-TV/IPTV', 'file': 'playlists/playlist_bulgaria.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'Free-TV/IPTV', 'file': 'playlists/playlist_croatia.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'Free-TV/IPTV', 'file': 'playlists/playlist_cyprus.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'Free-TV/IPTV', 'file': 'playlists/playlist_dominican_republic.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'Free-TV/IPTV', 'file': 'playlists/playlist_estonia.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'DuckKota/iptv', 'file': 'config/discovered.m3u', 'reason': 'HTTPError'}
+- {'repository': 'DuckKota/iptv', 'file': 'PLAYLISTS.md', 'reason': 'HTTPError'}
+- {'repository': 'abusaeeidx/Mrgify-BDIX-IPTV', 'file': 'playlist.m3u', 'reason': 'HTTPError'}
+- {'repository': 'gnaidu05/Iptv', 'file': 'playlists/india-active.m3u', 'reason': 'HTTPError'}
+- {'repository': 'gnaidu05/Iptv', 'file': 'playlists/india-web.m3u', 'reason': 'HTTPError'}
+- {'repository': 'Zaman-Topu/Ip-tv-Collection', 'file': 'FINAL_IPTV_DEAD.m3u', 'reason': 'HTTPError'}
+- {'repository': 'Mrbotrx/BDXI_KB', 'file': 'KBC/KBC_playlist.m3u', 'reason': 'HTTPError'}
+- {'repository': 'Mrbotrx/BDXI_KB', 'file': 'KBC/KBC_playlist_BD.m3u', 'reason': 'HTTPError'}
+- {'repository': 'Mrbotrx/BDXI_KB', 'file': 'KBC/KBC_playlist_IN.m3u', 'reason': 'HTTPError'}
+- {'repository': 'Mrbotrx/BDXI_KB', 'file': 'playlists/India.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'time2shine/Rokon-IPTV', 'file': 'playlist.m3u', 'reason': 'HTTPError'}
+- {'repository': 'dhrubonai/Free-BD-IPTV', 'file': 'playlists/bd_news.m3u', 'reason': 'HTTPError'}
+- {'repository': 'dhrubonai/Free-BD-IPTV', 'file': 'playlists/entertainment/movies.m3u', 'reason': 'HTTPError'}
+- {'repository': 'MohammadKobirShah/AynaOTT-M3U', 'file': 'output/aynaott_live.m3u', 'reason': 'HTTPError'}
+- {'repository': 'Mrbotrx/All-FREE-TV', 'file': 'playlist.m3u', 'reason': 'HTTPError'}
+- {'repository': 'Mrbotrx/All-FREE-TV', 'file': 'KBPROTV/Bd_KBPRO.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'Mrbotrx/All-FREE-TV', 'file': 'KBPROTV/Sports_promax.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'Mrbotrx/All-FREE-TV', 'file': 'output/BD-KB-IT.m3u8', 'reason': 'HTTPError'}
+- {'repository': 'sarsx3/aladin430', 'file': 'playlists/hk-tv.m3u', 'reason': 'HTTPError'}
+- {'repository': 'BuddyChewChew/app-m3u-generator', 'file': 'playlists/plex_all.m3u', 'reason': 'HTTPError'}
+- {'repository': 'BuddyChewChew/app-m3u-generator', 'file': 'playlists/plex_ca.m3u', 'reason': 'HTTPError'}
+- {'repository': 'BuddyChewChew/app-m3u-generator', 'file': 'playlists/plex_es.m3u', 'reason': 'HTTPError'}
+- {'repository': 'BuddyChewChew/app-m3u-generator', 'file': 'playlists/plex_gb.m3u', 'reason': 'HTTPError'}
+- {'repository': 'BuddyChewChew/app-m3u-generator', 'file': 'playlists/plex_mx.m3u', 'reason': 'HTTPError'}
+- {'repository': 'BuddyChewChew/app-m3u-generator', 'file': 'playlists/plex_nz.m3u', 'reason': 'HTTPError'}
+- {'repository': 'BuddyChewChew/app-m3u-generator', 'file': 'playlists/plutotv_br.m3u', 'reason': 'HTTPError'}
+- {'repository': 'BuddyChewChew/app-m3u-generator', 'file': 'playlists/plutotv_cl.m3u', 'reason': 'HTTPError'}
+- {'repository': 'BuddyChewChew/app-m3u-generator', 'file': 'playlists/plutotv_de.m3u', 'reason': 'HTTPError'}
+- {'repository': 'BuddyChewChew/app-m3u-generator', 'file': 'playlists/plutotv_dk.m3u', 'reason': 'HTTPError'}
 
