@@ -1,19 +1,19 @@
 {
   "name": "Doubo Bangla",
-  "checked_at_utc": "2026-12-26T08:21:34.997467+00:00",
+  "checked_at_utc": "2026-12-26T14:19:10.207055+00:00",
   "source": "https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/languages/ben.m3u",
   "output": "Doubo-Bangla-active.m3u",
   "unverified_output": "Doubo-Bangla-Unverified.m3u",
   "total_checked": 25,
-  "active": 23,
+  "active": 22,
   "unverified": 2,
-  "dead_removed": 0,
+  "dead_removed": 1,
   "tier_counts": {
-    "STRONG": 21,
+    "STRONG": 20,
     "MEDIUM": 2,
     "WEAK": 0,
     "UNCERTAIN": 2,
-    "DEAD": 0
+    "DEAD": 1
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
