@@ -23,7 +23,7 @@ concurrency:
 jobs:
   update-playlist:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - name: Check out latest main branch
         uses: actions/checkout@v4
@@ -32,7 +32,9 @@ jobs:
           fetch-depth: 0
 
       - name: Check streams and build active playlists
-        run: python3 .github/scripts/update_playlist.py
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python3 -u .github/scripts/update_playlist.py
 
       - name: Commit updated playlists and reports
         run: |
