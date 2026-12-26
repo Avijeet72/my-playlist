@@ -1,19 +1,19 @@
 {
   "name": "Mrbotrx VIP",
-  "checked_at_utc": "2026-12-26T13:32:41.754347+00:00",
+  "checked_at_utc": "2026-12-26T16:09:00.241609+00:00",
   "source": "https://raw.githubusercontent.com/Mrbotrx/VIP-m3u-playlist/main/Vip%20playlists/vip_kbpro.m3u8",
   "output": "Mrbotrx-VIP-active.m3u8",
   "unverified_output": "Mrbotrx-VIP-active-Unverified.m3u",
   "total_checked": 219,
-  "active": 207,
-  "unverified": 4,
-  "dead_removed": 8,
+  "active": 208,
+  "unverified": 7,
+  "dead_removed": 4,
   "tier_counts": {
-    "STRONG": 201,
-    "MEDIUM": 6,
-    "WEAK": 2,
-    "UNCERTAIN": 2,
-    "DEAD": 8
+    "STRONG": 200,
+    "MEDIUM": 8,
+    "WEAK": 3,
+    "UNCERTAIN": 4,
+    "DEAD": 4
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
