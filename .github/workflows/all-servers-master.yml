@@ -1,27 +1,7 @@
 name: PlayON All Servers Master Analysis
 
 on:
-  push:
-    paths:
-      - ".github/workflows/all-servers-master.yml"
-      - ".github/scripts/all_servers_master.py"
-      - "playon-sources.json"
-      - "*active.m3u"
-      - "Active-PlayON.m3u"
-      - "Tvchit-active.m3u"
-      - "Bypass-3-active.m3u"
-      - "neoxinic-active.m3u"
-      - "FreeHunter-active.m3u"
-      - "Rokonip-active.m3u"
-      - "Bulutindia-active.m3u"
-      - "reports/alternative-sources-latest.json"
-      - "temporay.m3u"
-  schedule:
-    - cron: "57 * * * *"
   workflow_dispatch:
-  workflow_run:
-    workflows: ["PlayON Bangladesh India Source Discovery"]
-    types: [completed]
 
 permissions:
   contents: write
