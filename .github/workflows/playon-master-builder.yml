@@ -1,28 +1,7 @@
 name: PlayON All Sources Master Auto Builder
 
 on:
-  push:
-    paths:
-      - ".github/workflows/playon-master-builder.yml"
-      - ".github/scripts/build_playon_master.py"
-      - "playon-sources.json"
-      - "temporay.m3u"
-      - "master-all-servers-playon.m3u"
-      - "reports/alternative-sources-latest.json"
-      - "*active.m3u"
-      - "Active-PlayON.m3u"
-      - "Tvchit.m3u"
-      - "Bypass-3.m3u"
-      - "neoxinic.m3u"
-      - "FreeHunter.m3u"
-      - "Rokonip.m3u"
-      - "Bulutindia.m3u"
-  schedule:
-    - cron: "27 * * * *"
   workflow_dispatch:
-  workflow_run:
-    workflows: ["PlayON All Servers Master Analysis"]
-    types: [completed]
 
 permissions:
   contents: write
