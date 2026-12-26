@@ -1,11 +1,11 @@
 {
   "name": "AynaOTT",
-  "checked_at_utc": "2026-12-26T08:26:04.893553+00:00",
+  "checked_at_utc": "2026-12-26T14:23:31.449002+00:00",
   "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/main/aynaott.m3u",
   "output": "AynaOTT-active.m3u",
   "total": 235,
-  "active": 120,
-  "unavailable": 115,
+  "active": 129,
+  "unavailable": 106,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,23 +26,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Channel 24",
-      "reason": "http_404"
-    },
-    {
       "channel": "Channel 9",
       "reason": "http_404"
     },
     {
-      "channel": "Ekhon TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Gazi TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Global TV",
       "reason": "http_404"
     },
     {
@@ -51,10 +39,6 @@
     },
     {
       "channel": "Millennium TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "NEXUS TV",
       "reason": "http_404"
     },
     {
@@ -106,19 +90,7 @@
       "reason": "http_403"
     },
     {
-      "channel": "News 1 India",
-      "reason": "http_404"
-    },
-    {
       "channel": "News India 24x7",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Republic TV Bharat",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sadhna Prime News",
       "reason": "http_404"
     },
     {
@@ -238,6 +210,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Sangeet Bangla",
+      "reason": "http_404"
+    },
+    {
       "channel": "Sony AATH",
       "reason": "URLError"
     },
@@ -251,10 +227,6 @@
     },
     {
       "channel": "& Pictures",
-      "reason": "http_404"
-    },
-    {
-      "channel": "9x Jalwa",
       "reason": "http_404"
     },
     {
@@ -290,20 +262,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "Dangal",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Dangal 2",
-      "reason": "http_404"
-    },
-    {
       "channel": "Dhamaal",
       "reason": "URLError"
-    },
-    {
-      "channel": "Goldmines",
-      "reason": "http_404"
     },
     {
       "channel": "Hi Dost",
@@ -334,11 +294,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Shemaroo TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Taaza TV",
+      "channel": "TheQ",
       "reason": "http_404"
     },
     {
@@ -382,6 +338,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "EPIX TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "HBO",
       "reason": "http_403"
     },
@@ -408,6 +368,46 @@
     {
       "channel": "World Muzzik",
       "reason": "URLError"
+    },
+    {
+      "channel": "Disney Channel",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Disney XD",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Family JR",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Kids Pang TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Kids TV",
+      "reason": "http_503"
+    },
+    {
+      "channel": "SKY CINEMA ANIMATION",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Teen Nick",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Channel Win",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Eman Channel",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Geo ENT",
+      "reason": "http_404"
     }
   ]
 }
