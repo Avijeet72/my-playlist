@@ -1,67 +1,67 @@
 # Bangladesh + India Fresh Multi-Source Playlist
 
-- Generated UTC: 2026-12-26T09:50:49.666425+00:00
-- Raw entries scanned: 8271
-- Entries identified as Bangladesh/India: 3965
-- Entries without explicit country metadata: 4306
-- Unique country URLs found/tested: 1457/1457
+- Generated UTC: 2026-12-26T16:23:47.245654+00:00
+- Raw entries scanned: 27753
+- Entries identified as Bangladesh/India: 4289
+- Entries without explicit country metadata: 23464
+- Unique country URLs found/tested: 1493/1493
 - URLs over test cap: 0
-- Grouped channels with at least one passing source: 1201
-- Channels with multiple sources: 172
-- Strong / Medium / Weak source URLs: 1356 / 57 / 9
+- Grouped channels with at least one passing source: 1183
+- Channels with multiple sources: 190
+- Strong / Medium / Weak source URLs: 1374 / 74 / 19
 
 ## Source playlists
-- PlayON (Active-PlayON.m3u): LOADED; entries: 666
-- TV Chit (Tvchit-active.m3u): LOADED; entries: 560
-- Bypass 3 (Bypass-3-active.m3u): LOADED; entries: 725
-- Neoxinic (neoxinic-active.m3u): LOADED; entries: 473
-- FreeHunter (FreeHunter-active.m3u): LOADED; entries: 134
-- Rokonip (Rokonip-active.m3u): LOADED; entries: 1176
-- Bulutindia (Bulutindia-active.m3u): LOADED; entries: 695
-- AynaOTT (AynaOTT-active.m3u): LOADED; entries: 120
-- Doubo Bangla (Doubo-Bangla-active.m3u): LOADED; entries: 23
-- Doubo India (Doubo-India-active.m3u): LOADED; entries: 701
-- Dearbulut India (Dearbulut-India-active.m3u): LOADED; entries: 678
-- Dearbulut Bangladesh (Dearbulut-Bangladesh-active.m3u): LOADED; entries: 13
-- DuckKota India (DuckKota-India-active.m3u): LOADED; entries: 669
-- DuckKota Bangladesh (DuckKota-Bangladesh-active.m3u): LOADED; entries: 12
-- Tunnabri BDIX (Tunnabri-BDIX-active.m3u): LOADED; entries: 102
-- Mrgify Clean BDIX (Mrgify-Clean-BDIX-active.m3u): LOADED; entries: 109
-- EITV (EITV-active.m3u): MISSING; entries: 0
-- NAFI-TV (NAFI-TV-active.m3u): MISSING; entries: 0
+- PlayON (Active-PlayON.m3u): LOADED; entries: 683
+- TV Chit (Tvchit-active.m3u): LOADED; entries: 579
+- Bypass 3 (Bypass-3-active.m3u): LOADED; entries: 741
+- Neoxinic (neoxinic-active.m3u): LOADED; entries: 494
+- FreeHunter (FreeHunter-active.m3u): LOADED; entries: 141
+- Rokonip (Rokonip-active.m3u): LOADED; entries: 1204
+- Bulutindia (Bulutindia-active.m3u): LOADED; entries: 712
+- AynaOTT (AynaOTT-active.m3u): LOADED; entries: 129
+- Doubo Bangla (Doubo-Bangla-active.m3u): LOADED; entries: 22
+- Doubo India (Doubo-India-active.m3u): LOADED; entries: 725
+- Dearbulut India (Dearbulut-India-active.m3u): LOADED; entries: 713
+- Dearbulut Bangladesh (Dearbulut-Bangladesh-active.m3u): LOADED; entries: 12
+- DuckKota India (DuckKota-India-active.m3u): LOADED; entries: 693
+- DuckKota Bangladesh (DuckKota-Bangladesh-active.m3u): LOADED; entries: 11
+- Tunnabri BDIX (Tunnabri-BDIX-active.m3u): LOADED; entries: 107
+- Mrgify Clean BDIX (Mrgify-Clean-BDIX-active.m3u): LOADED; entries: 102
+- EITV (EITV-active.m3u): LOADED; entries: 695
+- NAFI-TV (NAFI-TV-active.m3u): LOADED; entries: 2
 - IPTVmax (IPTVmax-active.m3u): MISSING; entries: 0
-- Azam Public IPTV (Azam-Public-active.m3u8): MISSING; entries: 0
+- Azam Public IPTV (Azam-Public-active.m3u8): LOADED; entries: 1
 - SonyLiv (SonyLiv-active.m3u): MISSING; entries: 0
 - SRHADY Telegram Playlist (SRHADY-Telegram-active.m3u): MISSING; entries: 0
-- Aladin Television BD (Aladin-BD-active.m3u): MISSING; entries: 0
-- Aladin Eamin TV (Aladin-Eamin-active.m3u): MISSING; entries: 0
-- Aladin HK TV (Aladin-HK-active.m3u): MISSING; entries: 0
-- Aladin SM IPTV (Aladin-SM-active.m3u): MISSING; entries: 0
-- World IPTV Bangladesh (World-IPTV-BD-active.m3u): MISSING; entries: 0
-- World IPTV India (World-IPTV-IN-active.m3u): MISSING; entries: 0
+- Aladin Television BD (Aladin-BD-active.m3u): LOADED; entries: 188
+- Aladin Eamin TV (Aladin-Eamin-active.m3u): LOADED; entries: 66
+- Aladin HK TV (Aladin-HK-active.m3u): LOADED; entries: 95
+- Aladin SM IPTV (Aladin-SM-active.m3u): LOADED; entries: 71
+- World IPTV Bangladesh (World-IPTV-BD-active.m3u): LOADED; entries: 16
+- World IPTV India (World-IPTV-IN-active.m3u): LOADED; entries: 630
 - Slava TV (Slava-TV-active.m3u8): MISSING; entries: 0
-- Rokon IPTV Upstream (Rokon-IPTV-Upstream-active.m3u): MISSING; entries: 0
-- SHIPTV (SHIPTV-active.m3u): MISSING; entries: 0
-- MRM3UK IPTV Worker (MRM3UK-Worker-active.m3u): MISSING; entries: 0
+- Rokon IPTV Upstream (Rokon-IPTV-Upstream-active.m3u): LOADED; entries: 1202
+- SHIPTV (SHIPTV-active.m3u): LOADED; entries: 308
+- MRM3UK IPTV Worker (MRM3UK-Worker-active.m3u): LOADED; entries: 314
 - MRM3UK Auto Playlist (MRM3UK-Auto-active.m3u): MISSING; entries: 0
-- MRM3UK Kichuna (MRM3UK-Kichuna-active.m3u): MISSING; entries: 0
-- KB TV Auto Update (KB-TV-Auto-active.m3u): MISSING; entries: 0
-- KB TV M3U8 Update (KB-TV-M3U8-active.m3u): MISSING; entries: 0
-- Judy IPTV Combined (Judy-IPTV-active.m3u): MISSING; entries: 0
-- Mahdiridoy IPTV (Mahdiridoy-active.m3u): MISSING; entries: 0
-- Buddy Plex All (Buddy-Plex-active.m3u): MISSING; entries: 0
+- MRM3UK Kichuna (MRM3UK-Kichuna-active.m3u): LOADED; entries: 6556
+- KB TV Auto Update (KB-TV-Auto-active.m3u): LOADED; entries: 143
+- KB TV M3U8 Update (KB-TV-M3U8-active.m3u): LOADED; entries: 81
+- Judy IPTV Combined (Judy-IPTV-active.m3u): LOADED; entries: 3567
+- Mahdiridoy IPTV (Mahdiridoy-active.m3u): LOADED; entries: 4293
+- Buddy Plex All (Buddy-Plex-active.m3u): LOADED; entries: 146
 - Buddy Pluto All (Buddy-Pluto-active.m3u): MISSING; entries: 0
 - Buddy Roku All (Buddy-Roku-active.m3u): MISSING; entries: 0
-- Buddy Samsung All (Buddy-Samsung-active.m3u): MISSING; entries: 0
-- Buddy Tubi All (Buddy-Tubi-active.m3u): MISSING; entries: 0
-- Mrbotrx VIP (Mrbotrx-VIP-active.m3u8): MISSING; entries: 0
-- Mrbotrx All Free TV (Mrbotrx-AllFree-active.m3u): MISSING; entries: 0
+- Buddy Samsung All (Buddy-Samsung-active.m3u): LOADED; entries: 683
+- Buddy Tubi All (Buddy-Tubi-active.m3u): LOADED; entries: 38
+- Mrbotrx VIP (Mrbotrx-VIP-active.m3u8): LOADED; entries: 208
+- Mrbotrx All Free TV (Mrbotrx-AllFree-active.m3u): LOADED; entries: 221
 - Masumbill BD IPTV (Masumbill-BD-active.m3u): MISSING; entries: 0
 - gnaidu India Active (gnaidu-India-active.m3u): MISSING; entries: 0
 - Zaman IPTV Active (Zaman-Active.m3u): MISSING; entries: 0
 - iptv-org Global (iptv-org-Global-active.m3u): MISSING; entries: 0
-- Temporary current playlist (temporay.m3u): LOADED; entries: 1164
-- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 251
+- Temporary current playlist (temporay.m3u): LOADED; entries: 1160
+- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 1
 
 ## Tier policy
 - STRONG: 3 of 3 HTTP/HLS probes passed.
