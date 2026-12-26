@@ -1,22 +1,76 @@
 #EXTM3U x-tvg-url="https://doubo.tv/epg/doubo.xml.gz"
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV Telugu KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",NTV Telugu KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8
-#EXTINF:-1 tvg-id="019efa45-e6cf-77d1-ab66-0528b71c3826" tvg-name="NTV Europe" group-title="Bangla" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",NTV Europe
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_500;http_500;ok
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Darshan24.in" tvg-name="Darshan 24 KB" tvg-country="IN" group-title="IPTV" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Darshan 24 KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
-#EXTINF:-1 tvg-id="NKTVBangla.in" tvg-name="NK TV Bangla KB" tvg-country="IN" group-title="News" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",NK TV Bangla KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
-#EXTINF:-1 tvg-id="TheVoiceTV.in" tvg-name="The Voice TV KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",The Voice TV KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
-#EXTINF:-1 tvg-id="VelichamTV.in" tvg-name="Velicham TV KB" tvg-country="IN" group-title="News" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Velicham TV KB
+#EXTINF:-1 tvg-id="DDSports.in" tvg-name="DD Sports KB" tvg-country="IN" group-title="Sports" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",DD Sports KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
+#EXTINF:-1 tvg-id="DDKisan.in" tvg-name="DD Kisan KB" tvg-country="IN" group-title="Education" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",DD Kisan KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8
+#EXTINF:-1 tvg-id="MahaaBhakti.in" tvg-name="Mahaa Bhakti KB" tvg-country="IN" group-title="IPTV" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Mahaa Bhakti KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8
+#EXTINF:-1 tvg-id="MahaaNews.in" tvg-name="Mahaa News KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Mahaa News KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8
+#EXTINF:-1 tvg-id="Prime9News.in" tvg-name="Prime9 News KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Prime9 News KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8
+#EXTINF:-1 tvg-id="RTIndia.in" tvg-name="RT India KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",RT India KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
+#EXTINF:-1 tvg-id="TheMovieClub.in" tvg-name="The Movie Club KB" tvg-country="IN" group-title="Movies" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",The Movie Club KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
+#EXTINF:-1 tvg-id="AdhyatmTV.in" tvg-name="Adhyatm TV KB" tvg-country="IN" group-title="Music" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Adhyatm TV KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8
+#EXTINF:-1 tvg-id="AnjaliTV.in" tvg-name="Anjali TV KB" tvg-country="IN" group-title="News" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Anjali TV KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8
+#EXTINF:-1 tvg-id="DDMadhyaPradesh.in" tvg-name="DD Madhya Pradesh KB" tvg-country="IN" group-title="IPTV" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",DD Madhya Pradesh KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
+#EXTINF:-1 tvg-id="RepublicKannada.in" tvg-name="Republic Kannada KB" tvg-country="IN" group-title="News" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Republic Kannada KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8
+#EXTINF:-1 tvg-id="CVRHealth.in" tvg-name="CVR Health KB" tvg-country="IN" group-title="Lifestyle" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",CVR Health KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8
+#EXTINF:-1 tvg-id="Mastiii.in" tvg-name="Mastiii KB" tvg-country="IN" group-title="Music" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Mastiii KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
+#EXTINF:-1 tvg-id="PulariTV.in" tvg-name="Pulari TV KB" tvg-country="IN" group-title="Entertainment" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Pulari TV KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/PulariTV/index.m3u8
+#EXTINF:-1 tvg-id="SankaraTV.in" tvg-name="Sankara TV KB" tvg-country="IN" group-title="IPTV" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Sankara TV KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8
+#EXTINF:-1 tvg-id="TamilJanam.in" tvg-name="Tamil Janam KB" tvg-country="IN" group-title="News" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Tamil Janam KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8
+#EXTINF:-1 tvg-id="SristiTV.in" tvg-name="Sristi TV KB" tvg-country="IN" group-title="IPTV" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Sristi TV KB
 #PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://stream.ottlive.co.in/sristitv/index.m3u8
+#EXTINF:-1 tvg-id="PowervisionTV.in" tvg-name="Powervision TV KB" tvg-country="IN" group-title="IPTV" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Powervision TV KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8
+#EXTINF:-1 tvg-id="DDNews.in" tvg-name="DD News KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",DD News KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
+#EXTINF:-1 tvg-id="10TV.in" tvg-name="10 TV KB" tvg-country="IN" group-title="News" tvg-quality="720p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",10 TV KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
+#EXTINF:-1 tvg-id="CVRNews.in" tvg-name="CVR News KB" tvg-country="IN" group-title="News" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",CVR News KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8
+#EXTINF:-1 tvg-id="MahaaMax.in" tvg-name="Mahaa Max KB" tvg-country="IN" group-title="Entertainment" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Mahaa Max KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV Telugu KB" tvg-country="IN" group-title="News" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",NTV Telugu KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8
+#EXTINF:-1 tvg-id="VelichamTV.in" tvg-name="Velicham TV KB" tvg-country="IN" group-title="News" tvg-quality="576p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",Velicham TV KB
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8
 #EXTINF:-1 tvg-id="PMCTelugu.in" tvg-name="PMC Telugu KB" tvg-country="IN" group-title="IPTV" tvg-quality="1080p" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg",PMC Telugu KB
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://mumbai-edge.smartplaytv.in/PMC/index.m3u8

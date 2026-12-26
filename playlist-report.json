@@ -1,21 +1,22 @@
 {
   "name": "PlayON",
-  "checked_at_utc": "2026-12-25T21:55:20.602110+00:00",
+  "checked_at_utc": "2026-12-26T08:18:51.560616+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
   "output": "Active-PlayON.m3u",
   "unverified_output": "Unverified-PlayON.m3u",
-  "total_checked": 695,
-  "active": 686,
-  "unverified": 7,
+  "total_checked": 693,
+  "excluded_drm_dash_or_url_less": 0,
+  "active": 666,
+  "unverified": 25,
   "dead_removed": 2,
   "tier_counts": {
-    "STRONG": 652,
-    "MEDIUM": 34,
-    "WEAK": 7,
-    "UNCERTAIN": 0,
+    "STRONG": 647,
+    "MEDIUM": 19,
+    "WEAK": 1,
+    "UNCERTAIN": 24,
     "DEAD": 2
   },
-  "workers": 40,
+  "workers": 20,
   "timeout_seconds_per_request": 6,
   "probe_attempts_per_source": 3,
   "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
@@ -23,79 +24,259 @@
   "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
   "unverified_samples": [
     {
-      "channel": "NTV Telugu KB",
+      "channel": "DD Sports KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "DD Kisan KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "Mahaa Bhakti KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "Mahaa News KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "Prime9 News KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "RT India KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "The Movie Club KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "Adhyatm TV KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "Anjali TV KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "DD Madhya Pradesh KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "Republic Kannada KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "CVR Health KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "Mastiii KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "Pulari TV KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "Sankara TV KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "Tamil Janam KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "TimeoutError",
+        "TimeoutError",
+        "TimeoutError"
+      ]
+    },
+    {
+      "channel": "Sristi TV KB",
       "tier": "WEAK",
       "successes": 1,
       "details": [
         "http_404",
-        "ok",
-        "http_404"
-      ]
-    },
-    {
-      "channel": "NTV Europe",
-      "tier": "WEAK",
-      "successes": 1,
-      "details": [
-        "http_500",
-        "http_500",
+        "http_404",
         "ok"
       ]
     },
     {
-      "channel": "Darshan 24 KB",
-      "tier": "WEAK",
-      "successes": 1,
+      "channel": "Powervision TV KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
       "details": [
-        "http_404",
-        "ok",
-        "http_404"
+        "URLError",
+        "URLError",
+        "URLError"
       ]
     },
     {
-      "channel": "NK TV Bangla KB",
-      "tier": "WEAK",
-      "successes": 1,
+      "channel": "DD News KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
       "details": [
-        "http_404",
-        "ok",
-        "http_404"
+        "URLError",
+        "URLError",
+        "URLError"
       ]
     },
     {
-      "channel": "The Voice TV KB",
-      "tier": "WEAK",
-      "successes": 1,
+      "channel": "10 TV KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
       "details": [
-        "http_404",
-        "ok",
-        "http_404"
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "CVR News KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "Mahaa Max KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
+      ]
+    },
+    {
+      "channel": "NTV Telugu KB",
+      "tier": "UNCERTAIN",
+      "successes": 0,
+      "details": [
+        "URLError",
+        "URLError",
+        "URLError"
       ]
     },
     {
       "channel": "Velicham TV KB",
-      "tier": "WEAK",
-      "successes": 1,
+      "tier": "UNCERTAIN",
+      "successes": 0,
       "details": [
-        "http_404",
-        "http_404",
-        "ok"
+        "URLError",
+        "URLError",
+        "URLError"
       ]
     },
     {
       "channel": "PMC Telugu KB",
-      "tier": "WEAK",
-      "successes": 1,
+      "tier": "UNCERTAIN",
+      "successes": 0,
       "details": [
-        "http_404",
-        "ok",
-        "http_404"
+        "URLError",
+        "URLError",
+        "URLError"
       ]
     }
   ],
   "dead_samples": [
     {
-      "channel": "Ananda Barta KB",
+      "channel": "Talk Sport",
       "tier": "DEAD",
       "successes": 0,
       "details": [
@@ -105,7 +286,7 @@
       ]
     },
     {
-      "channel": "ANB News KB",
+      "channel": "Karnataka News Beat KB",
       "tier": "DEAD",
       "successes": 0,
       "details": [

@@ -1,32 +1,60 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-25T21:56:33.806036+00:00",
+  "checked_at_utc": "2026-12-26T08:21:01.300827+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 578,
-  "unavailable": 16,
-  "workers": 20,
+  "active": 560,
+  "unavailable": 34,
+  "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Ananda Barta (720p)",
-      "reason": "http_404"
+      "channel": "10 TV (720p)",
+      "reason": "URLError"
     },
     {
-      "channel": "KTV Bangla (720p)",
-      "reason": "http_404"
+      "channel": "Aastha Telugu (576p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "ABP Majha (576p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Adhyatm TV (720p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Divyavani TV (576p)",
+      "reason": "URLError"
     },
     {
       "channel": "MediBizTV (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Oli TV (1080p)",
-      "reason": "http_404"
+      "channel": "NTV Telugu (1080p)",
+      "reason": "URLError"
     },
     {
-      "channel": "Steelbird Music (720p) [Not 24/7]",
+      "channel": "Oli TV (1080p)",
+      "reason": "http_403"
+    },
+    {
+      "channel": "PMC Telugu (1080p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Sana Plus (1080p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Swatantra TV (1080p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Tamil Janam (576p)",
       "reason": "http_404"
     },
     {
@@ -50,8 +78,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "OM TV (576p)",
+      "reason": "http_403"
+    },
+    {
       "channel": "Asianet HD (720p)",
       "reason": "http_404"
+    },
+    {
+      "channel": "BRK News (720p)",
+      "reason": "URLError"
     },
     {
       "channel": "Hosanna TV Hindi",
@@ -66,12 +102,48 @@
       "reason": "http_404"
     },
     {
-      "channel": "KBP Times (1080p)",
-      "reason": "http_404"
+      "channel": "CVR Health (576p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "CVR News (576p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "DD Kisan (1080p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "DD Madhya Pradesh (720p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Mahaa Max (1080p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Mahaa News (1080p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Mastiii (576p)",
+      "reason": "URLError"
     },
     {
       "channel": "Prime News (1080p)",
       "reason": "http_404"
+    },
+    {
+      "channel": "Republic Kannada (720p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Shakthi TV (576p)",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Sai TV (576p)",
+      "reason": "URLError"
     }
   ]
 }
