@@ -1,0 +1,25 @@
+{
+  "name": "Buddy Samsung All",
+  "checked_at_utc": "2026-12-26T13:50:18.216490+00:00",
+  "source": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u",
+  "output": "Buddy-Samsung-active.m3u",
+  "unverified_output": "Buddy-Samsung-active-Unverified.m3u",
+  "total_checked": 2708,
+  "active": 683,
+  "unverified": 321,
+  "dead_removed": 1704,
+  "tier_counts": {
+    "STRONG": 683,
+    "MEDIUM": 0,
+    "WEAK": 0,
+    "UNCERTAIN": 321,
+    "DEAD": 1704
+  },
+  "workers": 8,
+  "timeout_seconds_per_request": 6,
+  "probe_attempts_per_source": 3,
+  "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+  "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+  "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+  "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+}
