@@ -10,7 +10,7 @@ on:
       - "*active.m3u"
   workflow_dispatch:
   schedule:
-    # Run after the hourly source updater; also scan when that updater succeeds.
+    # Run hourly and after every updater completion, including cancelled/failed runs.
     - cron: "40 * * * *"
   workflow_run:
     workflows: ["PlayON Auto Playlist Updater"]
@@ -25,7 +25,6 @@ concurrency:
 
 jobs:
   speed-check:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -41,7 +40,12 @@ jobs:
           python-version: "3.12"
 
       - name: Measure source response speed and rank channel backups
-        run: python .github/scripts/smart_channel_speed_checker.py
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_run" ]; then
+            echo "Updater concluded: ${{ github.event.workflow_run.conclusion }}"
+            echo "Checking the latest committed main snapshot only; this does not mean the updater completed all feeds."
+          fi
+          python .github/scripts/smart_channel_speed_checker.py
 
       - name: Commit candidate playlist and reports only
         run: |
