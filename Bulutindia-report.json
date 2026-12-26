@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-26T08:29:44.332325+00:00",
+  "checked_at_utc": "2026-12-26T14:23:33.636857+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 782,
-  "active": 695,
-  "unavailable": 87,
+  "active": 712,
+  "unavailable": 70,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,24 +26,12 @@
       "reason": "http_502"
     },
     {
-      "channel": "ABP Majha",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Adhyatm TV",
-      "reason": "URLError"
-    },
-    {
       "channel": "Anand Wari TV",
       "reason": "http_403"
     },
     {
       "channel": "Andy Haryana",
       "reason": "http_403"
-    },
-    {
-      "channel": "Bhakthi TV",
-      "reason": "URLError"
     },
     {
       "channel": "Bharat AtoZ",
@@ -56,30 +44,6 @@
     {
       "channel": "CCV",
       "reason": "http_404"
-    },
-    {
-      "channel": "Channel Divya",
-      "reason": "URLError"
-    },
-    {
-      "channel": "CVR Health",
-      "reason": "URLError"
-    },
-    {
-      "channel": "CVR News",
-      "reason": "URLError"
-    },
-    {
-      "channel": "CVR OM Spiritual",
-      "reason": "URLError"
-    },
-    {
-      "channel": "DD National",
-      "reason": "URLError"
-    },
-    {
-      "channel": "DD News",
-      "reason": "URLError"
     },
     {
       "channel": "Dharsan TV",
@@ -102,7 +66,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Globe TV",
+      "channel": "Hosanna TV",
       "reason": "URLError"
     },
     {
@@ -122,24 +86,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "Mahaa Bhakti",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Mahaa News",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Mastiii",
-      "reason": "URLError"
-    },
-    {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
-    },
-    {
-      "channel": "Mercy TV",
-      "reason": "URLError"
+      "reason": "http_404"
     },
     {
       "channel": "Mojo TV",
@@ -148,10 +96,6 @@
     {
       "channel": "Movies Now (360p)",
       "reason": "http_404"
-    },
-    {
-      "channel": "Munsif TV",
-      "reason": "URLError"
     },
     {
       "channel": "News Hour",
@@ -178,36 +122,20 @@
       "reason": "http_404"
     },
     {
-      "channel": "NTV Telugu",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Oli TV",
-      "reason": "http_403"
-    },
-    {
       "channel": "Only Bharat",
       "reason": "http_403"
-    },
-    {
-      "channel": "PMC Telugu",
-      "reason": "URLError"
     },
     {
       "channel": "Pocket Films",
       "reason": "http_403"
     },
     {
-      "channel": "Pulari TV",
-      "reason": "URLError"
-    },
-    {
       "channel": "RDX Goa",
       "reason": "http_401"
     },
     {
-      "channel": "Republic Kannada",
-      "reason": "URLError"
+      "channel": "Rozana Spokesman",
+      "reason": "http_404"
     },
     {
       "channel": "Saang",
@@ -246,16 +174,20 @@
       "reason": "http_403"
     },
     {
+      "channel": "Suriyan TV",
+      "reason": "http_503"
+    },
+    {
       "channel": "Swadesh News",
       "reason": "http_403"
     },
     {
-      "channel": "Tamil Janam",
-      "reason": "http_404"
-    },
-    {
       "channel": "Thanthi One",
       "reason": "http_403"
+    },
+    {
+      "channel": "Thendral TV",
+      "reason": "http_404"
     },
     {
       "channel": "Times Now",
@@ -264,14 +196,6 @@
     {
       "channel": "Travelxp",
       "reason": "http_503"
-    },
-    {
-      "channel": "TV5 News",
-      "reason": "URLError"
-    },
-    {
-      "channel": "V6 News",
-      "reason": "URLError"
     },
     {
       "channel": "VCV",
@@ -283,6 +207,14 @@
     },
     {
       "channel": "Zainabia Channel",
+      "reason": "http_404"
+    },
+    {
+      "channel": "ZB Cinema",
+      "reason": "http_404"
+    },
+    {
+      "channel": "ZB Music",
       "reason": "http_404"
     },
     {
@@ -308,10 +240,6 @@
     {
       "channel": "Zee Telugu",
       "reason": "http_404"
-    },
-    {
-      "channel": "Anjali TV",
-      "reason": "URLError"
     },
     {
       "channel": "Bhakti Play",
@@ -342,12 +270,16 @@
       "reason": "http_404"
     },
     {
-      "channel": "Vande Bharat News",
+      "channel": "Media Today News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "NewStar",
       "reason": "http_404"
     },
     {
       "channel": "Powran Media",
-      "reason": "http_403"
+      "reason": "http_503"
     },
     {
       "channel": "Republic Business",
