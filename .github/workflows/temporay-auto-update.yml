@@ -1,13 +1,6 @@
 name: Temporary Playlist Multi-Source Auto Ranking
 
 on:
-  push:
-    paths:
-      - ".github/workflows/temporay-auto-update.yml"
-      - "scripts/temporay_playlist_ranker.py"
-      - "temporay.m3u"
-  schedule:
-    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:
