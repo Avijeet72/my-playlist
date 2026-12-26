@@ -695,39 +695,80 @@ def publish_batch(generated_files, batch_number):
     raise RuntimeError(f"BATCH {batch_number}: push failed after 3 safe attempts.")
 
 
+def refresh_interval_seconds(item):
+    """Return the configured upstream refresh interval, or None for every-run feeds."""
+    cadence = item.get("upstream_refresh")
+    intervals = {
+        "hourly": 60 * 60,
+        "every-6-hours": 6 * 60 * 60,
+        "twice-daily": 12 * 60 * 60,
+        "daily": 24 * 60 * 60,
+    }
+    return intervals.get(cadence)
+
+
+def source_is_due(item, now=None):
+    """Use the last successful report timestamp to honor upstream_refresh."""
+    interval = refresh_interval_seconds(item)
+    if interval is None:
+        return True
+    report_path = item.get("report_file")
+    if not report_path or not os.path.isfile(report_path):
+        return True
+    try:
+        with open(report_path, "r", encoding="utf-8") as report_file:
+            report = json.load(report_file)
+        checked_at = report.get("checked_at_utc")
+        if not checked_at:
+            return True
+        last_check = datetime.fromisoformat(checked_at.replace("Z", "+00:00"))
+        if last_check.tzinfo is None:
+            last_check = last_check.replace(tzinfo=timezone.utc)
+        current = now or datetime.now(timezone.utc)
+        return (current - last_check).total_seconds() >= interval
+    except (OSError, ValueError, TypeError, json.JSONDecodeError):
+        # Missing or corrupt history must never suppress a source refresh.
+        return True
+
+
 def main():
     with open(CONFIG_FILE, "r", encoding="utf-8") as f:
         config = json.load(f)
     playlists = validate_config(config)
 
-    failures = []
-    successful_count = 0
-    # Keep only a small number of feed scans active at once, but publish each
-    # completed feed immediately. A single slow/large source must never hold
-    # completed playlists hostage behind a batch barrier.
+    due_playlists = [
+        (index, item) for index, item in enumerate(playlists)
+        if source_is_due(item)
+    ]
+    skipped = len(playlists) - len(due_playlists)
     print(
-        f"Starting completion-driven scan: {len(playlists)} feeds, "
-        f"up to {MAX_PARALLEL_PLAYLISTS} concurrent feeds. "
-        "Each successful feed is committed and pushed as soon as its scan finishes."
+        f"Starting completion-driven scan: {len(due_playlists)} due feeds "
+        f"of {len(playlists)} configured feeds; {skipped} deferred by "
+        "their upstream_refresh schedule. "
+        f"Up to {MAX_PARALLEL_PLAYLISTS} feeds run concurrently."
     )
 
+    if not due_playlists:
+        print("ALL FEEDS CURRENT: no source is due for refresh.")
+        return
+
+    failures = []
+    successful_count = 0
     with concurrent.futures.ThreadPoolExecutor(
-        max_workers=min(MAX_PARALLEL_PLAYLISTS, len(playlists))
+        max_workers=min(MAX_PARALLEL_PLAYLISTS, len(due_playlists))
     ) as pool:
-        future_to_index = {
-            pool.submit(process_source, item): index
-            for index, item in enumerate(playlists)
+        future_to_item = {
+            pool.submit(process_source, item): (index, item)
+            for index, item in due_playlists
         }
-        for future in concurrent.futures.as_completed(future_to_index):
-            index = future_to_index[future]
-            item = playlists[index]
+        for future in concurrent.futures.as_completed(future_to_item):
+            index, item = future_to_item[future]
             name = item.get("name") or item.get("output_file", "unknown playlist")
             try:
                 generated_files = future.result()
                 print(f"FINISHED [{index + 1}/{len(playlists)}]: {name}")
-                # One feed's generated files are published immediately. This
-                # call is intentionally outside worker threads so git operations
-                # never race with each other.
+                # Publish each successful feed immediately; failed feeds do not
+                # block successful outputs from being committed.
                 publish_batch(generated_files, index + 1)
                 successful_count += 1
                 print(
@@ -741,13 +782,13 @@ def main():
 
     if failures:
         raise RuntimeError(
-            f"{successful_count}/{len(playlists)} feeds were successfully published; "
-            "the following feeds need attention:\n" + "\n".join(failures)
+            f"{successful_count}/{len(due_playlists)} due feeds were successfully published; "
+            f"{len(failures)} feed(s) need attention:\n" + "\n".join(failures)
         )
 
     print(
-        f"ALL FEEDS SUCCESSFUL: {successful_count}/{len(playlists)} feeds "
-        "processed and individually published to main."
+        f"ALL DUE FEEDS SUCCESSFUL: {successful_count}/{len(due_playlists)} due feeds "
+        f"processed and individually published; {skipped} feeds deferred by schedule."
     )
 
 
