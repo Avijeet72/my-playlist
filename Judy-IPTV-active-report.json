@@ -1,0 +1,25 @@
+{
+  "name": "Judy IPTV Combined",
+  "checked_at_utc": "2026-12-26T13:29:14.760793+00:00",
+  "source": "https://raw.githubusercontent.com/judy-gotv/iptv/main/combined-playlist.m3u",
+  "output": "Judy-IPTV-active.m3u",
+  "unverified_output": "Judy-IPTV-active-Unverified.m3u",
+  "total_checked": 14824,
+  "active": 3567,
+  "unverified": 6055,
+  "dead_removed": 5202,
+  "tier_counts": {
+    "STRONG": 3530,
+    "MEDIUM": 37,
+    "WEAK": 30,
+    "UNCERTAIN": 6025,
+    "DEAD": 5202
+  },
+  "workers": 8,
+  "timeout_seconds_per_request": 6,
+  "probe_attempts_per_source": 3,
+  "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+  "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+  "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+  "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+}
