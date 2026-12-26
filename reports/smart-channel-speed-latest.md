@@ -1,99 +1,99 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-26T00:39:57.746404+00:00
+- Generated UTC: 2026-12-26T06:44:31.736592+00:00
 - Configured playlists: 50
-- Playlist entries: 7699
-- Unique URLs found: 5364
+- Playlist entries: 4219
+- Unique URLs found: 3042
 - URLs tested: 2500
-- Fully passed (3/3): 1102
-- Partially passed: 104
-- Failed: 1294
-- Channels found: 1681
-- Channels with multiple testable sources: 138
+- Fully passed (3/3): 1161
+- Partially passed: 246
+- Failed: 1093
+- Channels found: 2072
+- Channels with multiple testable sources: 99
 
 ## Source loading
 - **PlayON** (Active-PlayON.m3u): LOAD_FAILED; entries 0
 - **TV Chit** (Tvchit-active.m3u): LOAD_FAILED; entries 0
 - **Bypass 3** (Bypass-3-active.m3u): LOAD_FAILED; entries 0
 - **Neoxinic** (neoxinic-active.m3u): LOAD_FAILED; entries 0
-- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries 191
+- **FreeHunter** (FreeHunter-active.m3u): LOAD_FAILED; entries 0
 - **Rokonip** (Rokonip-active.m3u): LOAD_FAILED; entries 0
 - **Bulutindia** (Bulutindia-active.m3u): LOAD_FAILED; entries 0
-- **AynaOTT** (AynaOTT-active.m3u): LOADED; entries 192
+- **AynaOTT** (AynaOTT-active.m3u): LOAD_FAILED; entries 0
 - **Doubo Bangla** (Doubo-Bangla-active.m3u): LOADED; entries 25
 - **Doubo India** (Doubo-India-active.m3u): LOADED; entries 238
 - **Dearbulut India** (Dearbulut-India-active.m3u): LOADED; entries 189
 - **Dearbulut Bangladesh** (Dearbulut-Bangladesh-active.m3u): LOADED; entries 27
-- **DuckKota India** (DuckKota-India-active.m3u): LOADED; entries 198
+- **DuckKota India** (DuckKota-India-active.m3u): LOADED; entries 196
 - **DuckKota Bangladesh** (DuckKota-Bangladesh-active.m3u): LOADED; entries 27
 - **Tunnabri BDIX** (Tunnabri-BDIX-active.m3u): LOADED; entries 214
-- **Mrgify Clean BDIX** (Mrgify-Clean-BDIX-active.m3u): LOADED; entries 211
-- **EITV** (EITV-active.m3u): LOADED; entries 196
+- **Mrgify Clean BDIX** (Mrgify-Clean-BDIX-active.m3u): LOAD_FAILED; entries 0
+- **EITV** (EITV-active.m3u): LOAD_FAILED; entries 0
 - **NAFI-TV** (NAFI-TV-active.m3u): LOADED; entries 94
-- **IPTVmax** (IPTVmax-active.m3u): LOADED; entries 403
+- **IPTVmax** (IPTVmax-active.m3u): LOAD_FAILED; entries 0
 - **Azam Public IPTV** (Azam-Public-active.m3u8): LOADED; entries 31
 - **SonyLiv** (SonyLiv-active.m3u): LOADED; entries 0
-- **SRHADY Telegram Playlist** (SRHADY-Telegram-active.m3u): LOADED; entries 0
-- **Aladin Television BD** (Aladin-BD-active.m3u): LOADED; entries 236
+- **SRHADY Telegram Playlist** (SRHADY-Telegram-active.m3u): LOAD_FAILED; entries 0
+- **Aladin Television BD** (Aladin-BD-active.m3u): LOAD_FAILED; entries 0
 - **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOADED; entries 121
 - **Aladin HK TV** (Aladin-HK-active.m3u): LOADED; entries 213
 - **Aladin SM IPTV** (Aladin-SM-active.m3u): LOADED; entries 224
-- **World IPTV Bangladesh** (World-IPTV-BD-active.m3u): LOADED; entries 21
-- **World IPTV India** (World-IPTV-IN-active.m3u): LOADED; entries 307
+- **World IPTV Bangladesh** (World-IPTV-BD-active.m3u): LOADED; entries 19
+- **World IPTV India** (World-IPTV-IN-active.m3u): LOADED; entries 306
 - **Slava TV** (Slava-TV-active.m3u8): LOADED; entries 185
 - **Rokon IPTV Upstream** (Rokon-IPTV-Upstream-active.m3u): LOADED; entries 261
-- **SHIPTV** (SHIPTV-active.m3u): LOADED; entries 302
-- **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOADED; entries 394
+- **SHIPTV** (SHIPTV-active.m3u): LOAD_FAILED; entries 0
+- **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOAD_FAILED; entries 0
 - **MRM3UK Auto Playlist** (MRM3UK-Auto-active.m3u): LOADED; entries 3
 - **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries 256
 - **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries 200
-- **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries 160
-- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries 152
+- **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOAD_FAILED; entries 0
+- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOAD_FAILED; entries 0
 - **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOADED; entries 288
-- **Buddy Plex All** (Buddy-Plex-active.m3u): LOADED; entries 137
-- **Buddy Pluto All** (Buddy-Pluto-active.m3u): LOADED; entries 208
+- **Buddy Plex All** (Buddy-Plex-active.m3u): LOAD_FAILED; entries 0
+- **Buddy Pluto All** (Buddy-Pluto-active.m3u): LOAD_FAILED; entries 0
 - **Buddy Roku All** (Buddy-Roku-active.m3u): LOADED; entries 141
 - **Buddy Samsung All** (Buddy-Samsung-active.m3u): LOADED; entries 215
-- **Buddy Tubi All** (Buddy-Tubi-active.m3u): LOADED; entries 177
-- **Mrbotrx VIP** (Mrbotrx-VIP-active.m3u8): LOADED; entries 162
+- **Buddy Tubi All** (Buddy-Tubi-active.m3u): LOAD_FAILED; entries 0
+- **Mrbotrx VIP** (Mrbotrx-VIP-active.m3u8): LOADED; entries 217
 - **Mrbotrx All Free TV** (Mrbotrx-AllFree-active.m3u): LOADED; entries 259
-- **Masumbill BD IPTV** (Masumbill-BD-active.m3u): LOADED; entries 312
+- **Masumbill BD IPTV** (Masumbill-BD-active.m3u): LOAD_FAILED; entries 0
 - **gnaidu India Active** (gnaidu-India-active.m3u): LOADED; entries 270
-- **Zaman IPTV Active** (Zaman-Active.m3u): LOADED; entries 259
+- **Zaman IPTV Active** (Zaman-Active.m3u): LOAD_FAILED; entries 0
 - **iptv-org Global** (iptv-org-Global-active.m3u): LOAD_FAILED; entries 0
 - **Temporary current playlist** (temporay.m3u): LOAD_FAILED; entries 0
 
 ## Fastest measured sources (first 30)
-- **D sports 1** — NAFI-TV: 100.0% success; median 9.3 ms; rank 1 for this channel.
-- **Bein Sports 3** — NAFI-TV: 100.0% success; median 9.5 ms; rank 1 for this channel.
-- **Sportv** — NAFI-TV: 100.0% success; median 9.8 ms; rank 1 for this channel.
-- **TNT 3** — NAFI-TV: 100.0% success; median 9.9 ms; rank 1 for this channel.
-- **TNT 4** — NAFI-TV: 100.0% success; median 10.1 ms; rank 1 for this channel.
-- **FOX AQ 5** — NAFI-TV: 100.0% success; median 10.5 ms; rank 1 for this channel.
-- **Caze Tv HD 2** — NAFI-TV: 100.0% success; median 10.6 ms; rank 1 for this channel.
-- **FOX AQ 4** — NAFI-TV: 100.0% success; median 10.8 ms; rank 1 for this channel.
-- **FOX AQ 2** — NAFI-TV: 100.0% success; median 10.9 ms; rank 1 for this channel.
-- **Fox HD 1** — NAFI-TV: 100.0% success; median 11.1 ms; rank 1 for this channel.
-- **FOX AQ 4k 1** — NAFI-TV: 100.0% success; median 11.5 ms; rank 1 for this channel.
-- **FOX AQ 4k 2** — NAFI-TV: 100.0% success; median 11.6 ms; rank 1 for this channel.
-- **TSN AQ 2** — NAFI-TV: 100.0% success; median 11.6 ms; rank 1 for this channel.
-- **D sports 2** — NAFI-TV: 100.0% success; median 11.7 ms; rank 1 for this channel.
-- **TNT 1** — NAFI-TV: 100.0% success; median 11.7 ms; rank 1 for this channel.
-- **Premier Sports 2** — NAFI-TV: 100.0% success; median 11.8 ms; rank 1 for this channel.
-- **CTV AQ** — NAFI-TV: 100.0% success; median 11.9 ms; rank 1 for this channel.
+- **Caze Tv HD 1** — NAFI-TV: 100.0% success; median 9.4 ms; rank 1 for this channel.
+- **FOX AQ 5** — NAFI-TV: 100.0% success; median 10.0 ms; rank 1 for this channel.
+- **Bein Sports 3** — NAFI-TV: 100.0% success; median 10.1 ms; rank 1 for this channel.
+- **FOX AQ 2** — NAFI-TV: 100.0% success; median 10.6 ms; rank 1 for this channel.
+- **TNS AQ 1** — NAFI-TV: 100.0% success; median 10.8 ms; rank 1 for this channel.
+- **TUDN Mexico** — NAFI-TV: 100.0% success; median 10.8 ms; rank 1 for this channel.
+- **Caze Tv HD 2** — NAFI-TV: 100.0% success; median 10.9 ms; rank 1 for this channel.
+- **FOX AQ 1** — NAFI-TV: 100.0% success; median 11.0 ms; rank 1 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 11.0 ms; rank 1 for this channel.
+- **D sports 1** — NAFI-TV: 100.0% success; median 11.1 ms; rank 1 for this channel.
+- **TVE La 1** — NAFI-TV: 100.0% success; median 11.1 ms; rank 1 for this channel.
+- **TSN AQ 2** — NAFI-TV: 100.0% success; median 11.2 ms; rank 1 for this channel.
+- **TNT 3** — NAFI-TV: 100.0% success; median 11.3 ms; rank 1 for this channel.
+- **TNT Sports 1** — NAFI-TV: 100.0% success; median 11.4 ms; rank 1 for this channel.
+- **TNT 4** — NAFI-TV: 100.0% success; median 11.5 ms; rank 1 for this channel.
+- **Premier Sports 1** — NAFI-TV: 100.0% success; median 11.6 ms; rank 1 for this channel.
+- **FOX AQ 4** — NAFI-TV: 100.0% success; median 11.7 ms; rank 1 for this channel.
+- **TNT 1** — NAFI-TV: 100.0% success; median 11.8 ms; rank 1 for this channel.
 - **FOX 1 HD** — NAFI-TV: 100.0% success; median 12.3 ms; rank 1 for this channel.
-- **FOX AQ 3** — NAFI-TV: 100.0% success; median 12.3 ms; rank 1 for this channel.
-- **TNT 2** — NAFI-TV: 100.0% success; median 12.3 ms; rank 1 for this channel.
-- **Movies Now HD** — EITV: 100.0% success; median 12.5 ms; rank 1 for this channel.
-- **TVE La 1** — NAFI-TV: 100.0% success; median 12.6 ms; rank 1 for this channel.
-- **Willow Sports** — NAFI-TV: 100.0% success; median 12.9 ms; rank 1 for this channel.
-- **Premier Sports 1** — NAFI-TV: 100.0% success; median 13.2 ms; rank 1 for this channel.
-- **Movies Now HD** — EITV: 100.0% success; median 13.8 ms; rank 2 for this channel.
-- **FOX AQ 1** — NAFI-TV: 100.0% success; median 16.2 ms; rank 1 for this channel.
-- **TNT Sports 1** — NAFI-TV: 100.0% success; median 17.2 ms; rank 1 for this channel.
-- **MNX HD** — EITV: 100.0% success; median 17.4 ms; rank 1 for this channel.
-- **Movies Now HD** — EITV: 100.0% success; median 19.0 ms; rank 3 for this channel.
-- **MN+ HD** — EITV: 100.0% success; median 20.2 ms; rank 1 for this channel.
+- **D sports 2** — NAFI-TV: 100.0% success; median 12.6 ms; rank 1 for this channel.
+- **FOX AQ 4k 2** — NAFI-TV: 100.0% success; median 12.9 ms; rank 1 for this channel.
+- **CTV AQ** — NAFI-TV: 100.0% success; median 14.0 ms; rank 1 for this channel.
+- **Willow Sports** — NAFI-TV: 100.0% success; median 14.1 ms; rank 1 for this channel.
+- **Fox HD 1** — NAFI-TV: 100.0% success; median 14.3 ms; rank 1 for this channel.
+- **SporTv** — NAFI-TV: 100.0% success; median 14.3 ms; rank 1 for this channel.
+- **FOX AQ 3** — NAFI-TV: 100.0% success; median 14.9 ms; rank 1 for this channel.
+- **FOX AQ 4k 1** — NAFI-TV: 100.0% success; median 16.1 ms; rank 1 for this channel.
+- **TNT 2** — NAFI-TV: 100.0% success; median 16.2 ms; rank 1 for this channel.
+- **Ayush TV (576p)** — Doubo India: 100.0% success; median 18.0 ms; rank 1 for this channel.
+- **Zee 24 Ghanta** — Mahdiridoy IPTV: 100.0% success; median 18.2 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
