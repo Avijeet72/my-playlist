@@ -23,7 +23,7 @@ concurrency:
 jobs:
   update-playlist:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 360
     steps:
       - name: Check out latest main branch
         uses: actions/checkout@v4

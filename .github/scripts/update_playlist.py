@@ -4,6 +4,7 @@ import concurrent.futures
 import json
 import os
 import re
+import subprocess
 import time
 import urllib.error
 import urllib.request
@@ -618,50 +619,148 @@ def process_source(item):
     return [output_file, report_file]
 
 
+def git_run(args, check=True):
+    """Run a git command and return its completed process."""
+    return subprocess.run(
+        ["git", *args], check=check, text=True,
+        stdout=subprocess.PIPE, stderr=subprocess.STDOUT
+    )
+
+
+def publish_batch(generated_files, batch_number):
+    """Commit and push only this batch's successful generated outputs."""
+    unique_files = list(dict.fromkeys(generated_files))
+    with open(MANIFEST_FILE, "w", encoding="utf-8") as manifest:
+        manifest.write("\n".join(unique_files) + ("\n" if unique_files else ""))
+
+    if not unique_files:
+        print(f"BATCH {batch_number}: no successful outputs to publish.")
+        return
+
+    for path in unique_files:
+        if not os.path.isfile(path):
+            raise RuntimeError(f"Expected generated output is missing: {path}")
+        git_run(["add", "-f", "--", path])
+
+    staged = git_run(["diff", "--cached", "--quiet"], check=False)
+    if staged.returncode == 0:
+        print(f"BATCH {batch_number}: no playlist changes to commit.")
+        return
+
+    git_run(["config", "user.name", "github-actions[bot]"])
+    git_run(["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"])
+    git_run(["commit", "-m", f"Publish successful PlayON playlist batch {batch_number}"])
+
+    for attempt in range(1, 4):
+        print(f"BATCH {batch_number}: push attempt {attempt}/3")
+        git_run(["fetch", "origin", "main"])
+        rebase = git_run(["rebase", "origin/main"], check=False)
+        if rebase.returncode != 0:
+            print(rebase.stdout)
+            resolved = False
+            for path in unique_files:
+                conflicts = git_run(["ls-files", "-u", "--", path], check=False)
+                if conflicts.stdout.strip():
+                    print(f"Resolving generated playlist conflict: {path}")
+                    git_run(["checkout", "--theirs", "--", path])
+                    git_run(["add", "-f", "--", path])
+                    resolved = True
+
+            remaining = git_run(["ls-files", "-u"], check=False)
+            if remaining.stdout.strip():
+                git_run(["rebase", "--abort"], check=False)
+                raise RuntimeError(
+                    f"BATCH {batch_number}: non-generated-file conflict; "
+                    "stopped without overwriting unrelated changes."
+                )
+            if not resolved:
+                git_run(["rebase", "--abort"], check=False)
+                raise RuntimeError(f"BATCH {batch_number}: rebase failed without a resolvable output conflict.")
+            continued = git_run(["-c", "core.editor=true", "rebase", "--continue"], check=False)
+            if continued.returncode != 0:
+                print(continued.stdout)
+                git_run(["rebase", "--abort"], check=False)
+                raise RuntimeError(f"BATCH {batch_number}: could not continue safe rebase.")
+
+        pushed = git_run(["push", "origin", "HEAD:main"], check=False)
+        if pushed.returncode == 0:
+            print(
+                f"PUBLISHED BATCH {batch_number}: {len(unique_files)} generated files "
+                "pushed to main successfully."
+            )
+            return
+        print(pushed.stdout)
+        time.sleep(2)
+
+    raise RuntimeError(f"BATCH {batch_number}: push failed after 3 safe attempts.")
+
+
 def main():
     with open(CONFIG_FILE, "r", encoding="utf-8") as f:
         config = json.load(f)
     playlists = validate_config(config)
 
-    generated_files = []
     failures = []
+    batch_size = 5
+    total_batches = (len(playlists) + batch_size - 1) // batch_size
+    print(
+        f"Starting incremental scan: {len(playlists)} feeds in "
+        f"{total_batches} batches of up to {batch_size}. "
+        "Each successful batch is pushed before the next batch starts."
+    )
 
-    # Feed-level parallelism processes five feeds at once. Per-feed probe pools are
-    # bounded to keep aggregate network concurrency near the previous ceiling.
-    # Keep result collection in config order for predictable manifests/logs.
-    results_by_index = {}
-    with concurrent.futures.ThreadPoolExecutor(
-        max_workers=min(MAX_PARALLEL_PLAYLISTS, len(playlists))
-    ) as pool:
-        future_to_index = {
-            pool.submit(process_source, item): index
-            for index, item in enumerate(playlists)
-        }
-        for future in concurrent.futures.as_completed(future_to_index):
-            index = future_to_index[future]
-            item = playlists[index]
-            name = item.get("name") or item.get("output_file", "unknown playlist")
-            try:
-                results_by_index[index] = future.result()
-                print(f"FINISHED [{index + 1}/{len(playlists)}]: {name}")
-            except Exception as exc:
-                message = f"{name}: {type(exc).__name__}: {exc}"
-                failures.append(message)
-                print(f"ERROR: {message}")
+    for batch_start in range(0, len(playlists), batch_size):
+        batch_number = batch_start // batch_size + 1
+        batch = playlists[batch_start:batch_start + batch_size]
+        batch_results = {}
+        batch_failures = []
 
-    for index in range(len(playlists)):
-        generated_files.extend(results_by_index.get(index, []))
+        print(
+            f"\n========== BATCH {batch_number}/{total_batches} "
+            f"({batch_start + 1}-{batch_start + len(batch)}) =========="
+        )
 
-    # Workflow stages only files listed here, so adding a source never causes
-    # the original input playlists to be accidentally committed as outputs.
-    with open(MANIFEST_FILE, "w", encoding="utf-8") as f:
-        f.write("\n".join(generated_files) + ("\n" if generated_files else ""))
+        with concurrent.futures.ThreadPoolExecutor(
+            max_workers=min(MAX_PARALLEL_PLAYLISTS, len(batch))
+        ) as pool:
+            future_to_index = {
+                pool.submit(process_source, item): batch_start + offset
+                for offset, item in enumerate(batch)
+            }
+            for future in concurrent.futures.as_completed(future_to_index):
+                index = future_to_index[future]
+                item = playlists[index]
+                name = item.get("name") or item.get("output_file", "unknown playlist")
+                try:
+                    batch_results[index] = future.result()
+                    print(f"FINISHED [{index + 1}/{len(playlists)}]: {name}")
+                except Exception as exc:
+                    message = f"{name}: {type(exc).__name__}: {exc}"
+                    batch_failures.append(message)
+                    failures.append(message)
+                    print(f"ERROR: {message}")
+
+        successful_files = []
+        for index in sorted(batch_results):
+            successful_files.extend(batch_results[index])
+
+        # Publish successful feeds even when another feed in this batch failed.
+        publish_batch(successful_files, batch_number)
+        print(
+            f"BATCH COMPLETE {batch_number}/{total_batches}: "
+            f"{len(batch_results)} successful feed(s), "
+            f"{len(batch_failures)} failed feed(s)."
+        )
 
     if failures:
-        raise RuntimeError("One or more playlists failed:\n" + "\n".join(failures))
+        raise RuntimeError(
+            "All batches were attempted and successful outputs were published, "
+            "but one or more feeds need attention:\n" + "\n".join(failures)
+        )
+
     print(
-        f"All {len(playlists)} configured playlists processed successfully "
-        f"using up to {MAX_PARALLEL_PLAYLISTS} parallel feed workers."
+        f"ALL BATCHES SUCCESSFUL: {len(playlists)} configured feeds processed "
+        f"and their generated outputs published in {total_batches} incremental commits."
     )
 
 
