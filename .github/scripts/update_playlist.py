@@ -12,11 +12,15 @@ from datetime import datetime, timezone
 
 CONFIG_FILE = "playon-sources.json"
 MANIFEST_FILE = ".playon-generated-files.txt"
-WORKERS = 20
+# Run a few playlist feeds concurrently while keeping total stream probes bounded.
+# Three feed workers x (up to 24 PlayON / 12 other stream workers) avoids
+# the old 49-feed serial bottleneck without flooding upstream providers.
+WORKERS = 12
 TIMEOUT = 12
-PLAYON_WORKERS = 40
+PLAYON_WORKERS = 24
 PLAYON_TIMEOUT = 6
 RETRIES = 3
+MAX_PARALLEL_PLAYLISTS = 3
 USER_AGENT = "PlayON-Playlist-Monitor/2.0"
 
 
@@ -335,7 +339,7 @@ def process_playon_source(item):
         "output": output_file,
         "unverified_output": QUARANTINE_FILE,
         "total_checked": len(entries),
-        "excluded_drm_dash_or_url_less": len(excluded_entries),
+        "excluded_drm_dash_or_url_less": 0,  # PlayON source is not DRM-filtered here.
         "active": len(active_entries),
         "unverified": len(quarantine_entries),
         "dead_removed": len(dead_entries),
@@ -621,13 +625,31 @@ def main():
 
     generated_files = []
     failures = []
-    for item in playlists:
-        try:
-            generated_files.extend(process_source(item))
-        except Exception as exc:
+
+    # Feed-level parallelism removes the previous 49-source serial bottleneck.
+    # Keep result collection in config order for predictable manifests/logs.
+    results_by_index = {}
+    with concurrent.futures.ThreadPoolExecutor(
+        max_workers=min(MAX_PARALLEL_PLAYLISTS, len(playlists))
+    ) as pool:
+        future_to_index = {
+            pool.submit(process_source, item): index
+            for index, item in enumerate(playlists)
+        }
+        for future in concurrent.futures.as_completed(future_to_index):
+            index = future_to_index[future]
+            item = playlists[index]
             name = item.get("name") or item.get("output_file", "unknown playlist")
-            failures.append(f"{name}: {type(exc).__name__}: {exc}")
-            print(f"ERROR: {failures[-1]}")
+            try:
+                results_by_index[index] = future.result()
+                print(f"FINISHED [{index + 1}/{len(playlists)}]: {name}")
+            except Exception as exc:
+                message = f"{name}: {type(exc).__name__}: {exc}"
+                failures.append(message)
+                print(f"ERROR: {message}")
+
+    for index in range(len(playlists)):
+        generated_files.extend(results_by_index.get(index, []))
 
     # Workflow stages only files listed here, so adding a source never causes
     # the original input playlists to be accidentally committed as outputs.
@@ -636,7 +658,10 @@ def main():
 
     if failures:
         raise RuntimeError("One or more playlists failed:\n" + "\n".join(failures))
-    print(f"All {len(playlists)} configured playlists processed successfully.")
+    print(
+        f"All {len(playlists)} configured playlists processed successfully "
+        f"using up to {MAX_PARALLEL_PLAYLISTS} parallel feed workers."
+    )
 
 
 if __name__ == "__main__":
