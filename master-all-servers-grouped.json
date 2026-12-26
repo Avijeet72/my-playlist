@@ -1,6 +1,6 @@
 {
   "format": "playon-multisource-v1",
-  "generated_at_utc": "2026-12-26T03:00:14.891757+00:00",
+  "generated_at_utc": "2026-12-26T03:27:09.243681+00:00",
   "candidate_only": true,
   "matching": "exact normalized tvg-name or channel name; no fuzzy matching",
   "channels": [
@@ -155,7 +155,7 @@
           ],
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "http_206_nonempty_response",
+          "probe_detail": "http_200_nonempty_response",
           "priority": 2,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {
@@ -233,6 +233,139 @@
         "Bein Sports 1"
       ],
       "source_count": 5
+    },
+    {
+      "name": "Desh TV",
+      "tvg_name": "Desh TV",
+      "tvg_id": "DeshTV.bd",
+      "logo": "",
+      "group": "Bangladesh Discovery Candidate",
+      "sources": [
+        {
+          "server": "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV",
+          "also_found_on": [
+            "Discovery Bangladesh: saeidrahmanbd/BDIX-IPTV"
+          ],
+          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 1,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh",
+              "India"
+            ],
+            "repository": "saeidrahmanbd/BDIX-IPTV",
+            "source_file": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: sm-monirulislam/AynaOTT_Auto_Update_Playlist",
+          "also_found_on": [
+            "Discovery Unclassified: sm-monirulislam/AynaOTT_Auto_Update_Playlist"
+          ],
+          "url": "https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 2,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "sm-monirulislam/AynaOTT_Auto_Update_Playlist",
+            "source_file": "https://github.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/blob/main/aynaott.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: sarsx3/tv-api",
+          "also_found_on": [
+            "Discovery Unclassified: sarsx3/tv-api"
+          ],
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/tracks-v1/mono.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 3,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "sarsx3/tv-api",
+            "source_file": "https://github.com/sarsx3/tv-api/blob/main/Tv 4.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: shiptv75/SHIPTV",
+          "also_found_on": [
+            "Discovery Unclassified: shiptv75/SHIPTV"
+          ],
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 4,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "shiptv75/SHIPTV",
+            "source_file": "https://github.com/shiptv75/SHIPTV/blob/main/playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Unclassified: shiptv75/SHIPTV",
+          "also_found_on": [
+            "Discovery Unclassified: shiptv75/SHIPTV"
+          ],
+          "url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "hls_manifest_child_responded",
+          "priority": 5,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Unclassified"
+            ],
+            "repository": "shiptv75/SHIPTV",
+            "source_file": "https://github.com/shiptv75/SHIPTV/blob/main/playlist.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        },
+        {
+          "server": "Discovery Bangladesh: noobuser476/BD-News-Channels",
+          "also_found_on": [
+            "Discovery Bangladesh: noobuser476/BD-News-Channels"
+          ],
+          "url": "https://global.ncare.live/live-orgin/deshtv.stream/playlist.m3u8",
+          "probe_status": "PASSED_INITIAL_PROBE",
+          "probe_detail": "http_200_nonempty_response",
+          "priority": 6,
+          "approval_status": "PENDING_MANUAL_REVIEW",
+          "discovery_source": {
+            "countries": [
+              "Bangladesh"
+            ],
+            "repository": "noobuser476/BD-News-Channels",
+            "source_file": "https://github.com/noobuser476/BD-News-Channels/blob/main/bdnewsytlive _main.m3u",
+            "approval_status": "PENDING_MANUAL_REVIEW"
+          }
+        }
+      ],
+      "alternate_tvg_ids": [
+        "DeshTV.bd",
+        "019de785-3976-7d3f-ba88-3ab13963f65d"
+      ],
+      "source_names": [
+        "Desh TV",
+        "DeshTV"
+      ],
+      "source_count": 6
     },
     {
       "name": "Matribhumi TV",
@@ -584,137 +717,6 @@
       "source_count": 1
     },
     {
-      "name": "Desh TV",
-      "tvg_name": "Desh TV",
-      "tvg_id": "019de785-3976-7d3f-ba88-3ab13963f65d",
-      "logo": "",
-      "group": "Unclassified Discovery Candidate",
-      "sources": [
-        {
-          "server": "Discovery Unclassified: sm-monirulislam/AynaOTT_Auto_Update_Playlist",
-          "also_found_on": [
-            "Discovery Unclassified: sm-monirulislam/AynaOTT_Auto_Update_Playlist"
-          ],
-          "url": "https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 1,
-          "approval_status": "PENDING_MANUAL_REVIEW",
-          "discovery_source": {
-            "countries": [
-              "Unclassified"
-            ],
-            "repository": "sm-monirulislam/AynaOTT_Auto_Update_Playlist",
-            "source_file": "https://github.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/blob/main/aynaott.m3u",
-            "approval_status": "PENDING_MANUAL_REVIEW"
-          }
-        },
-        {
-          "server": "Discovery Unclassified: sarsx3/tv-api",
-          "also_found_on": [
-            "Discovery Unclassified: sarsx3/tv-api"
-          ],
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/tracks-v1/mono.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 2,
-          "approval_status": "PENDING_MANUAL_REVIEW",
-          "discovery_source": {
-            "countries": [
-              "Unclassified"
-            ],
-            "repository": "sarsx3/tv-api",
-            "source_file": "https://github.com/sarsx3/tv-api/blob/main/Tv 4.m3u",
-            "approval_status": "PENDING_MANUAL_REVIEW"
-          }
-        },
-        {
-          "server": "Discovery Unclassified: shiptv75/SHIPTV",
-          "also_found_on": [
-            "Discovery Unclassified: shiptv75/SHIPTV"
-          ],
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/tracks-v1a1/mono.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 3,
-          "approval_status": "PENDING_MANUAL_REVIEW",
-          "discovery_source": {
-            "countries": [
-              "Unclassified"
-            ],
-            "repository": "shiptv75/SHIPTV",
-            "source_file": "https://github.com/shiptv75/SHIPTV/blob/main/playlist.m3u",
-            "approval_status": "PENDING_MANUAL_REVIEW"
-          }
-        },
-        {
-          "server": "Discovery Unclassified: shiptv75/SHIPTV",
-          "also_found_on": [
-            "Discovery Unclassified: shiptv75/SHIPTV"
-          ],
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 4,
-          "approval_status": "PENDING_MANUAL_REVIEW",
-          "discovery_source": {
-            "countries": [
-              "Unclassified"
-            ],
-            "repository": "shiptv75/SHIPTV",
-            "source_file": "https://github.com/shiptv75/SHIPTV/blob/main/playlist.m3u",
-            "approval_status": "PENDING_MANUAL_REVIEW"
-          }
-        },
-        {
-          "server": "Discovery Unclassified: shiptv75/SHIPTV",
-          "also_found_on": [
-            "Discovery Unclassified: shiptv75/SHIPTV"
-          ],
-          "url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "hls_manifest_child_responded",
-          "priority": 5,
-          "approval_status": "PENDING_MANUAL_REVIEW",
-          "discovery_source": {
-            "countries": [
-              "Unclassified"
-            ],
-            "repository": "shiptv75/SHIPTV",
-            "source_file": "https://github.com/shiptv75/SHIPTV/blob/main/playlist.m3u",
-            "approval_status": "PENDING_MANUAL_REVIEW"
-          }
-        },
-        {
-          "server": "Discovery Bangladesh: noobuser476/BD-News-Channels",
-          "also_found_on": [
-            "Discovery Bangladesh: noobuser476/BD-News-Channels"
-          ],
-          "url": "https://global.ncare.live/live-orgin/deshtv.stream/playlist.m3u8",
-          "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "http_200_nonempty_response",
-          "priority": 6,
-          "approval_status": "PENDING_MANUAL_REVIEW",
-          "discovery_source": {
-            "countries": [
-              "Bangladesh"
-            ],
-            "repository": "noobuser476/BD-News-Channels",
-            "source_file": "https://github.com/noobuser476/BD-News-Channels/blob/main/bdnewsytlive _main.m3u",
-            "approval_status": "PENDING_MANUAL_REVIEW"
-          }
-        }
-      ],
-      "alternate_tvg_ids": [
-        "019de785-3976-7d3f-ba88-3ab13963f65d"
-      ],
-      "source_names": [
-        "Desh TV",
-        "DeshTV"
-      ],
-      "source_count": 6
-    },
-    {
       "name": "Sun Bangla",
       "tvg_name": "Sun Bangla",
       "tvg_id": "",
@@ -846,7 +848,7 @@
           ],
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "http_206_nonempty_response",
+          "probe_detail": "http_200_nonempty_response",
           "priority": 2,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {
@@ -919,7 +921,7 @@
           ],
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
           "probe_status": "PASSED_INITIAL_PROBE",
-          "probe_detail": "http_206_nonempty_response",
+          "probe_detail": "http_200_nonempty_response",
           "priority": 1,
           "approval_status": "PENDING_MANUAL_REVIEW",
           "discovery_source": {
