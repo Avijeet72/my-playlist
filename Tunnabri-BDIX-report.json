@@ -1,19 +1,19 @@
 {
   "name": "Tunnabri BDIX",
-  "checked_at_utc": "2026-12-26T09:15:37.581245+00:00",
+  "checked_at_utc": "2026-12-26T15:01:51.324169+00:00",
   "source": "https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u",
   "output": "Tunnabri-BDIX-active.m3u",
   "unverified_output": "Tunnabri-BDIX-Unverified.m3u",
   "total_checked": 310,
-  "active": 102,
-  "unverified": 115,
-  "dead_removed": 93,
+  "active": 107,
+  "unverified": 116,
+  "dead_removed": 87,
   "tier_counts": {
-    "STRONG": 97,
-    "MEDIUM": 5,
-    "WEAK": 0,
+    "STRONG": 98,
+    "MEDIUM": 9,
+    "WEAK": 1,
     "UNCERTAIN": 115,
-    "DEAD": 93
+    "DEAD": 87
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
