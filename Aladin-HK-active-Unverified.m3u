@@ -17,18 +17,24 @@ https://server1.jadubd.com/ktvbangla/ktvbangla/playlist.m3u8?Live-TV™
 #EXTINF:-1 tvg-name="JALSHA Bangla" tvg-logo="https://i.postimg.cc/jdwNgp3Q/20260928-172610.png" group-title="Entertainment",JALSHA Bangla
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://noisy-frost-934b.hksarverhksarver.workers.dev/stream?url=https%3A%2F%2Fdish.porosh.com.bd%2Fhls%2Fjalshabangla.m3u8&exp=1793687332&sig=d214afcafd43b119
+#EXTINF:-1 tvg-name="Ekushey TV" tvg-logo="https://i.postimg.cc/kG50P6vt/IMG-20260719-143330.png" group-title="Entertainment",Ekushey TV
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8
 #EXTINF:-1 tvg-name="Green TV" tvg-logo="https://i.postimg.cc/Y24STxCv/Green-TV-Logo.png" group-title="Entertainment",Green TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/index.m3u8
+#EXTINF:-1 tvg-name="MOVIE BANGLA" tvg-logo="https://i.ibb.co/Tr1FsLp/Picsart-23-06-07-11-09-56-678.png" group-title="Movies",MOVIE BANGLA
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_500;ok;http_500
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="RTV" tvg-logo="https://i.postimg.cc/W4r00V0P/unnamed.jpg" group-title="Entertainment",RTV
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;http_404
+https://tvsen5.aynaott.com/RtvHD/index.m3u8?e=1779283751&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=678f1f8ec03b1af7b76d013d33f45198
 #EXTINF:-1 tvg-name="ENTER TV" tvg-logo="https://i.postimg.cc/QdmqDzwW/20260921-210313.jpg" group-title="Entertainment",ENTER TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_530;http_530;http_530
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="CHANNEL 16" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGN4JrZ3Ur3BHiD2tQhsQq3WQ5DXpv7HATFyNDT6o-rSNwAZaeQieMBdfPoGPio5UPipGV2ZBb8rLmyYJe5vySfQjEmTE5MLc_6q8CKfXuzb4eRQREjPiyL5tkncb1Xt5pVMJa6t77CT98JvAFozg95IH_9qofXJ2s1ubKCbJ-_JsuRVb458aBztLImQ/s1080/1000015295.png" group-title="Entertainment",CHANNEL 16
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="JAGO NEWS" tvg-logo="https://i.postimg.cc/3wBY8Nzt/image-search-1784547266176.png" group-title="News",JAGO NEWS
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_500;http_500;ok
-https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8
 #EXTINF:-1 tvg-name="RUPASHI BANGLA" tvg-logo="http://data.jaagobd.com/media/channel_logos/rb.png" group-title="Entertainment",RUPASHI BANGLA
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
@@ -74,6 +80,12 @@ https://robitv.com/rn/http%3A%2F%2F103.185.24.134%3A3001%2FNATGEO-HD%2Ftracks-v1
 #EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://i.postimg.cc/tT009W3d/20260930-214342.jpg" group-title="Documentary",Animal Planet
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://alixbd.com/playlistconfig/toffee.php?channel=Animal%20Planet&raw=1
+#EXTINF:-1 tvg-name="DISCOVERY KAMILY" tvg-logo="https://i.postimg.cc/8z2tzzgw/images-(20).jpg" group-title="Documentary",DISCOVERY KAMILY
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://tvsen5.aynaott.com/discoveryfamily/index.m3u8?e=1779283866&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=f8ded49bb7e99514409772c85d44b971
+#EXTINF:-1 tvg-name="PTV SPORTS" tvg-logo="https://i.postimg.cc/7hbrx1Cq/images-(18).jpg" group-title="Sports",PTV SPORTS
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;http_404;URLError
+https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
 #EXTINF:-1 tvg-name="TEN CRICKET" tvg-logo="https://i.postimg.cc/sxbvw6HF/images-(9).png" group-title="Sports",TEN CRICKET
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://robitv.com/lps/https://ml-pull-dvc-myco.io:2096/TENSPORTS_HD/mono.m3u8
