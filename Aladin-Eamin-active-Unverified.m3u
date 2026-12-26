@@ -14,21 +14,18 @@ https://toffee.sm-monirul-islam-rs.workers.dev/ekattor_tv/index.m3u8
 #EXTINF:-1 tvg-name="Independent" tvg-logo="https://i.postimg.cc/QtkYQSVr/20250529-071659.png" group-title="Bangla",Independent
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://toffee.sm-monirul-islam-rs.workers.dev/independent_tv/index.m3u8
-#EXTINF:-1 tvg-name="DBC News" tvg-logo="https://i.postimg.cc/nzvgdpRg/20250529-102312.png" group-title="Bangla",DBC News
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8
-#EXTINF:-1 tvg-name="ATN News" tvg-logo="https://i.postimg.cc/4NBkk4fT/20250529-102724.png" group-title="Bangla",ATN News
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8
-#EXTINF:-1 tvg-name="Star News" tvg-logo="https://i.postimg.cc/QdnXyrQg/20261225-221809.png" group-title="Bangla",Star News
-#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
-https://fuckyou.smiptv.workers.dev/star_news/index.m3u8
+#EXTINF:-1 tvg-name="ATN Bangla" tvg-logo="https://i.postimg.cc/FHBMzPkW/20250529-102502.png" group-title="Bangla",ATN Bangla
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
+#EXTINF:-1 tvg-name="N TV" tvg-logo="https://i.postimg.cc/kgzHqBLL/20250529-072107.png" group-title="Bangla",N TV
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
+#EXTINF:-1 tvg-name="Banglavision" tvg-logo="https://i.postimg.cc/JzGFfbYb/20250529-072833.png" group-title="Bangla",Banglavision
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
 #EXTINF:-1 tvg-name="Nagorik" tvg-logo="https://i.postimg.cc/8zQ0DYBH/20250720-201346.png" group-title="Bangla",Nagorik
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://nago.mirpur.cloud/nagorik_r/index.m3u8
-#EXTINF:-1 tvg-name="Channel 1" tvg-logo="https://i.postimg.cc/Zqgx8hm1/20260430-184013.png" group-title="Bangla",Channel 1
-#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
-https://fuckyou.smiptv.workers.dev/channel_1/index.m3u8
 #EXTINF:-1 tvg-name="Ekhon TV" tvg-logo="https://i.postimg.cc/sggzvQ6X/20250529-105045.png" group-title="Bangla",Ekhon TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://toffee.sm-monirul-islam-rs.workers.dev/ekhon_tv/index.m3u8
@@ -38,6 +35,9 @@ https://toffee.sm-monirul-islam-rs.workers.dev/channel_s/index.m3u8
 #EXTINF:-1 tvg-name="Zee Bangla Cinema" tvg-logo="https://i.postimg.cc/Zq0JDBpg/20250529-110358.png" group-title="Indian Bangla",Zee Bangla Cinema
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://toffee.sm-monirul-islam-rs.workers.dev/zee_bangla_cinema/index.m3u8
+#EXTINF:-1 tvg-name="Colors Bangla HD" tvg-logo="https://i.postimg.cc/HLdjn6zR/20250602-220804.png" group-title="Indian Bangla",Colors Bangla HD
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;TimeoutError;ok
+https://livetv.shamon-cable.net/proxy/proxy.php?id=73f219e3e56b4f2426d6e12499627ab566d5
 #EXTINF:-1 tvg-name="& Tv" tvg-logo="https://i.postimg.cc/bJzsJNt9/20250529-133255.png" group-title="Indian Hindi",& Tv
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://toffee.sm-monirul-islam-rs.workers.dev/tv_hd/index.m3u8
@@ -84,9 +84,6 @@ https://toffee.sm-monirul-islam-rs.workers.dev/sony_pix_hd/index.m3u8
 #EXTINF:-1 tvg-name="Gold Mines Bollywood" tvg-logo="https://static.wikia.nocookie.net/jhmovie/images/7/7b/Goldmines_logo.png/revision/latest/scale-to-width-down/360?cb=20240404141630" group-title="Indian Hindi",Gold Mines Bollywood
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8
-#EXTINF:-1 tvg-name="Nick Bangla" tvg-logo="https://i.postimg.cc/4dQCpzTm/20250630-050342.png" group-title="Kids",Nick Bangla
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://live.balajibroadband.com:3500/live/1341.m3u8
 #EXTINF:-1 tvg-name="Pogo" tvg-logo="https://i.postimg.cc/W3FbtF4r/20250529-115709.png" group-title="Kids",Pogo
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://toffee.sm-monirul-islam-rs.workers.dev/pogo/index.m3u8
@@ -132,7 +129,7 @@ https://toffee.sm-monirul-islam-rs.workers.dev/sony_ten_cricket/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://flussonic.defineatoz.com/Starsports1/index.m3u8
 #EXTINF:-1 tvg-name="Star Sports 2" tvg-logo="https://i.postimg.cc/yNvbVTHy/20250702-032050.png" group-title="Sports",Star Sports 2
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;http_403;http_403
 https://flussonic.defineatoz.com/Starsports2/index.m3u8
 #EXTINF:-1 tvg-name="Star Sports SL 1" tvg-logo="https://i.postimg.cc/50ykjF9d/20250702-032238.png" group-title="Sports",Star Sports SL 1
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -140,6 +137,9 @@ https://flussonic.defineatoz.com/starsportsselect1/index.m3u8
 #EXTINF:-1 tvg-name="Star Sports SL 2" tvg-logo="https://i.postimg.cc/DzvFX06y/20251002-225947.png" group-title="Sports",Star Sports SL 2
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://flussonic.defineatoz.com/starsportsselect2sw/index.m3u8
+#EXTINF:-1 tvg-name="Nick Bangla" tvg-logo="https://i.postimg.cc/4dQCpzTm/20250630-050342.png" group-title="Kids",Nick Bangla
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://live.balajibroadband.com:3500/live/1341.m3u8
 #EXTINF:-1 tvg-name="Sony Ten 3" tvg-logo="https://i.postimg.cc/vH9g3jb9/20250529-123011.png" group-title="Sports",Sony Ten 3
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 #EXTVLCOPT:http-referrer=https://techandeat.online
