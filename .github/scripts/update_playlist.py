@@ -698,7 +698,11 @@ def publish_batch(generated_files, batch_number):
 def main():
     with open(CONFIG_FILE, "r", encoding="utf-8") as f:
         config = json.load(f)
-    playlists = validate_config(config)
+    all_playlists = validate_config(config)
+    playlists = [item for item in all_playlists if item.get("enabled") is True]
+    if not playlists:
+        raise ValueError("No enabled playlists configured; refusing to publish an empty run.")
+    print(f"Enabled source allowlist: {len(playlists)} of {len(all_playlists)} configured feeds.")
 
     failures = []
     successful_count = 0
