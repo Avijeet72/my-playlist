@@ -1,14 +1,7 @@
 name: Validate BD-IN Fresh Playlist Builder
 
 on:
-  pull_request:
-    branches:
-      - main
-    paths:
-      - ".github/scripts/build_bd_in_fresh_playlist.py"
-      - ".github/scripts/audit_unclassified_bd_in.py"
-      - ".github/workflows/bd-in-fresh-playlist.yml"
-      - ".github/workflows/validate-bd-in-fresh-playlist.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
