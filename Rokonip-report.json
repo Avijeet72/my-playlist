@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-26T08:39:12.653280+00:00",
+  "checked_at_utc": "2026-12-26T14:33:30.659355+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1399,
-  "active": 1176,
-  "unavailable": 223,
+  "active": 1204,
+  "unavailable": 195,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,6 +26,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Bangla+ HD",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bijoy TV",
       "reason": "http_403"
     },
@@ -36,10 +40,6 @@
     {
       "channel": "BTV Chattogram",
       "reason": "http_403"
-    },
-    {
-      "channel": "Channel 52",
-      "reason": "http_404"
     },
     {
       "channel": "Channel i",
@@ -56,10 +56,6 @@
     {
       "channel": "G-Series",
       "reason": "http_403"
-    },
-    {
-      "channel": "Khushboo Bangla",
-      "reason": "http_404"
     },
     {
       "channel": "Maasranga HD",
@@ -110,8 +106,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "BBC News",
-      "reason": "URLError"
+      "channel": "KTV Bangla",
+      "reason": "http_404"
     },
     {
       "channel": "Sky News",
@@ -130,10 +126,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Bloomberg TV",
-      "reason": "URLError"
-    },
-    {
       "channel": "CGTN",
       "reason": "http_403"
     },
@@ -150,8 +142,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "DD Bharati",
-      "reason": "URLError"
+      "channel": "The Q TV",
+      "reason": "http_404"
     },
     {
       "channel": "Zee TV",
@@ -174,16 +166,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "The Movie Club",
-      "reason": "URLError"
-    },
-    {
       "channel": "Zing",
       "reason": "http_403"
-    },
-    {
-      "channel": "Mastiii",
-      "reason": "URLError"
     },
     {
       "channel": "9X Jhakaas",
@@ -192,22 +176,6 @@
     {
       "channel": "9X Tashan",
       "reason": "http_403"
-    },
-    {
-      "channel": "DS9 Music",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Sana Plus",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Network10",
-      "reason": "URLError"
     },
     {
       "channel": "Discover Pakistan",
@@ -243,14 +211,6 @@
     },
     {
       "channel": "Star Movies Select",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
       "reason": "http_403"
     },
     {
@@ -290,10 +250,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "BBC Earth",
-      "reason": "URLError"
-    },
-    {
       "channel": "Nat Geo TV",
       "reason": "http_403"
     },
@@ -306,24 +262,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Love Nature HD",
-      "reason": "URLError"
-    },
-    {
       "channel": "Discovery Turbo",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Discovery World Brazil",
       "reason": "http_403"
     },
     {
       "channel": "Sony BBC Earth HD",
       "reason": "http_403"
-    },
-    {
-      "channel": "Wild Earth",
-      "reason": "URLError"
     },
     {
       "channel": "Investigation Discovery HD",
@@ -346,12 +290,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Play TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "SCTV11",
       "reason": "IncompleteRead"
+    },
+    {
+      "channel": "Vantage Music",
+      "reason": "http_404"
     },
     {
       "channel": "XITE",
@@ -408,6 +352,62 @@
     {
       "channel": "Muz TV Uzbekistan",
       "reason": "http_404"
+    },
+    {
+      "channel": "Нижний Новгород 24",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Kiss TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Magic TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Generations TV",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Rouge TV",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Trace Caribbean",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Ivoire",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Kitoko",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Mboa",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Muzika",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Ngoma",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Toca",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Urban Caribbean And Indian Ocean",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Urban International HD",
+      "reason": "http_403"
     }
   ]
 }
