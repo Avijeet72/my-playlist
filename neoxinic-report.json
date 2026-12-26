@@ -1,25 +1,21 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-26T08:21:15.727458+00:00",
+  "checked_at_utc": "2026-12-26T14:18:50.998653+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "total": 514,
-  "active": 473,
-  "unavailable": 41,
+  "active": 494,
+  "unavailable": 20,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Oli TV",
-      "reason": "http_403"
+      "channel": "ZB Cinema",
+      "reason": "http_404"
     },
     {
-      "channel": "10 TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "7S Music",
-      "reason": "URLError"
+      "channel": "ZB Music",
+      "reason": "http_404"
     },
     {
       "channel": "9 Plus News",
@@ -42,16 +38,12 @@
       "reason": "http_502"
     },
     {
-      "channel": "Aastha",
-      "reason": "URLError"
+      "channel": "ANB News",
+      "reason": "http_404"
     },
     {
-      "channel": "Adhyatm TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Anjali TV",
-      "reason": "URLError"
+      "channel": "APN",
+      "reason": "http_404"
     },
     {
       "channel": "B4U Bhojpuri",
@@ -62,111 +54,35 @@
       "reason": "http_404"
     },
     {
-      "channel": "DD India",
+      "channel": "Hosanna TV",
       "reason": "URLError"
-    },
-    {
-      "channel": "DD Kisan",
-      "reason": "URLError"
-    },
-    {
-      "channel": "DD Madhya Pradesh",
-      "reason": "URLError"
-    },
-    {
-      "channel": "DD National",
-      "reason": "URLError"
-    },
-    {
-      "channel": "DD News",
-      "reason": "URLError"
-    },
-    {
-      "channel": "DD Odia",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Divyavani TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Globe TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Goldmines",
-      "reason": "http_404"
     },
     {
       "channel": "Ind 24",
       "reason": "http_404"
     },
     {
-      "channel": "Joy TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Khushboo Bangla",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Mahaa Bhakti",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Mahaa Max",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Mahaa News",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Mastiii",
-      "reason": "URLError"
-    },
-    {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "News J",
       "reason": "http_404"
     },
     {
-      "channel": "PMC Telugu",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Polimer News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Powervision TV",
-      "reason": "URLError"
-    },
-    {
       "channel": "Prime News",
       "reason": "http_404"
-    },
-    {
-      "channel": "Republic Kannada",
-      "reason": "URLError"
     },
     {
       "channel": "Santvani Channel",
       "reason": "http_404"
     },
     {
-      "channel": "Tamil Janam",
+      "channel": "Suriya TV",
       "reason": "http_404"
     },
     {
       "channel": "The Movie Club",
-      "reason": "http_404"
-    },
-    {
-      "channel": "World Punjabi TV",
       "reason": "http_404"
     },
     {
