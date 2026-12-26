@@ -1,20 +1,6 @@
 name: PlayON Bangladesh India Fresh Multi-Source Builder
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - ".github/workflows/bd-in-fresh-playlist.yml"
-      - ".github/scripts/build_bd_in_fresh_playlist.py"
-      - ".github/scripts/audit_unclassified_bd_in.py"
-      - "playon-sources.json"
-      - "reports/alternative-sources-latest.json"
-      - "*active.m3u"
-      - "Active-PlayON.m3u"
-      - "temporay.m3u"
-  schedule:
-    - cron: "7 * * * *"
   workflow_dispatch:
 
 permissions:
