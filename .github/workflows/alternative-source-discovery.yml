@@ -96,9 +96,38 @@ jobs:
             exit 0
           fi
           git commit -m "Update Bangladesh and India source discovery"
+
+          # These reports are generated outputs. If another workflow updates
+          # them during discovery, keep this run's fresh reports and preserve
+          # every unrelated upstream file.
           for attempt in 1 2 3; do
-            git pull --rebase origin main
+            echo "Report publish attempt ${attempt}/3"
+            git fetch origin main
+            if ! git rebase origin/main; then
+              resolved=0
+              for file in reports/alternative-sources-latest.md reports/alternative-sources-latest.json reports/alternative-source-discovery-status.json; do
+                if [ -n "$(git ls-files -u -- "$file")" ]; then
+                  echo "Resolving generated report conflict: $file"
+                  git checkout --theirs -- "$file"
+                  git add -- "$file"
+                  resolved=1
+                fi
+              done
+              if [ -n "$(git ls-files -u)" ]; then
+                echo "A non-report conflict remains; aborting safely."
+                git rebase --abort || true
+                exit 1
+              fi
+              if [ "$resolved" -eq 1 ]; then
+                GIT_EDITOR=true git rebase --continue
+              else
+                echo "No generated report conflict could be resolved."
+                git rebase --abort || true
+                exit 1
+              fi
+            fi
             if git push origin HEAD:main; then
+              echo "Discovery reports pushed successfully."
               exit 0
             fi
             echo "Push race detected; retrying in 10 seconds."
