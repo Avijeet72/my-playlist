@@ -1,19 +1,19 @@
 {
   "name": "Buddy Samsung All",
-  "checked_at_utc": "2026-12-26T13:50:18.216490+00:00",
+  "checked_at_utc": "2026-12-26T16:24:34.554954+00:00",
   "source": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u",
   "output": "Buddy-Samsung-active.m3u",
   "unverified_output": "Buddy-Samsung-active-Unverified.m3u",
   "total_checked": 2708,
-  "active": 683,
-  "unverified": 321,
-  "dead_removed": 1704,
+  "active": 681,
+  "unverified": 343,
+  "dead_removed": 1684,
   "tier_counts": {
-    "STRONG": 683,
-    "MEDIUM": 0,
+    "STRONG": 678,
+    "MEDIUM": 3,
     "WEAK": 0,
-    "UNCERTAIN": 321,
-    "DEAD": 1704
+    "UNCERTAIN": 343,
+    "DEAD": 1684
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
