@@ -1,0 +1,25 @@
+{
+  "name": "KB TV Auto Update",
+  "checked_at_utc": "2026-12-26T11:25:21.937656+00:00",
+  "source": "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Github%20Auto%20Update%20Channel.m3u",
+  "output": "KB-TV-Auto-active.m3u",
+  "unverified_output": "KB-TV-Auto-active-Unverified.m3u",
+  "total_checked": 200,
+  "active": 143,
+  "unverified": 36,
+  "dead_removed": 21,
+  "tier_counts": {
+    "STRONG": 138,
+    "MEDIUM": 5,
+    "WEAK": 0,
+    "UNCERTAIN": 36,
+    "DEAD": 21
+  },
+  "workers": 8,
+  "timeout_seconds_per_request": 6,
+  "probe_attempts_per_source": 3,
+  "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+  "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+  "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+  "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+}
