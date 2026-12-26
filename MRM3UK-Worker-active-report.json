@@ -1,19 +1,19 @@
 {
   "name": "MRM3UK IPTV Worker",
-  "checked_at_utc": "2026-12-26T11:50:02.816807+00:00",
+  "checked_at_utc": "2026-12-26T15:46:27.679791+00:00",
   "source": "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/combined.m3u",
   "output": "MRM3UK-Worker-active.m3u",
   "unverified_output": "MRM3UK-Worker-active-Unverified.m3u",
   "total_checked": 489,
-  "active": 313,
-  "unverified": 112,
-  "dead_removed": 64,
+  "active": 314,
+  "unverified": 110,
+  "dead_removed": 65,
   "tier_counts": {
-    "STRONG": 304,
-    "MEDIUM": 9,
-    "WEAK": 3,
+    "STRONG": 302,
+    "MEDIUM": 12,
+    "WEAK": 1,
     "UNCERTAIN": 109,
-    "DEAD": 64
+    "DEAD": 65
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
