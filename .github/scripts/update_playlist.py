@@ -15,12 +15,12 @@ MANIFEST_FILE = ".playon-generated-files.txt"
 # Run a few playlist feeds concurrently while keeping total stream probes bounded.
 # Three feed workers x (up to 24 PlayON / 12 other stream workers) avoids
 # the old 49-feed serial bottleneck without flooding upstream providers.
-WORKERS = 12
+WORKERS = 8
 TIMEOUT = 12
-PLAYON_WORKERS = 24
+PLAYON_WORKERS = 20
 PLAYON_TIMEOUT = 6
 RETRIES = 3
-MAX_PARALLEL_PLAYLISTS = 3
+MAX_PARALLEL_PLAYLISTS = 5
 USER_AGENT = "PlayON-Playlist-Monitor/2.0"
 
 
@@ -626,7 +626,8 @@ def main():
     generated_files = []
     failures = []
 
-    # Feed-level parallelism removes the previous 49-source serial bottleneck.
+    # Feed-level parallelism processes five feeds at once. Per-feed probe pools are
+    # bounded to keep aggregate network concurrency near the previous ceiling.
     # Keep result collection in config order for predictable manifests/logs.
     results_by_index = {}
     with concurrent.futures.ThreadPoolExecutor(
