@@ -1,19 +1,19 @@
 {
   "name": "World IPTV India",
-  "checked_at_utc": "2026-12-26T10:50:23.969367+00:00",
+  "checked_at_utc": "2026-12-26T14:58:52.719778+00:00",
   "source": "https://raw.githubusercontent.com/Romaxa55/world_ip_tv/master/output/in.m3u",
   "output": "World-IPTV-IN-active.m3u",
   "unverified_output": "World-IPTV-IN-active-Unverified.m3u",
   "total_checked": 654,
-  "active": 606,
-  "unverified": 39,
-  "dead_removed": 9,
+  "active": 630,
+  "unverified": 13,
+  "dead_removed": 11,
   "tier_counts": {
-    "STRONG": 581,
-    "MEDIUM": 25,
+    "STRONG": 595,
+    "MEDIUM": 35,
     "WEAK": 9,
-    "UNCERTAIN": 30,
-    "DEAD": 9
+    "UNCERTAIN": 4,
+    "DEAD": 11
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
