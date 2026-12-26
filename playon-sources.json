@@ -4,49 +4,63 @@
       "name": "PlayON",
       "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Active-PlayON.m3u",
       "output_file": "Active-PlayON.m3u",
-      "report_file": "playlist-report.json"
+      "report_file": "playlist-report.json",
+      "enabled": false
     },
     {
       "name": "TV Chit",
       "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
       "output_file": "Tvchit-active.m3u",
-      "report_file": "Tvchit-report.json"
+      "report_file": "Tvchit-report.json",
+      "enabled": false
     },
     {
       "name": "Bypass 3",
       "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
       "output_file": "Bypass-3-active.m3u",
-      "report_file": "Bypass-3-report.json"
+      "report_file": "Bypass-3-report.json",
+      "enabled": false
     },
     {
       "name": "Neoxinic",
       "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
       "output_file": "neoxinic-active.m3u",
-      "report_file": "neoxinic-report.json"
+      "report_file": "neoxinic-report.json",
+      "enabled": true,
+      "validation_mode": "three_pass",
+      "unverified_file": "neoxinic-active-Unverified.m3u",
+      "upstream_refresh": "hourly"
     },
     {
       "name": "FreeHunter",
       "source_url": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
       "output_file": "FreeHunter-active.m3u",
-      "report_file": "FreeHunter-report.json"
+      "report_file": "FreeHunter-report.json",
+      "enabled": false
     },
     {
       "name": "Rokonip",
       "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
       "output_file": "Rokonip-active.m3u",
-      "report_file": "Rokonip-report.json"
+      "report_file": "Rokonip-report.json",
+      "enabled": false
     },
     {
       "name": "Bulutindia",
       "source_url": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
       "output_file": "Bulutindia-active.m3u",
-      "report_file": "Bulutindia-report.json"
+      "report_file": "Bulutindia-report.json",
+      "enabled": false
     },
     {
       "name": "AynaOTT",
       "source_url": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/main/aynaott.m3u",
       "output_file": "AynaOTT-active.m3u",
-      "report_file": "AynaOTT-report.json"
+      "report_file": "AynaOTT-report.json",
+      "enabled": true,
+      "validation_mode": "three_pass",
+      "unverified_file": "AynaOTT-active-Unverified.m3u",
+      "upstream_refresh": "hourly"
     },
     {
       "name": "Doubo Bangla",
@@ -54,7 +68,8 @@
       "output_file": "Doubo-Bangla-active.m3u",
       "unverified_file": "Doubo-Bangla-Unverified.m3u",
       "report_file": "Doubo-Bangla-report.json",
-      "validation_mode": "three_pass"
+      "validation_mode": "three_pass",
+      "enabled": false
     },
     {
       "name": "Doubo India",
@@ -63,7 +78,8 @@
       "unverified_file": "Doubo-India-Unverified.m3u",
       "report_file": "Doubo-India-report.json",
       "validation_mode": "three_pass",
-      "upstream_refresh": "daily"
+      "upstream_refresh": "daily",
+      "enabled": false
     },
     {
       "name": "Dearbulut India",
@@ -72,7 +88,8 @@
       "unverified_file": "Dearbulut-India-Unverified.m3u",
       "report_file": "Dearbulut-India-report.json",
       "validation_mode": "three_pass",
-      "upstream_refresh": "twice-daily"
+      "upstream_refresh": "twice-daily",
+      "enabled": false
     },
     {
       "name": "Dearbulut Bangladesh",
@@ -81,7 +98,8 @@
       "unverified_file": "Dearbulut-Bangladesh-Unverified.m3u",
       "report_file": "Dearbulut-Bangladesh-report.json",
       "validation_mode": "three_pass",
-      "upstream_refresh": "twice-daily"
+      "upstream_refresh": "twice-daily",
+      "enabled": false
     },
     {
       "name": "DuckKota India",
@@ -90,7 +108,8 @@
       "unverified_file": "DuckKota-India-Unverified.m3u",
       "report_file": "DuckKota-India-report.json",
       "validation_mode": "three_pass",
-      "upstream_refresh": "every-6-hours"
+      "upstream_refresh": "every-6-hours",
+      "enabled": false
     },
     {
       "name": "DuckKota Bangladesh",
@@ -99,7 +118,8 @@
       "unverified_file": "DuckKota-Bangladesh-Unverified.m3u",
       "report_file": "DuckKota-Bangladesh-report.json",
       "validation_mode": "three_pass",
-      "upstream_refresh": "every-6-hours"
+      "upstream_refresh": "every-6-hours",
+      "enabled": false
     },
     {
       "name": "Tunnabri BDIX",
@@ -108,7 +128,8 @@
       "unverified_file": "Tunnabri-BDIX-Unverified.m3u",
       "report_file": "Tunnabri-BDIX-report.json",
       "validation_mode": "three_pass",
-      "upstream_refresh": "every-6-hours"
+      "upstream_refresh": "every-6-hours",
+      "enabled": false
     },
     {
       "name": "Mrgify Clean BDIX",
@@ -117,7 +138,8 @@
       "unverified_file": "Mrgify-Clean-BDIX-Unverified.m3u",
       "report_file": "Mrgify-Clean-BDIX-report.json",
       "validation_mode": "three_pass",
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "EITV",
@@ -127,7 +149,8 @@
       "report_file": "EITV-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "NAFI-TV",
@@ -137,7 +160,8 @@
       "report_file": "NAFI-TV-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "IPTVmax",
@@ -147,7 +171,8 @@
       "report_file": "IPTVmax-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Azam Public IPTV",
@@ -157,7 +182,8 @@
       "report_file": "Azam-Public-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "SonyLiv",
@@ -167,7 +193,8 @@
       "report_file": "SonyLiv-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "SRHADY Telegram Playlist",
@@ -177,7 +204,8 @@
       "report_file": "SRHADY-Telegram-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Aladin Television BD",
@@ -187,7 +215,8 @@
       "report_file": "Aladin-BD-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Aladin Eamin TV",
@@ -197,7 +226,8 @@
       "report_file": "Aladin-Eamin-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Aladin HK TV",
@@ -207,7 +237,8 @@
       "report_file": "Aladin-HK-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Aladin SM IPTV",
@@ -217,7 +248,8 @@
       "report_file": "Aladin-SM-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "World IPTV Bangladesh",
@@ -227,7 +259,8 @@
       "report_file": "World-IPTV-BD-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "World IPTV India",
@@ -237,7 +270,8 @@
       "report_file": "World-IPTV-IN-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Slava TV",
@@ -247,7 +281,8 @@
       "report_file": "Slava-TV-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Rokon IPTV Upstream",
@@ -257,7 +292,8 @@
       "report_file": "Rokon-IPTV-Upstream-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "SHIPTV",
@@ -267,7 +303,8 @@
       "report_file": "SHIPTV-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "MRM3UK IPTV Worker",
@@ -277,7 +314,8 @@
       "report_file": "MRM3UK-Worker-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "MRM3UK Auto Playlist",
@@ -287,7 +325,8 @@
       "report_file": "MRM3UK-Auto-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "MRM3UK Kichuna",
@@ -297,7 +336,8 @@
       "report_file": "MRM3UK-Kichuna-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "KB TV Auto Update",
@@ -307,7 +347,8 @@
       "report_file": "KB-TV-Auto-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "KB TV M3U8 Update",
@@ -317,7 +358,8 @@
       "report_file": "KB-TV-M3U8-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Judy IPTV Combined",
@@ -327,7 +369,8 @@
       "report_file": "Judy-IPTV-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Mahdiridoy IPTV",
@@ -337,7 +380,8 @@
       "report_file": "Mahdiridoy-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Buddy Plex All",
@@ -347,7 +391,8 @@
       "report_file": "Buddy-Plex-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Buddy Pluto All",
@@ -357,7 +402,8 @@
       "report_file": "Buddy-Pluto-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Buddy Roku All",
@@ -367,7 +413,8 @@
       "report_file": "Buddy-Roku-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Buddy Samsung All",
@@ -377,7 +424,8 @@
       "report_file": "Buddy-Samsung-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Buddy Tubi All",
@@ -387,7 +435,8 @@
       "report_file": "Buddy-Tubi-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Mrbotrx VIP",
@@ -397,7 +446,8 @@
       "report_file": "Mrbotrx-VIP-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Mrbotrx All Free TV",
@@ -407,7 +457,8 @@
       "report_file": "Mrbotrx-AllFree-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "Masumbill BD IPTV",
@@ -417,7 +468,8 @@
       "report_file": "Masumbill-BD-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "gnaidu India Active",
@@ -427,7 +479,8 @@
       "report_file": "gnaidu-India-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": true
     },
     {
       "name": "Zaman IPTV Active",
@@ -437,7 +490,8 @@
       "report_file": "Zaman-Active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     },
     {
       "name": "iptv-org Global",
@@ -447,7 +501,8 @@
       "report_file": "iptv-org-Global-active-report.json",
       "validation_mode": "three_pass",
       "exclude_drm": true,
-      "upstream_refresh": "hourly"
+      "upstream_refresh": "hourly",
+      "enabled": false
     }
   ]
 }
