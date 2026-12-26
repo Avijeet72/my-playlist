@@ -701,66 +701,53 @@ def main():
     playlists = validate_config(config)
 
     failures = []
-    batch_size = 5
-    total_batches = (len(playlists) + batch_size - 1) // batch_size
+    successful_count = 0
+    # Keep only a small number of feed scans active at once, but publish each
+    # completed feed immediately. A single slow/large source must never hold
+    # completed playlists hostage behind a batch barrier.
     print(
-        f"Starting incremental scan: {len(playlists)} feeds in "
-        f"{total_batches} batches of up to {batch_size}. "
-        "Each successful batch is pushed before the next batch starts."
+        f"Starting completion-driven scan: {len(playlists)} feeds, "
+        f"up to {MAX_PARALLEL_PLAYLISTS} concurrent feeds. "
+        "Each successful feed is committed and pushed as soon as its scan finishes."
     )
 
-    for batch_start in range(0, len(playlists), batch_size):
-        batch_number = batch_start // batch_size + 1
-        batch = playlists[batch_start:batch_start + batch_size]
-        batch_results = {}
-        batch_failures = []
-
-        print(
-            f"\n========== BATCH {batch_number}/{total_batches} "
-            f"({batch_start + 1}-{batch_start + len(batch)}) =========="
-        )
-
-        with concurrent.futures.ThreadPoolExecutor(
-            max_workers=min(MAX_PARALLEL_PLAYLISTS, len(batch))
-        ) as pool:
-            future_to_index = {
-                pool.submit(process_source, item): batch_start + offset
-                for offset, item in enumerate(batch)
-            }
-            for future in concurrent.futures.as_completed(future_to_index):
-                index = future_to_index[future]
-                item = playlists[index]
-                name = item.get("name") or item.get("output_file", "unknown playlist")
-                try:
-                    batch_results[index] = future.result()
-                    print(f"FINISHED [{index + 1}/{len(playlists)}]: {name}")
-                except Exception as exc:
-                    message = f"{name}: {type(exc).__name__}: {exc}"
-                    batch_failures.append(message)
-                    failures.append(message)
-                    print(f"ERROR: {message}")
-
-        successful_files = []
-        for index in sorted(batch_results):
-            successful_files.extend(batch_results[index])
-
-        # Publish successful feeds even when another feed in this batch failed.
-        publish_batch(successful_files, batch_number)
-        print(
-            f"BATCH COMPLETE {batch_number}/{total_batches}: "
-            f"{len(batch_results)} successful feed(s), "
-            f"{len(batch_failures)} failed feed(s)."
-        )
+    with concurrent.futures.ThreadPoolExecutor(
+        max_workers=min(MAX_PARALLEL_PLAYLISTS, len(playlists))
+    ) as pool:
+        future_to_index = {
+            pool.submit(process_source, item): index
+            for index, item in enumerate(playlists)
+        }
+        for future in concurrent.futures.as_completed(future_to_index):
+            index = future_to_index[future]
+            item = playlists[index]
+            name = item.get("name") or item.get("output_file", "unknown playlist")
+            try:
+                generated_files = future.result()
+                print(f"FINISHED [{index + 1}/{len(playlists)}]: {name}")
+                # One feed's generated files are published immediately. This
+                # call is intentionally outside worker threads so git operations
+                # never race with each other.
+                publish_batch(generated_files, index + 1)
+                successful_count += 1
+                print(
+                    f"FEED PUBLISHED [{index + 1}/{len(playlists)}]: {name}; "
+                    f"{successful_count} successful feed(s) published so far."
+                )
+            except Exception as exc:
+                message = f"{name}: {type(exc).__name__}: {exc}"
+                failures.append(message)
+                print(f"ERROR: {message}")
 
     if failures:
         raise RuntimeError(
-            "All batches were attempted and successful outputs were published, "
-            "but one or more feeds need attention:\n" + "\n".join(failures)
+            f"{successful_count}/{len(playlists)} feeds were successfully published; "
+            "the following feeds need attention:\n" + "\n".join(failures)
         )
 
     print(
-        f"ALL BATCHES SUCCESSFUL: {len(playlists)} configured feeds processed "
-        f"and their generated outputs published in {total_batches} incremental commits."
+        f"ALL FEEDS SUCCESSFUL: {successful_count}/{len(playlists)} feeds "
+        "processed and individually published to main."
     )
 
 
