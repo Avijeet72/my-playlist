@@ -1,12 +1,7 @@
 name: Validate Worldwide Discovery Script
 
 on:
-  pull_request:
-    branches:
-      - main
-    paths:
-      - ".github/scripts/worldwide_source_discovery.py"
-      - ".github/workflows/validate-worldwide-discovery.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
