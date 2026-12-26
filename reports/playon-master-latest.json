@@ -1,27 +1,27 @@
 {
-  "generated_at_utc": "2026-12-25T23:19:35.012995+00:00",
-  "channel_count": 1076,
-  "candidate_channel_count": 1079,
+  "generated_at_utc": "2026-12-26T02:49:43.386789+00:00",
+  "channel_count": 988,
+  "candidate_channel_count": 992,
   "channels_in_temporay_order": 988,
-  "channels_without_kept_sources": 3,
-  "tested_urls": 1267,
-  "kept_urls": 1234,
-  "channels_with_three_sources": 28,
-  "channels_with_fewer_than_three_sources": 1048,
+  "channels_without_kept_sources": 4,
+  "tested_urls": 1066,
+  "kept_urls": 1059,
+  "channels_with_three_sources": 1,
+  "channels_with_fewer_than_three_sources": 987,
   "output_tier_counts": {
-    "STRONG": 1066,
-    "MEDIUM": 54,
-    "WEAK": 5,
-    "UNCERTAIN": 109
+    "STRONG": 883,
+    "MEDIUM": 57,
+    "WEAK": 8,
+    "UNCERTAIN": 111
   },
   "tested_tier_counts": {
-    "STRONG": 1093,
-    "MEDIUM": 55,
-    "WEAK": 5,
-    "UNCERTAIN": 110,
-    "DEAD": 4
+    "STRONG": 884,
+    "MEDIUM": 57,
+    "WEAK": 8,
+    "UNCERTAIN": 111,
+    "DEAD": 6
   },
-  "dead_removed": 4,
+  "dead_removed": 6,
   "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
   "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
   "temporary_playlist_sources_included": true,
@@ -34,13 +34,13 @@
     },
     "Channel i": {
       "url": "https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8",
-      "tier": "STRONG",
+      "tier": "WEAK",
       "selected_as_primary": true
     },
     "Maasranga": {
       "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8",
-      "tier": "STRONG",
-      "selected_as_primary": true
+      "tier": "DEAD",
+      "selected_as_primary": false
     },
     "Channel 9": {
       "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8",
