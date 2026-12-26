@@ -1,24 +1,24 @@
 {
-  "generated_at_utc": "2026-12-26T10:45:22.102654+00:00",
-  "channel_count": 1072,
-  "candidate_channel_count": 1075,
+  "generated_at_utc": "2026-12-26T16:10:58.495465+00:00",
+  "channel_count": 984,
+  "candidate_channel_count": 987,
   "channels_in_temporay_order": 982,
   "channels_without_kept_sources": 3,
-  "tested_urls": 1260,
-  "kept_urls": 1229,
-  "channels_with_three_sources": 27,
-  "channels_with_fewer_than_three_sources": 1045,
+  "tested_urls": 1070,
+  "kept_urls": 1058,
+  "channels_with_three_sources": 2,
+  "channels_with_fewer_than_three_sources": 982,
   "output_tier_counts": {
-    "STRONG": 1069,
-    "MEDIUM": 47,
-    "WEAK": 4,
-    "UNCERTAIN": 109
+    "STRONG": 878,
+    "MEDIUM": 62,
+    "WEAK": 8,
+    "UNCERTAIN": 110
   },
   "tested_tier_counts": {
-    "STRONG": 1096,
-    "MEDIUM": 47,
-    "WEAK": 4,
-    "UNCERTAIN": 109,
+    "STRONG": 883,
+    "MEDIUM": 62,
+    "WEAK": 8,
+    "UNCERTAIN": 113,
     "DEAD": 4
   },
   "dead_removed": 4,
@@ -34,7 +34,7 @@
     },
     "Channel i": {
       "url": "https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8",
-      "tier": "STRONG",
+      "tier": "MEDIUM",
       "selected_as_primary": true
     },
     "Maasranga": {
