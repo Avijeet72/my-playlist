@@ -1,19 +1,19 @@
 {
   "name": "Doubo India",
-  "checked_at_utc": "2026-12-26T08:33:11.259346+00:00",
+  "checked_at_utc": "2026-12-26T14:30:53.696207+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/in.m3u",
   "output": "Doubo-India-active.m3u",
   "unverified_output": "Doubo-India-Unverified.m3u",
   "total_checked": 827,
-  "active": 701,
-  "unverified": 93,
-  "dead_removed": 33,
+  "active": 725,
+  "unverified": 65,
+  "dead_removed": 37,
   "tier_counts": {
-    "STRONG": 675,
-    "MEDIUM": 26,
+    "STRONG": 691,
+    "MEDIUM": 34,
     "WEAK": 8,
-    "UNCERTAIN": 85,
-    "DEAD": 33
+    "UNCERTAIN": 57,
+    "DEAD": 37
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
