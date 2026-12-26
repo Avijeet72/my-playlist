@@ -2,24 +2,12 @@
 # PlayON Bangladesh + India fresh multi-source playlist
 # One EXTINF per channel. Each source line is #PLAYON-SOURCE:TIER - SERVER|URL
 # STRONG=3/3 probes, MEDIUM=2/3, WEAK=1/3. Requires PlayON multi-source parser.
-#EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-name="9X Jhakaas" tvg-country="BD" group-title="Bangladesh - Bangladesh",9X Jhakaas
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://cdn.pishow.tv/ott/live/6/master.m3u8
-#EXTINF:-1 tvg-id="9XTashan.in@SD" tvg-name="9X Tashan" tvg-country="BD" group-title="Bangladesh - Bangladesh",9X Tashan
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://cdn.pishow.tv/ott/live/1613/master.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://fta.ektv.in/live/178/master.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://mumt01.tangotv.in/O5aw8Zn39XTASHAN/index.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://streams.tangotv.in/9XTASHAN/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="9XM.in@SD" tvg-name="9XM" tvg-country="BD" group-title="Bangladesh - Bangladesh",9XM
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://fta.ektv.in/live/155/master.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://streams.tangotv.in/9XM/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="AdventureEarth.us" tvg-name="Adventure Earth" tvg-country="BD" group-title="Bangladesh - Bangladesh",Adventure Earth
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="amarbangla.bd" tvg-name="Amar Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/amar_bangla.png" tvg-country="BD" group-title="Bangladesh - Bangla",Amar Bangla
 #PLAYON-SOURCE:STRONG - Bypass 3|http://103.172.152.218:8086/0.ts
-#EXTINF:-1 tvg-id="AmritaTV.in@SD" tvg-name="Amrita TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Amrita TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://ddash74r36xqp.cloudfront.net/master_2000.m3u8
+#EXTINF:-1 tvg-id="AnandaBarta.in@SD" tvg-name="Ananda Barta" tvg-country="BD" group-title="Bangladesh - Bangladesh",Ananda Barta
+#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
 #EXTINF:-1 tvg-id="ANANDATV.bd" tvg-name="Ananda TV HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ananda_tv.png" tvg-country="BD" group-title="Bangladesh - Bangla",Ananda TV HD
-#PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
+#PLAYON-SOURCE:MEDIUM - AynaOTT|https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 #PLAYON-SOURCE:WEAK - Bypass 3|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8
 #EXTINF:-1 tvg-id="AnandaTV.bd" tvg-name="Ananda TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="BD" group-title="Bangladesh - Entertainment",Ananda TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
@@ -28,24 +16,18 @@
 #EXTINF:-1 tvg-name="Asian" tvg-logo="https://i.postimg.cc/PqvBwmmt/20250529-102106.png" tvg-country="BD" group-title="Bangladesh - Bangla",Asian
 #PLAYON-SOURCE:STRONG - Temporary current playlist|https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
 #EXTINF:-1 tvg-id="019de785-396e-7c75-b530-cb197f010279" tvg-name="Asian TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_a5ac9561e182c07073e46bc30b3c8cab_playmist_asian_tv.png" tvg-country="BD" group-title="Bangladesh - Bangla",Asian TV
-#PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
-#EXTINF:-1 tvg-id="Asianet.in" tvg-name="Asianet" tvg-country="BD" group-title="Bangladesh - Bangladesh",Asianet
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ASIANETHD.m3u8
+#PLAYON-SOURCE:MEDIUM - AynaOTT|https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 #EXTINF:-1 tvg-id="019efa45-ef0a-7e72-86c1-af820f1f22e7" tvg-name="ATN Bangla" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",ATN Bangla
 #PLAYON-SOURCE:STRONG - PlayON|https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
-#EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-name="Bahrain Sports 1" tvg-country="BD" group-title="Bangladesh - Bangladesh",Bahrain Sports 1
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 tvg-id="019de785-3974-7dc3-8710-4c1947b08deb" tvg-name="Bangla TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8fd7517559098b744a0595d094228d8d_playmist_bangla_tv_400x400.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",Bangla TV
-#PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
+#PLAYON-SOURCE:MEDIUM - AynaOTT|https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 #EXTINF:-1 tvg-id="019de785-3957-788f-a366-97dc52d1eced" tvg-name="Bangla Vision" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_15c72a2cb794593278c9e7efe4df32d5_playmist_bangla_vision_400x400.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",Bangla Vision
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
-#EXTINF:-1 tvg-id="BhojpuriCinema.in@SD" tvg-name="Bhojpuri Cinema" tvg-country="BD" group-title="Bangladesh - Bangladesh",Bhojpuri Cinema
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="019de785-397e-718c-b601-253c31a282eb" tvg-name="Bijoy TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_82c9c8c5aa07c6b94a62cf2ffbe21375_playmist_bijoy_tv_400x400.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",Bijoy TV
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
 #EXTINF:-1 tvg-id="019de785-3978-7f99-9708-4a0d34e53511" tvg-name="Boishakhi TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8a69251df11b66c4e85e7a2fe6d89286_playmist_boishakhi_tv_400x400.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",Boishakhi TV
-#PLAYON-SOURCE:MEDIUM - AynaOTT|https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8
+#PLAYON-SOURCE:STRONG - Dearbulut Bangladesh|https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+#PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8
 #EXTINF:-1 tvg-id="019efa45-e602-76d0-b2f0-155f9f2b893d" tvg-name="BTV CTG" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/0cff8323fa888ccb69dde38a6880f150.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",BTV CTG
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 #EXTINF:-1 tvg-id="btv.bd" tvg-name="BTV HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/btv_hd.svg" tvg-country="BD" group-title="Bangladesh - Bangla",BTV HD
@@ -57,11 +39,8 @@
 #EXTINF:-1 tvg-id="Channel-16" tvg-name="Channel 16" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_16.png" tvg-country="BD" group-title="Bangladesh - Bangla",Channel 16
 #PLAYON-SOURCE:STRONG - Bypass 3|https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="019de785-3943-7dff-ae3b-9b79fed284a3" tvg-name="Channel 24" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_82f2d197736c65ee983b3d691ad7c1f3_playmist_channel24.png" tvg-country="BD" group-title="Bangladesh - Bangla",Channel 24
+#PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8
 #PLAYON-SOURCE:STRONG - Temporary current playlist|https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
-#PLAYON-SOURCE:MEDIUM - AynaOTT|https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8
-#EXTINF:-1 tvg-id="Channel52.bd" tvg-name="Channel 52" tvg-country="BD" group-title="Bangladesh - Bangladesh",Channel 52
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel25usa.stream/tracks-v1a1/mono.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://tvsen6.aynaott.com/channel52/index.m3u8
 #EXTINF:-1 tvg-id="CHANNEL9.bd" tvg-name="Channel 9 HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_9_hd.svg" tvg-country="BD" group-title="Bangladesh - Bangla",Channel 9 HD
 #PLAYON-SOURCE:STRONG - Temporary current playlist|https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
@@ -69,100 +48,36 @@
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8
 #PLAYON-SOURCE:STRONG - Temporary current playlist|https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 tvg-id="ChannelS.bd" tvg-name="Channel S" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_s.png" tvg-country="BD" group-title="Bangladesh - Bangla",Channel S
-#PLAYON-SOURCE:STRONG - Bypass 3|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8
 #PLAYON-SOURCE:STRONG - Temporary current playlist|https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8
 #PLAYON-SOURCE:MEDIUM - Tunnabri BDIX|https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
+#PLAYON-SOURCE:WEAK - Bypass 3|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8
 #EXTINF:-1 tvg-id="ChannelS.bd" tvg-name="Channel S KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="BD" group-title="Bangladesh - Culture",Channel S KB
 #PLAYON-SOURCE:STRONG - PlayON|https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="CricketGold.au@SD" tvg-name="Cricket Gold" tvg-country="BD" group-title="Bangladesh - Bangladesh",Cricket Gold
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
-#EXTINF:-1 tvg-id="DangalTV.in@SD" tvg-name="Dangal" tvg-country="BD" group-title="Bangladesh - Bangladesh",Dangal
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://live-dangal.akamaized.net/liveabr/pub-iodang10p4al/live_720p/chunks.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://streams.tangotv.in/DANGAL/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="Dangal2.in@SD" tvg-name="Dangal 2" tvg-country="BD" group-title="Bangladesh - Bangladesh",Dangal 2
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|http://103.175.73.12:8080/live/18/18_0.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://fta.ektv.in/live/18/master.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://streams.tangotv.in/DANGAL2/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="DDArunPrabha.in@SD" tvg-name="DD Arun Prabha" tvg-country="BD" group-title="Bangladesh - Bangladesh",DD Arun Prabha
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d2lk5u59tns74c.cloudfront.net/out/v1/308556d9fd1246adb479ef012a39bbfe/index.m3u8
-#EXTINF:-1 tvg-id="DDAssam.in@SD" tvg-name="DD Assam" tvg-country="BD" group-title="Bangladesh - Bangladesh",DD Assam
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
-#EXTINF:-1 tvg-id="DDGirnar.in@SD" tvg-name="DD Girnar" tvg-country="BD" group-title="Bangladesh - Bangladesh",DD Girnar
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://fta.ektv.in/live/368/master.m3u8
-#EXTINF:-1 tvg-id="DDGoa.in@SD" tvg-name="DD Goa" tvg-country="BD" group-title="Bangladesh - Bangladesh",DD Goa
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e5b9db1cc184406bb97159da2f120f91/index.m3u8
-#EXTINF:-1 tvg-id="DDHimachalPradesh.in@SD" tvg-name="DD Himachal Pradesh" tvg-country="BD" group-title="Bangladesh - Bangladesh",DD Himachal Pradesh
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8
-#EXTINF:-1 tvg-id="DDJharkhand.in@SD" tvg-name="DD Jharkhand" tvg-country="BD" group-title="Bangladesh - Bangladesh",DD Jharkhand
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e8c3741f8c154d3185831f4e31777fb2/index.m3u8
-#EXTINF:-1 tvg-id="DDKashir.in@SD" tvg-name="DD Kashir" tvg-country="BD" group-title="Bangladesh - Bangladesh",DD Kashir
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
-#EXTINF:-1 tvg-id="DDOdia.in@SD" tvg-name="DD Odia" tvg-country="BD" group-title="Bangladesh - Bangladesh",DD Odia
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ef4ea632b77a480ebd77106968aa99a9/index.m3u8
-#EXTINF:-1 tvg-id="DDSahyadri.in@SD" tvg-name="DD Sahyadri" tvg-country="BD" group-title="Bangladesh - Bangladesh",DD Sahyadri
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/66dcc3ebe182447ba42837e746cf0c7c/index.m3u8
-#EXTINF:-1 tvg-id="DDSaptagiri.in@SD" tvg-name="DD Saptagiri" tvg-country="BD" group-title="Bangladesh - Bangladesh",DD Saptagiri
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
-#EXTINF:-1 tvg-id="DeenTV.uk" tvg-name="Deen TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Deen TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://app.ncare.live/live-orgin/deentv.stream/playlist.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
-#PLAYON-SOURCE:MEDIUM - Discovery saeidrahmanbd/BDIX-IPTV|https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8
-#EXTINF:-1 tvg-id="deeptotv.bd" tvg-name="Deepto TV HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deepto_tv_hd.png" tvg-country="BD" group-title="Bangladesh - Bangla",Deepto TV HD
-#PLAYON-SOURCE:STRONG - Tunnabri BDIX|https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=89a6bfdee0a7ecb358080b2c44f18b41
-#PLAYON-SOURCE:STRONG - Bypass 3|https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 #EXTINF:-1 tvg-id="banglatv.bd" tvg-name="Desh Bangla Tv" tvg-logo="https://yt3.googleusercontent.com/3JlJn-DN-H_pvVPOQKSYztOEM5BpeMBrP73UYWwsAKATSgIkfiGuMDNXgVAds5lfY6227t0g8g=s900-c-k-c0x00ffffff-no-rj" tvg-country="BD" group-title="Bangladesh - Bangla",Desh Bangla Tv
 #PLAYON-SOURCE:MEDIUM - Bypass 3|https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8
+#EXTINF:-1 tvg-id="DeshTV.bd" tvg-name="Desh TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Desh TV
+#PLAYON-SOURCE:STRONG - Discovery noobuser476/BD-News-Channels|https://global.ncare.live/live-orgin/deshtv.stream/playlist.m3u8
+#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8
 #EXTINF:-1 tvg-id="deshitv.bd" tvg-name="Deshi TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deshi_tv.png" tvg-country="BD" group-title="Bangladesh - Bangla",Deshi TV
 #PLAYON-SOURCE:STRONG - Bypass 3|https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="DesiChannel.in" tvg-name="Desi Channel" tvg-country="BD" group-title="Bangladesh - Bangladesh",Desi Channel
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://livestream.unlimitedcdn.com/agm-dc/desi-channel/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="DiscoveryScience.in" tvg-name="Discovery Science" tvg-country="BD" group-title="Bangladesh - Bangladesh",Discovery Science
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8
 #EXTINF:-1 tvg-id="custom.doyeltv" tvg-name="Doyel TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/doyel_tv.png" tvg-country="BD" group-title="Bangladesh - Bangla",Doyel TV
 #PLAYON-SOURCE:STRONG - Bypass 3|https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
 #EXTINF:-1 tvg-id="EkattorTV.bd" tvg-name="Ekattor TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_ekattor_tv.png" tvg-country="BD" group-title="Bangladesh - Bangla News",Ekattor TV
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
 #EXTINF:-1 tvg-id="EkhonTV.bd" tvg-name="Ekhon TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_ekhon_tv.png" tvg-country="BD" group-title="Bangladesh - Bangla News",Ekhon TV
-#PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
 #PLAYON-SOURCE:MEDIUM - Bypass 3|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8
+#PLAYON-SOURCE:MEDIUM - AynaOTT|https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
 #EXTINF:-1 tvg-id="EkusheyTV.bd" tvg-name="Ekushey TV" tvg-logo="https://i.imgur.com/lRpkGHj.png" tvg-country="BD" group-title="Bangladesh - News",Ekushey TV (480p)
 #PLAYON-SOURCE:STRONG - Dearbulut Bangladesh|https://ekusheyserver.com/etvlivesn.m3u8
-#EXTINF:-1 tvg-id="EpicMusic.in@SD" tvg-name="Epic Music" tvg-country="BD" group-title="Bangladesh - Bangladesh",Epic Music
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8
-#EXTINF:-1 tvg-id="ETVCinema.in" tvg-name="ETV Cinema" tvg-country="BD" group-title="Bangladesh - Bangladesh",ETV Cinema
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="ETVMusic.in" tvg-name="ETV Music" tvg-country="BD" group-title="Bangladesh - Bangladesh",ETV Music
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d7exlqr5z2drf.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_ABHIRUCHI_H264-5_cloud-in/index.m3u8
-#EXTINF:-1 tvg-id="FGNChannel.in" tvg-name="FGN Channel" tvg-country="BD" group-title="Bangladesh - Bangladesh",FGN Channel
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|http://103.175.73.12:8080/live/856/856_0.m3u8
-#EXTINF:-1 tvg-id="custom.fifa" tvg-name="FIFA+" tvg-country="BD" group-title="Bangladesh - Bangladesh",FIFA+
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="GLOBALTV.bd" tvg-name="Global TV HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/global_television_bd.png" tvg-country="BD" group-title="Bangladesh - Bangla",Global TV HD
+#PLAYON-SOURCE:STRONG - Bypass 3|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 #PLAYON-SOURCE:STRONG - Temporary current playlist|https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
-#PLAYON-SOURCE:WEAK - Bypass 3|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="GoalTV.in" tvg-name="Goal TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Goal TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
-#EXTINF:-1 tvg-id="GTCPunjabi.in@SD" tvg-name="GTC Punjabi" tvg-country="BD" group-title="Bangladesh - Bangladesh",GTC Punjabi
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://gtc-yupp.vgcdn.net/vglive-sk-254807/index.m3u8
 #EXTINF:-1 tvg-id="GTVHD.bd" tvg-name="GTV HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/gtv.png" tvg-country="BD" group-title="Bangladesh - Bangla",GTV HD
 #PLAYON-SOURCE:STRONG - Bypass 3|https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="new.hindi.movie.classic.24" tvg-name="Hindi Movie Classic 24" tvg-country="BD" group-title="Bangladesh - Bangladesh",Hindi Movie Classic 24
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://vods2.aynaott.com/hindimovies/index.m3u8
 #EXTINF:-1 tvg-id="IndependentTV.bd" tvg-name="Independent Television" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_independent_television.png" tvg-country="BD" group-title="Bangladesh - Bangla News",Independent Television
 #PLAYON-SOURCE:STRONG - Bypass 3|http://premiumtvs.space/live/YqXTywueEV/damp2purchase/423.ts
-#EXTINF:-1 tvg-id="Insync.in" tvg-name="Insync" tvg-country="BD" group-title="Bangladesh - Bangladesh",Insync
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|http://103.175.73.12:8080/live/160/master.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://fta.ektv.in/live/160/master.m3u8
-#EXTINF:-1 tvg-id="IqraBangla.uk" tvg-name="Iqra Bangla" tvg-country="BD" group-title="Bangladesh - Bangladesh",Iqra Bangla
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://cd198.anystream.uk:9092/iqapp/iq53la/chunks.m3u8
-#EXTINF:-1 tvg-id="019de785-3c04-7852-b09a-dbcacbe4740e" tvg-name="Islam TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Islam TV
-#PLAYON-SOURCE:MEDIUM - Discovery saeidrahmanbd/BDIX-IPTV|https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
 #EXTINF:-1 tvg-id="JagoNews24.bd" tvg-name="Jago News 24" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_jago_news_24.webp" tvg-country="BD" group-title="Bangladesh - Bangla News",Jago News 24
 #PLAYON-SOURCE:STRONG - Bypass 3|https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/jagonews24.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Jamuna" tvg-logo="https://i.postimg.cc/L4D0hyrt/P-071035.png" tvg-country="BD" group-title="Bangladesh - Bangla",Jamuna
@@ -171,26 +86,17 @@
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8
 #EXTINF:-1 tvg-id="JTVBangla.bd" tvg-name="JTV Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/jtv_bangla.png" tvg-country="BD" group-title="Bangladesh - Bangla",JTV Bangla
 #PLAYON-SOURCE:STRONG - Bypass 3|http://103.67.97.45:81/0.ts
-#EXTINF:-1 tvg-id="KalaignarMurasu.in" tvg-name="Kalaignar Murasu" tvg-country="BD" group-title="Bangladesh - Bangladesh",Kalaignar Murasu
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://segment.yuppcdn.net/050522/murasu/playlist.m3u8
-#EXTINF:-1 tvg-id="KCM.sg@India" tvg-name="KCM India" tvg-country="BD" group-title="Bangladesh - Bangladesh",KCM India
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-name="Maasranga" tvg-logo="https://i.postimg.cc/WbnjN67C/20250529-104926.png" tvg-country="BD" group-title="Bangladesh - Bangla",Maasranga
 #PLAYON-SOURCE:STRONG - Temporary current playlist|https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8
 #EXTINF:-1 tvg-id="019de785-395d-7a37-8097-0780a16dc766" tvg-name="Maasranga TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_9a9da509523ff5fa2e65e262fe3d0125_playmist_maasranga_tv_400x400.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",Maasranga TV
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8
 #EXTINF:-1 tvg-id="MadaniChannelBangla.bd" tvg-name="Madani Channel Bangla KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",Madani Channel Bangla KB
 #PLAYON-SOURCE:STRONG - PlayON|https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
-#EXTINF:-1 tvg-id="MadaniTV.sa" tvg-name="Madani TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Madani TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 #EXTINF:-1 tvg-id="MatribhumiTV.bd" tvg-name="Matribhumi TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg" tvg-country="BD" group-title="Bangladesh - Undefined",Matribhumi TV (720p)
 #PLAYON-SOURCE:STRONG - Dearbulut Bangladesh|http://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:-1 tvg-id="019de785-397a-7df0-b523-b00c861be256" tvg-name="Mohona TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1c2c83a36e990c46964ce6ef25528d84_playmist_mohona_tv400x400.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",Mohona TV
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
 #PLAYON-SOURCE:STRONG - Temporary current playlist|https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
-#EXTINF:-1 tvg-id="MovieBangla.bd" tvg-name="Movie Bangla" tvg-country="BD" group-title="Bangladesh - Bangladesh",Movie Bangla
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8
-#PLAYON-SOURCE:MEDIUM - Discovery saeidrahmanbd/BDIX-IPTV|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="MovieBangla.bd" tvg-name="Movie Bangla KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="BD" group-title="Bangladesh - Movies",Movie Bangla KB
 #PLAYON-SOURCE:STRONG - PlayON|http://alvetv.com/moviebanglatv/8080/index.m3u8
 #EXTINF:-1 tvg-id="MovieBanglaTV" tvg-name="Movie Bangla TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movie_bangla_tv.png" tvg-country="BD" group-title="Bangladesh - Bangla",Movie Bangla TV
@@ -200,8 +106,6 @@
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
 #EXTINF:-1 tvg-id="nagoriktv.bd" tvg-name="Nagorik HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nagorik_hd.svg" tvg-country="BD" group-title="Bangladesh - Bangla",Nagorik HD
 #PLAYON-SOURCE:STRONG - Rokonip|https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts
-#EXTINF:-1 tvg-id="NatGeoTV.us" tvg-name="Nat Geo TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Nat Geo TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|http://iptv.prosto.tv:7000/ch83/video.m3u8
 #EXTINF:-1 tvg-id="News21Bangla.bd" tvg-name="News 21 Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_news_21_bangla.jpg" tvg-country="BD" group-title="Bangladesh - Bangla News",News 21 Bangla
 #PLAYON-SOURCE:STRONG - Rokonip|http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8
 #EXTINF:-1 tvg-id="News21BanglaTV.bd" tvg-name="News 21 Bangla TV" tvg-logo="https://i.imgur.com/ijuJfmd.png" tvg-country="BD" group-title="Bangladesh - News",News 21 Bangla TV (1080p)
@@ -215,72 +119,35 @@
 #PLAYON-SOURCE:STRONG - Bypass 3|https://cdn.pishow.tv/ott/live/10012/master.m3u8
 #EXTINF:-1 tvg-id="019de785-3955-7c15-983a-4bc06362816a" tvg-name="NTV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-28/images_73ae9b4f27a23375a0308a3b222ee649_playmist_ntv_400x400.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",NTV
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
-#EXTINF:-1 tvg-id="NTVEurope.bd" tvg-name="NTV Europe" tvg-country="BD" group-title="Bangladesh - Bangladesh",NTV Europe
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/live-orgin/ntvuk00332211.stream/chunks.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="PasandTV.in@SD" tvg-name="Pasand TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Pasand TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|http://103.175.73.12:8080/live/708/master.m3u8
-#EXTINF:-1 tvg-id="PBSKids.us@SD" tvg-name="PBS Kids" tvg-country="BD" group-title="Bangladesh - Bangladesh",PBS Kids
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-#EXTINF:-1 tvg-id="PearTV.in@SD" tvg-name="Pear TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Pear TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|http://103.175.73.12:8080/live/695/master.m3u8
-#EXTINF:-1 tvg-id="Pitaara.in@SD" tvg-name="Pitaara" tvg-country="BD" group-title="Bangladesh - Bangladesh",Pitaara
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index_5.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-583798/playlist.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://fta.ektv.in/live/352/master.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://streams.tangotv.in/PITAARA/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="OliTV.in@SD" tvg-name="Oli TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Oli TV
+#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://hlslive.olidigital.in/olitv/olitv/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Discovery saeidrahmanbd/BDIX-IPTV|https://live.olidigital.in/olitv/olitv/index.m3u8
 #EXTINF:-1 tvg-id="PROBASHITV.bd" tvg-name="Probashi TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/probashi_tv.png" tvg-country="BD" group-title="Bangladesh - Bangla",Probashi TV
 #PLAYON-SOURCE:STRONG - Rokonip|http://158.69.24.53:8080/probashi_tv/tracks-v1a1/mono.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|http://158.69.24.53:8080/probashi_tv/index.m3u8
-#EXTINF:-1 tvg-id="PTCMusic.in@SD" tvg-name="PTC Music" tvg-country="BD" group-title="Bangladesh - Bangladesh",PTC Music
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://cdn.pishow.tv/ott/live/1501/master.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://mumt04.tangotv.in/m18aqlK4PTCMUSIC/index.m3u8
-#EXTINF:-1 tvg-id="PTCPunjabiGold.in@SD" tvg-name="PTC Punjabi Gold" tvg-country="BD" group-title="Bangladesh - Bangladesh",PTC Punjabi Gold
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://mumt04.tangotv.in/m18aqlK4PTCPUNJABIGOLD/index.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://streams.tangotv.in/PTCPUNJABIGOLD/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="PublicMovies.in@SD" tvg-name="Public Movies" tvg-country="BD" group-title="Bangladesh - Bangladesh",Public Movies
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|http://103.175.73.12:8080/live/239/master.m3u8
-#EXTINF:-1 tvg-id="PunjabiHits.in" tvg-name="Punjabi Hits" tvg-country="BD" group-title="Bangladesh - Bangladesh",Punjabi Hits
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://livingindiaottlive.akamaized.net/punjabihits/index.m3u8
-#EXTINF:-1 tvg-id="QTV.in" tvg-name="Q TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Q TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
-#EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca@SD" tvg-name="Qello Concerts by Stingray" tvg-country="BD" group-title="Bangladesh - Bangladesh",Qello Concerts by Stingray
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-name="Rajdhani" tvg-logo="https://i.postimg.cc/L5CGDyXt/20260913-092017.png" tvg-country="BD" group-title="Bangladesh - Bangla",Rajdhani
 #PLAYON-SOURCE:STRONG - Temporary current playlist|http://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 #EXTINF:-1 tvg-id="Rajdhani TV" tvg-name="Rajdhani TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/rajdhani_tv.png" tvg-country="BD" group-title="Bangladesh - Bangla",Rajdhani TV
 #PLAYON-SOURCE:STRONG - Temporary current playlist|https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 #PLAYON-SOURCE:STRONG - Dearbulut Bangladesh|https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
-#EXTINF:-1 tvg-id="RongeenTV.in@SD" tvg-name="Rongeen TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Rongeen TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://mumt05.tangotv.in/87NeALx2RONGEENTV/index.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://mumbai-edge.smartplaytv.in/RongeenTV/index.m3u8
 #EXTINF:-1 tvg-id="rtv.bd" tvg-name="RTV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d6c5ece652161d2d88ed547f00343687_playmist_rtv_400x400.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",RTV
-#PLAYON-SOURCE:STRONG - Dearbulut Bangladesh|https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
+#PLAYON-SOURCE:STRONG - Bypass 3|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen5.aynaott.com/ba47dHpDk3Sesdy/index.m3u8
 #PLAYON-SOURCE:STRONG - Temporary current playlist|https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
-#PLAYON-SOURCE:MEDIUM - Bypass 3|http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Dearbulut Bangladesh|https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
 #EXTINF:-1 tvg-id="019de785-396c-7f21-9261-2bd1e5230130" tvg-name="SA TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b6f2363fef23e117f9a13b7c185ce26c_playmist_satv.png" tvg-country="BD" group-title="Bangladesh - Bangla",SA TV
-#PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8
+#PLAYON-SOURCE:MEDIUM - AynaOTT|https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8
 #EXTINF:-1 tvg-id="SanandaBangladesh.bd" tvg-name="Sananda Bangladesh" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sananda_bangladesh.png" tvg-country="BD" group-title="Bangladesh - Bangla",Sananda Bangladesh
 #PLAYON-SOURCE:STRONG - Bypass 3|http://115.187.41.216:8080/hls/sanandatv/index.m3u8
-#EXTINF:-1 tvg-id="ShemarooTV.in@SD" tvg-name="Shemaroo TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Shemaroo TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://fta.ektv.in/live/274/master.m3u8
-#EXTINF:-1 tvg-id="ShubhCinemaTV.in" tvg-name="Shubh Cinema TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Shubh Cinema TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index_8.m3u8
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://fta.ektv.in/live/49/49_0.m3u8
 #EXTINF:-1 tvg-id="SomoyNews.bd" tvg-name="Somoy News" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_somoy_news.png" tvg-country="BD" group-title="Bangladesh - Bangla News",Somoy News
 #PLAYON-SOURCE:STRONG - Rokonip|https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts
 #EXTINF:-1 tvg-id="019de785-393f-770a-ab0d-525a2d2a00dc" tvg-name="Somoy TV" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",Somoy TV
 #PLAYON-SOURCE:STRONG - PlayON|https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 #EXTINF:-1 tvg-id="rtv.bd" tvg-name="SportOutdoor.tv" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sportoutdoortv.png" tvg-country="BD" group-title="Bangladesh - International",SportOutdoor.tv
 #PLAYON-SOURCE:STRONG - Bypass 3|https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SportsFirstTV.us" tvg-name="Sports First TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Sports First TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8
 #EXTINF:-1 tvg-id="SRKTV.bd" tvg-name="SRK TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/srk_tv.png" tvg-country="BD" group-title="Bangladesh - Bangla",SRK TV
 #PLAYON-SOURCE:STRONG - Bypass 3|https://srktv.net/srktvhls/cdnlive_srktv.m3u8
-#EXTINF:-1 tvg-id="StingrayDJAZZ.ca@SD" tvg-name="Stingray DJAZZ" tvg-country="BD" group-title="Bangladesh - Bangladesh",Stingray DJAZZ
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="TSPORTS.bd" tvg-name="T Sports HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/t_sports_hd.png" tvg-country="BD" group-title="Bangladesh - Sports",T Sports HD
 #PLAYON-SOURCE:STRONG - Rokonip|http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 #EXTINF:-1 tvg-id="019de785-3993-7ccc-8bc0-184c2c761c69" tvg-name="Thikana" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b9a8bdbfcea2fb4656204d06f615682a_playmist_thikana400x400.jpg" tvg-country="BD" group-title="Bangladesh - Bangla",Thikana
@@ -290,15 +157,6 @@
 #PLAYON-SOURCE:STRONG - Rokonip|https://cdn.streamcast.xyz/timetv/index.m3u8
 #EXTINF:-1 tvg-id="ubangla.bd" tvg-name="U Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/u_bangla.png" tvg-country="BD" group-title="Bangladesh - Bangla",U Bangla
 #PLAYON-SOURCE:STRONG - Bypass 3|https://stream.ottlive.co.in/ubangla/index.m3u8
-#EXTINF:-1 tvg-id="WildTV.ca@SD" tvg-name="Wild TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",Wild TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
-#EXTINF:-1 tvg-id="WorldWarTV.us" tvg-name="World War TV" tvg-country="BD" group-title="Bangladesh - Bangladesh",World War TV
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="XtremSports.es@SD" tvg-name="Xtrem Sports" tvg-country="BD" group-title="Bangladesh - Bangladesh",Xtrem Sports
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
-#EXTINF:-1 tvg-id="Zoom.in" tvg-name="Zoom" tvg-country="BD" group-title="Bangladesh - Bangladesh",Zoom
-#PLAYON-SOURCE:STRONG - Discovery saeidrahmanbd/BDIX-IPTV|https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
-#PLAYON-SOURCE:MEDIUM - Discovery saeidrahmanbd/BDIX-IPTV|https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
 #EXTINF:-1 tvg-id="AndTV.in" tvg-name="&TV International KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Movies",&TV International KB
 #PLAYON-SOURCE:STRONG - PlayON|https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="10TV.in" tvg-name="10 TV" tvg-logo="https://dtil.tmsimg.com/assets/s142495_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",10 TV
@@ -316,7 +174,7 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://yuppparoriglin.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="7SMusic.in" tvg-name="7S Music" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/7s_music.png" tvg-country="IN" group-title="India - India",7S Music
 #PLAYON-SOURCE:STRONG - Bypass 3|https://fta.ektv.in/live/771/master.m3u8
-#PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8
 #EXTINF:-1 tvg-id="7SMusic.in" tvg-name="7S Music KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",7S Music KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/1257/master.m3u8
 #EXTINF:-1 tvg-id="7XMusic.in@SD" tvg-name="7X Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/7X_Music.png" tvg-country="IN" group-title="India - Music",7X Music
@@ -363,7 +221,7 @@
 #EXTINF:-1 tvg-id="AasthaBhajan.in" tvg-name="Aastha Bhajan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Aastha%20Bhajan.png" tvg-country="IN" group-title="India - Religious",Aastha Bhajan
 #PLAYON-SOURCE:STRONG - Bulutindia|http://103.175.73.12:8080/live/339/master.m3u8
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://fta.ektv.in/live/339/master.m3u8
-#PLAYON-SOURCE:WEAK - DuckKota India|https://mumt05.tangotv.in/87NeALx2AASTHABHAJAN/index.m3u8
+#PLAYON-SOURCE:STRONG - DuckKota India|https://mumt05.tangotv.in/87NeALx2AASTHABHAJAN/index.m3u8
 #EXTINF:-1 tvg-id="AasthaBhajan.in@SD" tvg-name="Aastha Bhajan (480p)" tvg-logo="https://dtil.tmsimg.com/assets/s142514_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Religious",Aastha Bhajan (480p)
 #PLAYON-SOURCE:STRONG - PlayON|https://aasthaott.akamaized.net/110923/smil:bhajan.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AasthaBhajan.in" tvg-name="Aastha Bhajan KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Aastha Bhajan KB
@@ -377,8 +235,8 @@
 #EXTINF:-1 tvg-id="Aastha.in@HD" tvg-name="Aastha HD (720p)" tvg-logo="https://dtil.tmsimg.com/assets/s158133_ld_h9_ab.png?lock=720x540" tvg-country="IN" group-title="India - Religious",Aastha HD (720p)
 #PLAYON-SOURCE:STRONG - PlayON|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c0a91ce585024dc9ac69786ea4e6ebd4/index.m3u8
 #PLAYON-SOURCE:STRONG - PlayON|https://aasthaott.akamaized.net/110923/smil:aastha.smil/playlist.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://mumt05.tangotv.in/87NeALx2AASTHA/index.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://mumbai-edge.smartplaytv.in/Aastha/index.m3u8
-#PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumt05.tangotv.in/87NeALx2AASTHA/index.m3u8
 #EXTINF:-1 tvg-id="AasthaInternational.in@SD" tvg-name="Aastha International (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Aastha_international.png/960px-Aastha_international.png" tvg-country="IN" group-title="India - Religious",Aastha International (576p)
 #PLAYON-SOURCE:STRONG - PlayON|https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AasthaKannada.in" tvg-name="Aastha Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s158134_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Religious",Aastha Kannada
@@ -394,8 +252,8 @@
 #EXTINF:-1 tvg-id="AasthaTamil.in" tvg-name="Aastha Tamil KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Aastha Tamil KB
 #PLAYON-SOURCE:STRONG - PlayON|https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AasthaTelugu.in" tvg-name="Aastha Telugu" tvg-logo="https://dtil.tmsimg.com/assets/s158136_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Religious",Aastha Telugu
-#PLAYON-SOURCE:STRONG - Bulutindia|https://cdn.pishow.tv/ott/live/262/master.m3u8
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://fta.ektv.in/live/702/master.m3u8
+#PLAYON-SOURCE:STRONG - Bulutindia|https://cdn.pishow.tv/ott/live/262/master.m3u8
 #EXTINF:-1 tvg-id="AasthaTelugu.in@SD" tvg-name="Aastha Telugu (480p)" tvg-logo="https://dtil.tmsimg.com/assets/s158136_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Religious",Aastha Telugu (480p)
 #PLAYON-SOURCE:STRONG - PlayON|https://aasthaott.akamaized.net/110923/smil:aasthatelugu.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AasthaTelugu.in" tvg-name="Aastha Telugu KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Aastha Telugu KB
@@ -417,15 +275,15 @@
 #EXTINF:-1 tvg-id="ABPGanga.in" tvg-name="ABP Ganga KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",ABP Ganga KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
 #EXTINF:-1 tvg-id="ABPMajha.in@SD" tvg-name="ABP Majha" tvg-logo="https://dtil.tmsimg.com/assets/s142521_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",ABP Majha
+#PLAYON-SOURCE:STRONG - Bulutindia|https://mumbai-edge.smartplaytv.in/ABPMajha/index.m3u8
 #PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumt05.tangotv.in/87NeALx2ABPMAJHA/index.m3u8
-#PLAYON-SOURCE:MEDIUM - Bulutindia|https://mumbai-edge.smartplaytv.in/ABPMajha/index.m3u8
 #EXTINF:-1 tvg-id="ABPMajha.in@SD" tvg-name="ABP Majha (360p)" tvg-logo="https://dtil.tmsimg.com/assets/s142521_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",ABP Majha (360p)
 #PLAYON-SOURCE:STRONG - PlayON|https://yupprestreamliveus.akamaized.net/vglive-sk-355289/majha/master.m3u8
 #EXTINF:-1 tvg-id="ABPMajha.in" tvg-name="ABP Majha KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",ABP Majha KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/471/master.m3u8
 #EXTINF:-1 tvg-id="ABPNews.in@SD" tvg-name="ABP News (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",ABP News (1080p)
-#PLAYON-SOURCE:STRONG - PlayON|https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-472500/abpnews/master.m3u8
 #PLAYON-SOURCE:STRONG - PlayON|https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-472500/abpnews/master.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://amg01412-xiaomiasia-abpnews-xiaomi-szg3x.amagi.tv/ts-eu-w1-n2/playlist/amg01412-xiaomiasia-abpnews-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-id="ABPNews.in" tvg-name="ABP News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",ABP News KB
 #PLAYON-SOURCE:STRONG - PlayON|https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
@@ -434,7 +292,7 @@
 #EXTINF:-1 tvg-id="ABPSanjha.in" tvg-name="ABP Sanjha KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",ABP Sanjha KB
 #PLAYON-SOURCE:STRONG - PlayON|https://fta.ektv.in/live/641/master.m3u8
 #EXTINF:-1 tvg-id="AdhyatmTV.in" tvg-name="Adhyatm TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Adhyatm TV KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8
 #EXTINF:-1 tvg-id="AKBangla.in" tvg-name="AK Bangla 24x7" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_ak_bangla_24x7.png" tvg-country="IN" group-title="India - Bangla News",AK Bangla 24x7
 #PLAYON-SOURCE:STRONG - Bypass 3|http://banglajagotv.livebox.co.in:80/banglajagohls/24x7.m3u8
 #PLAYON-SOURCE:STRONG - Rokonip|http://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
@@ -461,16 +319,16 @@
 #EXTINF:-1 tvg-id="AnandTV.in" tvg-name="Anand TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_TV.png" tvg-country="IN" group-title="India - Religious",Anand TV (1080p)
 #PLAYON-SOURCE:STRONG - DuckKota India|https://indianews-yupp.vgcdn.net/anandtv/index.m3u8
 #EXTINF:-1 tvg-id="AnandTV.in" tvg-name="Anand TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Anand TV KB
-#PLAYON-SOURCE:STRONG - PlayON|https://live.legitpro.co.in/anandtv/index.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|https://live.legitpro.co.in/anandtv/index.m3u8
 #EXTINF:-1 tvg-id="ANBNews.in@SD" tvg-name="ANB News" tvg-logo="https://i.imgur.com/8LjMtnk.png" tvg-country="IN" group-title="India - News",ANB News
-#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/anb/index.m3u8
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://fta.ektv.in/live/101/101_0.m3u8
-#PLAYON-SOURCE:STRONG - Bulutindia|https://mumt05.tangotv.in/87NeALx2ANBNEWSNATIONAL/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/anb/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bulutindia|https://mumt05.tangotv.in/87NeALx2ANBNEWSNATIONAL/index.m3u8
 #EXTINF:-1 tvg-id="ANBNews.in@SD" tvg-name="ANB News (576p)" tvg-logo="https://i.imgur.com/8LjMtnk.png" tvg-country="IN" group-title="India - News",ANB News (576p)
 #PLAYON-SOURCE:STRONG - PlayON|https://d1msejlow1t3l4.cloudfront.net/fta/anb/playlist.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in@India" tvg-name="Angel TV" tvg-logo="https://i.imgur.com/qKLEGU7.png" tvg-country="IN" group-title="India - Culture",Angel TV
-#PLAYON-SOURCE:STRONG - DuckKota India|https://janya-digimix.akamaized.net/vglive-sk-213167/arabia/ngrp:angelarabia_all/playlist.m3u8
 #PLAYON-SOURCE:STRONG - Bulutindia|http://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8
+#PLAYON-SOURCE:STRONG - DuckKota India|https://janya-digimix.akamaized.net/vglive-sk-213167/arabia/ngrp:angelarabia_all/playlist.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://cdn.pishow.tv/ott/live/453/master.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in@India" tvg-name="Angel TV (576p)" tvg-logo="https://i.imgur.com/qKLEGU7.png" tvg-country="IN" group-title="India - Religious",Angel TV (576p)
 #PLAYON-SOURCE:STRONG - PlayON|https://yuppnimrestreammum.akamaized.net/181224/smil:angeltv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -485,7 +343,7 @@
 #EXTINF:-1 tvg-id="AnmolTV.in" tvg-name="Anmol TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/anmol_tv.png" tvg-country="IN" group-title="India - India",Anmol TV
 #PLAYON-SOURCE:STRONG - Rokonip|http://103.175.73.12:8080/live/256/256_0.m3u8
 #EXTINF:-1 tvg-id="APN.in@SD" tvg-name="APN" tvg-logo="https://i.imgur.com/RhkbhZD.png" tvg-country="IN" group-title="India - News",APN
-#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/apnnews/index.m3u8
+#PLAYON-SOURCE:WEAK - Neoxinic|https://stream.ottlive.co.in/apnnews/index.m3u8
 #EXTINF:-1 tvg-id="APN.in" tvg-name="APN KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",APN KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
 #EXTINF:-1 tvg-id="ApnaPunjabTV.in" tvg-name="Apna Punjab TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Apna Punjab TV KB
@@ -502,6 +360,7 @@
 #PLAYON-SOURCE:STRONG - Bulutindia|https://account33.livebox.co.in/jesushelpshls/live.m3u8
 #EXTINF:-1 tvg-id="AsianNews.in" tvg-name="Asian News" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/asian_news.png" tvg-country="IN" group-title="India - India",Asian News
 #PLAYON-SOURCE:STRONG - Bypass 3|https://fta.ektv.in/live/449/master.m3u8
+#PLAYON-SOURCE:STRONG - Bulutindia|https://stream.ottlive.co.in/asiannews/index.m3u8
 #EXTINF:-1 tvg-id="AsianetCinema.in@SD" tvg-name="Asianet Cinema" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODASIANETCINEMAY2025MML/AVODASIANETCINEMAY2025MML-title-logo-en.png" tvg-country="IN" group-title="India - Movies",Asianet Cinema
 #PLAYON-SOURCE:STRONG - Neoxinic|https://p-tr1.planetcast.in/asianet/master.m3u8
 #EXTINF:-1 tvg-id="AsianetCinema.in@SD" tvg-name="Asianet Cinema (576p)" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODASIANETCINEMAY2025MML/AVODASIANETCINEMAY2025MML-title-logo-en.png" tvg-country="IN" group-title="India - Movies",Asianet Cinema (576p)
@@ -562,8 +421,8 @@
 #PLAYON-SOURCE:STRONG - Bulutindia|https://mumt04.tangotv.in/m18aqlK4B4UMUSIC/index.m3u8
 #EXTINF:-1 tvg-id="BalleBalle.in" tvg-name="Balle Balle" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/balle_balle.png" tvg-country="IN" group-title="India - India",Balle Balle
 #PLAYON-SOURCE:STRONG - DuckKota India|https://mcncdndigital.com/balleballetv/index.m3u8
-#PLAYON-SOURCE:STRONG - Dearbulut India|https://mcncdndigital.com/BalleBalleTV/livestream/playlist.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://mcncdndigital.com/worldpunjabitv/index.m3u8
+#PLAYON-SOURCE:STRONG - Dearbulut India|https://mcncdndigital.com/BalleBalleTV/livestream/playlist.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://cdn.pishow.tv/ott/live/987/master.m3u8
 #EXTINF:-1 tvg-id="BalleBalle.in" tvg-name="Balle Balle HD KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Balle Balle HD KB
 #PLAYON-SOURCE:STRONG - PlayON|https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
@@ -580,18 +439,19 @@
 #EXTINF:-1 tvg-id="BhagyamTV.in" tvg-name="Bhagyam TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Bhagyam TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://ott.bhagyam.net/hls/bhagyamweb/index-1409148900-now.m3u8
 #EXTINF:-1 tvg-id="BhakthiTV.in" tvg-name="Bhakthi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/61/Bhakthi_TV_logo.jpg" tvg-country="IN" group-title="India - Religious",Bhakthi TV
-#PLAYON-SOURCE:MEDIUM - Bulutindia|https://mumbai-edge.smartplaytv.in/BhakthiTv/index.m3u8
+#PLAYON-SOURCE:WEAK - Bulutindia|https://mumbai-edge.smartplaytv.in/BhakthiTv/index.m3u8
 #EXTINF:-1 tvg-id="BhakthiTV.in" tvg-name="Bhakthi TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Bhakthi TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/397/master.m3u8
 #EXTINF:-1 tvg-id="BhaktiDhara.in" tvg-name="Bhakti Dhara" tvg-logo="https://papaji.freetvindia.com/media/channels/Bhakti_dhara1.png" tvg-country="IN" group-title="India - Religious",Bhakti Dhara
-#PLAYON-SOURCE:STRONG - Bulutindia|https://newsliveindia.com:4433/bhaktidhara/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bulutindia|https://newsliveindia.com:4433/bhaktidhara/index.m3u8
 #EXTINF:-1 tvg-id="BhaktiPlay.in@SD" tvg-name="Bhakti Play" tvg-logo="https://bhaktiplay.com/images/icons/logo.png" tvg-country="IN" group-title="India - Culture",Bhakti Play
 #PLAYON-SOURCE:STRONG - Neoxinic|https://qn-01273-mum-2-07-1---7247-gbsv.http.global.dns.qwilted-cds.cqloud.com/OTM/OTM_BhaktiFlix-SCTE_CDN/playlist.m3u8
+#PLAYON-SOURCE:MEDIUM - Bulutindia|https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8
 #EXTINF:-1 tvg-id="BhaktiSagar.in" tvg-name="Bhakti Sagar KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Bhakti Sagar KB
 #PLAYON-SOURCE:STRONG - PlayON|https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8
 #EXTINF:-1 tvg-id="Bharat24.in" tvg-name="Bharat 24" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/news_bharat_24.png" tvg-country="IN" group-title="India - India",Bharat 24
-#PLAYON-SOURCE:STRONG - DuckKota India|https://cdn.ottlive.co.in/bharat24/index.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://fta.ektv.in/live/104/104_0.m3u8
+#PLAYON-SOURCE:STRONG - DuckKota India|https://cdn.ottlive.co.in/bharat24/index.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://vglivessai.akamaized.net/ptnr-lg/title-Bharat24News_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ebcf5152-686a-43ae-ad13-15bc198112b7/index.m3u8
 #EXTINF:-1 tvg-id="BharatExpress.in" tvg-name="Bharat Express" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Bharat-Expess-Transparent.png" tvg-country="IN" group-title="India - News",Bharat Express
 #PLAYON-SOURCE:STRONG - Bulutindia|https://stream.ottlive.co.in/bharatexpress/index.m3u8
@@ -602,7 +462,7 @@
 #EXTINF:-1 tvg-id="Bharat24.in" tvg-name="Bharat24 KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Bharat24 KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
 #EXTINF:-1 tvg-id="BHIChannel.in" tvg-name="BHI Channel KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",BHI Channel KB
-#PLAYON-SOURCE:STRONG - PlayON|https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
 #EXTINF:-1 tvg-id="BhojpuriCinema.in@SD" tvg-name="Bhojpuri Cinema (720p)" tvg-logo="https://dtil.tmsimg.com/assets/s142713_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Movies",Bhojpuri Cinema (720p)
 #PLAYON-SOURCE:STRONG - PlayON|https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://fta.ektv.in/live/646/master.m3u8
@@ -613,9 +473,9 @@
 #PLAYON-SOURCE:STRONG - Bulutindia|http://103.175.73.12:8080/live/13/13_0.m3u8
 #EXTINF:-1 tvg-id="BIGTV.in@SD" tvg-name="BIG TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Big_TV.png" tvg-country="IN" group-title="India - News",BIG TV
 #PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/bigtv/index.m3u8
-#PLAYON-SOURCE:MEDIUM - DuckKota India|https://mumbai-edge.smartplaytv.in/BIGTV/index.m3u8
+#PLAYON-SOURCE:STRONG - DuckKota India|https://mumbai-edge.smartplaytv.in/BIGTV/index.m3u8
 #EXTINF:-1 tvg-id="BigTV24x7.in" tvg-name="Big TV 24x7" tvg-logo="https://yt3.googleusercontent.com/blnfLkIGphkSPHfWy4SVOVyHlrWSAEn2pArAS5wdH7tYmXAFD4dVMGLtSmZr5R5CNl1d2cUuDw=s512-c-k-c0x00ffffff-no-rj" tvg-country="IN" group-title="India - News",Big TV 24x7
-#PLAYON-SOURCE:STRONG - Bulutindia|https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
+#PLAYON-SOURCE:WEAK - Bulutindia|https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
 #EXTINF:-1 tvg-id="BigTV24x7.in@SD" tvg-name="Big TV 24x7 (576i)" tvg-logo="https://i.postimg.cc/rpHrRxR5/big_tv_malayalam.png" tvg-country="IN" group-title="India - News",Big TV 24x7 (576i)
 #PLAYON-SOURCE:STRONG - PlayON|https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8
 #PLAYON-SOURCE:STRONG - PlayON|https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -641,9 +501,9 @@
 #EXTINF:-1 tvg-id="BTTV.in" tvg-name="BT TV" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/resource/img/best-bank-new.png" tvg-country="IN" group-title="India - News",BT TV
 #PLAYON-SOURCE:STRONG - Bulutindia|https://feeds.intoday.in/bttv/itgd.m3u8
 #EXTINF:-1 tvg-id="BVG.in" tvg-name="BVG KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Education",BVG KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8
 #EXTINF:-1 tvg-id="C10.in" tvg-name="C-10 KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",C-10 KB
-#PLAYON-SOURCE:STRONG - PlayON|https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="CalcuttaNews.in" tvg-name="Calcutta News" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_calcutta_news.png" tvg-country="IN" group-title="India - Bangla News",Calcutta News
 #PLAYON-SOURCE:STRONG - Bypass 3|https://cdn.pishow.tv/ott/live/237/master.m3u8
 #EXTINF:-1 tvg-id="CalvaryTV.in@SD" tvg-name="Calvary TV (576p)" tvg-logo="https://i.imgur.com/BvQzwSp.png" tvg-country="IN" group-title="India - Undefined",Calvary TV (576p)
@@ -658,10 +518,9 @@
 #EXTINF:-1 tvg-id="ChannelDivya.in" tvg-name="Channel Divya KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Channel Divya KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d2lk5u59tns74c.cloudfront.net/out/v1/40f46fa036df45ee9d28b6eda42eb27c/index.m3u8
 #EXTINF:-1 tvg-id="ChannelWIN.in@SD" tvg-name="Channel WIN" tvg-logo="https://i.imgur.com/yrBBCO4.png" tvg-country="IN" group-title="India - Culture",Channel WIN
-#PLAYON-SOURCE:STRONG - Bulutindia|https://cdn.pishow.tv/ott/live/229/master.m3u8
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://fta.ektv.in/live/648/master.m3u8
+#PLAYON-SOURCE:STRONG - Bulutindia|https://cdn.pishow.tv/ott/live/229/master.m3u8
 #PLAYON-SOURCE:MEDIUM - DuckKota India|https://mumt05.tangotv.in/87NeALx2CHANNELWIN/index.m3u8
-#PLAYON-SOURCE:WEAK - Neoxinic|https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8
 #EXTINF:-1 tvg-id="ChardiklaGurbaaniTV.in@SD" tvg-name="Chardikla Gurbaani TV (1080p)" tvg-logo="https://i.imgur.com/NXD8CPq.png" tvg-country="IN" group-title="India - News",Chardikla Gurbaani TV (1080p)
 #PLAYON-SOURCE:STRONG - PlayON|https://chardiklagurbani.akamaized.net/chardiklagurbanitv/master.m3u8
 #EXTINF:-1 tvg-id="ChardiklaGurbaaniTV.in" tvg-name="Chardikla Gurbaani TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Chardikla Gurbaani TV KB
@@ -745,7 +604,7 @@
 #EXTINF:-1 tvg-id="CVREnglish.in@SD" tvg-name="CVR English (576p)" tvg-logo="https://i.imgur.com/k0WTQKi.png" tvg-country="IN" group-title="India - News",CVR English (576p)
 #PLAYON-SOURCE:STRONG - PlayON|https://yuppnimrestreammum.akamaized.net/181224/smil:cvrnewseng.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="CVREnglish.in" tvg-name="CVR English" tvg-logo="https://i.imgur.com/k0WTQKi.png" tvg-country="IN" group-title="India - News",CVR English (720p)
-#PLAYON-SOURCE:WEAK - DuckKota India|https://mumbai-edge.smartplaytv.in/CVREnglishNews/index.m3u8
+#PLAYON-SOURCE:MEDIUM - DuckKota India|https://mumbai-edge.smartplaytv.in/CVREnglishNews/index.m3u8
 #EXTINF:-1 tvg-id="CVREnglish.in" tvg-name="CVR English KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",CVR English KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/425/master.m3u8
 #EXTINF:-1 tvg-id="CVRHealth.in@SD" tvg-name="CVR Health" tvg-logo="https://i.imgur.com/bCyW32I.png" tvg-country="IN" group-title="India - Lifestyle",CVR Health
@@ -791,13 +650,13 @@
 #EXTINF:-1 tvg-id="019de785-39af-74c7-ad3c-bb81cae61141" tvg-name="DD Bangla" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Indian Bangla",DD Bangla
 #PLAYON-SOURCE:STRONG - PlayON|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
 #PLAYON-SOURCE:STRONG - Rokonip|http://103.175.73.12:8080/live/197/197_0.m3u8
-#PLAYON-SOURCE:STRONG - Neoxinic|https://cdn.pishow.tv/ott/live/37/master.m3u8
 #PLAYON-SOURCE:STRONG - Bulutindia|https://fta.ektv.in/live/197/master.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://cdn.pishow.tv/ott/live/37/master.m3u8
 #EXTINF:-1 tvg-id="DDBangla.in@SD" tvg-name="DD Bangla (504p)" tvg-logo="https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - General",DD Bangla (504p)
 #PLAYON-SOURCE:STRONG - Doubo Bangla|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
 #EXTINF:-1 tvg-id="DDBharati.in" tvg-name="DD Bharati" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_bharati.png" tvg-country="IN" group-title="India - India",DD Bharati
-#PLAYON-SOURCE:STRONG - Neoxinic|https://cdn.pishow.tv/ott/live/10/master.m3u8
 #PLAYON-SOURCE:STRONG - DuckKota India|https://fta.ektv.in/live/335/master.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://cdn.pishow.tv/ott/live/10/master.m3u8
 #PLAYON-SOURCE:MEDIUM - Bypass 3|https://mumbai-edge.smartplaytv.in/DDBharathi/index.m3u8
 #EXTINF:-1 tvg-id="DDBihar.in@SD" tvg-name="DD Bihar" tvg-logo="https://dtil.tmsimg.com/assets/s142780_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - General",DD Bihar
 #PLAYON-SOURCE:STRONG - Neoxinic|https://cdn.pishow.tv/ott/live/35/master.m3u8
@@ -822,7 +681,7 @@
 #EXTINF:-1 tvg-id="DDHimachalPradesh.in" tvg-name="DD Himachal Pradesh KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",DD Himachal Pradesh KB
 #PLAYON-SOURCE:STRONG - PlayON|https://fta.ektv.in/live/575/master.m3u8
 #EXTINF:-1 tvg-id="DDIndia.in@SD" tvg-name="DD India" tvg-logo="https://dtil.tmsimg.com/assets/s158251_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - General",DD India
-#PLAYON-SOURCE:STRONG - Neoxinic|https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8
 #EXTINF:-1 tvg-id="DDIndia.in" tvg-name="DD India KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",DD India KB
 #PLAYON-SOURCE:STRONG - PlayON|https://fta.ektv.in/live/119/119_0.m3u8
 #EXTINF:-1 tvg-id="DDJharkhand2204.in" tvg-name="DD Jharkhand" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/76646365Dd_jharkhan.webp" tvg-country="IN" group-title="India - India",DD Jharkhand
@@ -830,16 +689,16 @@
 #EXTINF:-1 tvg-id="DDJharkhand.in" tvg-name="DD Jharkhand KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",DD Jharkhand KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/1617/master.m3u8
 #EXTINF:-1 tvg-id="DDKisan.in" tvg-name="DD Kisan" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Kisan.png" tvg-country="IN" group-title="India - Education",DD Kisan
-#PLAYON-SOURCE:STRONG - Bulutindia|https://cdn.pishow.tv/ott/live/223/master.m3u8
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://cdn.pishow.tv/ott/live/9/master.m3u8
+#PLAYON-SOURCE:STRONG - Bulutindia|https://cdn.pishow.tv/ott/live/223/master.m3u8
 #EXTINF:-1 tvg-id="DDKisan.in" tvg-name="DD Kisan KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Education",DD Kisan KB
-#PLAYON-SOURCE:STRONG - PlayON|https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8
+#PLAYON-SOURCE:WEAK - PlayON|https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8
 #EXTINF:-1 tvg-id="DDMadhyaPradesh.in" tvg-name="DD Madhya Pradesh" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_madhya_pradesh.png" tvg-country="IN" group-title="India - India",DD Madhya Pradesh
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b5256b391a7c4ae6977535b73fd6f591/index.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b5256b391a7c4ae6977535b73fd6f591/index.m3u8?
 #PLAYON-SOURCE:STRONG - Bulutindia|https://fta.ektv.in/live/578/master.m3u8
 #EXTINF:-1 tvg-id="DDMadhyaPradesh.in" tvg-name="DD Madhya Pradesh KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",DD Madhya Pradesh KB
-#PLAYON-SOURCE:STRONG - PlayON|https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
 #EXTINF:-1 tvg-id="DDMalayalam.in" tvg-name="DD Malayalam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Malayalam.png" tvg-country="IN" group-title="India - Entertainment",DD Malayalam
 #PLAYON-SOURCE:STRONG - Bulutindia|https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8
 #EXTINF:-1 tvg-id="DDMalayalam.in" tvg-name="DD Malayalam KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",DD Malayalam KB
@@ -865,7 +724,7 @@
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://fta.ektv.in/live/117/117_0.m3u8
 #EXTINF:-1 tvg-id="DDNews.in" tvg-name="DD News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",DD News KB
-#PLAYON-SOURCE:STRONG - PlayON|https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
+#PLAYON-SOURCE:WEAK - PlayON|https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
 #EXTINF:-1 tvg-id="DDOdia.in@SD" tvg-name="DD Odia" tvg-logo="https://i.imgur.com/Rw61ile.png" tvg-country="IN" group-title="India - General",DD Odia
 #PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumbai-edge.smartplaytv.in/ddodiya/index.m3u8
 #EXTINF:-1 tvg-id="DDOdia.in" tvg-name="DD Odia KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",DD Odia KB
@@ -939,14 +798,14 @@
 #PLAYON-SOURCE:STRONG - Dearbulut India|http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.in" tvg-name="Discovery Science" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Discovery%20Science.png" tvg-country="IN" group-title="India - Science",Discovery Science
 #PLAYON-SOURCE:STRONG - Dearbulut India|http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
-#PLAYON-SOURCE:MEDIUM - Bulutindia|http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
+#PLAYON-SOURCE:STRONG - Bulutindia|http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
 #EXTINF:-1 tvg-id="DishaTV.in" tvg-name="Disha TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Disha TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyInternationalHD.in" tvg-name="Disney International HD" tvg-logo="https://plain-apac-prod-public.komododecks.com/202609/07/FAoDDiaq0WPescE65173/image.png" tvg-country="IN" group-title="India - Kids",Disney International HD (1080p)
 #PLAYON-SOURCE:STRONG - DuckKota India|http://58.147.140.106:8000/play/a0bi/index.m3u8
 #EXTINF:-1 tvg-id="DivyavaniTV.in@SD" tvg-name="Divyavani TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Divya_Vani.png" tvg-country="IN" group-title="India - Culture",Divyavani TV
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://fta.ektv.in/live/382/master.m3u8
-#PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumbai-edge.smartplaytv.in/Divyavani/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://mumbai-edge.smartplaytv.in/Divyavani/index.m3u8
 #EXTINF:-1 tvg-id="DivyavaniTV.in" tvg-name="Divyavani TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Divyavani TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/1624/master.m3u8
 #EXTINF:-1 tvg-id="DNN.in@SD" tvg-name="DNN" tvg-logo="https://i.imgur.com/H5Kd0k6.png" tvg-country="IN" group-title="India - News",DNN
@@ -958,13 +817,13 @@
 #EXTINF:-1 tvg-id="DrishyaTV.in@SD" tvg-name="Drishya TV" tvg-logo="https://play-lh.googleusercontent.com/P1gCOSlZjwEzxi6wy4zcvqYwBf6SdTXiGhnuIAIW8lNu9Ka-v28vXz2vUFqwFXQH6mCeFkQdphJVjYK0Qj30hQ=w240-h480-rw" tvg-country="IN" group-title="India - Entertainment",Drishya TV
 #PLAYON-SOURCE:STRONG - Neoxinic|https://live.skystream.in/live/drishya5060/index.m3u8
 #EXTINF:-1 tvg-id="DrisyaNewsPala.in" tvg-name="Drisya News Pala KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Drisya News Pala KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://live.skystream.in/live/DrisyaPala2924/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://live.skystream.in/live/DrisyaPala2924/index.m3u8
 #EXTINF:-1 tvg-id="DrisyaTV.in" tvg-name="Drisya TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Drisya TV KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://live.skystream.in/live/drishyakarunagapally/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://live.skystream.in/live/drishyakarunagapally/index.m3u8
 #EXTINF:-1 tvg-id="DukhnivaranPatialaLive.in" tvg-name="Dukhnivaran Patiala Live KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Dukhnivaran Patiala Live KB
 #PLAYON-SOURCE:STRONG - PlayON|https://samitaorigin.tangotv.in/DUKHNIWARAN/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="DY365.in@SD" tvg-name="DY 365" tvg-logo="https://dtil.tmsimg.com/assets/s143015_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",DY 365
-#PLAYON-SOURCE:MEDIUM - Neoxinic|https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
 #EXTINF:-1 tvg-id="E24.in" tvg-name="E 24 KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",E 24 KB
 #PLAYON-SOURCE:STRONG - PlayON|https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
 #EXTINF:-1 tvg-id="E24.in" tvg-name="E24" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/e24.png" tvg-country="IN" group-title="India - India",E24
@@ -972,7 +831,7 @@
 #PLAYON-SOURCE:STRONG - Bulutindia|https://fta.ektv.in/live/159/master.m3u8
 #PLAYON-SOURCE:STRONG - DuckKota India|https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
 #EXTINF:-1 tvg-id="EkamraBharatOdia.in@SD" tvg-name="Ekamra Bharat Odia" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" tvg-country="IN" group-title="India - News",Ekamra Bharat Odia
-#PLAYON-SOURCE:STRONG - Neoxinic|https://live.ekamraott.com/bharat/bharat/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Neoxinic|https://live.ekamraott.com/bharat/bharat/index.m3u8
 #EXTINF:-1 tvg-id="019de785-39b1-7763-ad62-b9087039241f" tvg-name="Enter 10 Bangla" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Indian Bangla",Enter 10 Bangla
 #PLAYON-SOURCE:STRONG - Temporary current playlist|https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 #PLAYON-SOURCE:STRONG - PlayON|https://live-bangla.akamaized.net/liveabr/playlist.m3u8
@@ -1050,7 +909,6 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/10008/master.m3u8
 #EXTINF:-1 tvg-id="FatehTV.in@SD" tvg-name="Fateh TV" tvg-logo="https://i.imgur.com/c4ItNkB.png" tvg-country="IN" group-title="India - Culture",Fateh TV
 #PLAYON-SOURCE:STRONG - DuckKota India|https://ott.livelegitpro.in/fatehtv/fatehtv/index.m3u8
-#PLAYON-SOURCE:WEAK - Neoxinic|https://stream.ottlive.co.in/fatehtv/index.m3u8
 #EXTINF:-1 tvg-id="FGNChannel.in" tvg-name="FGN Channel KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",FGN Channel KB
 #PLAYON-SOURCE:STRONG - PlayON|https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="FirstIndiaNews.in" tvg-name="First India News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN/images/LOGO_HD/image.png" tvg-country="IN" group-title="India - News",First India News (720p)
@@ -1063,7 +921,7 @@
 #EXTINF:-1 tvg-id="FoodFood.in" tvg-name="Food Food KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Cooking",Food Food KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8
 #EXTINF:-1 tvg-id="FriendsTV.in" tvg-name="Friends TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Friends TV KB
-#PLAYON-SOURCE:STRONG - PlayON|https://server.playontv.in/friendstv/index.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|https://server.playontv.in/friendstv/index.m3u8
 #EXTINF:-1 tvg-id="GemTV.in" tvg-name="Gem TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Gem TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="GlobalIndia.in" tvg-name="Global India KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Global India KB
@@ -1108,30 +966,32 @@
 #EXTINF:-1 tvg-id="GreenGoldTV.in" tvg-name="Green Gold TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Kids",Green Gold TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
 #EXTINF:-1 tvg-id="GSTV.in@SD" tvg-name="GS TV" tvg-logo="https://i.imgur.com/VCKeGFj.png" tvg-country="IN" group-title="India - News",GS TV
-#PLAYON-SOURCE:STRONG - Neoxinic|https://mumt05.tangotv.in/87NeALx2GSTV/index.m3u8
+#PLAYON-SOURCE:WEAK - Neoxinic|https://mumt05.tangotv.in/87NeALx2GSTV/index.m3u8
 #EXTINF:-1 tvg-id="GSTV.in" tvg-name="GS TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",GS TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdnplay.peanutsquare.com/560828843292539228453915.m3u8
 #EXTINF:-1 tvg-id="GTCNews.in" tvg-name="GTC News" tvg-logo="https://www.thegtcnetwork.com/gtc-news.png" tvg-country="IN" group-title="India - News",GTC News
-#PLAYON-SOURCE:STRONG - Dearbulut India|https://gtcnews.akamaized.net/gtcnews/index.m3u8
 #PLAYON-SOURCE:STRONG - Bulutindia|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/921cca59-daee-4f89-8c38-7ffe8de44f4c/index.m3u8
+#PLAYON-SOURCE:STRONG - Dearbulut India|https://gtcnews.akamaized.net/gtcnews/index.m3u8
 #EXTINF:-1 tvg-id="GTCNews.in" tvg-name="GTC News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",GTC News KB
 #PLAYON-SOURCE:STRONG - PlayON|https://gtc.ottlive.co.in/gtcnews/index.m3u8
 #EXTINF:-1 tvg-id="GTCPunjabi.in@SD" tvg-name="GTC Punjabi" tvg-logo="https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg" tvg-country="IN" group-title="India - Entertainment",GTC Punjabi
-#PLAYON-SOURCE:STRONG - Neoxinic|https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Neoxinic|https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8
 #EXTINF:-1 tvg-id="GTCPunjabi.in@US" tvg-name="GTC Punjabi (US)" tvg-logo="https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg" tvg-country="IN" group-title="India - Entertainment",GTC Punjabi (US)
 #PLAYON-SOURCE:STRONG - Neoxinic|https://neotv.ottlive.co.in/gtcpunjabiusa/index.m3u8
 #EXTINF:-1 tvg-id="GTCPunjabi.in" tvg-name="GTC Punjabi KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",GTC Punjabi KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.ottlive.co.in/gtcpunjabi/index.m3u8
 #EXTINF:-1 tvg-id="GTCPunjabi.in" tvg-name="GTC Punjabi UK" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/gtc_punjabi_uk.png" tvg-country="IN" group-title="India - India",GTC Punjabi UK
-#PLAYON-SOURCE:MEDIUM - Bypass 3|https://neotv.ottlive.co.in/gtcpunjabiuk/index.m3u8
+#PLAYON-SOURCE:STRONG - Bypass 3|https://neotv.ottlive.co.in/gtcpunjabiuk/index.m3u8
 #EXTINF:-1 tvg-id="GuaranteeNews.in" tvg-name="Guarantee News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Guarantee News KB
 #PLAYON-SOURCE:STRONG - PlayON|https://guaranteenews.in:8443/live/gnews/index.m3u8
+#EXTINF:-1 tvg-id="GujaratFirst.in@SD" tvg-name="Gujarat First" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png" tvg-country="IN" group-title="India - News",Gujarat First
+#PLAYON-SOURCE:STRONG - Neoxinic|https://vglivessai.akamaized.net/ptnr-lg/title-Gujarat_First_News/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bdacf79b-158c-4ddf-ac17-6fabbb9249ae/index.m3u8
 #EXTINF:-1 tvg-id="GulistanNews.in" tvg-name="Gulistan News" tvg-logo="https://dtil.tmsimg.com/assets/s143097_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",Gulistan News
 #PLAYON-SOURCE:STRONG - Bulutindia|https://fta.ektv.in/live/427/master.m3u8
 #EXTINF:-1 tvg-id="GulistanNews.in" tvg-name="Gulistan News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Gulistan News KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8
 #EXTINF:-1 tvg-id="Gyandarshan.in@HD" tvg-name="Gyandarshan" tvg-logo="https://dtil.tmsimg.com/assets/s143100_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Education",Gyandarshan
-#PLAYON-SOURCE:STRONG - Neoxinic|https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8
 #EXTINF:-1 tvg-id="Gyandarshan.in" tvg-name="Gyandarshan KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Education",Gyandarshan KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/14/master.m3u8
 #EXTINF:-1 tvg-id="HarKhabar.in" tvg-name="Har Khabar KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Har Khabar KB
@@ -1141,8 +1001,8 @@
 #EXTINF:-1 tvg-id="HareKrsnaPravachan.in" tvg-name="Hare Krsna Pravachan KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Hare Krsna Pravachan KB
 #PLAYON-SOURCE:STRONG - PlayON|https://dcn72a38509t.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkpravachan/HKTV/HKPravachan/playlist.m3u8
 #EXTINF:-1 tvg-id="HareKrsnaTV.in@SD" tvg-name="Hare Krsna TV" tvg-logo="https://dtil.tmsimg.com/assets/s143102_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Culture",Hare Krsna TV
-#PLAYON-SOURCE:STRONG - Neoxinic|https://zenga.hk.harekrsnatv.com/harekrsna/tv/playlist.m3u8
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://zenga.hk.harekrsnatv.com/harekrsna/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HareKrsnaTV.in" tvg-name="Hare Krsna TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Hare Krsna TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://de3osy3rc63bo.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8
 #EXTINF:-1 tvg-id="HarvestTV.in" tvg-name="Harvest TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Harvest-TV-High-Res-Logo-transparent.png" tvg-country="IN" group-title="India - Religious",Harvest TV
@@ -1154,7 +1014,7 @@
 #EXTINF:-1 tvg-id="HarvestUSA.in" tvg-name="Harvest USA KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Harvest USA KB
 #PLAYON-SOURCE:STRONG - PlayON|https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HeadlinesTripura.in" tvg-name="Headlines Tripura KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Headlines Tripura KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
 #EXTINF:-1 tvg-id="HebronTV.in@SD" tvg-name="Hebron TV" tvg-logo="https://i0.wp.com/hebrontv.in/wp-content/uploads/2023/11/hebron-.png?w=512" tvg-country="IN" group-title="India - Culture",Hebron TV
 #PLAYON-SOURCE:STRONG - Neoxinic|https://account20.livebox.co.in/charleshls/live.m3u8
 #EXTINF:-1 tvg-id="HiDost.in" tvg-name="Hi Dost!" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hi_Dost.png" tvg-country="IN" group-title="India - Entertainment",Hi Dost! (720p)
@@ -1168,10 +1028,11 @@
 #EXTINF:-1 tvg-id="HindiHits.in" tvg-name="Hindi Hits HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_discovery_kids_hindi.jpg" tvg-country="IN" group-title="India - India",Hindi Hits HD
 #PLAYON-SOURCE:STRONG - Bypass 3|https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="HindiHits.in" tvg-name="Hindi Hits KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Hindi Hits KB
-#PLAYON-SOURCE:STRONG - PlayON|http://146.59.253.52:8080/hindihitshd/index.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|http://146.59.253.52:8080/hindihitshd/index.m3u8
 #EXTINF:-1 tvg-id="HindiKhabar.in" tvg-name="Hindi Khabar" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hindi_khabar.png" tvg-country="IN" group-title="India - India",Hindi Khabar
 #PLAYON-SOURCE:STRONG - Bypass 3|https://d1msejlow1t3l4.cloudfront.net/fta/hindikhabar/playlist.m3u8
-#PLAYON-SOURCE:WEAK - Neoxinic|https://stream.ottlive.co.in/hindikhabar/index.m3u8
+#PLAYON-SOURCE:STRONG - Bulutindia|https://livingindiaottlive.akamaized.net/hindikhabar/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/hindikhabar/index.m3u8
 #EXTINF:-1 tvg-id="HinduDharmam.in@SD" tvg-name="Hindu Dharmam" tvg-logo="https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Culture",Hindu Dharmam
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://cdn.pishow.tv/ott/live/959/master.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8
@@ -1180,11 +1041,11 @@
 #EXTINF:-1 tvg-id="HistoryTV18.in" tvg-name="History TV18 HD KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Documentary",History TV18 HD KB
 #PLAYON-SOURCE:STRONG - PlayON|https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="HMTV.in" tvg-name="HMTV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/HM%20TV.png" tvg-country="IN" group-title="India - News",HMTV
-#PLAYON-SOURCE:STRONG - Bulutindia|https://stream.ottlive.co.in/hmtv/index.m3u8
+#PLAYON-SOURCE:WEAK - Bulutindia|https://stream.ottlive.co.in/hmtv/index.m3u8
 #EXTINF:-1 tvg-id="HMTV.in" tvg-name="HMTV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",HMTV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/280/master.m3u8
 #EXTINF:-1 tvg-id="HNN24x7.in" tvg-name="HNN 24x7" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hnn_24x7.png" tvg-country="IN" group-title="India - India",HNN 24x7
-#PLAYON-SOURCE:STRONG - Bypass 3|https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bypass 3|https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8
 #EXTINF:-1 tvg-id="BollywoodHD.in" tvg-name="Hollywood HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hollywood_hd.jpg" tvg-country="IN" group-title="India - Movies",Hollywood HD
 #PLAYON-SOURCE:STRONG - Bypass 3|http://iptv.prosto.tv:7000/ch50/video.m3u8
 #EXTINF:-1 tvg-id="HopeChannelIndia.in@SD" tvg-name="Hope Channel India" tvg-logo="https://i.imgur.com/wPzPUrK.png" tvg-country="IN" group-title="India - Culture",Hope Channel India
@@ -1197,23 +1058,21 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://fta.ektv.in/live/710/master.m3u8
 #EXTINF:-1 tvg-id="HosannaTV.in@Tamil" tvg-name="Hosanna TV" tvg-logo="https://i.imgur.com/VYorU1L.png" tvg-country="IN" group-title="India - Culture",Hosanna TV
 #PLAYON-SOURCE:STRONG - Neoxinic|https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="HSTV.in@SD" tvg-name="HSTV" tvg-logo="https://ibb.co/Ng5nkX6F" tvg-country="IN" group-title="India - General",HSTV
-#PLAYON-SOURCE:STRONG - Neoxinic|https://live.castmaxcloud.com/live/hstv.m3u8
 #EXTINF:-1 tvg-id="IBC24.in" tvg-name="IBC 24" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ibc_24.png" tvg-country="IN" group-title="India - India",IBC 24
-#PLAYON-SOURCE:STRONG - Bypass 3|https://mumt05.tangotv.in/87NeALx2IBC24/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bypass 3|https://mumt05.tangotv.in/87NeALx2IBC24/index.m3u8
 #EXTINF:-1 tvg-id="IBC24.in" tvg-name="IBC 24 KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",IBC 24 KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8
 #EXTINF:-1 tvg-id="IN24News.in@SD" tvg-name="IN 24 News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/in24news.png" tvg-country="IN" group-title="India - News",IN 24 News
-#PLAYON-SOURCE:WEAK - Neoxinic|https://stream.ottlive.co.in/in24news/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/in24news/index.m3u8
 #EXTINF:-1 tvg-id="Ind24.in" tvg-name="Ind 24" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ind_24.png" tvg-country="IN" group-title="India - India",Ind 24
 #PLAYON-SOURCE:STRONG - Bypass 3|https://fta.ektv.in/live/98/98_0.m3u8
 #EXTINF:-1 tvg-id="IndiaAhead.in" tvg-name="India Ahead" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/india_ahead.png" tvg-country="IN" group-title="India - India",India Ahead
-#PLAYON-SOURCE:STRONG - Bypass 3|https://mumt05.tangotv.in/87NeALx2INDIAAHEAD/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bypass 3|https://mumt05.tangotv.in/87NeALx2INDIAAHEAD/index.m3u8
 #EXTINF:-1 tvg-id="IndiaAhead.in" tvg-name="India Ahead KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",India Ahead KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/269/master.m3u8
 #EXTINF:-1 tvg-id="IndiaDailyLive.in" tvg-name="India Daily Live" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/india_daily_live.png" tvg-country="IN" group-title="India - India",India Daily Live
-#PLAYON-SOURCE:STRONG - Bulutindia|https://cdn.ottlive.co.in/indiadailylive/index.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
+#PLAYON-SOURCE:STRONG - Bulutindia|https://cdn.ottlive.co.in/indiadailylive/index.m3u8
 #EXTINF:-1 tvg-id="IndiaNews.in" tvg-name="India News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/India%20News.png" tvg-country="IN" group-title="India - News",India News (720p)
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://samitaorigin.tangotv.in/INDIANEWS/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="IndiaNewsGujarati.in" tvg-name="India News Gujarati KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",India News Gujarati KB
@@ -1269,9 +1128,9 @@
 #EXTINF:-1 tvg-id="IsaiAruvi.in" tvg-name="Isai Aruvi KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Isai Aruvi KB
 #PLAYON-SOURCE:STRONG - PlayON|https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
 #EXTINF:-1 tvg-id="IshwarBhaktiTV.in" tvg-name="Ishwar Bhakti TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Ishwar Bhakti TV KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8
 #EXTINF:-1 tvg-id="ITNNational.in" tvg-name="ITN National" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/itn_national.png" tvg-country="IN" group-title="India - India",ITN National
-#PLAYON-SOURCE:STRONG - Bypass 3|https://newsliveindia.com:4433/itn/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bypass 3|https://newsliveindia.com:4433/itn/index.m3u8
 #EXTINF:-1 tvg-id="JaiMaharashtra.in" tvg-name="Jai Maharashtra KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Jai Maharashtra KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8
 #EXTINF:-1 tvg-id="JaihindTV.in@SD" tvg-name="Jaihind TV" tvg-logo="https://dtil.tmsimg.com/assets/s143217_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Entertainment",Jaihind TV
@@ -1308,7 +1167,7 @@
 #PLAYON-SOURCE:STRONG - Bypass 3|https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="JoyTV.in@SD" tvg-name="Joy TV" tvg-logo="https://joytvchennai.org/wp-content/uploads/2026/04/cropped-512.png" tvg-country="IN" group-title="India - Culture",Joy TV
 #PLAYON-SOURCE:STRONG - Bulutindia|https://ktismaservers.in:3412/live/joytvlive.m3u8
-#PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumbai-edge.smartplaytv.in/JoyTV/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://mumbai-edge.smartplaytv.in/JoyTV/index.m3u8
 #EXTINF:-1 tvg-id="JTBSClassic.in" tvg-name="JTBS Classic" tvg-logo="https://jtbs-classic.web.app/logo.png" tvg-country="IN" group-title="India - Culture;Religious",JTBS Classic
 #PLAYON-SOURCE:STRONG - TV Chit|https://jtbsclassic.dpdns.org/live.m3u8
 #EXTINF:-1 tvg-id="KNewsIndia.in" tvg-name="K News India KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",K News India KB
@@ -1345,7 +1204,7 @@
 #EXTINF:-1 tvg-id="KalingaTV.in" tvg-name="Kalinga TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/kalinga-bharat--Logo_2000_X_1125_Transpharent.png" tvg-country="IN" group-title="India - News",Kalinga TV (720p)
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://mumt01.tangotv.in/O5aw8Zn3KALINGATV/index.m3u8
 #EXTINF:-1 tvg-id="KalingaTV.in" tvg-name="Kalinga TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Kalinga TV KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8
 #EXTINF:-1 tvg-id="KanakNews.in" tvg-name="Kanak News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Kanak%20News.png" tvg-country="IN" group-title="India - News",Kanak News
 #PLAYON-SOURCE:STRONG - Bulutindia|https://live-kanaknews.videostech.cloud/master.m3u8
 #EXTINF:-1 tvg-id="KanakNews.in" tvg-name="Kanak News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Kanak News KB
@@ -1353,8 +1212,8 @@
 #EXTINF:-1 tvg-id="KannurVision.in" tvg-name="Kannur Vision KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Kannur Vision KB
 #PLAYON-SOURCE:STRONG - PlayON|https://stream.logichost.in/kannurvision/live/playlist.m3u8
 #EXTINF:-1 tvg-id="KappaTV.in" tvg-name="Kappa TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/kappa_tv.png" tvg-country="IN" group-title="India - India",Kappa TV
-#PLAYON-SOURCE:STRONG - Dearbulut India|https://cdn.pishow.tv/ott/live/1123/master.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://fta.ektv.in/live/247/master.m3u8
+#PLAYON-SOURCE:STRONG - Dearbulut India|https://cdn.pishow.tv/ott/live/1123/master.m3u8
 #EXTINF:-1 tvg-id="KappaTV.in" tvg-name="Kappa TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Lifestyle",Kappa TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8
 #EXTINF:-1 tvg-id="KarnatakaNewsBeat.in@SD" tvg-name="Karnataka News Beat" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/newsbeatkarnataka.png" tvg-country="IN" group-title="India - News",Karnataka News Beat
@@ -1374,7 +1233,7 @@
 #EXTINF:-1 tvg-id="KCLTV.in@SD" tvg-name="KCL TV" tvg-country="IN" group-title="India - Entertainment",KCL TV
 #PLAYON-SOURCE:STRONG - Neoxinic|https://kcltv.livebox.co.in/kclhls/live.m3u8
 #EXTINF:-1 tvg-id="KCNKasargod.in" tvg-name="KCN Kasargod KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",KCN Kasargod KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://live.skystream.in/live/kcnksrgod/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://live.skystream.in/live/kcnksrgod/index.m3u8
 #EXTINF:-1 tvg-id="KeralaVision.in@SD" tvg-name="Kerala Vision" tvg-logo="https://i.imgur.com/SWNjyyp.png" tvg-country="IN" group-title="India - Entertainment",Kerala Vision
 #PLAYON-SOURCE:STRONG - Neoxinic|https://samitaorigin.tangotv.in/KERALAVISION/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="KeralaVision.in" tvg-name="Kerala Vision KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Kerala Vision KB
@@ -1386,7 +1245,7 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://d2gvyg6lvauoko.cloudfront.net/230226/khabarfast/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="KhabrainAbhiTak.in" tvg-name="Khabrain Abhi Tak" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/khabrain_abhi_tak.png" tvg-country="IN" group-title="India - India",Khabrain Abhi Tak
 #PLAYON-SOURCE:STRONG - Bypass 3|https://d1msejlow1t3l4.cloudfront.net/fta/khabreinabhitak/playlist.m3u8
-#PLAYON-SOURCE:STRONG - Neoxinic|https://mumt05.tangotv.in/87NeALx2KHABRAINABHITAK/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumt05.tangotv.in/87NeALx2KHABRAINABHITAK/index.m3u8
 #EXTINF:-1 tvg-id="KhabrainAbhiTak.in" tvg-name="Khabrain Abhi Tak KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Khabrain Abhi Tak KB
 #PLAYON-SOURCE:STRONG - PlayON|https://fta.ektv.in/live/308/master.m3u8
 #EXTINF:-1 tvg-id="KhushbooBangla.in" tvg-name="Khushboo Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/khushboo_bangla.png" tvg-country="IN" group-title="India - Bangla",Khushboo Bangla
@@ -1395,17 +1254,19 @@
 #EXTINF:-1 tvg-id="KiteVicters.in" tvg-name="KITE Victers (Kerala) KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Education",KITE Victers (Kerala) KB
 #PLAYON-SOURCE:STRONG - PlayON|https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="KolkataTV.in@SD" tvg-name="Kolkata TV" tvg-logo="https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",Kolkata TV
-#PLAYON-SOURCE:STRONG - Neoxinic|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d4017753-7155-4cee-8755-10f1b3eb6d77/index.m3u8
-#PLAYON-SOURCE:STRONG - Tunnabri BDIX|https://tvsen6.aynaott.com/kolkatatv/index.m3u8?e=1784102634&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7dd61eff112afc871fa5ff030faacde9
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/kolkatatv/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d4017753-7155-4cee-8755-10f1b3eb6d77/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Tunnabri BDIX|https://tvsen6.aynaott.com/kolkatatv/index.m3u8?e=1784102634&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7dd61eff112afc871fa5ff030faacde9
 #EXTINF:-1 tvg-id="KolkataTV.in" tvg-name="Kolkata TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Kolkata TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.ottlive.co.in/kolkatatv/index.m3u8
+#EXTINF:-1 tvg-id="KTVBangla.in" tvg-name="KTV Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_ktv_bangla.png" tvg-country="IN" group-title="India - Bangla News",KTV Bangla
+#PLAYON-SOURCE:STRONG - Bypass 3|https://stream.ottlive.co.in/ktvbangla/index.m3u8
 #EXTINF:-1 tvg-id="LakshyaTV.in" tvg-name="Lakshya TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Lakshya TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://yuppnimrestreammum.akamaized.net/181224/smil:lakshyatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="LifeTV.in" tvg-name="Life TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Life TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8
 #EXTINF:-1 tvg-id="LiveTimes.in@SD" tvg-name="Live Times" tvg-logo="https://www.livetimes.news/wp-content/uploads/2021/11/LT-logoConverted-01.png" tvg-country="IN" group-title="India - News",Live Times
-#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/livetimetv/index.m3u8
+#PLAYON-SOURCE:WEAK - Neoxinic|https://stream.ottlive.co.in/livetimetv/index.m3u8
 #EXTINF:-1 tvg-id="LivingIndiaNews.in@SD" tvg-name="Living India News" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NYXN8.png?lock=720x540" tvg-country="IN" group-title="India - News",Living India News
 #PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/livingindia/index.m3u8
 #EXTINF:-1 tvg-id="LivingIndiaNews.in" tvg-name="Living India News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Living India News KB
@@ -1445,7 +1306,7 @@
 #EXTINF:-1 tvg-id="MahimaiTV.in" tvg-name="Mahimai TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Mahimai TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://ktismaservers.in:3161/live/mahimaitvlive.m3u8
 #EXTINF:-1 tvg-id="MahotsavTV.in" tvg-name="Mahotsav TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Mahotsav TV KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://livetv.mahotsavtv.com/mahotsavtv/playout/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://livetv.mahotsavtv.com/mahotsavtv/playout/index.m3u8
 #EXTINF:-1 tvg-id="MahuaKhabar.in@SD" tvg-name="Mahua Khabar" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mahuakhabar.png" tvg-country="IN" group-title="India - News",Mahua Khabar
 #PLAYON-SOURCE:STRONG - Neoxinic|https://cdn.ottlive.co.in/mahuakhabar/index.m3u8
 #EXTINF:-1 tvg-id="MahuaPlay.in@SD" tvg-name="Mahua Play" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mahua_Play.png" tvg-country="IN" group-title="India - Movies",Mahua Play
@@ -1488,8 +1349,8 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/1474/master.m3u8
 #EXTINF:-1 tvg-id="ManoranjanTV.in" tvg-name="Manoranjan TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/manoranjan_tv.png" tvg-country="IN" group-title="India - India",Manoranjan TV
 #PLAYON-SOURCE:STRONG - Dearbulut India|http://163.61.226.31:9981/stream/channelid/889274687?profile=pass
-#PLAYON-SOURCE:STRONG - Neoxinic|https://cdn.pishow.tv/ott/live/1013/master.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://fta.ektv.in/live/23/master.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://cdn.pishow.tv/ott/live/1013/master.m3u8
 #PLAYON-SOURCE:STRONG - Bulutindia|https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="MantavyaNews.in" tvg-name="Mantavya News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mantavya_News.png" tvg-country="IN" group-title="India - News",Mantavya News
 #PLAYON-SOURCE:STRONG - DuckKota India|https://fta.ektv.in/live/657/master.m3u8
@@ -1515,19 +1376,23 @@
 #PLAYON-SOURCE:STRONG - Bulutindia|https://streams.tangotv.in/MEDIAONETV/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="MediaOne.in" tvg-name="Media One KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Media One KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/1481/master.m3u8
+#EXTINF:-1 tvg-id="MediaVisionLiveTV.in@SD" tvg-name="Media Vision Live TV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif" tvg-country="IN" group-title="India - News",Media Vision Live TV
+#PLAYON-SOURCE:STRONG - Neoxinic|https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8
 #EXTINF:-1 tvg-id="Media9.in@SD" tvg-name="Media9" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png" tvg-country="IN" group-title="India - News",Media9
 #PLAYON-SOURCE:MEDIUM - Neoxinic|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3a24ad7f-632f-47f2-acdd-6409bd2e9ec2/playlist.m3u8
 #EXTINF:-1 tvg-id="Media9.in" tvg-name="Media9 KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Media9 KB
 #PLAYON-SOURCE:STRONG - PlayON|https://media9news.akamaized.net/media9/hls/media9tv.m3u8
+#EXTINF:-1 tvg-id="MediavisionTV.in@SD" tvg-name="Mediavision TV" tvg-logo="https://iptv.mediavisionlive.in/image/Media-Vision-TV.png" tvg-country="IN" group-title="India - General",Mediavision TV
+#PLAYON-SOURCE:STRONG - Neoxinic|https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8
 #EXTINF:-1 tvg-id="MeiAlaiTV.in@SD" tvg-name="Mei Alai TV" tvg-logo="https://www.meialai.com/assets/meialai-DBaBUZTH.png" tvg-country="IN" group-title="India - General",Mei Alai TV
-#PLAYON-SOURCE:MEDIUM - Neoxinic|https://meialai.iptelevishion.com/meialai/2/index.m3u8
+#PLAYON-SOURCE:WEAK - Neoxinic|https://meialai.iptelevishion.com/meialai/2/index.m3u8
 #EXTINF:-1 tvg-id="MercyTV.in" tvg-name="Mercy TV" tvg-logo="https://i.imgur.com/klNH4tV.png" tvg-country="IN" group-title="India - Religious",Mercy TV
 #PLAYON-SOURCE:STRONG - Bulutindia|https://mumbai-edge.smartplaytv.in/MercyTV/index.m3u8
 #EXTINF:-1 tvg-id="MercyTV.in" tvg-name="Mercy TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Mercy TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8
 #EXTINF:-1 tvg-id="MetroTV.in@SD" tvg-name="Metro TV" tvg-logo="https://i.ibb.co/CBgJ4QV/metro-logo.jpg" tvg-country="IN" group-title="India - General",Metro TV
 #PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/metrotv/index.m3u8
-#PLAYON-SOURCE:STRONG - Bulutindia|https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bulutindia|https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
 #EXTINF:-1 tvg-id="Mh1Music.in" tvg-name="Mh 1 Music KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Mh 1 Music KB
 #PLAYON-SOURCE:STRONG - PlayON|https://livestream.jswk.online/playlisttest/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Mh1News.in@SD" tvg-name="Mh 1 News" tvg-logo="https://dtil.tmsimg.com/assets/s143540_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",Mh 1 News
@@ -1573,8 +1438,8 @@
 #EXTINF:-1 tvg-id="MonBangla.in" tvg-name="Mon Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mon_bangla.png" tvg-country="IN" group-title="India - Bangla",Mon Bangla
 #PLAYON-SOURCE:STRONG - Bypass 3|http://115.187.41.216:8080/hls/montvbangla/2_1/index.m3u8
 #EXTINF:-1 tvg-id="MoonTV.in" tvg-name="Moon TV" tvg-logo="https://i.imgur.com/3l25EZI.png" tvg-country="IN" group-title="India - News",Moon TV
-#PLAYON-SOURCE:STRONG - Bulutindia|https://samitaorigin.tangotv.in/MOONTV/SAMITAORIGIN/index.m3u8
 #PLAYON-SOURCE:STRONG - DuckKota India|https://samitaorigin.tangotv.in/ONTV/SAMITAORIGIN/index.m3u8
+#PLAYON-SOURCE:WEAK - Bulutindia|https://samitaorigin.tangotv.in/MOONTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="MoonTV.in" tvg-name="Moon TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Moon TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/1121/master.m3u8
 #EXTINF:-1 tvg-id="MoviePunjab.in@SD" tvg-name="Movie Punjab" tvg-logo="https://papaji.freetvindia.com/media/900_FreeTV_Movie_punjab.png" tvg-country="IN" group-title="India - Movies",Movie Punjab
@@ -1583,8 +1448,8 @@
 #EXTINF:-1 tvg-id="MTV.in" tvg-name="MTV" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/8633/1786020488633-h.jpg" tvg-country="IN" group-title="India - Entertainment",MTV (360p)
 #PLAYON-SOURCE:STRONG - Bulutindia|https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MunsifTV.in" tvg-name="Munsif TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Munsif_TV.png" tvg-country="IN" group-title="India - News",Munsif TV
-#PLAYON-SOURCE:MEDIUM - Bulutindia|https://mumbai-edge.smartplaytv.in/munsiftv/index.m3u8
-#PLAYON-SOURCE:WEAK - DuckKota India|https://stream.ottlive.co.in/munsiftv/index.m3u8
+#PLAYON-SOURCE:STRONG - DuckKota India|https://stream.ottlive.co.in/munsiftv/index.m3u8
+#PLAYON-SOURCE:WEAK - Bulutindia|https://mumbai-edge.smartplaytv.in/munsiftv/index.m3u8
 #EXTINF:-1 tvg-id="MusicIndia.in@SD" tvg-name="Music India" tvg-logo="https://dtil.tmsimg.com/assets/s143563_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Music",Music India
 #PLAYON-SOURCE:STRONG - Rokonip|http://103.175.73.12:8080/live/158/158_0.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
@@ -1599,18 +1464,18 @@
 #EXTINF:-1 tvg-id="NanaksarLive.in" tvg-name="Nanaksar Live KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Nanaksar Live KB
 #PLAYON-SOURCE:STRONG - PlayON|https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="NandighoshaTV.in" tvg-name="Nandighosha TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NANDIGHOS_LOGO_NEW-transparent.png" tvg-country="IN" group-title="India - General",Nandighosha TV
-#PLAYON-SOURCE:WEAK - Bulutindia|https://mumt05.tangotv.in/87NeALx2NANDIGHOSHATV/index.m3u8
+#PLAYON-SOURCE:STRONG - Bulutindia|https://mumt05.tangotv.in/87NeALx2NANDIGHOSHATV/index.m3u8
 #EXTINF:-1 tvg-id="NandighoshaTV.in" tvg-name="Nandighosha TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Nandighosha TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d1msejlow1t3l4.cloudfront.net/fta/Nandighoshatv/playlist.m3u8
 #EXTINF:-1 tvg-id="NationNews.in" tvg-name="Nation News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Nation News KB
-#PLAYON-SOURCE:WEAK - PlayON|https://server.playontv.in/nationnews/index.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|https://server.playontv.in/nationnews/index.m3u8
 #EXTINF:-1 tvg-id="Nattuvartha.in@SD" tvg-name="Nattuvartha" tvg-logo="https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun" tvg-country="IN" group-title="India - Entertainment",Nattuvartha
 #PLAYON-SOURCE:STRONG - Neoxinic|https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="NaxatraNewsHindi.in" tvg-name="Naxatra News Hindi KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Naxatra News Hindi KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="NDTV.in@SD" tvg-name="NDTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ndtv-logo-new.svg/1280px-Ndtv-logo-new.svg.png" tvg-country="IN" group-title="India - News",NDTV
-#PLAYON-SOURCE:STRONG - Neoxinic|https://yupprestreamliveus.akamaized.net/v1/vglive-sk-401405/0194a671d8dd1ebd416a3e0a8a4524/0194a67abb941ebd47043cd206ba4f/main.m3u8
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://web-ndtv24x7-us.akamaized.net/hls/live/2109282/ndtv24x7us/master.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://yupprestreamliveus.akamaized.net/v1/vglive-sk-401405/0194a671d8dd1ebd416a3e0a8a4524/0194a67abb941ebd47043cd206ba4f/main.m3u8
 #EXTINF:-1 tvg-id="NDTV24x7.in" tvg-name="NDTV 24x7" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ndtv_24x7.png" tvg-country="IN" group-title="India - India",NDTV 24x7
 #PLAYON-SOURCE:STRONG - Bypass 3|https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678-b/ndtv24x7/masterb_720p@3.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
@@ -1648,14 +1513,12 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://fta.ektv.in/live/681/master.m3u8
 #EXTINF:-1 tvg-id="Nepal1.in@SD" tvg-name="Nepal 1" tvg-logo="https://dtil.tmsimg.com/assets/s143584_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Entertainment",Nepal 1
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://fta.ektv.in/live/380/master.m3u8
-#PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumt05.tangotv.in/87NeALx2NEPAL1/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://mumt05.tangotv.in/87NeALx2NEPAL1/index.m3u8
 #EXTINF:-1 tvg-id="Nepal1.in" tvg-name="Nepal 1 KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Nepal 1 KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/1490/master.m3u8
 #EXTINF:-1 tvg-id="Network10.in" tvg-name="Network 10" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Network%2010.png" tvg-country="IN" group-title="India - General",Network 10
 #PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8
 #PLAYON-SOURCE:STRONG - Bulutindia|https://network10.livebox.co.in/network10outhls/live.m3u8
-#EXTINF:-1 tvg-id="NetworkPayyanur.in" tvg-name="Network Payyanur KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Network Payyanur KB
-#PLAYON-SOURCE:STRONG - PlayON|https://live.skystream.in/live/networkpayyanur/index.m3u8
 #EXTINF:-1 tvg-id="NewVisionHD.in" tvg-name="New Vision HD KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",New Vision HD KB
 #PLAYON-SOURCE:STRONG - PlayON|https://live.skystream.in/live/newvision2924/index.m3u8
 #EXTINF:-1 tvg-id="News1India.in" tvg-name="News 1 India" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/22scope_news.jpg" tvg-country="IN" group-title="India - India",News 1 India
@@ -1695,12 +1558,10 @@
 #PLAYON-SOURCE:STRONG - Neoxinic|https://samitaorigin.tangotv.in/NEWSINDIA24X7/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="NewsIndia24x7.in" tvg-name="News India 24x7 KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",News India 24x7 KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/273/master.m3u8
-#EXTINF:-1 tvg-id="NewsJ.in@SD" tvg-name="News J" tvg-logo="https://i.imgur.com/RqeF8RR.png" tvg-country="IN" group-title="India - News",News J
-#PLAYON-SOURCE:STRONG - Neoxinic|https://cdn.pishow.tv/ott/live/1279/master.m3u8
 #EXTINF:-1 tvg-id="NewsLeader.in@SD" tvg-name="News Leader" tvg-logo="https://img-cdn.publive.online/fit-in/360x280/filters:format(webp)/newsleaderlive/media/agency_attachments/2026/04/15/2026-04-15t100517555z-news-leader-640-480-1-sarvajeet-singh-chauhan-2026-04-15-15-35-17.png" tvg-country="IN" group-title="India - News",News Leader
 #PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/newsleader/index.m3u8
 #EXTINF:-1 tvg-id="NewsLive.in@SD" tvg-name="News Live" tvg-logo="https://dtil.tmsimg.com/assets/s143595_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",News Live
-#PLAYON-SOURCE:STRONG - Neoxinic|https://prideeast.thelegitpro.in/newslive/newslive/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Neoxinic|https://prideeast.thelegitpro.in/newslive/newslive/index.m3u8
 #EXTINF:-1 tvg-id="NewsLiveBangla.in@SD" tvg-name="News Live Bangla" tvg-logo="https://papaji.freetvindia.com/media/News_Live_Bangla.png" tvg-country="IN" group-title="India - News",News Live Bangla
 #PLAYON-SOURCE:STRONG - Bulutindia|https://mumt01.tangotv.in/O5aw8Zn3NEWSLIVEBANGLA/index.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://mumt06.tangotv.in/qYyB8fXVINDRADHANU/index.m3u8
@@ -1716,8 +1577,8 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://stream.ottlive.co.in/newsmarathi/index.m3u8
 #EXTINF:-1 tvg-id="NewsNation.in" tvg-name="News Nation" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/22scope_news.jpg" tvg-country="IN" group-title="India - India",News Nation
 #PLAYON-SOURCE:STRONG - DuckKota India|https://nn-khabriyatv.originein.in/nntv/national/master_nnna_khabriyatv.m3u8
-#PLAYON-SOURCE:STRONG - Bulutindia|https://nn-nextg.originein.in/nntv/national/master_nnna_nextg.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://fta.ektv.in/live/93/93_0.m3u8
+#PLAYON-SOURCE:STRONG - Bulutindia|https://nn-nextg.originein.in/nntv/national/master_nnna_nextg.m3u8
 #EXTINF:-1 tvg-id="NewsNation81.in@SD" tvg-name="News Nation 81" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation_81.png" tvg-country="IN" group-title="India - News",News Nation 81
 #PLAYON-SOURCE:STRONG - Neoxinic|https://newsnation18.akamaized.net/newsnation18/master.m3u8
 #PLAYON-SOURCE:STRONG - Bulutindia|https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8
@@ -1799,9 +1660,9 @@
 #EXTINF:-1 tvg-id="NireekshanaTV.in" tvg-name="Nireekshana TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Nireekshana TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://fta.ektv.in/live/706/master.m3u8
 #EXTINF:-1 tvg-id="NKTV24x7.in@SD" tvg-name="NK TV 24x7" tvg-logo="https://i.imgur.com/xMJ2bv9.png" tvg-country="IN" group-title="India - News",NK TV 24x7
-#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/nktv/index.m3u8
+#PLAYON-SOURCE:WEAK - Neoxinic|https://stream.ottlive.co.in/nktv/index.m3u8
 #EXTINF:-1 tvg-id="NKTVBangla.in@SD" tvg-name="NK TV Bangla" tvg-logo="https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg" tvg-country="IN" group-title="India - News",NK TV Bangla
-#PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
 #EXTINF:-1 tvg-id="NKRTVKannada.in@SD" tvg-name="NKR TV Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png" tvg-country="IN" group-title="India - General",NKR TV Kannada
 #PLAYON-SOURCE:STRONG - Neoxinic|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bd25b31b-5ce2-453d-a544-d073555d85f3/index.m3u8
 #EXTINF:-1 tvg-id="NKRTVKannada.in" tvg-name="NKR TV Kannada KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",NKR TV Kannada KB
@@ -1834,7 +1695,7 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/1499/master.m3u8
 #EXTINF:-1 tvg-id="OscarMoviesBhojpuri.in" tvg-name="Oscar Movies Bhojpuri" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/oscar_movies_bhojpuri.png" tvg-country="IN" group-title="India - India",Oscar Movies Bhojpuri
 #PLAYON-SOURCE:STRONG - Bypass 3|https://cdn.pishow.tv/ott/live/233/master.m3u8
-#PLAYON-SOURCE:WEAK - DuckKota India|https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8
+#PLAYON-SOURCE:STRONG - DuckKota India|https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8
 #EXTINF:-1 tvg-id="PadharoSA.in" tvg-name="Padharo SA KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Padharo SA KB
 #PLAYON-SOURCE:STRONG - PlayON|https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="Pankh.in" tvg-name="Pankh KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Pankh KB
@@ -1898,7 +1759,7 @@
 #EXTINF:-1 tvg-id="PragNews.in" tvg-name="Prag News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Prag News KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d1msejlow1t3l4.cloudfront.net/fta/pragnews/playlist.m3u8
 #EXTINF:-1 tvg-id="PrameyaNews7.in" tvg-name="Prameya News7" tvg-logo="https://dtil.tmsimg.com/assets/s143578_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",Prameya News7 (1080p)
-#PLAYON-SOURCE:WEAK - Dearbulut India|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7c8ab820-a4ad-4c48-b326-2d7bc6639cef/index.m3u8
+#PLAYON-SOURCE:STRONG - Dearbulut India|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7c8ab820-a4ad-4c48-b326-2d7bc6639cef/index.m3u8
 #EXTINF:-1 tvg-id="PrarthanaBhawanTV.in" tvg-name="Prarthana Bhawan TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Culture",Prarthana Bhawan TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://fta.ektv.in/live/623/master.m3u8
 #EXTINF:-1 tvg-id="PrarthanaLife.in" tvg-name="Prarthana Life KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Culture",Prarthana Life KB
@@ -1917,10 +1778,8 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimeNews.in" tvg-name="Prime News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Prime News KB
 #PLAYON-SOURCE:STRONG - PlayON|https://stream.ottlive.co.in/primenews/index.m3u8
-#EXTINF:-1 tvg-id="Prime9News.in" tvg-name="Prime9 News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CHANNEL_36_UP_UK/images/LOGO_HD/image.png" tvg-country="IN" group-title="India - News",Prime9 News
-#PLAYON-SOURCE:STRONG - Bulutindia|https://stream.ottlive.co.in/prime9news/index.m3u8
 #EXTINF:-1 tvg-id="Prime9News.in" tvg-name="Prime9 News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Prime9 News KB
-#PLAYON-SOURCE:WEAK - PlayON|https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8
 #EXTINF:-1 tvg-id="PrudentMedia.in" tvg-name="Prudent Media" tvg-logo="https://i.imgur.com/DG0x4UD.png" tvg-country="IN" group-title="India - News",Prudent Media
 #PLAYON-SOURCE:STRONG - Bulutindia|https://prudentmcdn.rixcast.com/prudentm.m3u8
 #EXTINF:-1 tvg-id="PTCChakde.in" tvg-name="PTC Chakde" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ptc_chakde.png" tvg-country="IN" group-title="India - India",PTC Chakde
@@ -1980,17 +1839,17 @@
 #PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/punjabihits/index.m3u8
 #PLAYON-SOURCE:STRONG - Bulutindia|https://livingindia.ottlive.co.in/punjabihits/index.m3u8
 #EXTINF:-1 tvg-id="PunjabiHits.in" tvg-name="Punjabi Hits KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Punjabi Hits KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
 #EXTINF:-1 tvg-id="PunjabiMusicHD.in" tvg-name="Punjabi Music HD KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Punjabi Music HD KB
 #PLAYON-SOURCE:STRONG - PlayON|https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="PunjabiShorts.in" tvg-name="Punjabi Shorts" tvg-logo="https://www.thegtcnetwork.com/punjabi-shorts.jpg" tvg-country="IN" group-title="India - Movies",Punjabi Shorts
 #PLAYON-SOURCE:STRONG - Bulutindia|https://punjabishorts.akamaized.net/punjabshort/index.m3u8
+#PLAYON-SOURCE:STRONG - Dearbulut India|https://vglivessai.akamaized.net/ptnr-yupptv/title-Punjabi_Shorts/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/27c3fd7a-b01f-4b00-ac03-557ac77acd47/index.m3u8
 #EXTINF:-1 tvg-id="PunjabiShorts.in" tvg-name="Punjabi Shorts KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Movies",Punjabi Shorts KB
 #PLAYON-SOURCE:STRONG - PlayON|https://gtc.ottlive.co.in/punjabshort/index.m3u8
 #EXTINF:-1 tvg-id="PunjabiTV.in" tvg-name="Punjabi TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Punjabi TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-name="Puthiya Thalaimurai" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/yattyv.png" tvg-country="IN" group-title="India - News",Puthiya Thalaimurai
-#PLAYON-SOURCE:STRONG - DuckKota India|https://cdn.pishow.tv/ott/live/1261/master.m3u8
 #PLAYON-SOURCE:STRONG - Bulutindia|https://streams.tangotv.in/PUTHIYATHALAIMURAI/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="PuthiyaThalaimuraiExpress.in" tvg-name="Puthiya Thalaimurai Express KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Puthiya Thalaimurai Express KB
 #PLAYON-SOURCE:STRONG - PlayON|https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8
@@ -2014,8 +1873,8 @@
 #EXTINF:-1 tvg-id="AndTV.in" tvg-name="RADIO CLUB DJ TV" tvg-logo="https://radioclubdj.pro/studio/logo.png" tvg-country="IN" group-title="India - Music",RADIO CLUB DJ TV
 #PLAYON-SOURCE:STRONG - Bypass 3|https://radioclubdj.pro/stream/tv.m3u8
 #EXTINF:-1 tvg-id="RaftaarMedia.in@SD" tvg-name="Raftaar Media" tvg-logo="https://i.imgur.com/05B5USY.png" tvg-country="IN" group-title="India - General",Raftaar Media
-#PLAYON-SOURCE:STRONG - Dearbulut India|https://6n3yorwpy9ok-hls-live.5centscdn.com/raftaarmedia/243bd1ce0387f18005abfc43b001646a.sdp/playlist.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://mumt04.tangotv.in/m18aqlK4RAFTAARMEDIA/index.m3u8
+#PLAYON-SOURCE:STRONG - Dearbulut India|https://6n3yorwpy9ok-hls-live.5centscdn.com/raftaarmedia/243bd1ce0387f18005abfc43b001646a.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="RaftaarMedia.in" tvg-name="Raftaar Media KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Raftaar Media KB
 #PLAYON-SOURCE:STRONG - PlayON|https://fta.ektv.in/live/306/master.m3u8
 #EXTINF:-1 tvg-id="Ragni.in" tvg-name="Ragni KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Ragni KB
@@ -2052,8 +1911,8 @@
 #EXTINF:-1 tvg-id="RealNewsKerala.in" tvg-name="Real News Kerala KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Real News Kerala KB
 #PLAYON-SOURCE:STRONG - PlayON|https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Rengoni.in@SD" tvg-name="Rengoni" tvg-logo="https://dtil.tmsimg.com/assets/s143722_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - General",Rengoni
-#PLAYON-SOURCE:STRONG - Bulutindia|https://mumt05.tangotv.in/87NeALx2RENGONI/index.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://streams.tangotv.in/RENGONI/ORIGIN/index.m3u8
+#PLAYON-SOURCE:WEAK - Bulutindia|https://mumt05.tangotv.in/87NeALx2RENGONI/index.m3u8
 #EXTINF:-1 tvg-id="Rengoni.in" tvg-name="Rengoni KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Rengoni KB
 #PLAYON-SOURCE:STRONG - PlayON|https://fta.ektv.in/live/709/master.m3u8
 #EXTINF:-1 tvg-id="ReporterTV.in" tvg-name="Reporter TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Reporter TV KB
@@ -2071,16 +1930,16 @@
 #EXTINF:-1 tvg-id="RepublicKannada.in" tvg-name="Republic Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s142883_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",Republic Kannada (720p)
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://streams.tangotv.in/REPUBLICKANNADA/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="RepublicKannada.in" tvg-name="Republic Kannada KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Republic Kannada KB
-#PLAYON-SOURCE:WEAK - PlayON|https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8
 #EXTINF:-1 tvg-id="RepublicTV.in" tvg-name="Republic TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png" tvg-country="IN" group-title="India - India",Republic TV
 #PLAYON-SOURCE:STRONG - Bulutindia|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://fta.ektv.in/live/115/115_0.m3u8
 #EXTINF:-1 tvg-id="RepublicTV.in" tvg-name="Republic TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Republic TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
 #EXTINF:-1 tvg-id="019de785-39ad-7bd5-95f1-d0704eb7f985" tvg-name="Rongeen TV" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Indian Bangla",Rongeen TV
-#PLAYON-SOURCE:STRONG - PlayON|https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://fta.ektv.in/live/202/master.m3u8
-#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/rongeentv/index.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
+#PLAYON-SOURCE:WEAK - Neoxinic|https://stream.ottlive.co.in/rongeentv/index.m3u8
 #EXTINF:-1 tvg-id="RongeenTV.in" tvg-name="Rongeen TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Rongeen TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 #EXTINF:-1 tvg-id="RozanaSpokesman.in" tvg-name="Rozana Spokesman" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png" tvg-country="IN" group-title="India - News",Rozana Spokesman
@@ -2091,7 +1950,7 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
 #EXTINF:-1 tvg-id="RupasiBangla.in" tvg-name="Rupasi Bangla" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Ruposhi%20Bangla.png" tvg-country="IN" group-title="India - Entertainment",Rupasi Bangla
 #PLAYON-SOURCE:STRONG - DuckKota India|https://fta.ektv.in/live/664/master.m3u8
-#PLAYON-SOURCE:WEAK - Bulutindia|https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bulutindia|https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8
 #EXTINF:-1 tvg-id="RupasiBangla.in@SD" tvg-name="Rupasi Bangla (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143733_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - Entertainment",Rupasi Bangla (576p)
 #PLAYON-SOURCE:STRONG - Doubo Bangla|https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ruposhibangla.in" tvg-name="Ruposhi Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ruposhi_bangla.png" tvg-country="IN" group-title="India - Bangla",Ruposhi Bangla
@@ -2105,8 +1964,8 @@
 #EXTINF:-1 tvg-id="SADATV.in@SD" tvg-name="SADA TV" tvg-logo="https://i.ibb.co/cXPzpGp/SADA-CHANNEL-HBN-global-Punjabi-Satellite-TV.png" tvg-country="IN" group-title="India - Entertainment",SADA TV
 #PLAYON-SOURCE:STRONG - Neoxinic|http://cdn12.henico.net:8080/live/sadatv/index.m3u8
 #EXTINF:-1 tvg-id="Sadhna.in" tvg-name="Sadhna" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SADHNA/images/LOGO_HD/image.png" tvg-country="IN" group-title="India - Religious",Sadhna
-#PLAYON-SOURCE:STRONG - Dearbulut India|https://fta.ektv.in/live/340/master.m3u8
 #PLAYON-SOURCE:STRONG - Bulutindia|https://fta.ektv.in/live/620/master.m3u8
+#PLAYON-SOURCE:STRONG - Dearbulut India|https://fta.ektv.in/live/340/master.m3u8
 #EXTINF:-1 tvg-id="Sadhna.in" tvg-name="Sadhna KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Sadhna KB
 #PLAYON-SOURCE:STRONG - PlayON|https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhanalivetv/live.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SadhnaNewsMadhyaPradeshChhattisgarh.in" tvg-name="Sadhna News Madhya Pradesh/Chhattisgarh KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Sadhna News Madhya Pradesh/Chhattisgarh KB
@@ -2123,7 +1982,7 @@
 #PLAYON-SOURCE:STRONG - Bypass 3|https://amg01412-xiaomiasia-sagamusic-xiaomi-h54ye.amagi.tv/playlist/amg01412-xiaomiasia-sagamusic-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-id="SaiTV.in@SD" tvg-name="Sai TV" tvg-logo="https://i.imgur.com/3e0tsrx.png" tvg-country="IN" group-title="India - General",Sai TV
 #PLAYON-SOURCE:STRONG - Neoxinic|https://samitaorigin.tangotv.in/SAITV/SAMITAORIGIN/index.m3u8
-#PLAYON-SOURCE:STRONG - DuckKota India|https://mumbai-edge.smartplaytv.in/SaiTV/index.m3u8
+#PLAYON-SOURCE:MEDIUM - DuckKota India|https://mumbai-edge.smartplaytv.in/SaiTV/index.m3u8
 #EXTINF:-1 tvg-id="SaiTV.in" tvg-name="Sai TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Sai TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/1235/master.m3u8
 #EXTINF:-1 tvg-id="SairamTV.in@SD" tvg-name="Sairam TV" tvg-country="IN" group-title="India - Culture",Sairam TV
@@ -2131,8 +1990,8 @@
 #EXTINF:-1 tvg-id="SairamTV.in" tvg-name="Sairam TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Sairam TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/1611/master.m3u8
 #EXTINF:-1 tvg-id="SakshiTV.in" tvg-name="Sakshi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Sakshi_tv.jpg/960px-Sakshi_tv.jpg" tvg-country="IN" group-title="India - News",Sakshi TV (576p)
-#PLAYON-SOURCE:STRONG - Dearbulut India|https://cdn.pishow.tv/ott/live/1607/master.m3u8
 #PLAYON-SOURCE:STRONG - DuckKota India|https://cdn.pishow.tv/ott/live/409/master.m3u8
+#PLAYON-SOURCE:STRONG - Dearbulut India|https://cdn.pishow.tv/ott/live/1607/master.m3u8
 #EXTINF:-1 tvg-id="SakshiTV.in" tvg-name="Sakshi TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Sakshi TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://stream.ottlive.co.in/sakshitv/index.m3u8
 #EXTINF:-1 tvg-id="SalaamTV.in@SD" tvg-name="Salaam TV" tvg-logo="https://dtil.tmsimg.com/assets/s144466_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",Salaam TV
@@ -2142,19 +2001,18 @@
 #EXTINF:-1 tvg-id="SalvationTV.in" tvg-name="Salvation TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Salvation TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://ktismaservers.in:3902/live/salvationtvlive.m3u8
 #EXTINF:-1 tvg-id="SamacharPlus24x7.in@SD" tvg-name="Samachar Plus 24x7" tvg-logo="https://i.ibb.co/cLXkYvr/IMG-20230610-140232.jpg" tvg-country="IN" group-title="India - News",Samachar Plus 24x7
-#PLAYON-SOURCE:MEDIUM - Neoxinic|https://mumt05.tangotv.in/87NeALx2VERTENTSAMACHARPLUS/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://mumt05.tangotv.in/87NeALx2VERTENTSAMACHARPLUS/index.m3u8
 #EXTINF:-1 tvg-id="SamacharPlus24x7.in" tvg-name="Samachar Plus 24x7 KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Samachar Plus 24x7 KB
 #PLAYON-SOURCE:STRONG - PlayON|https://fta.ektv.in/live/589/master.m3u8
 #EXTINF:-1 tvg-id="SanaPlus.in@SD" tvg-name="Sana Plus" tvg-logo="https://i.imgur.com/N6tKUZv.png" tvg-country="IN" group-title="India - Music",Sana Plus
 #PLAYON-SOURCE:STRONG - DuckKota India|https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
-#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/sanaplus/index.m3u8
+#PLAYON-SOURCE:WEAK - Neoxinic|https://stream.ottlive.co.in/sanaplus/index.m3u8
 #EXTINF:-1 tvg-id="SanaTV.in" tvg-name="Sana TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Sana TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6d9e864-ec16-410a-804d-ccf8f720bfaa/index.m3u8
 #EXTINF:-1 tvg-id="SandeshNews.in@SD" tvg-name="Sandesh News" tvg-logo="https://dtil.tmsimg.com/assets/s143755_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",Sandesh News
 #PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/sandeshnews/index.m3u8
 #EXTINF:-1 tvg-id="sangeetbangla.in" tvg-name="Sangeet Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sangeet_bangla.png" tvg-country="IN" group-title="India - Bangla",Sangeet Bangla
 #PLAYON-SOURCE:STRONG - Rokonip|http://103.175.73.12:8080/live/379/379_0.m3u8
-#PLAYON-SOURCE:STRONG - AynaOTT|https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
 #EXTINF:-1 tvg-id="SangeetBangla.in" tvg-name="Sangeet Bangla KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Sangeet Bangla KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/1143/master.m3u8
 #EXTINF:-1 tvg-id="SangeetBhojpuri.in" tvg-name="Sangeet Bhojpuri" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sangeet_bhojpuri.png" tvg-country="IN" group-title="India - India",Sangeet Bhojpuri
@@ -2169,9 +2027,9 @@
 #EXTINF:-1 tvg-id="SanjhaTV.in" tvg-name="Sanjha TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Sanjha TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://livestream.unlimitedcdn.com/sanjhatv/index.m3u8
 #EXTINF:-1 tvg-id="SankaraTV.in@SD" tvg-name="Sankara TV" tvg-logo="https://i.imgur.com/2z0bDRD.png" tvg-country="IN" group-title="India - Culture",Sankara TV
-#PLAYON-SOURCE:WEAK - Neoxinic|https://mumt05.tangotv.in/87NeALx2SRISANKARA/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://mumt05.tangotv.in/87NeALx2SRISANKARA/index.m3u8
 #EXTINF:-1 tvg-id="SankaraTV.in" tvg-name="Sankara TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Sankara TV KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8
 #EXTINF:-1 tvg-id="SansadTV1.in@SD" tvg-name="Sansad TV 1" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sansad-TV-New-B-transparenti.png" tvg-country="IN" group-title="India - Legislative",Sansad TV 1
 #PLAYON-SOURCE:STRONG - Bulutindia|https://fta.ektv.in/live/718/master.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8
@@ -2236,7 +2094,7 @@
 #EXTINF:-1 tvg-id="ShreeSanatanTV.in" tvg-name="Shree Sanatan TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Shree Sanatan TV KB
 #PLAYON-SOURCE:STRONG - PlayON|http://sanatan.valamtv.in/hls/shree/bhattji.m3u8
 #EXTINF:-1 tvg-id="ShriShyamTV.in@SD" tvg-name="Shri Shyam TV" tvg-logo="https://papaji.freetvindia.com/media/channels/Shri_Shyam.png" tvg-country="IN" group-title="India - Culture",Shri Shyam TV
-#PLAYON-SOURCE:MEDIUM - Neoxinic|https://cloudcdn.in/live/shreeshyamtv/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://cloudcdn.in/live/shreeshyamtv/index.m3u8
 #EXTINF:-1 tvg-id="ShriShyamTV.in" tvg-name="Shri Shyam TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Shri Shyam TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://7xshreeshyam.akamaized.net/shreeshyamtv/index.m3u8
 #EXTINF:-1 tvg-id="ShubhCinemaTV.in" tvg-name="Shubh Cinema TV" tvg-logo="https://i.imgur.com/RQhorAG.png" tvg-country="IN" group-title="India - Movies",Shubh Cinema TV
@@ -2294,7 +2152,8 @@
 #EXTINF:-1 tvg-id="SouthVision.in" tvg-name="South Vision KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",South Vision KB
 #PLAYON-SOURCE:STRONG - PlayON|https://live.skystream.in/live/southvsnklm/index.m3u8
 #EXTINF:-1 tvg-id="Spondon.in@SD" tvg-name="Spondon" tvg-logo="https://www.spondontv.com/wp-content/uploads/2025/10/cropped-SPONDON_Blue-Violet_1-copy-300x100.png" tvg-country="IN" group-title="India - Entertainment",Spondon
-#PLAYON-SOURCE:MEDIUM - Neoxinic|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f13c5ec-ea4e-4a11-aebe-c03654daf4bd/index.m3u8
+#PLAYON-SOURCE:STRONG - Bulutindia|https://stream.ottlive.co.in/spondon/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f13c5ec-ea4e-4a11-aebe-c03654daf4bd/index.m3u8
 #EXTINF:-1 tvg-id="SristiTV.in" tvg-name="Sristi TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Sristi TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://stream.ottlive.co.in/sristitv/index.m3u8
 #EXTINF:-1 tvg-id="SRKLive.in" tvg-name="SRK Live Movies" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/srk_live_movies.png" tvg-country="IN" group-title="India - India",SRK Live Movies
@@ -2343,8 +2202,8 @@
 #EXTINF:-1 tvg-id="STVHaryanaNews.in" tvg-name="STV Haryana News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/STV-HARYANA--logo-Transperent.png" tvg-country="IN" group-title="India - News",STV Haryana News
 #PLAYON-SOURCE:STRONG - Bulutindia|http://103.175.73.12:8080/live/607/607_0.m3u8
 #EXTINF:-1 tvg-id="SubhavaarthaTV.in" tvg-name="Subhavaartha TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Shubhavaarta-TV-transparent.png" tvg-country="IN" group-title="India - Religious",Subhavaartha TV
-#PLAYON-SOURCE:STRONG - Dearbulut India|https://cdn.pishow.tv/ott/live/278/master.m3u8
 #PLAYON-SOURCE:STRONG - Bulutindia|https://fta.ektv.in/live/301/master.m3u8
+#PLAYON-SOURCE:STRONG - Dearbulut India|https://cdn.pishow.tv/ott/live/278/master.m3u8
 #PLAYON-SOURCE:STRONG - DuckKota India|https://mumt05.tangotv.in/87NeALx2SUBHAVAARTHATV/index.m3u8
 #EXTINF:-1 tvg-id="SubhavaarthaTV.in" tvg-name="Subhavaartha TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Culture",Subhavaartha TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://2mk9qae4rwyb-hls-live.wmncdn.net/shubhavartha/live.stream/playlist.m3u8
@@ -2353,11 +2212,11 @@
 #EXTINF:-1 tvg-id="SudarshanNews.in" tvg-name="Sudarshan News" tvg-logo="https://dtil.tmsimg.com/assets/s143870_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",Sudarshan News (1080p)
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://ott.livelegitpro.in/sudarshannews/sudarshannews/index.m3u8
 #EXTINF:-1 tvg-id="SudarshanNews.in" tvg-name="Sudarshan News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Sudarshan News KB
-#PLAYON-SOURCE:STRONG - PlayON|https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="SunGemini.in" tvg-name="Sun Gemini" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_TV_HD.png" tvg-country="IN" group-title="India - General",Sun Gemini
 #PLAYON-SOURCE:STRONG - Bulutindia|http://ptuf.ridsys.in/riptv/live/GEMINI_TV/index.m3u8
 #EXTINF:-1 tvg-id="SuriyaTV.in@SD" tvg-name="Suriya TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/suryatvtamil.png" tvg-country="IN" group-title="India - Entertainment",Suriya TV
-#PLAYON-SOURCE:WEAK - Neoxinic|https://stream.ottlive.co.in/suryatvtamil/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Neoxinic|https://stream.ottlive.co.in/suryatvtamil/index.m3u8
 #EXTINF:-1 tvg-id="SuriyanTV.in" tvg-name="Suriyan TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png" tvg-country="IN" group-title="India - Movies",Suriyan TV
 #PLAYON-SOURCE:STRONG - Bulutindia|https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
 #EXTINF:-1 tvg-id="SuryaSamachar.in" tvg-name="Surya Samachar KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Surya Samachar KB
@@ -2380,8 +2239,8 @@
 #EXTINF:-1 tvg-id="Swantham.in" tvg-name="Swantham KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Swantham KB
 #PLAYON-SOURCE:STRONG - PlayON|http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8
 #EXTINF:-1 tvg-id="SwarajExpressSMBC.in" tvg-name="Swaraj Express SMBC" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/swaraj_express_smbc.png" tvg-country="IN" group-title="India - India",Swaraj Express SMBC
-#PLAYON-SOURCE:STRONG - Bypass 3|https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
 #PLAYON-SOURCE:STRONG - Rokonip|https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8?ads.channel=6435&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=NEWS&ads.channel_name=SwarajExpressSMBC&ads.language=HIN&ads.user=0
+#PLAYON-SOURCE:STRONG - Bypass 3|https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
 #EXTINF:-1 tvg-id="SwarajExpressSMBC.in" tvg-name="Swaraj Express SMBC KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Swaraj Express SMBC KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/477/master.m3u8
 #EXTINF:-1 tvg-id="SwastikStories.in" tvg-name="Swastik Stories KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Swastik Stories KB
@@ -2393,8 +2252,8 @@
 #EXTINF:-1 tvg-id="TaazaTV.in" tvg-name="Taaza TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Taaza TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://live.we2live.in/taazatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TabbarHits.in" tvg-name="Tabbar Hits" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tabbar_hits.png" tvg-country="IN" group-title="India - India",Tabbar Hits
-#PLAYON-SOURCE:STRONG - Bypass 3|https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8
 #PLAYON-SOURCE:STRONG - Neoxinic|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bypass 3|https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8
 #EXTINF:-1 tvg-id="TamilJanam.in" tvg-name="Tamil Janam KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Tamil Janam KB
 #PLAYON-SOURCE:STRONG - PlayON|https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8
 #EXTINF:-1 tvg-id="TamilanTV.in" tvg-name="Tamilan TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Tamilan TV KB
@@ -2407,7 +2266,7 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TehzeebTV.in" tvg-name="Tehzeeb TV" tvg-logo="https://i.imgur.com/PCVOdup.png" tvg-country="IN" group-title="India - Undefined",Tehzeeb TV
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://fta.ektv.in/live/636/master.m3u8
-#PLAYON-SOURCE:WEAK - Bulutindia|https://mumt05.tangotv.in/87NeALx2TEHZEEBTV/index.m3u8
+#PLAYON-SOURCE:STRONG - Bulutindia|https://mumt05.tangotv.in/87NeALx2TEHZEEBTV/index.m3u8
 #EXTINF:-1 tvg-id="TehzeebTV.in" tvg-name="Tehzeeb TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Tehzeeb TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/239/master.m3u8
 #EXTINF:-1 tvg-id="TeluguOne.in@HD" tvg-name="Telugu One" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/TeluguOne/teluguone_logo_resized_400x200.png" tvg-country="IN" group-title="India - Entertainment",Telugu One
@@ -2432,13 +2291,13 @@
 #EXTINF:-1 tvg-id="TheMovieClub.in" tvg-name="The Movie Club KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Movies",The Movie Club KB
 #PLAYON-SOURCE:STRONG - PlayON|https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
 #EXTINF:-1 tvg-id="TheQTV.in" tvg-name="The Q TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_q_tv.png" tvg-country="IN" group-title="India - India",The Q TV
-#PLAYON-SOURCE:STRONG - Rokonip|https://tvsen6.aynaott.com/3PjZZahm/index.m3u8?e=1784102596&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
+#PLAYON-SOURCE:MEDIUM - Rokonip|https://tvsen6.aynaott.com/3PjZZahm/index.m3u8?e=1784102596&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
 #EXTINF:-1 tvg-id="TheUnmute.in@SD" tvg-name="The Unmute" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/unmute.png" tvg-country="IN" group-title="India - News",The Unmute
 #PLAYON-SOURCE:STRONG - Neoxinic|https://unmute.akamaized.net/unmute/index.m3u8
 #EXTINF:-1 tvg-id="TheUnmute.in" tvg-name="The Unmute KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",The Unmute KB
 #PLAYON-SOURCE:STRONG - PlayON|https://stream.ottlive.co.in/unmute/index.m3u8
 #EXTINF:-1 tvg-id="ThendralTV.in" tvg-name="Thendral TV" tvg-logo="https://i.imgur.com/kQK80gB.png" tvg-country="IN" group-title="India - Undefined",Thendral TV
-#PLAYON-SOURCE:STRONG - Bulutindia|https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bulutindia|https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8
 #EXTINF:-1 tvg-id="TimesNowNavbharat.in" tvg-name="Times Now Navbharat" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NAV-BHARAT-HD-Transpatrnt.png" tvg-country="IN" group-title="India - News",Times Now Navbharat
 #PLAYON-SOURCE:STRONG - Bulutindia|https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/TimesNowNavbharat.m3u8
 #EXTINF:-1 tvg-id="TimesNowNavbharat.in" tvg-name="Times Now Navbharat HD KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Times Now Navbharat HD KB
@@ -2475,11 +2334,12 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
 #EXTINF:-1 tvg-id="TV13Gujarati.in" tvg-name="TV13 Gujarati KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",TV13 Gujarati KB
 #PLAYON-SOURCE:STRONG - PlayON|https://live.wrencdn.in/wrencdn/hls/tv13_web/index.m3u8
+#EXTINF:-1 tvg-id="TV27News.in@SD" tvg-name="TV27 News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV27_News.png" tvg-country="IN" group-title="India - News",TV27 News
+#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/tv27/index.m3u8
 #EXTINF:-1 tvg-id="TV30India.in" tvg-name="TV30 India KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",TV30 India KB
 #PLAYON-SOURCE:STRONG - PlayON|https://stream.tv30bharat.com/hls/shree/bhattji.m3u8
 #EXTINF:-1 tvg-id="TV45.in@SD" tvg-name="TV45" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV45.png" tvg-country="IN" group-title="India - News",TV45
-#PLAYON-SOURCE:STRONG - Dearbulut India|https://server.livelegitpro.in/bnews24/bnews24/video.m3u8
-#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/tv45/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Dearbulut India|https://server.livelegitpro.in/bnews24/bnews24/video.m3u8
 #EXTINF:-1 tvg-id="TV5Kannada.in" tvg-name="TV5 Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s144024_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="India - News",TV5 Kannada (576p)
 #PLAYON-SOURCE:STRONG - Dearbulut India|https://cdn.pishow.tv/ott/live/1526/master.m3u8
 #EXTINF:-1 tvg-id="TV5News.in" tvg-name="TV5 News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/TV5%20News.png" tvg-country="IN" group-title="India - News",TV5 News
@@ -2488,7 +2348,6 @@
 #PLAYON-SOURCE:STRONG - PlayON|https://cdn.pishow.tv/ott/live/387/master.m3u8
 #EXTINF:-1 tvg-id="TV7Bharat.in" tvg-name="TV7 Bharat" tvg-logo="https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg" tvg-country="IN" group-title="India - News",TV7 Bharat
 #PLAYON-SOURCE:STRONG - DuckKota India|https://stream.ottlive.co.in/tv7bharat/index.m3u8
-#PLAYON-SOURCE:STRONG - Bulutindia|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8
 #EXTINF:-1 tvg-id="TV7National.in" tvg-name="TV7 National" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tv7_national.jpg" tvg-country="IN" group-title="India - India",TV7 National
 #PLAYON-SOURCE:STRONG - Neoxinic|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/05ceedc9-7ebd-4417-ba99-654f805a6b9a/index.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://stream.ottlive.co.in/tv7national/index.m3u8
@@ -2512,7 +2371,7 @@
 #EXTINF:-1 tvg-id="TVNNews.in" tvg-name="TVN News" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-800x450-FFFFFF.jpg" tvg-country="IN" group-title="India - News",TVN News
 #PLAYON-SOURCE:STRONG - Bulutindia|https://cdn.pishow.tv/ott/live/10010/master.m3u8
 #EXTINF:-1 tvg-id="TheVoiceTV.in" tvg-name="TVT The Voice TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tvt_the_voice_tv.png" tvg-country="IN" group-title="India - India",TVT The Voice TV
-#PLAYON-SOURCE:STRONG - Bypass 3|https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bypass 3|https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
 #EXTINF:-1 tvg-id="UltimateTV.in" tvg-name="Ultimate TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Ultimate TV KB
 #PLAYON-SOURCE:STRONG - PlayON|https://stream.ottlive.co.in/utvtamil/index.m3u8
 #EXTINF:-1 tvg-id="UniqueTV.in@SD" tvg-name="Unique TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png" tvg-country="IN" group-title="India - Entertainment",Unique TV
@@ -2540,7 +2399,7 @@
 #EXTINF:-1 tvg-id="ValamTVDayro.in@SD" tvg-name="Valam TV Dayro" tvg-logo="https://papaji.freetvindia.com/media/channels/Valam_Dayro.png" tvg-country="IN" group-title="India - Culture",Valam TV Dayro
 #PLAYON-SOURCE:STRONG - Neoxinic|https://samitaorigin.tangotv.in/VALAMDAIRO/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="VandeBharatNews.in@SD" tvg-name="Vande Bharat News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Bharat.png" tvg-country="IN" group-title="India - News",Vande Bharat News
-#PLAYON-SOURCE:WEAK - Neoxinic|https://stream.ottlive.co.in/vandebharatnews/index.m3u8
+#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/vandebharatnews/index.m3u8
 #EXTINF:-1 tvg-id="VanithaTV.in" tvg-name="Vanitha TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/VANITHA-Logo--without-BG_2000_X_1125.png" tvg-country="IN" group-title="India - Entertainment",Vanitha TV
 #PLAYON-SOURCE:STRONG - Bulutindia|https://cdn.pishow.tv/ott/live/393/master.m3u8
 #EXTINF:-1 tvg-id="VanithaTV.in" tvg-name="Vanitha TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Vanitha TV KB
@@ -2552,7 +2411,7 @@
 #EXTINF:-1 tvg-id="VBCNews.in" tvg-name="VBC News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",VBC News KB
 #PLAYON-SOURCE:STRONG - PlayON|https://live.skystream.in/live/vbcthdpza/index.m3u8
 #EXTINF:-1 tvg-id="Vedic.in" tvg-name="Vedic" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Vedic.png" tvg-country="IN" group-title="India - Religious",Vedic
-#PLAYON-SOURCE:STRONG - Bulutindia|https://mumt05.tangotv.in/87NeALx2VEDIC/index.m3u8
+#PLAYON-SOURCE:MEDIUM - Bulutindia|https://mumt05.tangotv.in/87NeALx2VEDIC/index.m3u8
 #EXTINF:-1 tvg-id="Vedic.in" tvg-name="Vedic KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Vedic KB
 #PLAYON-SOURCE:STRONG - PlayON|https://d2lk5u59tns74c.cloudfront.net/out/v1/5812b1a12b62482f83c38f9c8d34cb5a/index.m3u8
 #EXTINF:-1 tvg-id="VelichamTV.in@SD" tvg-name="Velicham TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Velicham_Tv.png" tvg-country="IN" group-title="India - News",Velicham TV
@@ -2568,7 +2427,7 @@
 #EXTINF:-1 tvg-id="VijayTakkar.in" tvg-name="Vijay Takkar APAC KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",Vijay Takkar APAC KB
 #PLAYON-SOURCE:STRONG - PlayON|https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
 #EXTINF:-1 tvg-id="VillageTV.in" tvg-name="Village TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",Village TV KB
-#PLAYON-SOURCE:STRONG - PlayON|https://live.villagetv.net/villagetv/hd/index.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|https://live.villagetv.net/villagetv/hd/index.m3u8
 #EXTINF:-1 tvg-id="AndTV.in" tvg-name="Vintage Radio Tv" tvg-logo="https://i.imgur.com/n3LtBNT.jpg" tvg-country="IN" group-title="India - Music",Vintage Radio Tv
 #PLAYON-SOURCE:STRONG - Bypass 3|https://5f22d76e220e1.streamlock.net/vintageradiotv/vintageradiotv/playlist.m3u8
 #EXTINF:-1 tvg-id="Vision.in" tvg-name="Vision" tvg-logo="https://i.imgur.com/YozqNL3.jpg" tvg-country="IN" group-title="India - General",Vision
@@ -2603,10 +2462,10 @@
 #EXTINF:-1 tvg-id="WION.in" tvg-name="WION KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",WION KB
 #PLAYON-SOURCE:STRONG - PlayON|http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
 #EXTINF:-1 tvg-id="WorldPunjabiTV.in@SD" tvg-name="World Punjabi TV" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png" tvg-country="IN" group-title="India - News",World Punjabi TV
-#PLAYON-SOURCE:STRONG - Neoxinic|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1cd73d38-bbd2-4d81-9ba7-58293f2e65a8/index.m3u8
-#PLAYON-SOURCE:STRONG - Bulutindia|https://stream.ottlive.co.in/worldpunjabitv/index.m3u8
+#PLAYON-SOURCE:WEAK - Bulutindia|https://stream.ottlive.co.in/worldpunjabitv/index.m3u8
+#PLAYON-SOURCE:WEAK - Neoxinic|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1cd73d38-bbd2-4d81-9ba7-58293f2e65a8/index.m3u8
 #EXTINF:-1 tvg-id="WorldPunjabiTV.in" tvg-name="World Punjabi TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",World Punjabi TV KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8
 #EXTINF:-1 tvg-id="YRFMusic.in@Nepal" tvg-name="YRF Music (Nepal)" tvg-logo="https://i.imgur.com/pKj3F4M.png" tvg-country="IN" group-title="India - Music",YRF Music (Nepal)
 #PLAYON-SOURCE:STRONG - Neoxinic|https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
 #EXTINF:-1 tvg-id="YRFMusic.in" tvg-name="YRF Music HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/yrf_music_hd.png" tvg-country="IN" group-title="India - India",YRF Music HD
@@ -2616,13 +2475,13 @@
 #EXTINF:-1 tvg-id="YuppTVVeda.in" tvg-name="YuppTV Veda KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",YuppTV Veda KB
 #PLAYON-SOURCE:STRONG - PlayON|https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="ZBBhakti.in" tvg-name="ZB Bhakti KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - IPTV",ZB Bhakti KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://server.zillarbarta.com/zbbhakti/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://server.zillarbarta.com/zbbhakti/index.m3u8
 #EXTINF:-1 tvg-id="ZBCartoon.in" tvg-name="ZB Cartoon KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Kids",ZB Cartoon KB
 #PLAYON-SOURCE:MEDIUM - PlayON|https://server.zillarbarta.com/zbcatun/video.m3u8
 #EXTINF:-1 tvg-id="ZBCinema.in" tvg-name="ZB Cinema KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Classic",ZB Cinema KB
 #PLAYON-SOURCE:STRONG - PlayON|https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 #EXTINF:-1 tvg-id="ZBMusic.in" tvg-name="ZB Music KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Music",ZB Music KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://server.zillarbarta.com/zbmusic/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:-1 tvg-id="Zee24Ghanta.in" tvg-name="Zee 24 Ghanta" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_24_ghanta.png" tvg-country="IN" group-title="India - Bangla News",Zee 24 Ghanta
 #PLAYON-SOURCE:STRONG - Neoxinic|https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-zee24ghantaa-xiaomi/playlist.m3u8
@@ -2678,11 +2537,9 @@
 #EXTINF:-1 tvg-id="ZeeUttarPradeshUttarakhand.in" tvg-name="Zee Uttar Pradesh/Uttarakhand KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",Zee Uttar Pradesh/Uttarakhand KB
 #PLAYON-SOURCE:STRONG - PlayON|https://duw35ict5q7th.cloudfront.net/index_3.m3u8
 #EXTINF:-1 tvg-id="ZillarBartaNews.in" tvg-name="ZillarBarta News KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - News",ZillarBarta News KB
-#PLAYON-SOURCE:MEDIUM - PlayON|https://server.zillarbarta.com/zillarbarta/index.m3u8
-#EXTINF:-1 tvg-id="Zingabad.in@SD" tvg-name="Zingabad" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/zingabad.png" tvg-country="IN" group-title="India - Entertainment",Zingabad
-#PLAYON-SOURCE:STRONG - Neoxinic|https://stream.ottlive.co.in/zingabad/index.m3u8
+#PLAYON-SOURCE:STRONG - PlayON|https://server.zillarbarta.com/zillarbarta/index.m3u8
 #EXTINF:-1 tvg-id="ZodiakTV.in" tvg-name="Zodiak TV KB" tvg-logo="https://raw.githubusercontent.com/Avijeet72/my-playlist/main/PlayON-exact.jpg" tvg-country="IN" group-title="India - Entertainment",Zodiak TV KB
-#PLAYON-SOURCE:STRONG - PlayON|https://ranacable.duckdns.org/ZodiakTv/index.m3u8
+#PLAYON-SOURCE:MEDIUM - PlayON|https://ranacable.duckdns.org/ZodiakTv/index.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" tvg-name="Zoom" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zoom.png" tvg-country="IN" group-title="India - India",Zoom
 #PLAYON-SOURCE:STRONG - Bulutindia|https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 #PLAYON-SOURCE:STRONG - Bypass 3|http://138.121.15.230:9002/ZOOM/index.m3u8

@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-25T22:52:30.368757+00:00",
-  "unclassified_entry_count": 4143,
-  "unique_normalized_names": 1915,
-  "review_candidates_with_country_clues": 441,
+  "generated_at_utc": "2026-12-26T03:01:28.361352+00:00",
+  "unclassified_entry_count": 4134,
+  "unique_normalized_names": 1910,
+  "review_candidates_with_country_clues": 437,
   "country_assignment_policy": "Review hints only. No country is assigned from group-title or hostname clues.",
   "review_candidates": [
     {
@@ -1556,30 +1556,6 @@
       ]
     },
     {
-      "name": "BRK News (720p)",
-      "entry_count": 3,
-      "groups": {
-        "News": 3
-      },
-      "servers": [
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "BRKNews.in@SD"
-      ],
-      "languages": [
-        "Telugu"
-      ],
-      "hosts": [
-        "mumbai-edge.smartplaytv.in",
-        "mumt03.tangotv.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
       "name": "BSTV (India) (720p)",
       "entry_count": 3,
       "groups": {
@@ -1771,32 +1747,6 @@
       ],
       "hosts": [
         "mumbai-edge.smartplaytv.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "DD National HD (1080p)",
-      "entry_count": 3,
-      "groups": {
-        "Entertainment": 3
-      },
-      "servers": [
-        "Doubo India",
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "DDNational.in@HD"
-      ],
-      "languages": [
-        "Hindi"
-      ],
-      "hosts": [
-        "cdn.pishow.tv",
-        "d3qs3d2rkhfqrt.cloudfront.net",
-        "fta.ektv.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -5261,6 +5211,30 @@
       ]
     },
     {
+      "name": "BRK News (720p)",
+      "entry_count": 2,
+      "groups": {
+        "News": 2
+      },
+      "servers": [
+        "Temporary current playlist",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "BRKNews.in@SD"
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "hosts": [
+        "mumbai-edge.smartplaytv.in",
+        "mumt03.tangotv.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
       "name": "BSTV",
       "entry_count": 2,
       "groups": {
@@ -5622,6 +5596,28 @@
       ],
       "hosts": [
         "d2lk5u59tns74c.cloudfront.net",
+        "fta.ektv.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "DD National HD (1080p)",
+      "entry_count": 2,
+      "groups": {
+        "Entertainment": 2
+      },
+      "servers": [
+        "Doubo India",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "DDNational.in@HD"
+      ],
+      "languages": [],
+      "hosts": [
+        "d3qs3d2rkhfqrt.cloudfront.net",
         "fta.ektv.in"
       ],
       "review_hints": [
@@ -7344,30 +7340,6 @@
       ]
     },
     {
-      "name": "Sristi TV (1080p)",
-      "entry_count": 2,
-      "groups": {
-        "Undefined": 1,
-        "General": 1
-      },
-      "servers": [
-        "Doubo India",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "SristiTV.in@SD"
-      ],
-      "languages": [
-        "Bengali"
-      ],
-      "hosts": [
-        "stream.ottlive.co.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
       "name": "Suvarna News (576p)",
       "entry_count": 2,
       "groups": {
@@ -7808,28 +7780,6 @@
       ],
       "hosts": [
         "mumt03.tangotv.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "Ananda Barta (720p)",
-      "entry_count": 1,
-      "groups": {
-        "News": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "AnandaBarta.in@SD"
-      ],
-      "languages": [
-        "Bengali"
-      ],
-      "hosts": [
-        "account19.livebox.co.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -8750,28 +8700,6 @@
       ]
     },
     {
-      "name": "Media Today News HD (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "Entertainment": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "MediaTodayNewsHD.in@SD"
-      ],
-      "languages": [
-        "English"
-      ],
-      "hosts": [
-        "live.skystream.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
       "name": "MH One (360p)",
       "entry_count": 1,
       "groups": {
@@ -9196,46 +9124,6 @@
       ],
       "hosts": [
         "mumt07.tangotv.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "Oli TV (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "Entertainment": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "OliTV.in@SD"
-      ],
-      "languages": [
-        "Tamil"
-      ],
-      "hosts": [
-        "live.olidigital.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "Oli TV (India) (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "India": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [],
-      "languages": [],
-      "hosts": [
-        "hlslive.olidigital.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -9734,6 +9622,26 @@
       "languages": [],
       "hosts": [
         "samitaorigin.tangotv.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "Sristi TV (1080p)",
+      "entry_count": 1,
+      "groups": {
+        "Undefined": 1
+      },
+      "servers": [
+        "Doubo India"
+      ],
+      "tvg_ids": [
+        "SristiTV.in@SD"
+      ],
+      "languages": [],
+      "hosts": [
+        "stream.ottlive.co.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -15927,30 +15835,6 @@
       "review_hints": []
     },
     {
-      "name": "BRK News (720p)",
-      "entry_count": 3,
-      "groups": {
-        "News": 3
-      },
-      "servers": [
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "BRKNews.in@SD"
-      ],
-      "languages": [
-        "Telugu"
-      ],
-      "hosts": [
-        "mumbai-edge.smartplaytv.in",
-        "mumt03.tangotv.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
       "name": "BSTV (India) (720p)",
       "entry_count": 3,
       "groups": {
@@ -16632,32 +16516,6 @@
         "d2lk5u59tns74c.cloudfront.net"
       ],
       "review_hints": []
-    },
-    {
-      "name": "DD National HD (1080p)",
-      "entry_count": 3,
-      "groups": {
-        "Entertainment": 3
-      },
-      "servers": [
-        "Doubo India",
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "DDNational.in@HD"
-      ],
-      "languages": [
-        "Hindi"
-      ],
-      "hosts": [
-        "cdn.pishow.tv",
-        "d3qs3d2rkhfqrt.cloudfront.net",
-        "fta.ektv.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
     },
     {
       "name": "DD Punjabi (504p)",
@@ -18057,28 +17915,6 @@
       "languages": [],
       "hosts": [
         "tvsen3.aynaott.com"
-      ],
-      "review_hints": []
-    },
-    {
-      "name": "Hi Dost! (720p)",
-      "entry_count": 3,
-      "groups": {
-        "Entertainment": 3
-      },
-      "servers": [
-        "Doubo India",
-        "Temporary current playlist",
-        "TV Chit"
-      ],
-      "tvg_ids": [
-        "HiDost.in@SD"
-      ],
-      "languages": [
-        "English"
-      ],
-      "hosts": [
-        "cdn.pishow.tv"
       ],
       "review_hints": []
     },
@@ -26021,6 +25857,30 @@
       "review_hints": []
     },
     {
+      "name": "BRK News (720p)",
+      "entry_count": 2,
+      "groups": {
+        "News": 2
+      },
+      "servers": [
+        "Temporary current playlist",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "BRKNews.in@SD"
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "hosts": [
+        "mumbai-edge.smartplaytv.in",
+        "mumt03.tangotv.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
       "name": "BSTV",
       "entry_count": 2,
       "groups": {
@@ -27716,6 +27576,28 @@
       ],
       "hosts": [
         "d2lk5u59tns74c.cloudfront.net",
+        "fta.ektv.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
+    },
+    {
+      "name": "DD National HD (1080p)",
+      "entry_count": 2,
+      "groups": {
+        "Entertainment": 2
+      },
+      "servers": [
+        "Doubo India",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "DDNational.in@HD"
+      ],
+      "languages": [],
+      "hosts": [
+        "d3qs3d2rkhfqrt.cloudfront.net",
         "fta.ektv.in"
       ],
       "review_hints": [
@@ -29653,6 +29535,25 @@
       "languages": [],
       "hosts": [
         "streams2.sofast.tv"
+      ],
+      "review_hints": []
+    },
+    {
+      "name": "Hi Dost! (720p)",
+      "entry_count": 2,
+      "groups": {
+        "Entertainment": 2
+      },
+      "servers": [
+        "Doubo India",
+        "TV Chit"
+      ],
+      "tvg_ids": [
+        "HiDost.in@SD"
+      ],
+      "languages": [],
+      "hosts": [
+        "cdn.pishow.tv"
       ],
       "review_hints": []
     },
@@ -36464,30 +36365,6 @@
       "review_hints": []
     },
     {
-      "name": "Sristi TV (1080p)",
-      "entry_count": 2,
-      "groups": {
-        "Undefined": 1,
-        "General": 1
-      },
-      "servers": [
-        "Doubo India",
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "SristiTV.in@SD"
-      ],
-      "languages": [
-        "Bengali"
-      ],
-      "hosts": [
-        "stream.ottlive.co.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
       "name": "Star Action",
       "entry_count": 2,
       "groups": {
@@ -39793,28 +39670,6 @@
       ],
       "hosts": [
         "mumt03.tangotv.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "Ananda Barta (720p)",
-      "entry_count": 1,
-      "groups": {
-        "News": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "AnandaBarta.in@SD"
-      ],
-      "languages": [
-        "Bengali"
-      ],
-      "hosts": [
-        "account19.livebox.co.in"
       ],
       "review_hints": [
         "stream hostname uses .in domain"
@@ -43649,26 +43504,6 @@
       "review_hints": []
     },
     {
-      "name": "KBP Times (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "News": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "KBPTimes.in@SD"
-      ],
-      "languages": [
-        "Hindi"
-      ],
-      "hosts": [
-        "kbpnews.cloud"
-      ],
-      "review_hints": []
-    },
-    {
       "name": "KCL TV (720p)",
       "entry_count": 1,
       "groups": {
@@ -44279,28 +44114,6 @@
         "d18fcxaqfnwjhj.cloudfront.net"
       ],
       "review_hints": []
-    },
-    {
-      "name": "Media Today News HD (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "Entertainment": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "MediaTodayNewsHD.in@SD"
-      ],
-      "languages": [
-        "English"
-      ],
-      "hosts": [
-        "live.skystream.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
     },
     {
       "name": "Media Vision Live TV (576p)",
@@ -45669,46 +45482,6 @@
         "app.ncare.live"
       ],
       "review_hints": []
-    },
-    {
-      "name": "Oli TV (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "Entertainment": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [
-        "OliTV.in@SD"
-      ],
-      "languages": [
-        "Tamil"
-      ],
-      "hosts": [
-        "live.olidigital.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
-    },
-    {
-      "name": "Oli TV (India) (1080p)",
-      "entry_count": 1,
-      "groups": {
-        "India": 1
-      },
-      "servers": [
-        "Temporary current playlist"
-      ],
-      "tvg_ids": [],
-      "languages": [],
-      "hosts": [
-        "hlslive.olidigital.in"
-      ],
-      "review_hints": [
-        "stream hostname uses .in domain"
-      ]
     },
     {
       "name": "Only Bharat (576p)",
@@ -47361,6 +47134,26 @@
         "amg00585-amg00585c12-sportstribal-emea-5521.playouts.now.amagi.tv"
       ],
       "review_hints": []
+    },
+    {
+      "name": "Sristi TV (1080p)",
+      "entry_count": 1,
+      "groups": {
+        "Undefined": 1
+      },
+      "servers": [
+        "Doubo India"
+      ],
+      "tvg_ids": [
+        "SristiTV.in@SD"
+      ],
+      "languages": [],
+      "hosts": [
+        "stream.ottlive.co.in"
+      ],
+      "review_hints": [
+        "stream hostname uses .in domain"
+      ]
     },
     {
       "name": "SRK TV (1080p)",

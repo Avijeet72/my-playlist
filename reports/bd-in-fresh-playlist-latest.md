@@ -1,14 +1,14 @@
 # Bangladesh + India Fresh Multi-Source Playlist
 
-- Generated UTC: 2026-12-25T22:52:30.101800+00:00
-- Raw entries scanned: 8163
-- Entries identified as Bangladesh/India: 4020
-- Entries without explicit country metadata: 4143
-- Unique country URLs found/tested: 1492/1492
+- Generated UTC: 2026-12-26T03:01:28.075837+00:00
+- Raw entries scanned: 7914
+- Entries identified as Bangladesh/India: 3780
+- Entries without explicit country metadata: 4134
+- Unique country URLs found/tested: 1409/1409
 - URLs over test cap: 0
-- Grouped channels with at least one passing source: 1221
-- Channels with multiple sources: 194
-- Strong / Medium / Weak source URLs: 1384 / 60 / 21
+- Grouped channels with at least one passing source: 1162
+- Channels with multiple sources: 175
+- Strong / Medium / Weak source URLs: 1296 / 65 / 20
 
 ## Source playlists
 - PlayON (Active-PlayON.m3u): LOADED; entries: 686
@@ -60,8 +60,8 @@
 - gnaidu India Active (gnaidu-India-active.m3u): MISSING; entries: 0
 - Zaman IPTV Active (Zaman-Active.m3u): MISSING; entries: 0
 - iptv-org Global (iptv-org-Global-active.m3u): MISSING; entries: 0
-- Temporary current playlist (temporay.m3u): LOADED; entries: 1176
-- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 245
+- Temporary current playlist (temporay.m3u): LOADED; entries: 1166
+- Bangladesh/India discovery candidates (alternative-sources-latest.json): LOADED; entries: 6
 
 ## Tier policy
 - STRONG: 3 of 3 HTTP/HLS probes passed.
