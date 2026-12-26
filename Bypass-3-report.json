@@ -1,18 +1,14 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-26T08:20:23.789975+00:00",
+  "checked_at_utc": "2026-12-26T14:19:46.553465+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 725,
-  "unavailable": 76,
+  "active": 741,
+  "unavailable": 60,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "Ananda TV HD",
-      "reason": "http_500"
-    },
     {
       "channel": "Balurghat TV",
       "reason": "http_404"
@@ -28,10 +24,6 @@
     {
       "channel": "Jalsha Movies HD",
       "reason": "http_403"
-    },
-    {
-      "channel": "Khushboo Bangla",
-      "reason": "http_404"
     },
     {
       "channel": "Matribhumi TV",
@@ -50,12 +42,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "BBC News",
-      "reason": "URLError"
-    },
-    {
-      "channel": "DD Bharati",
-      "reason": "URLError"
+      "channel": "ticker News",
+      "reason": "http_404"
     },
     {
       "channel": "Star Gold Select HD",
@@ -66,35 +54,15 @@
       "reason": "http_403"
     },
     {
-      "channel": "The Movie Club",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Mastiii",
-      "reason": "URLError"
-    },
-    {
       "channel": "9X Jhakaas",
       "reason": "http_400"
     },
     {
-      "channel": "DS9 Music",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Sana Plus",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Bharat AtoZ",
+      "channel": "Tunes 6",
       "reason": "http_404"
     },
     {
-      "channel": "Network10",
-      "reason": "URLError"
-    },
-    {
-      "channel": "TNP News",
+      "channel": "Bharat AtoZ",
       "reason": "http_404"
     },
     {
@@ -103,14 +71,6 @@
     },
     {
       "channel": "Star Movies Select",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
       "reason": "http_403"
     },
     {
@@ -130,22 +90,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "BBC Earth",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Love Nature HD",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Discovery World Brazil",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Wild Earth",
-      "reason": "URLError"
-    },
-    {
       "channel": "Amazing Discoveries TV",
       "reason": "http_404"
     },
@@ -156,10 +100,6 @@
     {
       "channel": "Trace UK",
       "reason": "http_403"
-    },
-    {
-      "channel": "Play TV",
-      "reason": "http_404"
     },
     {
       "channel": "SCTV11",
@@ -304,10 +244,6 @@
     {
       "channel": "DBM TV",
       "reason": "http_302"
-    },
-    {
-      "channel": "Kawanua TV",
-      "reason": "http_404"
     },
     {
       "channel": "MediBizTV",
