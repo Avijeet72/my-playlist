@@ -2,6 +2,11 @@ name: PlayON All-Source Speed Tier Analyzer
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/all_source_speed_analyzer.py'
+      - '.github/workflows/all-source-speed-tier-analyzer.yml'
   schedule:
     - cron: "50 * * * *"
   workflow_run:
