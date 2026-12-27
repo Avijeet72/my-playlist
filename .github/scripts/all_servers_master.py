@@ -52,8 +52,10 @@ def canonical_channel_name(value):
 
     # Repeatedly remove quality/broadcast labels. Provider names can contain
     # combinations such as "Channel I HD Live" or "Ekattor TV HD".
+    # Strip quality/broadcast labels only. Never strip a generic trailing
+    # "tv": it can be part of a legitimate channel name (e.g. Discovery TV).
     suffixes=("ultrahd", "fullhd", "1080p", "720p", "fhd", "uhd", "4k",
-              "hd", "sd", "live", "tv")
+              "hd", "sd", "live")
     protected={"rtv": "rtv"}
     if identity in protected:
         return protected[identity]
@@ -68,7 +70,7 @@ def canonical_channel_name(value):
 
     aliases = {
         "ekattor": "ekattortv", "ekattortv": "ekattortv",
-        "channeli": "channeli", "maasranga": "maasranga",
+        "channeli": "channeli", "maasranga": "maasranga", "maasrangatv": "maasranga",
         "rtv": "rtv", "global": "globaltv", "globaltv": "globaltv",
         "nexustv": "nexustv", "nexus": "nexustv",
         "mohonatv": "mohonatv", "mohona": "mohonatv",
