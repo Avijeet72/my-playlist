@@ -1,0 +1,52 @@
+name: Repository Playlist Auto-Discovery Tests
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/scripts/repository_playlist_discovery.py"
+      - ".github/scripts/update_playlist.py"
+      - ".github/scripts/all_source_speed_analyzer.py"
+      - ".github/scripts/all_servers_master.py"
+      - ".github/workflows/playon-auto-update.yml"
+      - "playon-sources.json"
+
+permissions:
+  contents: read
+
+jobs:
+  discovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile changed Python scripts
+        run: |
+          python -m py_compile .github/scripts/repository_playlist_discovery.py
+          python -m py_compile .github/scripts/update_playlist.py
+          python -m py_compile .github/scripts/all_source_speed_analyzer.py
+          python -m py_compile .github/scripts/all_servers_master.py
+      - name: Discover playlists recursively across configured repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONUNBUFFERED: "1"
+        run: python3 -u .github/scripts/repository_playlist_discovery.py
+      - name: Verify EITV repository-wide coverage
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("discovered-playlist-feeds.json").read_text())
+          repo = next(x for x in data["repositories"] if x["repository"].lower() == "eishakilei-bd08/eitv")
+          paths = set(repo.get("files", []))
+          assert "mix.m3u" in paths, "EITV mix.m3u was not discovered"
+          assert "yupp.m3u" in paths, "EITV yupp.m3u was not discovered"
+          assert repo["playlist_count"] >= 22, f"Expected all additional EITV playlists, got {repo['playlist_count']}"
+          print(f"EITV auto-discovery passed: {repo['playlist_count']} additional playlist files.")
+          print(f"All repositories: {data['repository_count']}; discovered files: {data['discovered_playlist_count']}")
+          PY
