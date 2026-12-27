@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-27T15:35:55.962954+00:00
+- Generated UTC: 2026-12-27T15:55:08.897515+00:00
 - Configured sources: 49
-- Source entries: 34663
+- Source entries: 34746
 - Bangladesh/India discovery candidates loaded: 18
-- Unique URLs found: 17438
+- Unique URLs found: 17454
 - URLs tested: 6000
-- URLs over test cap: 11438
-- Passed initial HTTP/HLS probe: 5208
-- Failed: 419
-- Uncertain: 373
+- URLs over test cap: 11454
+- Passed initial HTTP/HLS probe: 5254
+- Failed: 371
+- Uncertain: 375
 - Skipped private/local: 0
-- Grouped channels: 3562
-- Channels with multiple sources: 693
-- Sources retained in grouped output: 5208
+- Grouped channels: 3598
+- Channels with multiple sources: 706
+- Sources retained in grouped output: 5254
 
 ## Per-server scan
 - **TV Chit** (Tvchit-active.m3u): LOADED; entries: 581
@@ -65,7 +65,7 @@
 - **Zaman IPTV Active** (Zaman-Active.m3u): LOAD_FAILED; entries: 0
 - **iptv-org Global** (iptv-org-Global-active.m3u): LOAD_FAILED; entries: 0
 - **Temporary current playlist** (temporay.m3u): LOADED; entries: 1154
-- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 6149
+- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 6232
 - **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 18
 
 ## Output files
