@@ -1,15 +1,15 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-27T20:34:51.013376+00:00
+- Generated UTC: 2026-12-27T20:44:12.912222+00:00
 - Configured playlists: 50
 - Playlist entries: 9434
 - Unique URLs found: 5742
 - URLs tested: 2500
-- Fully passed (3/3): 1406
-- Partially passed: 90
-- Failed: 1004
+- Fully passed (3/3): 1400
+- Partially passed: 82
+- Failed: 1018
 - Channels found: 1668
-- Channels with multiple testable sources: 180
+- Channels with multiple testable sources: 177
 
 ## Source loading
 - **PlayON** (Active-PlayON.m3u): LOADED; entries 215
@@ -64,36 +64,36 @@
 - **Temporary current playlist** (temporay.m3u): LOADED; entries 49
 
 ## Fastest measured sources (first 30)
-- **Movies Now HD** — EITV: 100.0% success; median 12.8 ms; rank 1 for this channel.
-- **Premier Sports 1** — NAFI-TV: 100.0% success; median 12.8 ms; rank 1 for this channel.
-- **MNX HD** — EITV: 100.0% success; median 14.4 ms; rank 1 for this channel.
-- **MN+ HD** — EITV: 100.0% success; median 15.3 ms; rank 1 for this channel.
-- **MN+ HD** — EITV: 100.0% success; median 18.9 ms; rank 2 for this channel.
-- **Premier Sports 2** — NAFI-TV: 100.0% success; median 21.1 ms; rank 1 for this channel.
-- **Movies Now HD** — EITV: 100.0% success; median 21.2 ms; rank 2 for this channel.
-- **DD Bangla** — PlayON: 100.0% success; median 28.2 ms; rank 1 for this channel.
-- **CNA** — Aladin Television BD: 100.0% success; median 28.5 ms; rank 1 for this channel.
-- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 28.8 ms; rank 1 for this channel.
-- **Ayush TV (576p)** — Doubo India: 100.0% success; median 29.3 ms; rank 1 for this channel.
-- **MN+ HD** — EITV: 100.0% success; median 29.4 ms; rank 3 for this channel.
-- **Zee 24 Ghanta** — Doubo Bangla: 100.0% success; median 29.4 ms; rank 1 for this channel.
-- **FIFA+** — EITV: 100.0% success; median 29.6 ms; rank 1 for this channel.
-- **TSN AQ 2** — NAFI-TV: 100.0% success; median 29.8 ms; rank 1 for this channel.
-- **Colors Cineplex HD** — EITV: 100.0% success; median 30.4 ms; rank 1 for this channel.
-- **Asianet HD KB** — PlayON: 100.0% success; median 30.6 ms; rank 1 for this channel.
-- **CNA International** — Bypass 3: 100.0% success; median 32.1 ms; rank 1 for this channel.
-- **PPA Tour: Cary-Quarterfinals #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=2be100252a42be3a17d29c93e28eaacc:07c5e72df3602e9652dd06d839776e72** — NAFI-TV: 100.0% success; median 32.3 ms; rank 1 for this channel.
-- **Zoom** — Aladin Television BD: 100.0% success; median 32.3 ms; rank 1 for this channel.
-- **Movies Now HD** — EITV: 100.0% success; median 32.6 ms; rank 3 for this channel.
-- **Disney Channel Latin America (1080p)** — FreeHunter: 100.0% success; median 32.7 ms; rank 1 for this channel.
-- **ONE Friday Fights 169 #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d** — NAFI-TV: 100.0% success; median 32.8 ms; rank 1 for this channel.
-- **Channel 16** — Bypass 3: 100.0% success; median 33.2 ms; rank 1 for this channel.
-- **MN+ HD** — EITV: 100.0% success; median 33.3 ms; rank 4 for this channel.
-- **DD Tripura** — Bypass 3: 100.0% success; median 33.8 ms; rank 1 for this channel.
-- **Star Jalsha HD** — Bypass 3: 100.0% success; median 34.1 ms; rank 1 for this channel.
-- **FOX AQ 3** — NAFI-TV: 100.0% success; median 34.3 ms; rank 1 for this channel.
-- **Salaam TV (720p)** — TV Chit: 100.0% success; median 34.3 ms; rank 1 for this channel.
-- **Wion** — PlayON: 100.0% success; median 34.3 ms; rank 1 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 48.8 ms; rank 1 for this channel.
+- **PPA Tour: Cary-Quarterfinals #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=2be100252a42be3a17d29c93e28eaacc:07c5e72df3602e9652dd06d839776e72** — NAFI-TV: 100.0% success; median 69.7 ms; rank 1 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 69.9 ms; rank 1 for this channel.
+- **Premier Sports 1** — NAFI-TV: 100.0% success; median 70.6 ms; rank 1 for this channel.
+- **Oman Sports TV HD** — PlayON: 100.0% success; median 71.3 ms; rank 1 for this channel.
+- **MNX HD** — EITV: 100.0% success; median 74.0 ms; rank 1 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 74.9 ms; rank 1 for this channel.
+- **ONE Friday Fights 169 #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d** — NAFI-TV: 100.0% success; median 75.1 ms; rank 1 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 75.7 ms; rank 2 for this channel.
+- **TUDN Mexico** — NAFI-TV: 100.0% success; median 81.3 ms; rank 1 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 82.9 ms; rank 2 for this channel.
+- **TNT Sports 1** — NAFI-TV: 100.0% success; median 83.7 ms; rank 1 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 83.8 ms; rank 3 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 84.5 ms; rank 4 for this channel.
+- **Star Jalsha HD** — Bypass 3: 100.0% success; median 84.5 ms; rank 1 for this channel.
+- **Caze Tv HD 2** — NAFI-TV: 100.0% success; median 86.4 ms; rank 1 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 90.4 ms; rank 3 for this channel.
+- **Aastha HD (720p)** — Doubo India: 100.0% success; median 90.5 ms; rank 1 for this channel.
+- **Zoom** — Aladin Television BD: 100.0% success; median 91.8 ms; rank 1 for this channel.
+- **Zee 24 Ghanta** — Aladin Television BD: 100.0% success; median 92.0 ms; rank 1 for this channel.
+- **Asianet Movies** — Neoxinic: 100.0% success; median 93.1 ms; rank 1 for this channel.
+- **FIFA+** — EITV: 100.0% success; median 93.8 ms; rank 1 for this channel.
+- **Asianet HD KB** — PlayON: 100.0% success; median 95.1 ms; rank 1 for this channel.
+- **Star Maa Movies** — Bypass 3: 100.0% success; median 95.7 ms; rank 1 for this channel.
+- **Bein Sports Xtra** — EITV: 100.0% success; median 96.5 ms; rank 1 for this channel.
+- **DD Tripura** — Bypass 3: 100.0% success; median 97.0 ms; rank 1 for this channel.
+- **Salaam TV (720p)** — TV Chit: 100.0% success; median 97.3 ms; rank 1 for this channel.
+- **NDTV Good Times** — Bypass 3: 100.0% success; median 97.8 ms; rank 1 for this channel.
+- **MNX HD** — EITV: 100.0% success; median 98.1 ms; rank 2 for this channel.
+- **Channel 16** — Bypass 3: 100.0% success; median 100.0 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
