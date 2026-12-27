@@ -1,0 +1,225 @@
+#!/usr/bin/env python3
+"""Probe every configured PlayON source feed and publish latency-tiered candidates.
+This is intentionally report/candidate-only: it never overwrites Active playlists.
+"""
+import concurrent.futures, json, re, statistics, time, urllib.error, urllib.parse, urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+CONFIG = ROOT / "playon-sources.json"
+TEMP = ROOT / "temporay.m3u"
+REPORT = ROOT / "reports" / "all-source-speed-latest.json"
+OUT = ROOT / "all-source-speed-ranked.m3u"
+TIER_FILES = {
+    "STRONG": ROOT / "Strong-PlayON.m3u",
+    "MEDIUM": ROOT / "Medium-PlayON.m3u",
+    "SLOW": ROOT / "Slow-PlayON.m3u",
+    "UNCERTAIN": ROOT / "Uncertain-PlayON.m3u",
+}
+TIMEOUT, REPEATS, WORKERS = 8, 3, 40
+MAX_READ = 65536
+STRONG_MS, MEDIUM_MS = 1500, 3500
+HEADERS = {"User-Agent": "PlayON-All-Source-Speed-Analyzer/1.0", "Accept": "*/*", "Range": "bytes=0-65535"}
+OWN_RAW = "https://raw.githubusercontent.com/Avijeet72/my-playlist/"
+
+def fetch(url):
+    req = urllib.request.Request(url, headers=HEADERS)
+    start = time.perf_counter()
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+        body = r.read(MAX_READ)
+        elapsed = (time.perf_counter() - start) * 1000
+        if not 200 <= r.status < 300 or not body:
+            raise RuntimeError("http_%s_empty" % r.status)
+        return body, elapsed
+
+def parse_playlist(text, server):
+    rows, current = [], None
+    for raw in text.replace("\r", "").splitlines():
+        line = raw.strip()
+        if line.startswith("#EXTINF"):
+            current = {"extinf": line, "server": server, "url": None}
+        elif current and line.startswith("#PLAYON-SOURCE:"):
+            payload = line.split(":", 1)[1]
+            if "|" in payload:
+                srv, url = payload.split("|", 1)
+                if url.strip().startswith(("http://", "https://")):
+                    rows.append({**current, "server": srv.strip() or server, "url": url.strip()})
+        elif current and line.startswith(("http://", "https://")):
+            rows.append({**current, "url": line})
+            current = None
+    return rows
+
+def load_feed(item):
+    name, filename, url = item.get("name", "Unnamed"), item.get("output_file", ""), item.get("source_url", "")
+    # Use checked-out repository files for this repo's own generated source feeds.
+    if url.startswith(OWN_RAW):
+        local = ROOT / filename
+        if local.exists():
+            body = local.read_bytes()
+        else:
+            body, _ = fetch(url)
+    else:
+        body, _ = fetch(url)
+    rows = parse_playlist(body.decode("utf-8-sig", "replace"), name)
+    return name, rows
+
+def probe(url):
+    try:
+        body, elapsed = fetch(url)
+        if body.lstrip().startswith(b"#EXTM3U"):
+            lines = [x.strip() for x in body.decode("utf-8", "replace").splitlines()
+                     if x.strip() and not x.lstrip().startswith("#")]
+            if not lines:
+                return False, elapsed, "empty_hls", False
+            child_url = urllib.parse.urljoin(url, lines[0])
+            child, child_ms = fetch(child_url)
+            elapsed += child_ms
+            if child.lstrip().startswith(b"#EXTM3U"):
+                parts = [x.strip() for x in child.decode("utf-8", "replace").splitlines()
+                         if x.strip() and not x.lstrip().startswith("#")]
+                if parts:
+                    _, seg_ms = fetch(urllib.parse.urljoin(child_url, parts[0]))
+                    elapsed += seg_ms
+        return True, elapsed, "passed", False
+    except urllib.error.HTTPError as e:
+        return False, None, "http_%s" % e.code, e.code in (404, 410)
+    except Exception as e:
+        reason = str(e).lower()
+        dead = "http 404" in reason or "http 410" in reason or "http_404" in reason or "http_410" in reason
+        return False, None, type(e).__name__, dead
+
+def classify(samples, dead_count):
+    successes = len(samples)
+    median = round(statistics.median(samples), 1) if samples else None
+    if successes == 0 and dead_count == REPEATS:
+        tier = "DEAD"
+    elif successes == 0:
+        tier = "UNCERTAIN"
+    elif successes < 3:
+        tier = "MEDIUM" if median <= MEDIUM_MS else "SLOW"
+    elif median <= STRONG_MS:
+        tier = "STRONG"
+    elif median <= MEDIUM_MS:
+        tier = "MEDIUM"
+    else:
+        tier = "SLOW"
+    return tier, median
+
+def test_source(source):
+    samples, details, dead = [], [], 0
+    for n in range(REPEATS):
+        ok, ms, detail, is_dead = probe(source["url"])
+        details.append(detail)
+        if ok and ms is not None:
+            samples.append(ms)
+        dead += int(is_dead)
+        if n + 1 < REPEATS:
+            time.sleep(0.25)
+    tier, median = classify(samples, dead)
+    return {**source, "tier": tier, "successes": len(samples), "attempts": REPEATS,
+            "median_ms": median, "details": details}
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]+", "", (s or "").casefold())
+
+def main():
+    cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+    feeds = cfg.get("playlists", [])
+    feed_results, source_rows, errors = [], [], []
+    # Scan every configured feed, regardless of its updater enabled flag.
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+        futures = {pool.submit(load_feed, x): x for x in feeds}
+        for f in concurrent.futures.as_completed(futures):
+            item = futures[f]
+            try:
+                name, rows = f.result()
+                feed_results.append({"server": name, "file": item.get("output_file"), "status": "LOADED", "entries": len(rows)})
+                source_rows.extend(rows)
+            except Exception as e:
+                feed_results.append({"server": item.get("name"), "file": item.get("output_file"),
+                                     "status": "LOAD_FAILED", "error": type(e).__name__})
+                errors.append(item.get("name", "unknown"))
+    if TEMP.exists():
+        rows = parse_playlist(TEMP.read_text(encoding="utf-8-sig", errors="replace"), "Temporary current playlist")
+        source_rows.extend(rows)
+        feed_results.append({"server": "Temporary current playlist", "file": TEMP.name, "status": "LOADED", "entries": len(rows)})
+
+    # Deduplicate URLs but preserve every server attribution and channel identity.
+    unique = {}
+    for row in source_rows:
+        url = row.get("url")
+        if not url:
+            continue
+        entry = unique.setdefault(url, {**row, "servers": []})
+        if row["server"] not in entry["servers"]:
+            entry["servers"].append(row["server"])
+    sources = list(unique.values())
+    if not sources:
+        raise SystemExit("No source URLs found; no output files changed.")
+
+    tested = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = [pool.submit(test_source, s) for s in sources]
+        for f in concurrent.futures.as_completed(futures):
+            tested.append(f.result())
+
+    groups = {}
+    for r in tested:
+        name = r["extinf"].rsplit(",", 1)[-1].strip() if "," in r["extinf"] else r["server"]
+        key = norm(name)
+        g = groups.setdefault(key, {"extinf": r["extinf"], "name": name, "sources": []})
+        g["sources"].append(r)
+
+    order = {"STRONG": 0, "MEDIUM": 1, "SLOW": 2, "UNCERTAIN": 3, "DEAD": 4}
+    for g in groups.values():
+        g["sources"].sort(key=lambda r: (order[r["tier"]], r["median_ms"] if r["median_ms"] is not None else 10**12))
+
+    def render(allowed):
+        lines = ["#EXTM3U", "# PlayON all-source speed tiers; latency measured from GitHub Actions runner."]
+        for g in sorted(groups.values(), key=lambda x: x["name"].casefold()):
+            chosen = [s for s in g["sources"] if s["tier"] in allowed]
+            if not chosen:
+                continue
+            lines.append(g["extinf"])
+            for s in chosen:
+                ms = str(s["median_ms"]) if s["median_ms"] is not None else "NA"
+                for server in s["servers"]:
+                    lines.append(f"#PLAYON-SOURCE-TIER:{s['tier']}|success={s['successes']}/3|median_ms={ms}")
+                    lines.append(f"#PLAYON-SOURCE:{server}|{s['url']}")
+        return "\n".join(lines) + "\n"
+
+    OUT.write_text(render({"STRONG", "MEDIUM", "SLOW", "UNCERTAIN"}), encoding="utf-8")
+    for tier, path in TIER_FILES.items():
+        path.write_text(render({tier}), encoding="utf-8")
+
+    counts = {t: sum(x["tier"] == t for x in tested) for t in ("STRONG", "MEDIUM", "SLOW", "UNCERTAIN", "DEAD")}
+    report = {
+        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+        "configured_feed_count": len(feeds) + (1 if TEMP.exists() else 0),
+        "feed_results": feed_results, "feed_load_failures": errors,
+        "playlist_entries": len(source_rows), "unique_urls": len(sources),
+        "tested_urls": len(tested), "tier_counts": counts,
+        "thresholds_ms": {"STRONG_max_median": STRONG_MS, "MEDIUM_max_median": MEDIUM_MS,
+                          "SLOW": "median above MEDIUM threshold or intermittent success"},
+        "classification": {
+            "STRONG": "3/3 successful HLS/media probes and median <= 1500 ms",
+            "MEDIUM": "median <= 3500 ms with 2/3 or 3/3 successful probes",
+            "SLOW": "at least one successful probe but median > 3500 ms, or intermittent slow response",
+            "UNCERTAIN": "no successful probes, but not confirmed HTTP 404/410 on all three attempts",
+            "DEAD": "HTTP 404/410 on all three attempts"
+        },
+        "channels": [{"name": g["name"], "sources": [
+            {"server": s["server"], "also_found_on": s["servers"], "url": s["url"],
+             "tier": s["tier"], "successes": s["successes"], "median_ms": s["median_ms"],
+             "details": s["details"]} for s in g["sources"]]} for g in groups.values()],
+        "safety": "This analyzer writes candidate playlists and reports only. It never overwrites Active-PlayON.m3u or any configured active source playlist.",
+        "limitations": ["Runner latency is not the viewer's device/ISP startup time.", "Successful manifest/segment probes do not guarantee full playback, authorization, or uninterrupted viewing."]
+    }
+    REPORT.parent.mkdir(exist_ok=True)
+    REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({"feeds": len(feed_results), "entries": len(source_rows), "unique_urls": len(sources),
+                      "tested": len(tested), "tier_counts": counts, "failed_feeds": errors}, indent=2))
+
+if __name__ == "__main__":
+    main()
