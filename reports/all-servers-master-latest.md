@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-27T21:12:05.666033+00:00
+- Generated UTC: 2026-12-27T22:21:10.715330+00:00
 - Configured sources: 49
-- Source entries: 47532
-- Bangladesh/India discovery candidates loaded: 18
-- Unique URLs found: 17496
+- Source entries: 47080
+- Bangladesh/India discovery candidates loaded: 0
+- Unique URLs found: 17119
 - URLs tested: 6000
-- URLs over test cap: 11496
-- Passed initial HTTP/HLS probe: 5192
-- Failed: 439
-- Uncertain: 369
+- URLs over test cap: 11119
+- Passed initial HTTP/HLS probe: 5249
+- Failed: 400
+- Uncertain: 351
 - Skipped private/local: 0
-- Grouped channels: 3555
-- Channels with multiple sources: 689
-- Sources retained in grouped output: 5192
+- Grouped channels: 3587
+- Channels with multiple sources: 699
+- Sources retained in grouped output: 5249
 
 ## Per-server scan
 - **TV Chit** (Tvchit-active.m3u): LOADED; entries: 579
@@ -51,8 +51,8 @@
 - **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 6558
 - **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries: 144
 - **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries: 79
-- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries: 3563
-- **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOADED; entries: 4317
+- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries: 3478
+- **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOADED; entries: 3968
 - **Buddy Plex All** (Buddy-Plex-active.m3u): LOADED; entries: 286
 - **Buddy Pluto All** (Buddy-Pluto-active.m3u): LOAD_FAILED; entries: 0
 - **Buddy Roku All** (Buddy-Roku-active.m3u): LOAD_FAILED; entries: 0
@@ -66,7 +66,6 @@
 - **iptv-org Global** (iptv-org-Global-active.m3u): LOAD_FAILED; entries: 0
 - **Temporary current playlist** (temporay.m3u): LOADED; entries: 1154
 - **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 18877
-- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 18
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
