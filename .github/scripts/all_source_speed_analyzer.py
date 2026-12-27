@@ -119,7 +119,12 @@ def norm(s):
 
 def main():
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
-    feeds = cfg.get("playlists", [])
+    feeds = list(cfg.get("playlists", []))
+    discovered_path = ROOT / "discovered-playlist-feeds.json"
+    if discovered_path.exists():
+        discovered = json.loads(discovered_path.read_text(encoding="utf-8"))
+        feeds.extend(discovered.get("playlists", []))
+        print(f"Repository-discovered feeds loaded by analyzer: {len(discovered.get('playlists', []))}")
     feed_results, source_rows, errors = [], [], []
     # Scan every configured feed, regardless of its updater enabled flag.
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
