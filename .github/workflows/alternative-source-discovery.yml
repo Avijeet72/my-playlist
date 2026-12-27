@@ -2,6 +2,8 @@ name: PlayON Bangladesh India Source Discovery
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "13 */6 * * *"
 
 permissions:
   contents: write
