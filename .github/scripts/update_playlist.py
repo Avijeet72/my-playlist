@@ -25,10 +25,10 @@ MAX_PARALLEL_PLAYLISTS = 5
 USER_AGENT = "PlayON-Playlist-Monitor/2.0"
 
 
-def fetch(url, headers=None, timeout=TIMEOUT):
+def fetch(url, headers=None, timeout=TIMEOUT, max_bytes=8 * 1024 * 1024):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
     with urllib.request.urlopen(req, timeout=timeout) as response:
-        return response.status, response.read(8 * 1024 * 1024), response.headers.get("Content-Type", "")
+        return response.status, response.read(max_bytes), response.headers.get("Content-Type", "")
 
 
 # Private playlists in this repository are already present after actions/checkout.
@@ -43,8 +43,8 @@ def fetch_source(url, headers=None, timeout=TIMEOUT):
         if normalized.startswith("..") or os.path.isabs(normalized):
             raise ValueError("Invalid local playlist source path")
         with open(normalized, "rb") as source_file:
-            return 200, source_file.read(8 * 1024 * 1024), "application/vnd.apple.mpegurl"
-    return fetch(url, headers=headers, timeout=timeout)
+            return 200, source_file.read(64 * 1024 * 1024), "application/vnd.apple.mpegurl"
+    return fetch(url, headers=headers, timeout=timeout, max_bytes=64 * 1024 * 1024)
 
 
 def parse_playlist(text):
