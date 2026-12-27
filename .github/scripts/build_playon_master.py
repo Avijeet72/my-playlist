@@ -39,8 +39,10 @@ def canonical_channel_name(value):
         return "andtv"
     if key == "rtv":
         return "rtv"
+    # Strip quality/broadcast labels only. Keep a trailing "TV" because
+    # it can be part of a legitimate channel name (e.g. Discovery TV).
     suffixes = ("ultrahd", "fullhd", "1080p", "720p", "fhd", "uhd", "4k",
-                "hd", "sd", "live", "tv")
+                "hd", "sd", "live")
     changed = True
     while changed:
         changed = False
@@ -51,7 +53,7 @@ def canonical_channel_name(value):
                 break
     aliases = {
         "ekattor": "ekattortv", "ekattortv": "ekattortv",
-        "maasranga": "maasranga", "channel9": "channel9",
+        "maasranga": "maasranga", "maasrangatv": "maasranga", "channel9": "channel9",
         "channeli": "channeli", "andtv": "andtv",
         "global": "globaltv", "globaltv": "globaltv",
         "nexus": "nexustv", "nexustv": "nexustv",
