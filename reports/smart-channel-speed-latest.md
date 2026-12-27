@@ -1,99 +1,99 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-26T14:44:14.705123+00:00
+- Generated UTC: 2026-12-27T10:00:05.201518+00:00
 - Configured playlists: 50
-- Playlist entries: 3913
-- Unique URLs found: 2987
+- Playlist entries: 9333
+- Unique URLs found: 5535
 - URLs tested: 2500
-- Fully passed (3/3): 1261
-- Partially passed: 82
-- Failed: 1157
-- Channels found: 1759
-- Channels with multiple testable sources: 92
+- Fully passed (3/3): 1396
+- Partially passed: 80
+- Failed: 1024
+- Channels found: 1670
+- Channels with multiple testable sources: 171
 
 ## Source loading
-- **PlayON** (Active-PlayON.m3u): LOAD_FAILED; entries 0
-- **TV Chit** (Tvchit-active.m3u): LOAD_FAILED; entries 0
-- **Bypass 3** (Bypass-3-active.m3u): LOAD_FAILED; entries 0
-- **Neoxinic** (neoxinic-active.m3u): LOAD_FAILED; entries 0
+- **PlayON** (Active-PlayON.m3u): LOADED; entries 215
+- **TV Chit** (Tvchit-active.m3u): LOADED; entries 263
+- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries 265
+- **Neoxinic** (neoxinic-active.m3u): LOADED; entries 210
 - **FreeHunter** (FreeHunter-active.m3u): LOADED; entries 191
-- **Rokonip** (Rokonip-active.m3u): LOAD_FAILED; entries 0
-- **Bulutindia** (Bulutindia-active.m3u): LOAD_FAILED; entries 0
-- **AynaOTT** (AynaOTT-active.m3u): LOAD_FAILED; entries 0
-- **Doubo Bangla** (Doubo-Bangla-active.m3u): LOADED; entries 25
+- **Rokonip** (Rokonip-active.m3u): LOADED; entries 262
+- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries 191
+- **AynaOTT** (AynaOTT-active.m3u): LOADED; entries 192
+- **Doubo Bangla** (Doubo-Bangla-active.m3u): LOADED; entries 27
 - **Doubo India** (Doubo-India-active.m3u): LOADED; entries 238
-- **Dearbulut India** (Dearbulut-India-active.m3u): LOADED; entries 188
+- **Dearbulut India** (Dearbulut-India-active.m3u): LOADED; entries 187
 - **Dearbulut Bangladesh** (Dearbulut-Bangladesh-active.m3u): LOADED; entries 27
 - **DuckKota India** (DuckKota-India-active.m3u): LOADED; entries 196
 - **DuckKota Bangladesh** (DuckKota-Bangladesh-active.m3u): LOADED; entries 27
-- **Tunnabri BDIX** (Tunnabri-BDIX-active.m3u): LOADED; entries 214
-- **Mrgify Clean BDIX** (Mrgify-Clean-BDIX-active.m3u): LOAD_FAILED; entries 0
-- **EITV** (EITV-active.m3u): LOAD_FAILED; entries 0
-- **NAFI-TV** (NAFI-TV-active.m3u): LOAD_FAILED; entries 0
+- **Tunnabri BDIX** (Tunnabri-BDIX-active.m3u): LOADED; entries 213
+- **Mrgify Clean BDIX** (Mrgify-Clean-BDIX-active.m3u): LOADED; entries 210
+- **EITV** (EITV-active.m3u): LOADED; entries 196
+- **NAFI-TV** (NAFI-TV-active.m3u): LOADED; entries 94
 - **IPTVmax** (IPTVmax-active.m3u): LOADED; entries 403
-- **Azam Public IPTV** (Azam-Public-active.m3u8): LOADED; entries 31
-- **SonyLiv** (SonyLiv-active.m3u): LOAD_FAILED; entries 0
+- **Azam Public IPTV** (Azam-Public-active.m3u8): LOADED; entries 33
+- **SonyLiv** (SonyLiv-active.m3u): LOADED; entries 0
 - **SRHADY Telegram Playlist** (SRHADY-Telegram-active.m3u): LOADED; entries 0
-- **Aladin Television BD** (Aladin-BD-active.m3u): LOAD_FAILED; entries 0
-- **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOAD_FAILED; entries 0
-- **Aladin HK TV** (Aladin-HK-active.m3u): LOAD_FAILED; entries 0
-- **Aladin SM IPTV** (Aladin-SM-active.m3u): LOAD_FAILED; entries 0
-- **World IPTV Bangladesh** (World-IPTV-BD-active.m3u): LOADED; entries 19
-- **World IPTV India** (World-IPTV-IN-active.m3u): LOAD_FAILED; entries 0
-- **Slava TV** (Slava-TV-active.m3u8): LOAD_FAILED; entries 0
+- **Aladin Television BD** (Aladin-BD-active.m3u): LOADED; entries 236
+- **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOADED; entries 115
+- **Aladin HK TV** (Aladin-HK-active.m3u): LOADED; entries 213
+- **Aladin SM IPTV** (Aladin-SM-active.m3u): LOADED; entries 224
+- **World IPTV Bangladesh** (World-IPTV-BD-active.m3u): LOADED; entries 20
+- **World IPTV India** (World-IPTV-IN-active.m3u): LOADED; entries 307
+- **Slava TV** (Slava-TV-active.m3u8): LOADED; entries 185
 - **Rokon IPTV Upstream** (Rokon-IPTV-Upstream-active.m3u): LOADED; entries 261
 - **SHIPTV** (SHIPTV-active.m3u): LOADED; entries 302
 - **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOADED; entries 394
-- **MRM3UK Auto Playlist** (MRM3UK-Auto-active.m3u): LOAD_FAILED; entries 0
-- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOAD_FAILED; entries 0
+- **MRM3UK Auto Playlist** (MRM3UK-Auto-active.m3u): LOADED; entries 3
+- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries 256
 - **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries 200
 - **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries 160
-- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries 281
-- **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOAD_FAILED; entries 0
+- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries 280
+- **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOADED; entries 289
 - **Buddy Plex All** (Buddy-Plex-active.m3u): LOADED; entries 137
 - **Buddy Pluto All** (Buddy-Pluto-active.m3u): LOADED; entries 208
 - **Buddy Roku All** (Buddy-Roku-active.m3u): LOADED; entries 141
-- **Buddy Samsung All** (Buddy-Samsung-active.m3u): LOAD_FAILED; entries 0
-- **Buddy Tubi All** (Buddy-Tubi-active.m3u): LOAD_FAILED; entries 0
-- **Mrbotrx VIP** (Mrbotrx-VIP-active.m3u8): LOAD_FAILED; entries 0
-- **Mrbotrx All Free TV** (Mrbotrx-AllFree-active.m3u): LOAD_FAILED; entries 0
-- **Masumbill BD IPTV** (Masumbill-BD-active.m3u): LOAD_FAILED; entries 0
+- **Buddy Samsung All** (Buddy-Samsung-active.m3u): LOADED; entries 215
+- **Buddy Tubi All** (Buddy-Tubi-active.m3u): LOADED; entries 177
+- **Mrbotrx VIP** (Mrbotrx-VIP-active.m3u8): LOADED; entries 219
+- **Mrbotrx All Free TV** (Mrbotrx-AllFree-active.m3u): LOADED; entries 259
+- **Masumbill BD IPTV** (Masumbill-BD-active.m3u): LOADED; entries 312
 - **gnaidu India Active** (gnaidu-India-active.m3u): LOADED; entries 270
-- **Zaman IPTV Active** (Zaman-Active.m3u): LOAD_FAILED; entries 0
+- **Zaman IPTV Active** (Zaman-Active.m3u): LOADED; entries 259
 - **iptv-org Global** (iptv-org-Global-active.m3u): LOAD_FAILED; entries 0
-- **Temporary current playlist** (temporay.m3u): LOAD_FAILED; entries 0
+- **Temporary current playlist** (temporay.m3u): LOADED; entries 51
 
 ## Fastest measured sources (first 30)
-- **Newsmax 2 (720p)** — Judy IPTV Combined: 100.0% success; median 11.8 ms; rank 1 for this channel.
-- **wedotv Amor (720p)** — Judy IPTV Combined: 100.0% success; median 13.6 ms; rank 1 for this channel.
-- **Valuetainment (720p)** — Judy IPTV Combined: 100.0% success; median 17.2 ms; rank 1 for this channel.
-- **Beyond Paranormal (720p)** — Judy IPTV Combined: 100.0% success; median 18.2 ms; rank 1 for this channel.
-- **Ayush TV (576p)** — Doubo India: 100.0% success; median 20.9 ms; rank 1 for this channel.
-- **EchoSports (720p)** — Judy IPTV Combined: 100.0% success; median 22.2 ms; rank 1 for this channel.
-- **Asianet Movies (396p)** — Doubo India: 100.0% success; median 23.9 ms; rank 1 for this channel.
-- **Wion** — Tunnabri BDIX: 100.0% success; median 27.2 ms; rank 1 for this channel.
-- **Real America's Voice (720p)** — Judy IPTV Combined: 100.0% success; median 27.4 ms; rank 1 for this channel.
-- **Zee 24 Ghanta** — SHIPTV: 100.0% success; median 27.5 ms; rank 1 for this channel.
-- **On Patrol: Live (720p)** — Judy IPTV Combined: 100.0% success; median 27.6 ms; rank 1 for this channel.
-- **TNT Sports 1** — Azam Public IPTV: 100.0% success; median 27.9 ms; rank 1 for this channel.
-- **CNA International** — Rokon IPTV Upstream: 100.0% success; median 28.7 ms; rank 1 for this channel.
-- **PBS Kids (720p)** — FreeHunter: 100.0% success; median 29.0 ms; rank 1 for this channel.
-- **Dhool TV (576p)** — Doubo India: 100.0% success; median 29.4 ms; rank 1 for this channel.
-- **ABP Ganga (1080p)** — Doubo India: 100.0% success; median 30.7 ms; rank 1 for this channel.
-- **beIN SPORTS XTRA** — SHIPTV: 100.0% success; median 30.7 ms; rank 1 for this channel.
-- **Star Jalsha HD** — SHIPTV: 100.0% success; median 30.7 ms; rank 1 for this channel.
-- **Star Maa Movies** — Rokon IPTV Upstream: 100.0% success; median 31.1 ms; rank 1 for this channel.
-- **Zoom** — SHIPTV: 100.0% success; median 31.6 ms; rank 1 for this channel.
-- **Bein Sports Extra 2** — MRM3UK IPTV Worker: 100.0% success; median 31.9 ms; rank 1 for this channel.
-- **PBS Kids Hawaii (720p)** — FreeHunter: 100.0% success; median 32.0 ms; rank 1 for this channel.
-- **Star Jalsha** — SHIPTV: 100.0% success; median 32.4 ms; rank 1 for this channel.
-- **PBS Kids Alaska (1080p)** — FreeHunter: 100.0% success; median 32.7 ms; rank 1 for this channel.
-- **Asianet Cinema (1080p)** — DuckKota India: 100.0% success; median 32.8 ms; rank 1 for this channel.
-- **Amrita TV (720p)** — Doubo India: 100.0% success; median 33.0 ms; rank 1 for this channel.
-- **Argus News (576p)** — Doubo India: 100.0% success; median 33.0 ms; rank 1 for this channel.
-- **Bansal News (360p)** — Dearbulut India: 100.0% success; median 33.1 ms; rank 1 for this channel.
-- **Star Jalsha HD (720p)** — Doubo Bangla: 100.0% success; median 33.2 ms; rank 1 for this channel.
-- **Channel 16** — Rokon IPTV Upstream: 100.0% success; median 33.4 ms; rank 1 for this channel.
+- **MNX HD** — EITV: 100.0% success; median 52.5 ms; rank 1 for this channel.
+- **MNX HD** — EITV: 100.0% success; median 53.5 ms; rank 2 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 58.6 ms; rank 1 for this channel.
+- **ABP Majha** — Dearbulut India: 100.0% success; median 59.4 ms; rank 1 for this channel.
+- **Cartoon Network (United States) [Not 24/7;Geo-blocked]** — FreeHunter: 100.0% success; median 60.0 ms; rank 1 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 63.1 ms; rank 2 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 63.2 ms; rank 1 for this channel.
+- **Premier Sports 1** — NAFI-TV: 100.0% success; median 68.5 ms; rank 1 for this channel.
+- **MNX HD** — EITV: 100.0% success; median 70.9 ms; rank 3 for this channel.
+- **TNT Sports 1** — NAFI-TV: 100.0% success; median 73.9 ms; rank 1 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 76.0 ms; rank 1 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 76.3 ms; rank 2 for this channel.
+- **Aastha (UK)** — Neoxinic: 100.0% success; median 76.9 ms; rank 1 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 78.2 ms; rank 3 for this channel.
+- **TNT Sports 1** — NAFI-TV: 100.0% success; median 82.8 ms; rank 2 for this channel.
+- **Willow Sports** — NAFI-TV: 100.0% success; median 84.8 ms; rank 1 for this channel.
+- **ONE Friday Fights 169 #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d** — NAFI-TV: 100.0% success; median 87.1 ms; rank 1 for this channel.
+- **FIFA+** — EITV: 100.0% success; median 89.6 ms; rank 1 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 89.7 ms; rank 4 for this channel.
+- **TUDN Mexico** — NAFI-TV: 100.0% success; median 89.8 ms; rank 1 for this channel.
+- **Caze Tv HD 2** — NAFI-TV: 100.0% success; median 90.4 ms; rank 1 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 90.7 ms; rank 5 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 91.0 ms; rank 3 for this channel.
+- **Asianet Movies** — Neoxinic: 100.0% success; median 91.9 ms; rank 1 for this channel.
+- **Zoom** — Aladin Television BD: 100.0% success; median 94.4 ms; rank 1 for this channel.
+- **CNA International** — Bypass 3: 100.0% success; median 94.7 ms; rank 1 for this channel.
+- **ATN News** — Aladin HK TV: 100.0% success; median 94.9 ms; rank 1 for this channel.
+- **Sportv** — NAFI-TV: 100.0% success; median 95.7 ms; rank 1 for this channel.
+- **United Arab Emirates vs. Indonesia #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247** — NAFI-TV: 100.0% success; median 96.7 ms; rank 1 for this channel.
+- **NDTV Profit (1080p)** — TV Chit: 100.0% success; median 97.6 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
