@@ -341,6 +341,9 @@ def process_playon_source(item):
         "upstream_paths": item.get("upstream_paths", []),
         "source_playlist_count": len(source_urls),
         "source_file_entry_counts": source_file_counts,
+        "source_file_errors": source_file_errors,
+        "source_files_loaded": len(source_file_counts),
+        "source_files_failed_or_empty": len(source_file_errors),
         "output": output_file,
         "unverified_output": QUARANTINE_FILE,
         "total_checked": len(entries),
@@ -403,26 +406,36 @@ def process_tiered_source(item):
                 time.sleep(min(2 ** attempt, 12))
         raise RuntimeError(f"Could not download {url} after 5 attempts ({source_error})")
 
-    downloaded = {}
+    downloaded, source_file_errors = {}, {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=min(WORKERS, len(source_urls))) as pool:
         futures = {pool.submit(fetch_playlist, url): url for url in source_urls}
         for future in concurrent.futures.as_completed(futures):
-            url, raw = future.result()
-            downloaded[url] = raw
+            requested_url = futures[future]
+            try:
+                url, raw = future.result()
+                downloaded[url] = raw
+            except Exception as exc:
+                source_file_errors[requested_url] = f"{type(exc).__name__}: {exc}"
 
     header, entries = "#EXTM3U", []
     source_file_counts = {}
     for url in source_urls:
+        if url not in downloaded:
+            continue
         source_text = downloaded[url].decode("utf-8-sig", errors="replace")
         source_header, source_entries = parse_playlist(source_text)
         if not source_entries:
-            raise RuntimeError(f"{name}: source playlist contains no EXTINF entries: {url}")
+            source_file_errors[url] = "no_EXTINF_entries"
+            continue
         if not entries:
             header = source_header
         entries.extend(source_entries)
         source_file_counts[url] = len(source_entries)
     if not entries:
-        raise RuntimeError(f"{name}: no entries found across {len(source_urls)} source playlists.")
+        raise RuntimeError(
+            f"{name}: no valid EXTINF entries across {len(source_urls)} source playlists; "
+            f"file_errors={len(source_file_errors)}"
+        )
 
     # Exclude DRM/ClearKey, DASH/MPD, and URL-less items for opted-in feeds.
     excluded_entries = []
