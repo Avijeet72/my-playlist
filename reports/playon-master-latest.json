@@ -1,48 +1,71 @@
 {
-  "generated_at_utc": "2026-12-27T09:32:04.903757+00:00",
-  "channel_count": 981,
-  "candidate_channel_count": 985,
-  "channels_in_temporay_order": 980,
-  "channels_without_kept_sources": 4,
-  "tested_urls": 1068,
-  "kept_urls": 1055,
-  "channels_with_three_sources": 2,
-  "channels_with_fewer_than_three_sources": 979,
+  "generated_at_utc": "2026-12-27T13:26:58.682851+00:00",
+  "channel_count": 4272,
+  "candidate_channel_count": 4289,
+  "channels_in_temporay_order": 945,
+  "channels_without_kept_sources": 17,
+  "tested_urls": 5941,
+  "kept_urls": 5729,
+  "channels_with_three_sources": 123,
+  "channels_with_fewer_than_three_sources": 4029,
   "output_tier_counts": {
-    "STRONG": 883,
-    "MEDIUM": 52,
-    "WEAK": 10,
-    "UNCERTAIN": 110
+    "STRONG": 5382,
+    "MEDIUM": 204,
+    "WEAK": 143
   },
+  "unverified_tier_counts": {
+    "UNCERTAIN": 188
+  },
+  "unverified_urls": 188,
   "tested_tier_counts": {
-    "STRONG": 888,
-    "MEDIUM": 52,
-    "WEAK": 10,
-    "UNCERTAIN": 113,
-    "DEAD": 5
+    "STRONG": 5382,
+    "MEDIUM": 204,
+    "WEAK": 143,
+    "UNCERTAIN": 188,
+    "DEAD": 24
   },
-  "dead_removed": 5,
+  "dead_removed": 24,
   "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
   "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
   "temporary_playlist_sources_included": true,
-  "primary_override_policy": "For the four configured channels, AynaOTT is first unless all three probes return HTTP 404/410. Existing sources remain ranked as backups.",
+  "primary_override_policy": "Tier order is strict: Strong, then Medium, then Weak. Within each tier, AynaOTT sources are listed before other providers; pinned AynaOTT sources lead their tier. Uncertain sources are written only to Unverified-PlayON.m3u; Dead sources are excluded.",
+  "fixed_channel_order": [
+    "Ekattor TV",
+    "Jamuna",
+    "Channel 24",
+    "Channel I",
+    "Maasranga",
+    "52 Channel",
+    "Channel 9",
+    "R TV",
+    "Global TV",
+    "Nexus TV",
+    "Mohona TV",
+    "Drama 24",
+    "Deshi TV",
+    "Channel S",
+    "Star Jalsha HD",
+    "Zee Bangla HD",
+    "Colors Bangla HD"
+  ],
+  "backup_policy": "The previous PlayON.m3u is copied to backups/production before each replacement.",
   "pinned_primary_status": {
-    "Ekattor HD": {
+    "Ekattor TV": {
       "url": "https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8",
-      "tier": "STRONG",
-      "selected_as_primary": true
+      "tier": "MEDIUM",
+      "selected_as_primary": false
     },
-    "Channel i": {
+    "Channel I": {
       "url": "https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8",
       "tier": "STRONG",
       "selected_as_primary": true
     },
-    "Maasranga": {
+    "Maasranga TV": {
       "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8",
       "tier": "STRONG",
       "selected_as_primary": true
     },
-    "Channel 9": {
+    "Channel 9 HD": {
       "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8",
       "tier": "STRONG",
       "selected_as_primary": true
