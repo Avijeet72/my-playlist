@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ATNMusic.bd" tvg-chno="404" tvg-name="ATN Music" tvg-logo="https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic.jpg?x50681" tvg-country="BD" tvg-language="ben" group-title="Music" nexus-score="0",ATN Music (360p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_500;http_404;http_404
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="DBCNews.bd" tvg-chno="408" tvg-name="DBC News" tvg-logo="https://i.imgur.com/Qbt6q4z.png" tvg-country="BD" tvg-language="ben" group-title="News" nexus-score="0",DBC News (480p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
@@ -8,8 +11,11 @@ https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3
 #EXTINF:-1 tvg-id="EkhonTV.bd" tvg-chno="410" tvg-name="Ekhon TV" tvg-logo="https://i.imgur.com/tRrDh6z.png" tvg-country="BD" tvg-language="ben" group-title="Business" nexus-score="0",Ekhon TV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://tplay.live/out/bangladesh/ekhontv.index.m3u8
-#EXTINF:-1 tvg-id="RupashiBanglaTV.bd" tvg-chno="425" tvg-name="Rupashi Bangla TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rupashi_Bangla.png" tvg-country="BD" tvg-language="ben" group-title="Entertainment" nexus-score="9",Rupashi Bangla TV (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+#EXTINF:-1 tvg-id="RTV.bd" tvg-chno="424" tvg-name="RTV" tvg-logo="https://i.imgur.com/yu8ugqt.png" tvg-country="BD" tvg-language="ben" group-title="General" nexus-score="96",RTV (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
+#EXTINF:-1 tvg-id="RupashiBanglaTV.bd" tvg-chno="425" tvg-name="Rupashi Bangla TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rupashi_Bangla.png" tvg-country="BD" tvg-language="ben" group-title="Entertainment" nexus-score="12",Rupashi Bangla TV (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TSports.bd" tvg-chno="427" tvg-name="T Sports" tvg-logo="https://i.imgur.com/2JzlorD.png" tvg-country="BD" tvg-language="ben" group-title="Sports" nexus-score="43",T Sports (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_451;http_451;http_451

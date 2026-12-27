@@ -1,19 +1,19 @@
 {
   "name": "Dearbulut Bangladesh",
-  "checked_at_utc": "2026-12-26T14:24:37.439557+00:00",
+  "checked_at_utc": "2026-12-27T13:01:00.861177+00:00",
   "source": "https://dearbulut.github.io/iptv/playlists/country/bd.m3u",
   "output": "Dearbulut-Bangladesh-active.m3u",
   "unverified_output": "Dearbulut-Bangladesh-Unverified.m3u",
   "total_checked": 27,
-  "active": 12,
-  "unverified": 6,
-  "dead_removed": 9,
+  "active": 9,
+  "unverified": 8,
+  "dead_removed": 10,
   "tier_counts": {
-    "STRONG": 11,
-    "MEDIUM": 1,
+    "STRONG": 6,
+    "MEDIUM": 3,
     "WEAK": 0,
-    "UNCERTAIN": 6,
-    "DEAD": 9
+    "UNCERTAIN": 8,
+    "DEAD": 10
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
