@@ -74,6 +74,11 @@ def discover(spec, configured_urls):
     owner, repo = spec["owner"], spec["repo"]
     repo_data = api_json(f"{API}/repos/{owner}/{repo}")
     branch = spec.get("branch") or repo_data.get("default_branch") or "main"
+    # A configured raw feed may be pinned to a commit for reproducibility.
+    # Discovery follows the repository's default branch so future new files
+    # are still found automatically.
+    if re.fullmatch(r"[0-9a-fA-F]{40}", branch):
+        branch = repo_data.get("default_branch") or "main"
     encoded_branch = urllib.parse.quote(branch, safe="")
     tree = api_json(
         f"{API}/repos/{owner}/{repo}/git/trees/{encoded_branch}?recursive=1"
