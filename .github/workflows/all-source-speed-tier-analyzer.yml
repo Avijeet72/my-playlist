@@ -54,10 +54,9 @@ jobs:
           fi
           git commit -m "Publish source speed analysis report"
 
-          # The analyzer also writes a local candidate playlist for validation.
-          # It is intentionally not part of this report-only commit. Stash those
-          # worktree changes so they cannot block rebasing onto concurrent
-          # playlist updater commits.
+          # The candidate playlist is committed with the report and consumed
+          # by the downstream all-server builder. Stash only incidental
+          # uncommitted worktree files so they cannot block a safe rebase.
           git stash push --keep-index --include-untracked -m "temporary analyzer outputs"
 
           for attempt in 1 2 3; do
@@ -68,8 +67,8 @@ jobs:
               exit 1
             fi
             if git push origin HEAD:main; then
-              # This runner is ephemeral; discard only the local generated
-              # outputs after the report commit has been safely published.
+              # This runner is ephemeral; discard only incidental stashed
+              # worktree files after the candidate/report commit is published.
               git stash drop stash@{0} 2>/dev/null || true
               exit 0
             fi
