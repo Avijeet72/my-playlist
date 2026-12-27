@@ -1,7 +1,4 @@
 #EXTM3U url-tvg="https://rokon-iptv.pages.dev/epg.xml.gz" x-tvg-url="https://rokon-iptv.pages.dev/epg.xml.gz"
-#EXTINF:-1 tvg-id="ANANDATV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ananda_tv.png" group-title="Bangla",Ananda TV HD
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8
 #EXTINF:-1 tvg-id="asiantv.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/asian_tv.png" group-title="Bangla",Asian TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
@@ -18,9 +15,6 @@ https://ay-obiram.emonsa4.workers.dev/bangla-tv.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/bangla-vision.m3u8
-#EXTINF:-1 tvg-id="BHI Channel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bhi_channel.png" group-title="Bangla",BHI Channel
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="bijoytv.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bijoy_tv.png" group-title="Bangla",Bijoy TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
@@ -37,26 +31,14 @@ https://ay-obiram.emonsa4.workers.dev/btv-ctg.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/channel-i.m3u8
-#EXTINF:-1 tvg-id="ChannelS.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_s.png" group-title="Bangla",Channel S
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8
-#EXTINF:-1 tvg-id="DDBangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_bangla.png" group-title="Bangla",DD Bangla
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://103.175.73.12:8080/live/197/197_0.m3u8
 #EXTINF:-1 tvg-id="DESHTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/desh_tv.png" group-title="Bangla",Desh TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/desh-tv.m3u8
-#EXTINF:-1 tvg-id="JooMusic.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dhoom_music_bangla.png" group-title="Bangla",Dhoom Music Bangla
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://103.175.73.12:8080/live/378/378_0.m3u8
 #EXTINF:-1 tvg-id="G-Series" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/g_series.png" group-title="Bangla",G-Series
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/drama-24.m3u8
-#EXTINF:-1 tvg-id="GLOBALTV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/global_television_bd.png" group-title="Bangla",Global TV HD
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="maasranga.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/maasranga_hd.png" group-title="Bangla",Maasranga HD
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
@@ -77,8 +59,11 @@ https://ay-obiram.emonsa4.workers.dev/sa-tv.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/thikana.m3u8
+#EXTINF:-1 tvg-id="banglatv.bd" tvg-logo="https://yt3.googleusercontent.com/3JlJn-DN-H_pvVPOQKSYztOEM5BpeMBrP73UYWwsAKATSgIkfiGuMDNXgVAds5lfY6227t0g8g=s900-c-k-c0x00ffffff-no-rj" group-title="Bangla",Desh Bangla Tv
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8
 #EXTINF:-1 tvg-id="rtv.bd" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d6c5ece652161d2d88ed547f00343687_playmist_rtv_400x400.jpg" group-title="Bangla",RTV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_500;ok;http_500
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
 #EXTINF:-1 tvg-id="DBCNews.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_dbc_news.png" group-title="Bangla News",DBC News HD
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -92,12 +77,6 @@ https://ay-obiram.emonsa4.workers.dev/atn-news.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/news-24-bd.m3u8
-#EXTINF:-1 tvg-id="EkhonTV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_ekhon_tv.png" group-title="Bangla News",Ekhon TV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8
-#EXTINF:-1 tvg-id="Channel1.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_channel_1.png" group-title="Bangla News",Channel 1
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="KolkataTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_kolkata_tv.png" group-title="Bangla News",Kolkata TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
@@ -154,17 +133,8 @@ https://toffee-obiramtv.emonsa4.workers.dev/zing.m3u8
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/9x-tashan.m3u8
 #EXTINF:-1 tvg-id="Tunes 6" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_tunes_6.png" group-title="India",Tunes 6
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
 https://stream.d6-pro.com/Tunes6music/live/video.m3u8
-#EXTINF:-1 tvg-id="Bharat Express" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/news_bharat_express.png" group-title="India",Bharat Express
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://stream.ottlive.co.in/bharatexpress/index.m3u8
-#EXTINF:-1 tvg-id="TNPNews.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tnp_news.png" group-title="India",TNP News
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://stream.ottlive.co.in/tnpnews/index.m3u8
-#EXTINF:-1 tvg-id="TV7National.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tv7_national.jpg" group-title="India",TV7 National
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://stream.ottlive.co.in/tv7national/index.m3u8
 #EXTINF:-1 tvg-id="DiscoverPakistan.pk" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discover_pakistan_tv.png" group-title="Pakistan",Discover Pakistan
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
@@ -237,7 +207,7 @@ https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8
 #EXTINF:-1 tvg-id="MPlus.sa" tvg-logo="https://vantagetv.ee/vantage_music.png" group-title="Music",Vantage Music
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
 https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8
 #EXTINF:-1 tvg-id="TRACEBrazuca" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/trace_brazuca.png" group-title="Music",Trace Brazuca
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -245,9 +215,9 @@ https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8
 #EXTINF:-1 tvg-id="TRACELatina" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/trace_latina.png" group-title="Music",Trace Latina
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8
-#EXTINF:-1 tvg-id="POP" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mi_musica_popular.png" group-title="Music",Mi Musica Popular
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://190.60.32.178:8178/play/a07e/index.m3u8
+#EXTINF:-1 tvg-id="MetaleitorTV.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/metaleitor_tv.png" group-title="Music",Metaleitor TV
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
 #EXTINF:-1 tvg-id="Teleritmo" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/other_teleritmo.png" group-title="Music",Teleritmo
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
@@ -255,7 +225,7 @@ http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bridge.png" group-title="Music",BRIDGE
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;ok;TimeoutError
 http://178.134.1.158:8081/BRIDGE/index.m3u8
 #EXTINF:-1 tvg-id="GenerationsTV.fr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/generations_tv.png" group-title="Music",Generations TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_302;http_302;http_302
@@ -305,6 +275,9 @@ https://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
 #EXTINF:-1 tvg-id="FinestTV.de@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/finest_tv.png" group-title="Music",Finest TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://media.finest.tv/hls/live.m3u8
+#EXTINF:-1 tvg-id="IshtarTV.iq@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ishtar_tv_sd.png" group-title="Music",Ishtar TV
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceNaija.fr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/trace_naija.png" group-title="Music",Trace Naija
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8
@@ -379,6 +352,9 @@ https://ay-obiram.emonsa4.workers.dev/cooking-tv.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/ptv-sports.m3u8
+#EXTINF:-1 tvg-id="starsportsselect1.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/live_star_sports_select_2_hd.png" group-title="Sports",Star Sports Select 2 HD
+#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
 #EXTINF:-1 tvg-id="Sony sports 1" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_1.png" group-title="Sports",Sony Sports 1 HD
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
@@ -417,12 +393,6 @@ https://ay-obiram.emonsa4.workers.dev/bahrain-sports-1.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/bahrain-sports-2.m3u8
-#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_4.png" group-title="Sports",ESPN 4 (Brazil)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://181.78.49.113:9999/play/a07e/index.m3u8
-#EXTINF:-1 tvg-id="ESPN5.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_5.png" group-title="Sports",ESPN 5
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://181.78.49.113:9999/play/a07f/index.m3u8
 #EXTINF:-1 tvg-id="eSportsMaxTV.ve@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/esports_max_tv.png" group-title="Sports",eSports Max TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_418;http_418;http_418
 https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
@@ -441,9 +411,6 @@ https://ay-obiram.emonsa4.workers.dev/goal-tv.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/marquee-sports-network.m3u8
-#EXTINF:-1 tvg-id="ONSportsPlus.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/On%20Sports%2B.png" group-title="Sports",ON Sports+
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_401;http_401;http_401
-http://antm.dynu.net:14285/rtp/232.84.1.220:9294
 #EXTINF:-1 tvg-id="RedBullTV.at@EUMENA" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/red_bull_tv.png" group-title="Sports",Red Bull TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_401;http_401;http_401
 https://dms.redbull.tv/v5/destination/rbtv/linear-borb/personal_computer/http/id/en/playlist.m3u8
@@ -454,18 +421,12 @@ https://ay-obiram.emonsa4.workers.dev/talk-sport.m3u8
 #EXTINF:-1 tvg-id="TraceSportsStars" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/trace_sport_stars.png" group-title="Sports",Trace Sport Stars
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8
-#EXTINF:-1 tvg-id="WINSPORT.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/winplus_sport.png" group-title="Sports",WIN+ SPORT
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://190.60.32.178:8178/play/a0fk/index.m3u8
 #EXTINF:-1 tvg-id="XtremSports.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_xtrem_sports.jpg" group-title="Sports",Xtrem Sports
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/xtrem-sports.m3u8
-#EXTINF:-1 tvg-id="IslamicTV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/islamic_tv.png" group-title="Religious",Islamic TV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
 #EXTINF:-1 tvg-id="PeaceTVBangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peace_tv_bangla.png" group-title="Religious",Peace TV Bangla
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/index.m3u8
 #EXTINF:-1 tvg-id="MadaniChannelBangla.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/madani_channel_bangla.png" group-title="Religious",Madani Channel Bangla
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -474,16 +435,13 @@ https://tvsen7.aynaott.com/MadaniTV/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/madani-tv.m3u8
-#EXTINF:-1 tvg-id="MakkahLive.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/makkah_live.png" group-title="Religious",Makkah Live
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8
-#EXTINF:-1 tvg-id="MedinaLive.sa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/medina_live.png" group-title="Religious",Madinah Live
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="IslamTVUrdu.pk" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_bf2a332556cb4c5da9861e7b981aac1d_playmist_islam.jpg" group-title="Religious",Islam TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://obiramtvlive.pages.dev/
 https://ay-obiram.emonsa4.workers.dev/islam-tv.m3u8
+#EXTINF:-1 tvg-id="TomandJerry" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_tom_and_jerry.jpg" group-title="Kids",Tom and Jerry
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;http_500
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 #EXTINF:-1 tvg-id="Oggyandthecockroaches" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/oggy_and_the_cockroaches.webp" group-title="Kids",Oggy and the Cockroaches
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
 https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8
@@ -509,18 +467,24 @@ https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="SemillitasTV.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/semillitas_tv.png" group-title="Kids",Semillitas TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://168.196.127.137:6001/play/a04y/index.m3u8
-#EXTINF:-1 tvg-id="DisneyJr.la" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_junior.png" group-title="Kids",Disney Junior Latin America
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://190.60.32.178:8178/play/a0j0/index.m3u8
 #EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/max_anime.jpg" group-title="Kids",MAX Anime
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_418;http_418;http_418
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TeenNick.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/teennick.png" group-title="Kids",TeenNick
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://tvsen7.aynaott.com/teennick/index.m3u8
+#EXTINF:-1 tvg-id="MPlus.sa" tvg-logo="https://gia.tv/streams/pptv/209909.png" group-title="Kids",Maxcine Kids
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.de" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nickelodeon.png" group-title="Kids",Nickelodeon (Pluto TV DE)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://tvsen7.aynaott.com/nicklodean/index.m3u8?e=1779178088&u=617d0e90-2bc6-4dc5-8897-f5638f8fd01a
+#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_4.png" group-title="Sports",ESPN 4 (Brazil)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://181.78.49.113:9999/play/a07e/index.m3u8
+#EXTINF:-1 tvg-id="ESPN5.sports" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_5.png" group-title="Sports",ESPN 5
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://181.78.49.113:9999/play/a07f/index.m3u8
 #EXTINF:-1 tvg-id="Metv" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/me_tv.png" group-title="Bangla",Me TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://103.175.242.10:8080/metv/index.m3u8

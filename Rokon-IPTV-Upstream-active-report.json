@@ -1,19 +1,19 @@
 {
   "name": "Rokon IPTV Upstream",
-  "checked_at_utc": "2026-12-27T14:23:07.533183+00:00",
+  "checked_at_utc": "2026-12-27T20:22:40.886216+00:00",
   "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
   "output": "Rokon-IPTV-Upstream-active.m3u",
   "unverified_output": "Rokon-IPTV-Upstream-active-Unverified.m3u",
-  "total_checked": 1385,
-  "active": 1209,
-  "unverified": 151,
-  "dead_removed": 25,
+  "total_checked": 1379,
+  "active": 1216,
+  "unverified": 139,
+  "dead_removed": 24,
   "tier_counts": {
-    "STRONG": 1169,
-    "MEDIUM": 40,
+    "STRONG": 1175,
+    "MEDIUM": 41,
     "WEAK": 7,
-    "UNCERTAIN": 144,
-    "DEAD": 25
+    "UNCERTAIN": 132,
+    "DEAD": 24
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
