@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""Discover every M3U/M3U8 playlist in configured GitHub repositories.
+
+The manifest is regenerated on every hourly run. New upstream playlist files are
+therefore added automatically without editing playon-sources.json.
+"""
+import hashlib
+import json
+import os
+import re
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+CONFIG = ROOT / "playon-sources.json"
+MANIFEST = ROOT / "discovered-playlist-feeds.json"
+API = "https://api.github.com"
+HEADERS = {
+    "Accept": "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+    "User-Agent": "PlayON-Repository-Auto-Discovery/1.0",
+}
+TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
+if TOKEN:
+    HEADERS["Authorization"] = f"Bearer {TOKEN}"
+MAX_PLAYLISTS_PER_REPO = 1000
+MAX_FILE_BYTES = 8 * 1024 * 1024
+
+
+def api_json(url):
+    request = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.loads(response.read().decode("utf-8"))
+
+
+def safe_stem(value):
+    value = re.sub(r"[^A-Za-z0-9_-]+", "-", value).strip("-_")
+    return value[:52] or "playlist"
+
+
+def repository_specs(config):
+    specs = {}
+    for item in config.get("repository_sources", []):
+        owner, repo = item.get("owner"), item.get("repo")
+        if owner and repo:
+            specs[(owner.casefold(), repo.casefold())] = {
+                "owner": owner, "repo": repo,
+                "branch": item.get("branch", ""),
+                "name": item.get("name") or f"{owner}/{repo}",
+            }
+
+    # Backward-compatible discovery: infer repositories from every configured
+    # raw.githubusercontent.com feed, so existing source entries are covered.
+    for item in config.get("playlists", []):
+        match = re.match(
+            r"https?://raw\.githubusercontent\.com/([^/]+)/([^/]+)/([^/]+)/(.+)$",
+            item.get("source_url", ""), re.I
+        )
+        if match:
+            owner, repo, branch, _ = match.groups()
+            key = (owner.casefold(), repo.casefold())
+            specs.setdefault(key, {
+                "owner": owner, "repo": repo, "branch": branch,
+                "name": f"{owner}/{repo}",
+            })
+    return list(specs.values())
+
+
+def discover(spec):
+    owner, repo = spec["owner"], spec["repo"]
+    repo_data = api_json(f"{API}/repos/{owner}/{repo}")
+    branch = spec.get("branch") or repo_data.get("default_branch") or "main"
+    encoded_branch = urllib.parse.quote(branch, safe="")
+    tree = api_json(
+        f"{API}/repos/{owner}/{repo}/git/trees/{encoded_branch}?recursive=1"
+    )
+    if tree.get("truncated"):
+        raise RuntimeError(f"Git tree truncated for {owner}/{repo}; refusing partial discovery")
+    files = []
+    for node in tree.get("tree", []):
+        path = node.get("path", "")
+        lower = path.casefold()
+        if node.get("type") != "blob" or not lower.endswith((".m3u", ".m3u8")):
+            continue
+        if int(node.get("size") or 0) > MAX_FILE_BYTES:
+            continue
+        files.append((path, int(node.get("size") or 0)))
+    files.sort(key=lambda pair: pair[0].casefold())
+    if len(files) > MAX_PLAYLISTS_PER_REPO:
+        raise RuntimeError(
+            f"{owner}/{repo} exposes {len(files)} playlists (limit {MAX_PLAYLISTS_PER_REPO}); "
+            "refusing silent partial coverage"
+        )
+
+    feeds = []
+    for path, size in files:
+        digest = hashlib.sha1(f"{owner}/{repo}/{path}".encode()).hexdigest()[:10]
+        label = f"{spec['name']} / {path}"
+        stem = safe_stem(f"{owner}-{repo}-{Path(path).stem}-{digest}")
+        quoted_path = urllib.parse.quote(path, safe="/")
+        raw_url = (
+            f"https://raw.githubusercontent.com/{owner}/{repo}/"
+            f"{urllib.parse.quote(branch, safe='')}/{quoted_path}"
+        )
+        feeds.append({
+            "name": label,
+            "source_url": raw_url,
+            "output_file": f"repo-{stem}-active.m3u",
+            "unverified_file": f"repo-{stem}-Unverified.m3u",
+            "report_file": f"repo-{stem}-report.json",
+            "validation_mode": "three_pass",
+            "exclude_drm": True,
+            "enabled": True,
+            "repository_discovery": True,
+            "upstream_path": path,
+            "upstream_size": size,
+        })
+    return branch, feeds
+
+
+def main():
+    config = json.loads(CONFIG.read_text(encoding="utf-8"))
+    specs = repository_specs(config)
+    all_feeds, report, failures = [], [], []
+    for spec in specs:
+        try:
+            branch, feeds = discover(spec)
+            all_feeds.extend(feeds)
+            report.append({
+                "repository": f"{spec['owner']}/{spec['repo']}",
+                "branch": branch, "status": "DISCOVERED",
+                "playlist_count": len(feeds),
+                "files": [feed["upstream_path"] for feed in feeds],
+            })
+            print(f"DISCOVERED {spec['owner']}/{spec['repo']}@{branch}: {len(feeds)} playlists")
+        except Exception as exc:
+            failures.append(f"{spec['owner']}/{spec['repo']}: {type(exc).__name__}: {exc}")
+            report.append({
+                "repository": f"{spec['owner']}/{spec['repo']}",
+                "status": "FAILED", "error": f"{type(exc).__name__}: {exc}",
+            })
+            print(f"ERROR {spec['owner']}/{spec['repo']}: {exc}")
+
+    # Fail closed if any repository cannot be inspected: do not replace a
+    # previously complete manifest with a partial discovery result.
+    if failures:
+        raise RuntimeError("Repository discovery incomplete; previous manifest preserved:\n" + "\n".join(failures))
+
+    manifest = {
+        "schema_version": 1,
+        "discovery_mode": "all recursive .m3u and .m3u8 files",
+        "generated_by": "repository_playlist_discovery.py",
+        "repository_count": len(specs),
+        "discovered_playlist_count": len(all_feeds),
+        "repositories": report,
+        "playlists": all_feeds,
+    }
+    temporary = MANIFEST.with_suffix(".json.tmp")
+    temporary.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(MANIFEST)
+    print(f"Published discovery manifest: {len(specs)} repositories, {len(all_feeds)} playlists")
+
+
+if __name__ == "__main__":
+    main()
