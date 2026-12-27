@@ -1,6 +1,13 @@
 name: AynaOTT Primary PR Validation
 
 on:
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/scripts/build_playon_master.py"
+      - ".github/scripts/test_playon_primary_overrides.py"
+      - "playon-primary-overrides.json"
+      - ".github/workflows/ayna-primary-validation.yml"
   workflow_dispatch:
   workflow_run:
     workflows: ["PlayON All Sources Master Auto Builder"]
@@ -11,12 +18,17 @@ permissions:
 
 jobs:
   validate:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    if: >-
+      (github.event_name == 'pull_request') ||
+      (github.event_name == 'workflow_dispatch') ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - name: Checkout PR code
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -26,6 +38,7 @@ jobs:
           python -m py_compile .github/scripts/build_playon_master.py
           python -m unittest discover -s .github/scripts -p "test_*.py"
       - name: Build playlist from PR branch and verify four pinned primaries
+        if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
         run: |
           python .github/scripts/build_playon_master.py
           python - <<'PY'
