@@ -1,19 +1,19 @@
 {
   "name": "DuckKota Bangladesh",
-  "checked_at_utc": "2026-12-26T14:25:19.651358+00:00",
+  "checked_at_utc": "2026-12-27T13:03:13.599171+00:00",
   "source": "https://DuckKota.github.io/iptv/playlists/country/bd.m3u",
   "output": "DuckKota-Bangladesh-active.m3u",
   "unverified_output": "DuckKota-Bangladesh-Unverified.m3u",
   "total_checked": 27,
-  "active": 11,
+  "active": 10,
   "unverified": 7,
-  "dead_removed": 9,
+  "dead_removed": 10,
   "tier_counts": {
-    "STRONG": 10,
-    "MEDIUM": 1,
-    "WEAK": 1,
-    "UNCERTAIN": 6,
-    "DEAD": 9
+    "STRONG": 8,
+    "MEDIUM": 2,
+    "WEAK": 0,
+    "UNCERTAIN": 7,
+    "DEAD": 10
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
