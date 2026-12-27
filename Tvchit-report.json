@@ -1,20 +1,20 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-26T14:18:02.324323+00:00",
+  "checked_at_utc": "2026-12-27T12:53:50.585852+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 579,
-  "unavailable": 15,
+  "active": 581,
+  "unavailable": 13,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Aamar Bangla (720p)",
+      "channel": "MediBizTV (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "MediBizTV (720p)",
+      "channel": "Punjabi Shorts (1080p)",
       "reason": "http_404"
     },
     {
@@ -26,20 +26,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "ZB Cinema (720p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ZB Music (720p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bollywood HD Russia (576p)",
       "reason": "http_404"
-    },
-    {
-      "channel": "Sony KAL Hindi (1080p)",
-      "reason": "http_416"
     },
     {
       "channel": "Madani Channel Bangla (1080p)",
@@ -54,19 +42,23 @@
       "reason": "http_404"
     },
     {
-      "channel": "Hosanna TV",
-      "reason": "URLError"
+      "channel": "Hosanna TV Hindi",
+      "reason": "http_404"
     },
     {
       "channel": "9X Jalwa (1080p)",
       "reason": "http_502"
     },
     {
-      "channel": "9 Plus News (1080p)",
+      "channel": "7S Music (576p)",
       "reason": "http_404"
     },
     {
-      "channel": "Prime News (1080p)",
+      "channel": "Live Times (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "9 Plus News (1080p)",
       "reason": "http_404"
     }
   ]
