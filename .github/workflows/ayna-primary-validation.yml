@@ -89,5 +89,17 @@ jobs:
                   raise SystemExit(f"Source tier order violated before AynaOTT for {item['name']}")
               if any(tier == pin_tier for tier, _ in actual[:pin_index]):
                   raise SystemExit(f"AynaOTT is not first within its {pin_tier} tier for {item['name']}")
-          print("Verified: STRONG > MEDIUM > WEAK order, AynaOTT first within its tier, and dead-source exclusion for all four channels.")
+          # Every channel must keep tier ordering; Akash Go is the only exception
+          # to provider priority and must trail non-Akash sources within its tier.
+          for channel_name, sources in entries.items():
+              ranks = [tier_rank.get(tier, 99) for tier, _ in sources]
+              if ranks != sorted(ranks):
+                  raise SystemExit(f"Tier ordering violated for {channel_name}")
+              for i, (tier, url) in enumerate(sources):
+                  if "akash" in url.casefold() and any(
+                      other_tier == tier and "akash" not in other_url.casefold()
+                      for other_tier, other_url in sources[i + 1:]
+                  ):
+                      raise SystemExit(f"Akash Go is not last within {tier} tier for {channel_name}")
+          print("Verified: STRONG > MEDIUM > WEAK order; Akash Go is last within its tier; AynaOTT leads non-Akash sources; dead-source exclusion.")
           PY
