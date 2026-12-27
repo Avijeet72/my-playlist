@@ -349,13 +349,28 @@ def main():
         fixed_order.get(k, 10**9),
         order.get(k, 10**9), k
     ))
-    output = ["#EXTM3U", "# PlayON single production master playlist",
+    output = ["#EXTM3U",
+              "# PLAYON MASTER PLAYLIST",
+              "# Owner & Creator: Avijeet Kumar Roy",
+              "# UNAUTHORIZED COPYING, SHARING, DISTRIBUTION OR",
+              "# RESALE IS STRICTLY PROHIBITED.",
+              "# Violators may face legal action and applicable",
+              "# civil or criminal liability under Indian law.",
+              "# All Rights Reserved.",
               "# Channel order follows temporay.m3u; sources ranked Strong > Medium > Weak > Uncertain.",
               "# Dead means HTTP 404/410 on all three repeated probes; uncertain sources are retained."]
     tested_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")}
     output_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK")}
     unverified_tier_counts = {"UNCERTAIN": 0}
-    unverified_output = ["#EXTM3U", "# Unverified PlayON sources; excluded from Active production playlist."]
+    unverified_output = ["#EXTM3U",
+                         "# PLAYON MASTER PLAYLIST",
+                         "# Owner & Creator: Avijeet Kumar Roy",
+                         "# UNAUTHORIZED COPYING, SHARING, DISTRIBUTION OR",
+                         "# RESALE IS STRICTLY PROHIBITED.",
+                         "# Violators may face legal action and applicable",
+                         "# civil or criminal liability under Indian law.",
+                         "# All Rights Reserved.",
+                         "# Unverified sources; excluded from Active production playlist."]
     kept_urls = 0
     unverified_urls = 0
     pinned_primary_status = {}
