@@ -13,16 +13,17 @@ class PrimaryOverrideTests(unittest.TestCase):
         self.assertEqual(builder.channel_key({"tvg-name": "Channel 9 HD"}), "channel9")
         self.assertEqual(builder.channel_key({"tvg-name": "Jamuna"}), "jamuna")
 
-    def test_pinned_primary_is_first_and_existing_sources_remain_backups(self):
+    def test_ayna_primary_is_first_within_same_tier_and_backups_remain(self):
         results = [
             {"server": "Existing backup 1", "url": "https://backup1.invalid/live.m3u8",
              "tier": "STRONG", "median_ms": 100, "successes": 3, "pinned_primary": False},
             {"server": "AynaOTT", "url": "https://primary.invalid/live.m3u8",
-             "tier": "MEDIUM", "median_ms": 900, "successes": 2, "pinned_primary": True},
+             "tier": "STRONG", "median_ms": 900, "successes": 3, "pinned_primary": True},
             {"server": "Existing backup 2", "url": "https://backup2.invalid/live.m3u8",
              "tier": "STRONG", "median_ms": 200, "successes": 3, "pinned_primary": False},
         ]
-        _, selected = builder.rank_and_select_sources(results)
+        _, selected, uncertain = builder.rank_and_select_sources(results)
+        self.assertFalse(uncertain)
         self.assertEqual(selected[0]["server"], "AynaOTT")
         self.assertEqual({x["server"] for x in selected[1:]},
                          {"Existing backup 1", "Existing backup 2"})
@@ -32,16 +33,18 @@ class PrimaryOverrideTests(unittest.TestCase):
                     "tier": "DEAD", "median_ms": None, "successes": 0, "pinned_primary": True}
         backup = {"server": "Existing backup", "url": "https://backup.invalid/live.m3u8",
                   "tier": "STRONG", "median_ms": 100, "successes": 3, "pinned_primary": False}
-        _, selected = builder.rank_and_select_sources([dead_pin, backup])
+        _, selected, uncertain = builder.rank_and_select_sources([dead_pin, backup])
         self.assertEqual(selected[0]["server"], "Existing backup")
+        self.assertFalse(uncertain)
 
-    def test_uncertain_pin_still_stays_first(self):
+    def test_uncertain_pin_is_separated_from_active_sources(self):
         pin = {"server": "AynaOTT", "url": "https://primary.invalid/live.m3u8",
                "tier": "UNCERTAIN", "median_ms": None, "successes": 0, "pinned_primary": True}
         backup = {"server": "Existing backup", "url": "https://backup.invalid/live.m3u8",
                   "tier": "STRONG", "median_ms": 100, "successes": 3, "pinned_primary": False}
-        _, selected = builder.rank_and_select_sources([backup, pin])
-        self.assertEqual(selected[0]["server"], "AynaOTT")
+        _, selected, uncertain = builder.rank_and_select_sources([backup, pin])
+        self.assertEqual(selected[0]["server"], "Existing backup")
+        self.assertEqual([x["server"] for x in uncertain], ["AynaOTT"])
 
 
 if __name__ == "__main__":
