@@ -41,6 +41,35 @@ def parse(text,server):
             ext=None
     return rows
 
+def parse_speed_candidate(text, fallback_server):
+    """Read the analyzer's one-EXTINF/multi-source candidate as extra inputs."""
+    rows, ext = [], None
+    for raw in text.replace("\\r", "").splitlines():
+        value = raw.strip()
+        if value.startswith("#EXTINF"):
+            ext = value
+        elif ext and value.startswith("#PLAYON-SOURCE:"):
+            payload = value.split(":", 1)[1]
+            if "|" not in payload:
+                continue
+            server, url = payload.split("|", 1)
+            url = url.strip()
+            if not url.lower().startswith(("http://", "https://")):
+                continue
+            attrs = dict(re.findall(r'([\\w-]+)="([^"]*)"', ext))
+            display = ext.rsplit(",", 1)[-1].strip() if "," in ext else ""
+            rows.append({
+                "name": display or attrs.get("tvg-name") or "Unknown",
+                "tvg_id": attrs.get("tvg-id", "").strip(),
+                "tvg_name": attrs.get("tvg-name", "").strip(),
+                "logo": attrs.get("tvg-logo", "").strip(),
+                "group": attrs.get("group-title", "Uncategorized").strip() or "Uncategorized",
+                "url": url,
+                "server": server.strip() or fallback_server,
+                "analyzer_candidate": True
+            })
+    return rows
+
 def normalize_name(value):
     return re.sub(r"[\W_]+","",(value or "").casefold().strip(),flags=re.UNICODE)
 
@@ -129,6 +158,28 @@ def main():
             source_report.append({"server":server,"file":path,"status":"LOADED","entries":len(parsed),"url":url})
         except Exception as e:
             source_report.append({"server":server,"file":path,"status":"LOAD_FAILED","error":type(e).__name__,"url":url})
+
+    # Feed the analyzer's independently measured STRONG/MEDIUM/SLOW candidates
+    # into the final multi-source builder. The builder still performs its own
+    # three-pass media validation before publishing anything.
+    speed_candidate_path = ROOT/"reports"/"all-source-speed-candidate.m3u"
+    try:
+        candidate_text = speed_candidate_path.read_text(encoding="utf-8-sig", errors="replace")
+        candidate_rows = parse_speed_candidate(candidate_text, "All-source speed analyzer")
+        entries.extend(candidate_rows)
+        source_report.append({
+            "server": "All-source speed analyzer candidates",
+            "file": "reports/all-source-speed-candidate.m3u",
+            "status": "LOADED",
+            "entries": len(candidate_rows)
+        })
+    except FileNotFoundError:
+        source_report.append({
+            "server": "All-source speed analyzer candidates",
+            "file": "reports/all-source-speed-candidate.m3u",
+            "status": "NOT_YET_AVAILABLE",
+            "entries": 0
+        })
 
     # Add freshly discovered Bangladesh/India alternatives as lower-priority candidates.
     # These remain pending manual review and are never written into active playlists.
