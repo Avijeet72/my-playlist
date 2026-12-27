@@ -1,37 +1,25 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-27T12:56:06.026750+00:00",
+  "checked_at_utc": "2026-12-27T18:55:45.095572+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 736,
-  "unavailable": 65,
+  "active": 746,
+  "unavailable": 55,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "Ananda TV HD",
-      "reason": "URLError"
-    },
     {
       "channel": "Balurghat TV",
       "reason": "http_404"
     },
     {
-      "channel": "Bangla+ HD",
+      "channel": "Channel 52",
       "reason": "http_404"
-    },
-    {
-      "channel": "Channel S",
-      "reason": "URLError"
     },
     {
       "channel": "Colors Bangla Cinema",
       "reason": "http_403"
-    },
-    {
-      "channel": "Global TV HD",
-      "reason": "URLError"
     },
     {
       "channel": "Jalsha Movies HD",
@@ -42,31 +30,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Music Bangla",
-      "reason": "URLError"
-    },
-    {
       "channel": "Sananda TV",
       "reason": "http_404"
     },
     {
       "channel": "Sun Bangla HD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "RTV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Ekhon TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Channel 1",
-      "reason": "URLError"
-    },
-    {
-      "channel": "KTV Bangla",
       "reason": "http_404"
     },
     {
@@ -86,15 +54,11 @@
       "reason": "http_400"
     },
     {
+      "channel": "DS9 Music",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bharat AtoZ",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bharat Express",
-      "reason": "http_404"
-    },
-    {
-      "channel": "IN 24 News",
       "reason": "http_404"
     },
     {
@@ -147,10 +111,14 @@
     },
     {
       "channel": "Mi Musica Popular",
-      "reason": "URLError"
+      "reason": "http_404"
     },
     {
       "channel": "Cedros TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Mega TV Jaen",
       "reason": "http_404"
     },
     {
@@ -162,20 +130,16 @@
       "reason": "http_403"
     },
     {
+      "channel": "Union TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "BIZ Music",
       "reason": "http_404"
     },
     {
       "channel": "Muz TV Uzbekistan",
       "reason": "http_404"
-    },
-    {
-      "channel": "Kiss TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Magic TV",
-      "reason": "URLError"
     },
     {
       "channel": "Radio Norba TV",
@@ -262,12 +226,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "DBM TV",
-      "reason": "http_302"
-    },
-    {
       "channel": "MediBizTV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     }
   ]
 }
