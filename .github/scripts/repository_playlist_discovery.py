@@ -86,9 +86,13 @@ def discover(spec, configured_urls):
         lower = path.casefold()
         if node.get("type") != "blob" or not lower.endswith((".m3u", ".m3u8")):
             continue
-        if int(node.get("size") or 0) > MAX_FILE_BYTES:
-            continue
-        files.append((path, int(node.get("size") or 0)))
+        size = int(node.get("size") or 0)
+        if size > MAX_FILE_BYTES:
+            raise RuntimeError(
+                f"{owner}/{repo}/{path} is {size} bytes (limit {MAX_FILE_BYTES}); "
+                "refusing to silently omit a playlist."
+            )
+        files.append((path, size))
     files.sort(key=lambda pair: pair[0].casefold())
     if len(files) > MAX_PLAYLISTS_PER_REPO:
         raise RuntimeError(
