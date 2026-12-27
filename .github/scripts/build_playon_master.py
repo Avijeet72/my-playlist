@@ -358,6 +358,13 @@ def main():
     if OUT.exists():
         stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
         shutil.copy2(OUT, BACKUP_DIR / f"PlayON-before-{stamp}.m3u")
+        retained_backups = sorted(
+            BACKUP_DIR.glob("PlayON-before-*.m3u"),
+            key=lambda path: path.stat().st_mtime,
+            reverse=True
+        )
+        for stale_backup in retained_backups[30:]:
+            stale_backup.unlink()
     OUT.write_text("\n".join(output) + "\n", encoding="utf-8")
     UNVERIFIED_OUT.write_text("\n".join(unverified_output) + "\n", encoding="utf-8")
     report = {
