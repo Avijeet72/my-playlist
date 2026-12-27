@@ -9,9 +9,6 @@ on:
       - '.github/workflows/all-source-speed-tier-analyzer.yml'
   schedule:
     - cron: "50 * * * *"
-  workflow_run:
-    workflows: ["PlayON All Sources Master Auto Builder"]
-    types: [completed]
 
 permissions:
   contents: write
@@ -46,12 +43,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add PlayON.m3u reports/all-source-speed-latest.json
+          git add reports/all-source-speed-latest.json
           if git diff --cached --quiet; then
             echo "No tiered source changes."
             exit 0
           fi
-          git commit -m "Publish consolidated PlayON tier-ordered playlist"
+          git commit -m "Publish source speed analysis report only"
           for attempt in 1 2 3; do
             git fetch origin main
             if git rebase origin/main; then
