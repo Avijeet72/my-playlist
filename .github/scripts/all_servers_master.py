@@ -44,7 +44,7 @@ def parse(text,server):
 def parse_speed_candidate(text, fallback_server):
     """Read the analyzer's one-EXTINF/multi-source candidate as extra inputs."""
     rows, ext = [], None
-    for raw in text.replace("\\r", "").splitlines():
+    for raw in text.replace("\r", "").splitlines():
         value = raw.strip()
         if value.startswith("#EXTINF"):
             ext = value
@@ -56,7 +56,7 @@ def parse_speed_candidate(text, fallback_server):
             url = url.strip()
             if not url.lower().startswith(("http://", "https://")):
                 continue
-            attrs = dict(re.findall(r'([\\w-]+)="([^"]*)"', ext))
+            attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', ext))
             display = ext.rsplit(",", 1)[-1].strip() if "," in ext else ""
             rows.append({
                 "name": display or attrs.get("tvg-name") or "Unknown",
