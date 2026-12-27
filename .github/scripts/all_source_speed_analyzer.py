@@ -147,7 +147,7 @@ def main():
         if not url:
             continue
         extinf = row.get("extinf", "")
-        tvg_id = re.search(r'\\btvg-id="([^"]+)"', extinf, re.I)
+        tvg_id = re.search(r'\btvg-id="([^"]+)"', extinf, re.I)
         display = extinf.rsplit(",", 1)[-1].strip() if "," in extinf else row.get("server", "")
         channel_key = tvg_id.group(1).casefold() if tvg_id else norm(display)
         key = (channel_key, url)
@@ -167,7 +167,7 @@ def main():
     groups = {}
     for r in tested:
         extinf = r["extinf"]
-        tvg_id = re.search(r'\\btvg-id="([^"]+)"', extinf, re.I)
+        tvg_id = re.search(r'\btvg-id="([^"]+)"', extinf, re.I)
         name = extinf.rsplit(",", 1)[-1].strip() if "," in extinf else r["server"]
         key = tvg_id.group(1).casefold() if tvg_id else norm(name)
         g = groups.setdefault(key, {"extinf": extinf, "name": name, "sources": []})
@@ -200,7 +200,7 @@ def main():
     # Validate the final artifact before touching the existing playlist.
     blocks = re.split(r"(?m)(?=^#EXTINF)", output_text)
     extinf_count = sum(1 for line in output_text.splitlines() if line.startswith("#EXTINF"))
-    if not output_text.startswith("#EXTM3U\\n") or extinf_count == 0:
+    if not output_text.startswith("#EXTM3U\n") or extinf_count == 0:
         raise SystemExit("Playlist validation failed: missing header or channel entries.")
     for block in blocks:
         if not block.startswith("#EXTINF"):
