@@ -96,7 +96,9 @@ def classify(samples, dead_count):
         tier = "DEAD"
     elif successes == 0:
         tier = "UNCERTAIN"
-    elif successes < 3:
+    elif successes == 1:
+        tier = "SLOW"
+    elif successes == 2:
         tier = "MEDIUM" if median <= MEDIUM_MS else "SLOW"
     elif median <= STRONG_MS:
         tier = "STRONG"
