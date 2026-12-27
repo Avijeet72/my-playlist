@@ -10,7 +10,10 @@ on:
       - ".github/scripts/build_playon_master.py"
       - ".github/scripts/all_servers_master.py"
       - ".github/scripts/all_source_speed_analyzer.py"
+      - ".github/scripts/reliability_monitor.py"
       - "tests/test_channel_identity.py"
+      - "tests/test_workflow_failure_monitor.py"
+      - ".github/workflows/reliability-monitor.yml"
       - "tests/test_ekattor_source_blocking.py"
       - "playon-primary-overrides.json"
       - ".github/workflows/playon-source-config-check.yml"
@@ -38,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check Python syntax
-        run: python3 -m py_compile .github/scripts/update_playlist.py .github/scripts/build_playon_master.py .github/scripts/all_servers_master.py .github/scripts/all_source_speed_analyzer.py
+        run: python3 -m py_compile .github/scripts/update_playlist.py .github/scripts/build_playon_master.py .github/scripts/all_servers_master.py .github/scripts/all_source_speed_analyzer.py .github/scripts/reliability_monitor.py
       - name: Test canonical channel matching
         run: python3 -m unittest discover -s tests -p "test_*.py" -v
       - name: Validate source config and full submitted-link registry
