@@ -11,13 +11,22 @@ on:
       - ".github/scripts/all_servers_master.py"
       - ".github/scripts/all_source_speed_analyzer.py"
       - "tests/test_channel_identity.py"
+      - "tests/test_ekattor_source_blocking.py"
+      - "playon-primary-overrides.json"
       - ".github/workflows/playon-source-config-check.yml"
+      - ".github/workflows/playon-master-builder.yml"
+      - ".github/workflows/all-servers-master.yml"
+      - ".github/workflows/temporay-auto-update.yml"
+      - ".github/workflows/all-source-speed-tier-analyzer.yml"
+      - ".github/workflows/smart-channel-speed-checker.yml"
   push:
     branches: [all-25-sources-sync-main-20261226]
     paths:
       - "playon-sources.json"
       - "playon-source-registry.json"
       - ".github/scripts/update_playlist.py"
+      - "playon-primary-overrides.json"
+      - "tests/test_ekattor_source_blocking.py"
       - ".github/workflows/playon-source-config-check.yml"
 
 permissions:

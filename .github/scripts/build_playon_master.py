@@ -78,6 +78,22 @@ def load_primary_overrides():
         and item.get("primary_url", "").startswith(("http://", "https://"))
     }
 
+def source_is_blocked(channel_key_value, source, overrides):
+    """Apply channel-specific provider exclusions before any URL probe."""
+    override = overrides.get(channel_key_value, {})
+    server = (source.get("server") or "").casefold()
+    url = source.get("url") or ""
+    host = (urlparse(url).hostname or "").casefold()
+    blocked_terms = [str(x).casefold() for x in override.get("blocked_server_terms", [])]
+    blocked_domains = [str(x).casefold().lstrip(".") for x in override.get("blocked_url_domains", [])]
+    blocked_fragments = [str(x).casefold() for x in override.get("blocked_url_contains", [])]
+    if any(term and term in server for term in blocked_terms):
+        return True
+    if any(host == domain or host.endswith("." + domain) for domain in blocked_domains):
+        return True
+    lowered_url = url.casefold()
+    return any(fragment and fragment in lowered_url for fragment in blocked_fragments)
+
 def rank_and_select_sources(results):
     # AynaOTT is the preferred source family; within each family keep the
     # required STRONG > MEDIUM > WEAK order. Uncertain and Dead never enter Active.
@@ -275,9 +291,10 @@ def main():
         if url not in seen:
             item["sources"].append({"server": "Temporary current playlist", "url": url})
 
-    # Add the four explicit AynaOTT URLs after collecting every existing source.
-    # They are pinned first, while existing sources remain eligible as backups.
-    for key, override in load_primary_overrides().items():
+    # Add explicitly configured provider sources after collecting every existing source.
+    # AynaOTT primaries are pinned; alternatives still pass the same three-round probe.
+    primary_overrides = load_primary_overrides()
+    for key, override in primary_overrides.items():
         item = grouped.get(key)
         if item is None:
             continue
@@ -292,11 +309,21 @@ def main():
                 "url": primary_url,
                 "pinned_primary": True
             })
+        for extra in override.get("additional_sources", []):
+            extra_url = str(extra.get("url", "")).strip()
+            if extra_url.startswith(("http://", "https://")) and not any(
+                src["url"].strip() == extra_url for src in item["sources"]
+            ):
+                item["sources"].append({
+                    "server": str(extra.get("server") or "Alternative source"),
+                    "url": extra_url
+                })
 
     jobs = []
     for key, channel in grouped.items():
         for source in channel["sources"]:
-            jobs.append((key, source))
+            if not source_is_blocked(key, source, primary_overrides):
+                jobs.append((key, source))
     if not jobs:
         raise SystemExit("No source URLs found; refusing to overwrite PlayON.m3u.")
     if len(jobs) > MAX_URLS:
