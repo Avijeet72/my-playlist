@@ -2,6 +2,8 @@ name: PlayON Worldwide Source Discovery
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "23 2 * * 0"
 
 permissions:
   contents: write
