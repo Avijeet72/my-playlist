@@ -20,6 +20,16 @@ INCIDENT_TITLES = {
 TIMEOUT = 15
 RETRIES = 2
 GITHUB_API = "https://api.github.com"
+WATCHED_WORKFLOWS = {
+    "PlayON Auto Playlist Updater",
+    "PlayON All-Source Speed Tier Analyzer",
+    "PlayON All Servers Master Analysis",
+    "PlayON All Sources Master Auto Builder",
+    "PlayON Bangladesh India Source Discovery",
+    "PlayON Worldwide Source Discovery",
+    "PlayON Smart Channel Speed Checker",
+    "AynaOTT Primary PR Validation",
+}
 
 def request(url, method="GET", headers=None, data=None, timeout=TIMEOUT):
     req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
@@ -151,6 +161,69 @@ def notify_all(subject, message):
     if errors:
         print("Notification errors: " + "; ".join(errors))
 
+def latest_watched_runs(runs):
+    """Return the newest run for each monitored workflow (API order is newest first)."""
+    latest = {}
+    for run in runs:
+        name = run.get("name")
+        if name in WATCHED_WORKFLOWS and name not in latest:
+            latest[name] = run
+    return latest
+
+def check_workflow_runs(repo, token):
+    """Create one incident per failing automation and close it after a successful rerun."""
+    url = f"{GITHUB_API}/repos/{repo}/actions/runs?branch=main&per_page=100"
+    _, raw = request(url, headers=github_headers(token), timeout=20)
+    document = json.loads(raw.decode("utf-8"))
+    latest = latest_watched_runs(document.get("workflow_runs", []))
+    for name, run in latest.items():
+        if run.get("status") != "completed":
+            continue
+        title = f"[PlayON Monitor] Workflow failure: {name}"
+        try:
+            incident = get_open_incident(repo, token, title)
+        except Exception as exc:
+            print(f"Could not read workflow incident for {name}: {type(exc).__name__}: {exc}")
+            continue
+
+        conclusion = run.get("conclusion")
+        run_url = run.get("html_url", "")
+        details = (
+            f"Workflow: {name}\n"
+            f"Conclusion: {conclusion}\n"
+            f"Branch: {run.get('head_branch', 'unknown')}\n"
+            f"Run created: {run.get('created_at', 'unknown')}\n"
+            f"Run: {run_url}\n\n"
+            "The monitor will close this incident automatically after the latest run succeeds."
+        )
+        if conclusion in {"failure", "timed_out", "action_required"}:
+            if incident is None:
+                try:
+                    issue = {
+                        "title": title,
+                        "body": "Automated PlayON GitHub Actions monitor detected a failed workflow.\n\n" + details
+                    }
+                    _, response = request(
+                        f"{GITHUB_API}/repos/{repo}/issues", "POST",
+                        {**github_headers(token), "Content-Type": "application/json"},
+                        json.dumps(issue).encode("utf-8")
+                    )
+                    created = json.loads(response.decode("utf-8"))
+                    notify_all(f"🚨 PlayON automation failed: {name}", details +
+                               f"\nGitHub incident: {created.get('html_url', '')}")
+                    print(f"Opened workflow incident for {name}: {created.get('html_url', '')}")
+                except Exception as exc:
+                    print(f"Could not create workflow incident for {name}: {type(exc).__name__}: {exc}")
+            else:
+                print(f"Workflow incident for {name} remains open; duplicate alerts suppressed.")
+        elif conclusion == "success" and incident is not None:
+            try:
+                close_incident(repo, token, incident["number"])
+                notify_all(f"✅ PlayON automation recovered: {name}", details)
+                print(f"Closed recovered workflow incident for {name}.")
+            except Exception as exc:
+                print(f"Could not close workflow incident for {name}: {type(exc).__name__}: {exc}")
+
 def main():
     repo = os.getenv("GITHUB_REPOSITORY", "")
     token = os.getenv("GITHUB_TOKEN", "")
@@ -201,6 +274,12 @@ def main():
                 print(f"Could not close {label} incident: {type(exc).__name__}: {exc}")
         else:
             print(f"{label} check passed; no active incident.")
+
+    try:
+        check_workflow_runs(repo, token)
+    except Exception as exc:
+        # Workflow monitoring must not suppress the independent website/proxy checks.
+        print(f"Could not inspect GitHub Actions workflow health: {type(exc).__name__}: {exc}")
 
     return 0 if all(item[3] for item in results) else 1
 
