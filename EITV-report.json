@@ -1,19 +1,19 @@
 {
   "name": "EITV",
-  "checked_at_utc": "2026-12-26T15:08:14.822248+00:00",
+  "checked_at_utc": "2026-12-27T13:44:37.576175+00:00",
   "source": "https://raw.githubusercontent.com/eishakilei-bd08/eitv/main/ETV.m3u",
   "output": "EITV-active.m3u",
   "unverified_output": "EITV-Unverified.m3u",
   "total_checked": 1022,
-  "active": 695,
-  "unverified": 229,
-  "dead_removed": 98,
+  "active": 685,
+  "unverified": 244,
+  "dead_removed": 93,
   "tier_counts": {
-    "STRONG": 676,
-    "MEDIUM": 19,
-    "WEAK": 4,
-    "UNCERTAIN": 225,
-    "DEAD": 98
+    "STRONG": 660,
+    "MEDIUM": 25,
+    "WEAK": 1,
+    "UNCERTAIN": 243,
+    "DEAD": 93
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
