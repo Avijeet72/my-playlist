@@ -54,10 +54,13 @@ jobs:
                   current = line.rsplit(",", 1)[-1].strip().casefold()
                   entries[current] = []
                   current_tier = None
+                  current_server = None
               elif current and line.startswith("#PLAYON-SOURCE-TIER:"):
-                  current_tier = line.split(":", 1)[1].split("|", 1)[0].strip()
+                  parts = line.split(":", 1)[1].split("|")
+                  current_tier = parts[0].strip()
+                  current_server = next((part.split("=", 1)[1].strip() for part in parts[1:] if part.startswith("server=")), "")
               elif current and line.startswith("#PLAYON-SOURCE:"):
-                  entries[current].append((current_tier, line.split("|", 1)[1].strip()))
+                  entries[current].append((current_tier, current_server, line.split("|", 1)[1].strip()))
 
           report = json.loads(Path("reports/playon-master-latest.json").read_text())
           statuses = report.get("pinned_primary_status", {})
@@ -75,30 +78,31 @@ jobs:
                   raise SystemExit(f"Missing pin diagnostic for {item['name']}")
               primary_url = item["primary_url"]
               if status["tier"] == "DEAD":
-                  if any(url == primary_url for _, url in actual):
+                  if any(url == primary_url for _, _, url in actual):
                       raise SystemExit(f"Confirmed-dead AynaOTT URL incorrectly selected for {item['name']}")
                   continue
 
-              pin_index = next((i for i, (_, url) in enumerate(actual) if url == primary_url), None)
+              pin_index = next((i for i, (_, _, url) in enumerate(actual) if url == primary_url), None)
               if pin_index is None:
                   raise SystemExit(f"Verified AynaOTT source missing from active playlist for {item['name']}")
               pin_tier = status["tier"]
               if actual[pin_index][0] != pin_tier:
                   raise SystemExit(f"AynaOTT tier mismatch for {item['name']}: report={pin_tier}, playlist={actual[pin_index][0]}")
-              if any(tier_rank.get(tier, 99) < tier_rank[pin_tier] for tier, _ in actual[:pin_index]):
+              if any(tier_rank.get(tier, 99) < tier_rank[pin_tier] for tier, _, _ in actual[:pin_index]):
                   raise SystemExit(f"Source tier order violated before AynaOTT for {item['name']}")
               if any(tier == pin_tier for tier, _ in actual[:pin_index]):
                   raise SystemExit(f"AynaOTT is not first within its {pin_tier} tier for {item['name']}")
           # Every channel must keep tier ordering; Akash Go is the only exception
           # to provider priority and must trail non-Akash sources within its tier.
           for channel_name, sources in entries.items():
-              ranks = [tier_rank.get(tier, 99) for tier, _ in sources]
+              ranks = [tier_rank.get(tier, 99) for tier, _, _ in sources]
               if ranks != sorted(ranks):
                   raise SystemExit(f"Tier ordering violated for {channel_name}")
-              for i, (tier, url) in enumerate(sources):
-                  if "akash" in url.casefold() and any(
-                      other_tier == tier and "akash" not in other_url.casefold()
-                      for other_tier, other_url in sources[i + 1:]
+              for i, (tier, server, url) in enumerate(sources):
+                  is_akash = "akash go" in server.casefold() or "akashgo" in server.casefold()
+                  if is_akash and any(
+                      other_tier == tier and not ("akash go" in other_server.casefold() or "akashgo" in other_server.casefold())
+                      for other_tier, other_server, _ in sources[i + 1:]
                   ):
                       raise SystemExit(f"Akash Go is not last within {tier} tier for {channel_name}")
           print("Verified: STRONG > MEDIUM > WEAK order; Akash Go is last within its tier; AynaOTT leads non-Akash sources; dead-source exclusion.")
