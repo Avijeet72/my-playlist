@@ -83,7 +83,7 @@ def clean(v):
 def main():
     (ROOT/"reports").mkdir(exist_ok=True)
     cfg=json.loads(CONFIG.read_text(encoding="utf-8"))
-    sources=list(cfg.get("playlists",[]))+EXTRA
+    sources=[src for src in cfg.get("playlists",[]) if src.get("output_file") != "Active-PlayON.m3u"]+EXTRA
     entries=[]; source_report=[]
     for src in sources:
         server=src.get("name","Unnamed"); path=src.get("output_file","")
