@@ -45,6 +45,18 @@ class ChannelIdentityTests(unittest.TestCase):
             self.assertEqual({all_servers.canonical_channel_name(x) for x in variants}, {expected})
             self.assertEqual({builder.canonical_channel_name(x) for x in variants}, {expected})
 
+    def test_tv_is_preserved_for_unlisted_channel_names(self):
+        for module in (all_servers, builder):
+            self.assertEqual(module.canonical_channel_name("Discovery TV"), "discoverytv")
+            self.assertEqual(module.canonical_channel_name("Discovery TV HD"), "discoverytv")
+            self.assertNotEqual(module.canonical_channel_name("Discovery TV"),
+                                module.canonical_channel_name("Discovery"))
+
+    def test_maasranga_tv_variants_collapse(self):
+        variants = ["Maasranga", "Maasranga TV", "Maasranga HD", "Maasranga TV HD"]
+        for module in (all_servers, builder):
+            self.assertEqual({module.canonical_channel_name(x) for x in variants}, {"maasranga"})
+
     def test_distinct_channels_stay_distinct(self):
         self.assertNotEqual(all_servers.canonical_channel_name("Channel 24"),
                             all_servers.canonical_channel_name("Channel 9"))
