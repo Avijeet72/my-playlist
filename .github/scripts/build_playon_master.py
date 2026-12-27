@@ -34,16 +34,35 @@ def norm(s):
 
 def canonical_channel_name(value):
     key = norm(value)
+    # "& TV" and its quality variants are one channel identity.
+    if key in ("tv", "tvhd", "tvsd", "tvlive", "tvhdlive", "tvsdlive"):
+        return "andtv"
+    if key == "rtv":
+        return "rtv"
+    suffixes = ("ultrahd", "fullhd", "1080p", "720p", "fhd", "uhd", "4k",
+                "hd", "sd", "live", "tv")
+    changed = True
+    while changed:
+        changed = False
+        for suffix in suffixes:
+            if key.endswith(suffix) and len(key) > len(suffix):
+                key = key[:-len(suffix)]
+                changed = True
+                break
     aliases = {
-        "ekattorhd": "ekattortv", "ekattortv": "ekattortv",
-        "maasranga": "maasranga", "maasrangatv": "maasranga",
-        "channel9": "channel9", "channel9hd": "channel9",
-        "channeli": "channeli",
+        "ekattor": "ekattortv", "ekattortv": "ekattortv",
+        "maasranga": "maasranga", "channel9": "channel9",
+        "channeli": "channeli", "andtv": "andtv",
+        "global": "globaltv", "globaltv": "globaltv",
+        "nexus": "nexustv", "nexustv": "nexustv",
+        "mohona": "mohonatv", "mohonatv": "mohonatv",
+        "rtv": "rtv",
     }
     return aliases.get(key, key)
 
 def channel_key(meta):
-    return canonical_channel_name(meta.get("tvg-name") or meta.get("display") or meta.get("tvg-id"))
+    # Prefer the visible channel name over provider-specific tvg-name metadata.
+    return canonical_channel_name(meta.get("display") or meta.get("tvg-name") or meta.get("tvg-id"))
 
 def load_primary_overrides():
     path = ROOT / "playon-primary-overrides.json"
