@@ -60,6 +60,8 @@ def repository_specs(config):
         )
         if match:
             owner, repo, branch, _ = match.groups()
+            if owner.casefold() == "avijeet72" and repo.casefold() == "my-playlist":
+                continue
             key = (owner.casefold(), repo.casefold())
             specs.setdefault(key, {
                 "owner": owner, "repo": repo, "branch": branch,
