@@ -1,11 +1,11 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-27T12:53:50.585852+00:00",
+  "checked_at_utc": "2026-12-27T18:54:32.588685+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 581,
-  "unavailable": 13,
+  "active": 579,
+  "unavailable": 15,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -14,12 +14,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Punjabi Shorts (1080p)",
+      "channel": "The Movie Club (1080p)",
       "reason": "http_404"
     },
     {
-      "channel": "The Movie Club (1080p)",
-      "reason": "http_404"
+      "channel": "TV13 Gujarati (720p)",
+      "reason": "URLError"
     },
     {
       "channel": "Zainabia Channel",
@@ -30,11 +30,23 @@
       "reason": "http_404"
     },
     {
+      "channel": "Sony KAL Hindi (1080p)",
+      "reason": "http_416"
+    },
+    {
+      "channel": "ETV Telugu USA (720p)",
+      "reason": "http_403"
+    },
+    {
       "channel": "Madani Channel Bangla (1080p)",
       "reason": "http_404"
     },
     {
       "channel": "NAN TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "MKN Marathi (576p)",
       "reason": "http_404"
     },
     {
@@ -51,10 +63,6 @@
     },
     {
       "channel": "7S Music (576p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Live Times (720p)",
       "reason": "http_404"
     },
     {
