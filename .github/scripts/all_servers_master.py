@@ -44,8 +44,27 @@ def parse(text,server):
 def normalize_name(value):
     return re.sub(r"[\W_]+","",(value or "").casefold().strip(),flags=re.UNICODE)
 
+def canonical_channel_name(value):
+    identity=normalize_name(value)
+    # Quality/broadcast suffixes should not split the same channel into
+    # separate groups (e.g. Ekattor HD vs Ekattor TV, Channel I HD).
+    for suffix in ("ultrahd", "fullhd", "fhd", "uhd", "4k", "1080p", "720p", "hd", "sd", "live"):
+        if identity.endswith(suffix) and len(identity) > len(suffix) + 2:
+            identity = identity[:-len(suffix)]
+            break
+    aliases = {
+        "ekattor": "ekattortv", "ekattorhd": "ekattortv",
+        "ekattortv": "ekattortv", "channeli": "channeli",
+        "maasrangatv": "maasranga", "maasranga": "maasranga",
+        "rtv": "rtv", "globaltv": "globaltv",
+        "nexustv": "nexustv", "mohonatv": "mohonatv",
+    }
+    return aliases.get(identity, identity)
+
 def channel_key(e):
-    identity=normalize_name(e.get("tvg_name") or e.get("name"))
+    # Match on the normalized channel identity, not provider-specific HD/SD
+    # naming, so AynaOTT streams attach to the user's existing channel card.
+    identity=canonical_channel_name(e.get("tvg_name") or e.get("name"))
     return "name:"+identity if identity else "id:"+(e.get("tvg_id") or e["url"])
 
 def local_url(url):
