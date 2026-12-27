@@ -49,19 +49,29 @@ jobs:
             echo "No tiered source changes."
             exit 0
           fi
-          git commit -m "Publish source speed analysis report only"
+          git commit -m "Publish source speed analysis report"
+
+          # The analyzer also writes a local candidate playlist for validation.
+          # It is intentionally not part of this report-only commit. Stash those
+          # worktree changes so they cannot block rebasing onto concurrent
+          # playlist updater commits.
+          git stash push --keep-index --include-untracked -m "temporary analyzer outputs"
+
           for attempt in 1 2 3; do
             git fetch origin main
-            if git rebase origin/main; then
-              if git push origin HEAD:main; then
-                exit 0
-              fi
-            else
-              echo "Rebase conflict; aborting to protect active playlist updates."
+            if ! git rebase origin/main; then
+              echo "Rebase conflict; aborting without overwriting concurrent playlist updates."
               git rebase --abort || true
               exit 1
             fi
-            echo "Push race detected; retrying in 5 seconds."
+            if git push origin HEAD:main; then
+              # This runner is ephemeral; discard only the local generated
+              # outputs after the report commit has been safely published.
+              git stash drop stash@{0} 2>/dev/null || true
+              exit 0
+            fi
+            echo "Concurrent push detected; retrying against latest main."
             sleep 5
           done
+          echo "Could not publish report after three push attempts."
           exit 1
