@@ -1,0 +1,64 @@
+name: PlayON All-Source Speed Tier Analyzer
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "50 * * * *"
+  workflow_run:
+    workflows: ["PlayON Auto Playlist Updater"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playon-all-source-speed-tier-analyzer
+  cancel-in-progress: false
+
+jobs:
+  analyze:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout latest source feeds
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Analyze every configured source and build tiered playlists
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python3 -u .github/scripts/all_source_speed_analyzer.py
+
+      - name: Commit tiered candidates and analysis report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add all-source-speed-ranked.m3u Strong-PlayON.m3u Medium-PlayON.m3u Slow-PlayON.m3u Uncertain-PlayON.m3u reports/all-source-speed-latest.json
+          if git diff --cached --quiet; then
+            echo "No tiered source changes."
+            exit 0
+          fi
+          git commit -m "Publish all-source speed tier analysis"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if git rebase origin/main; then
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+            else
+              echo "Rebase conflict; aborting to protect active playlist updates."
+              git rebase --abort || true
+              exit 1
+            fi
+            echo "Push race detected; retrying in 5 seconds."
+            sleep 5
+          done
+          exit 1
