@@ -337,6 +337,10 @@ def process_playon_source(item):
         "name": name,
         "checked_at_utc": datetime.now(timezone.utc).isoformat(),
         "source": source_url,
+        "source_urls": source_urls,
+        "upstream_paths": item.get("upstream_paths", []),
+        "source_playlist_count": len(source_urls),
+        "source_file_entry_counts": source_file_counts,
         "output": output_file,
         "unverified_output": QUARANTINE_FILE,
         "total_checked": len(entries),
@@ -377,32 +381,48 @@ def process_tiered_source(item):
     unverified_file = item["unverified_file"]
     report_file = item["report_file"]
 
-    raw = b""
-    status = 0
-    source_error = "unknown"
-    for attempt in range(5):
-        try:
-            status, raw, _ = fetch_source(source_url)
-            if 200 <= status < 300 and raw:
-                break
-            source_error = f"HTTP {status}"
-        except urllib.error.HTTPError as exc:
-            source_error = f"HTTP {exc.code}"
-            if exc.code not in (408, 425, 429, 500, 502, 503, 504):
-                break
-        except Exception as exc:
-            source_error = f"{type(exc).__name__}: {exc}"
-        if attempt < 4:
-            time.sleep(min(2 ** attempt, 12))
-    if not 200 <= status < 300 or not raw:
-        raise RuntimeError(
-            f"Could not download {name} source {source_url} after 5 attempts ({source_error})"
-        )
+    source_urls = item.get("source_urls") or [source_url]
+    if not isinstance(source_urls, list) or not source_urls:
+        raise ValueError(f"{name}: source_urls must be a non-empty list")
 
-    source_text = raw.decode("utf-8-sig", errors="replace")
-    header, entries = parse_playlist(source_text)
+    def fetch_playlist(url):
+        status, raw, source_error = 0, b"", "unknown"
+        for attempt in range(5):
+            try:
+                status, raw, _ = fetch_source(url)
+                if 200 <= status < 300 and raw:
+                    return url, raw
+                source_error = f"HTTP {status}"
+            except urllib.error.HTTPError as exc:
+                source_error = f"HTTP {exc.code}"
+                if exc.code not in (408, 425, 429, 500, 502, 503, 504):
+                    break
+            except Exception as exc:
+                source_error = f"{type(exc).__name__}: {exc}"
+            if attempt < 4:
+                time.sleep(min(2 ** attempt, 12))
+        raise RuntimeError(f"Could not download {url} after 5 attempts ({source_error})")
+
+    downloaded = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(WORKERS, len(source_urls))) as pool:
+        futures = {pool.submit(fetch_playlist, url): url for url in source_urls}
+        for future in concurrent.futures.as_completed(futures):
+            url, raw = future.result()
+            downloaded[url] = raw
+
+    header, entries = "#EXTM3U", []
+    source_file_counts = {}
+    for url in source_urls:
+        source_text = downloaded[url].decode("utf-8-sig", errors="replace")
+        source_header, source_entries = parse_playlist(source_text)
+        if not source_entries:
+            raise RuntimeError(f"{name}: source playlist contains no EXTINF entries: {url}")
+        if not entries:
+            header = source_header
+        entries.extend(source_entries)
+        source_file_counts[url] = len(source_entries)
     if not entries:
-        raise RuntimeError(f"{name} source contains no EXTINF entries: {source_url}")
+        raise RuntimeError(f"{name}: no entries found across {len(source_urls)} source playlists.")
 
     # Exclude DRM/ClearKey, DASH/MPD, and URL-less items for opted-in feeds.
     excluded_entries = []
