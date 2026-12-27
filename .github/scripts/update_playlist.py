@@ -437,6 +437,23 @@ def process_tiered_source(item):
             f"file_errors={len(source_file_errors)}"
         )
 
+    # Remove repeated channel/URL pairs across the repository's many playlist
+    # files before the three-pass probes. Keep the same URL if it serves a
+    # genuinely different channel identity.
+    raw_entry_count = len(entries)
+    seen_pairs, unique_entries = set(), []
+    for entry in entries:
+        url = stream_url(entry) or ""
+        extinf = next((line for line in entry if line.lstrip().startswith("#EXTINF")), "")
+        attrs = dict(re.findall(r'([\\w-]+)="([^"]*)"', extinf))
+        display = extinf.rsplit(",", 1)[-1].strip() if "," in extinf else ""
+        identity = (attrs.get("tvg-id") or attrs.get("tvg-name") or display).casefold().strip()
+        pair = (identity, url)
+        if url and pair not in seen_pairs:
+            seen_pairs.add(pair)
+            unique_entries.append(entry)
+    entries = unique_entries
+
     # Exclude DRM/ClearKey, DASH/MPD, and URL-less items for opted-in feeds.
     excluded_entries = []
     if item.get("exclude_drm", False):
@@ -536,6 +553,7 @@ def process_tiered_source(item):
         "output": output_file,
         "unverified_output": unverified_file,
         "total_checked": len(entries),
+        "duplicate_channel_url_entries_removed": raw_entry_count - len(entries),
         "active": len(active_entries),
         "unverified": len(unverified_entries),
         "dead_removed": len(dead_entries),
