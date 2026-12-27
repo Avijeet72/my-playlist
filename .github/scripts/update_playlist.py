@@ -629,7 +629,7 @@ def git_run(args, check=True):
 
 def publish_batch(generated_files, batch_number):
     """Commit and push only this batch's successful generated outputs."""
-    unique_files = list(dict.fromkeys(generated_files))
+    unique_files = list(dict.fromkeys(list(generated_files) + ["discovered-playlist-feeds.json"]))
     with open(MANIFEST_FILE, "w", encoding="utf-8") as manifest:
         manifest.write("\n".join(unique_files) + ("\n" if unique_files else ""))
 
@@ -698,6 +698,16 @@ def publish_batch(generated_files, batch_number):
 def main():
     with open(CONFIG_FILE, "r", encoding="utf-8") as f:
         config = json.load(f)
+    discovered_path = "discovered-playlist-feeds.json"
+    if os.path.isfile(discovered_path):
+        with open(discovered_path, "r", encoding="utf-8") as manifest_file:
+            discovered = json.load(manifest_file).get("playlists", [])
+        if not isinstance(discovered, list):
+            raise ValueError("Repository discovery manifest has an invalid playlists array")
+        configured_urls = {item.get("source_url") for item in config.get("playlists", [])}
+        added = [item for item in discovered if item.get("source_url") not in configured_urls]
+        config.setdefault("playlists", []).extend(added)
+        print(f"Repository auto-discovery: {len(added)} additional playlist files loaded.")
     all_playlists = validate_config(config)
     playlists = [item for item in all_playlists if item.get("enabled") is True]
     if not playlists:
