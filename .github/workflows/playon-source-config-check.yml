@@ -7,6 +7,9 @@ on:
       - "playon-sources.json"
       - "playon-source-registry.json"
       - ".github/scripts/update_playlist.py"
+      - ".github/scripts/build_playon_master.py"
+      - ".github/scripts/all_servers_master.py"
+      - ".github/scripts/all_source_speed_analyzer.py"
       - ".github/workflows/playon-source-config-check.yml"
   push:
     branches: [all-25-sources-sync-main-20261226]
@@ -25,7 +28,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check Python syntax
-        run: python3 -m py_compile .github/scripts/update_playlist.py
+        run: python3 -m py_compile .github/scripts/update_playlist.py .github/scripts/build_playon_master.py .github/scripts/all_servers_master.py .github/scripts/all_source_speed_analyzer.py
       - name: Validate source config and full submitted-link registry
         run: |
           python3 - <<'PY'

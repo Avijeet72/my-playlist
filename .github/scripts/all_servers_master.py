@@ -83,7 +83,7 @@ def clean(v):
 def main():
     (ROOT/"reports").mkdir(exist_ok=True)
     cfg=json.loads(CONFIG.read_text(encoding="utf-8"))
-    sources=list(cfg.get("playlists",[]))+EXTRA
+    sources=[src for src in cfg.get("playlists",[]) if src.get("output_file") != "Active-PlayON.m3u"]+EXTRA
     entries=[]; source_report=[]
     for src in sources:
         server=src.get("name","Unnamed"); path=src.get("output_file","")
@@ -181,7 +181,8 @@ def main():
         if e["tvg_name"] and e["tvg_name"] not in c["_names"]: c["_names"].append(e["tvg_name"])
         if e["url"] not in c["_urls"]:
             c["_urls"].add(e["url"])
-            source_item = {"server":e["server"],"also_found_on":e["servers"],"url":e["url"],
+            source_server = "AynaOTT" if any("aynaott" in name.casefold() for name in e["servers"]) else e["server"]
+            source_item = {"server":source_server,"also_found_on":e["servers"],"url":e["url"],
                 "probe_status":e["probe"]["status"],"probe_detail":e["probe"]["detail"],
                 "priority":len(c["sources"])+1,"approval_status":e["approval_status"]}
             if e.get("discovery_source"):

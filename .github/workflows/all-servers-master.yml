@@ -2,6 +2,11 @@ name: PlayON All Servers Master Analysis
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "35 * * * *"
+  workflow_run:
+    workflows: ["PlayON Auto Playlist Updater"]
+    types: [completed]
 
 permissions:
   contents: write

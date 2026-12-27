@@ -6,13 +6,22 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 from urllib.parse import urljoin, urlparse
-import json, re, statistics, time
+import json, re, statistics, time, shutil
+
+MASTER_CHANNEL_ORDER = [
+    "Ekattor TV", "Jamuna", "Channel 24", "Channel I", "Maasranga",
+    "52 Channel", "Channel 9", "R TV", "Global TV", "Nexus TV",
+    "Mohona TV", "Drama 24", "Deshi TV", "Channel S",
+    "Star Jalsha HD", "Zee Bangla HD", "Colors Bangla HD"
+]
 
 ROOT = Path(__file__).resolve().parents[2]
 TEMP = ROOT / "temporay.m3u"
 CANDIDATES = ROOT / "master-all-servers-playon.m3u"
 OUT = ROOT / "PlayON.m3u"
 REPORT = ROOT / "reports" / "playon-master-latest.json"
+UNVERIFIED_OUT = ROOT / "Unverified-PlayON.m3u"
+BACKUP_DIR = ROOT / "backups" / "production"
 REPEATS, WORKERS, TIMEOUT = 3, 24, 7
 MAX_URLS, MAX_BYTES = 6000, 65536
 HEADERS = {"User-Agent": "PlayON-Master-Builder/1.0", "Accept": "*/*", "Range": "bytes=0-65535"}
@@ -49,32 +58,19 @@ def load_primary_overrides():
     }
 
 def rank_and_select_sources(results):
-    # Preserve the current tier/latency ranking for all channels. Only an
-    # explicitly pinned source for the four configured channels goes first.
+    # AynaOTT is the preferred source family; within each family keep the
+    # required STRONG > MEDIUM > WEAK order. Uncertain and Dead never enter Active.
+    tier_order = ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"]
     results.sort(key=lambda r: (
-        0 if r.get("pinned_primary") and r["tier"] != "DEAD" else 1,
-        ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"].index(r["tier"]),
-        0 if (r["tier"] == "STRONG" and
-              ("aynaott" in (r.get("server") or "").casefold() or
-               "ayna" in (r.get("server") or "").casefold())) else 1,
+        0 if r.get("pinned_primary") and r["tier"] not in ("DEAD", "UNCERTAIN") else 1,
+        0 if ("aynaott" in (r.get("server") or "").casefold() or
+              "ayna" in (r.get("server") or "").casefold()) else 1,
+        tier_order.index(r["tier"]),
         r["median_ms"] if r["median_ms"] is not None else 10**12
     ))
-    viable = [r for r in results if r["tier"] != "DEAD"]
-    pinned = next((r for r in viable if r.get("pinned_primary")), None)
-    selected = [pinned] if pinned else []
-    for preferred in ("STRONG", "MEDIUM"):
-        match = next((r for r in viable if r["tier"] == preferred and r not in selected), None)
-        if match and len(selected) < 3:
-            selected.append(match)
-    third = next((r for r in viable if r["tier"] in ("WEAK", "UNCERTAIN") and r not in selected), None)
-    if third and len(selected) < 3:
-        selected.append(third)
-    for result in viable:
-        if len(selected) >= 3:
-            break
-        if result not in selected:
-            selected.append(result)
-    return results, selected
+    active = [r for r in results if r["tier"] in ("STRONG", "MEDIUM", "WEAK")]
+    uncertain = [r for r in results if r["tier"] == "UNCERTAIN"]
+    return results, active, uncertain
 
 def parse_temp(text):
     rows, ext = [], None
@@ -292,20 +288,28 @@ def main():
             key, src = futures[future]
             tested.setdefault(key, []).append(future.result())
 
-    ordered_keys = sorted(grouped, key=lambda k: (order.get(k, 10**9), k))
-    output = ["#EXTM3U", "# PlayON all-server master playlist",
+    fixed_order = {canonical_channel_name(name): i for i, name in enumerate(MASTER_CHANNEL_ORDER)}
+    ordered_keys = sorted(grouped, key=lambda k: (
+        0 if k in fixed_order else 1,
+        fixed_order.get(k, 10**9),
+        order.get(k, 10**9), k
+    ))
+    output = ["#EXTM3U", "# PlayON single production master playlist",
               "# Channel order follows temporay.m3u; sources ranked Strong > Medium > Weak > Uncertain.",
               "# Dead means HTTP 404/410 on all three repeated probes; uncertain sources are retained."]
     tested_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")}
-    output_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN")}
+    output_tier_counts = {x: 0 for x in ("STRONG", "MEDIUM", "WEAK")}
+    unverified_tier_counts = {"UNCERTAIN": 0}
+    unverified_output = ["#EXTM3U", "# Unverified PlayON sources; excluded from Active production playlist."]
     kept_urls = 0
+    unverified_urls = 0
     pinned_primary_status = {}
     channels_with_three_sources = 0
     channels_with_fewer_than_three_sources = 0
     for key in ordered_keys:
         channel = grouped[key]
         results = tested.get(key, [])
-        results, selected = rank_and_select_sources(results)
+        results, selected, uncertain = rank_and_select_sources(results)
         for result in results:
             tested_tier_counts[result["tier"]] += 1
 
@@ -323,8 +327,11 @@ def main():
             channels_with_fewer_than_three_sources += 1
 
         if selected:
-            # Exactly one EXTINF per channel; PLAYON-SOURCE directives hold its backups.
-            output.append(channel["extinf"])
+            # Exactly one EXTINF per channel; all non-dead verified URLs remain as failover sources.
+            extinf = channel["extinf"]
+            if key == "ekattortv" and "," in extinf:
+                extinf = extinf.rsplit(",", 1)[0] + ",Ekattor TV"
+            output.append(extinf)
         for result in selected:
             tier = result["tier"]
             output_tier_counts[tier] += 1
@@ -332,10 +339,34 @@ def main():
             ms = f"|median_ms={result['median_ms']}" if result["median_ms"] is not None else ""
             output.append(f"#PLAYON-SOURCE-TIER:{tier}|success={result['successes']}/3{ms}|server={safe(result['server'])}")
             output.append(f"#PLAYON-SOURCE:{safe(result['server'])}|{result['url']}")
+        if uncertain:
+            extinf = channel["extinf"]
+            if key == "ekattortv" and "," in extinf:
+                extinf = extinf.rsplit(",", 1)[0] + ",Ekattor TV"
+            unverified_output.append(extinf)
+            for result in uncertain:
+                unverified_urls += 1
+                unverified_tier_counts["UNCERTAIN"] += 1
+                ms = f"|median_ms={result['median_ms']}" if result["median_ms"] is not None else ""
+                unverified_output.append(f"#PLAYON-SOURCE-TIER:UNCERTAIN|success={result['successes']}/3{ms}|server={safe(result['server'])}")
+                unverified_output.append(f"#PLAYON-SOURCE:{safe(result['server'])}|{result['url']}")
 
     if kept_urls == 0:
         raise SystemExit("All sources failed or were dead; refusing to replace PlayON.m3u.")
+    # Back up the currently published playlist before replacing it.
+    BACKUP_DIR.mkdir(parents=True, exist_ok=True)
+    if OUT.exists():
+        stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+        shutil.copy2(OUT, BACKUP_DIR / f"PlayON-before-{stamp}.m3u")
+        retained_backups = sorted(
+            BACKUP_DIR.glob("PlayON-before-*.m3u"),
+            key=lambda path: path.stat().st_mtime,
+            reverse=True
+        )
+        for stale_backup in retained_backups[30:]:
+            stale_backup.unlink()
     OUT.write_text("\n".join(output) + "\n", encoding="utf-8")
+    UNVERIFIED_OUT.write_text("\n".join(unverified_output) + "\n", encoding="utf-8")
     report = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "channel_count": sum(bool(tested.get(k)) and any(r["tier"] != "DEAD" for r in tested[k]) for k in ordered_keys),
@@ -345,12 +376,15 @@ def main():
         "tested_urls": len(jobs), "kept_urls": kept_urls,
         "channels_with_three_sources": channels_with_three_sources,
         "channels_with_fewer_than_three_sources": channels_with_fewer_than_three_sources,
-        "output_tier_counts": output_tier_counts, "tested_tier_counts": tested_tier_counts,
+        "output_tier_counts": output_tier_counts, "unverified_tier_counts": unverified_tier_counts,
+        "unverified_urls": unverified_urls, "tested_tier_counts": tested_tier_counts,
         "dead_removed": tested_tier_counts["DEAD"],
         "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
         "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
         "temporary_playlist_sources_included": True,
-        "primary_override_policy": "For the four configured channels, AynaOTT is first unless all three probes return HTTP 404/410. Existing sources remain ranked as backups.",
+        "primary_override_policy": "AynaOTT sources are preferred, then other Strong, Medium, and Weak sources. Uncertain sources are written only to Unverified-PlayON.m3u; Dead sources are excluded.",
+        "fixed_channel_order": MASTER_CHANNEL_ORDER,
+        "backup_policy": "The previous PlayON.m3u is copied to backups/production before each replacement.",
         "pinned_primary_status": pinned_primary_status
     }
     REPORT.parent.mkdir(exist_ok=True)
