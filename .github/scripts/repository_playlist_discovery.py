@@ -123,10 +123,14 @@ def discover(spec):
 def main():
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     specs = repository_specs(config)
+    configured_urls = {item.get("source_url") for item in config.get("playlists", [])}
     all_feeds, report, failures = [], [], []
     for spec in specs:
         try:
             branch, feeds = discover(spec)
+            # Keep existing explicitly configured feeds as-is; discover every
+            # additional playlist path in the same repository.
+            feeds = [feed for feed in feeds if feed["source_url"] not in configured_urls]
             all_feeds.extend(feeds)
             report.append({
                 "repository": f"{spec['owner']}/{spec['repo']}",
