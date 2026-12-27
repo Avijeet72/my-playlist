@@ -170,7 +170,7 @@ def main():
         tvg_id = re.search(r'\btvg-id="([^"]+)"', extinf, re.I)
         name = extinf.rsplit(",", 1)[-1].strip() if "," in extinf else r["server"]
         key = tvg_id.group(1).casefold() if tvg_id else norm(name)
-        g = groups.setdefault(key, {"extinf": extinf, "name": name, "sources": []})
+        g = groups.setdefault(key, {"key": key, "extinf": extinf, "name": name, "sources": []})
         g["sources"].append(r)
 
     order = {"STRONG": 0, "MEDIUM": 1, "SLOW": 2, "UNCERTAIN": 3, "DEAD": 4}
@@ -181,10 +181,24 @@ def main():
             r["median_ms"] if r["median_ms"] is not None else 10**12
         ))
 
+    # Preserve the channel sequence from the temporary/master playlist.
+    # New channels absent from that sequence are appended alphabetically.
+    preferred_order = {}
+    if TEMP.exists():
+        for line in TEMP.read_text(encoding="utf-8-sig", errors="replace").splitlines():
+            line = line.strip()
+            if not line.startswith("#EXTINF"):
+                continue
+            tvg_id = re.search(r'\btvg-id="([^"]+)"', line, re.I)
+            display = line.rsplit(",", 1)[-1].strip() if "," in line else ""
+            channel_key = tvg_id.group(1).casefold() if tvg_id else norm(display)
+            if channel_key and channel_key not in preferred_order:
+                preferred_order[channel_key] = len(preferred_order)
+
     def render():
-        # One EXTINF/logo record per channel; fallback order is STRONG > MEDIUM > SLOW.
-        lines = ["#EXTM3U", "# One consolidated playlist; source failover order: STRONG > MEDIUM > SLOW."]
-        for g in sorted(groups.values(), key=lambda x: x["name"].casefold()):
+        # One EXTINF/logo record per channel; preserve master order and keep source failover STRONG > MEDIUM > SLOW.
+        lines = ["#EXTM3U", "# One consolidated playlist; channel order follows temporay.m3u; source failover order: STRONG > MEDIUM > SLOW."]
+        for g in sorted(groups.values(), key=lambda x: (preferred_order.get(x["key"], 10**12), x["name"].casefold())):
             chosen = [s for s in g["sources"] if s["tier"] in {"STRONG", "MEDIUM", "SLOW"}]
             if not chosen:
                 continue
