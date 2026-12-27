@@ -44,13 +44,13 @@ def parse_playlist(text, server):
 
 def load_feed(item):
     name, filename, url = item.get("name", "Unnamed"), item.get("output_file", ""), item.get("source_url", "")
-    # Use checked-out repository files for this repo's own generated source feeds.
-    if url.startswith(OWN_RAW):
-        local = ROOT / filename
-        if local.exists():
-            body = local.read_bytes()
-        else:
-            body, _ = fetch(url)
+    # Prefer this run's validated active output for every configured/discovered
+    # feed. Only fetch the upstream URL when no generated local output exists.
+    local = ROOT / filename
+    if filename and local.exists():
+        body = local.read_bytes()
+    elif url.startswith(OWN_RAW):
+        body, _ = fetch(url)
     else:
         body, _ = fetch(url)
     rows = parse_playlist(body.decode("utf-8-sig", "replace"), name)
