@@ -97,18 +97,25 @@ def discover(spec):
         )
 
     feeds = []
-    for path, size in files:
-        digest = hashlib.sha1(f"{owner}/{repo}/{path}".encode()).hexdigest()[:10]
-        label = f"{spec['name']} / {path}"
-        stem = safe_stem(f"{owner}-{repo}-{Path(path).stem}-{digest}")
-        quoted_path = urllib.parse.quote(path, safe="/")
-        raw_url = (
+    extra_files = [
+        (path, size) for path, size in files
+        if f"https://raw.githubusercontent.com/{owner}/{repo}/"
+           f"{urllib.parse.quote(branch, safe='')}/{urllib.parse.quote(path, safe='/')}"
+           not in configured_urls
+    ]
+    if extra_files:
+        playlist_urls = [
             f"https://raw.githubusercontent.com/{owner}/{repo}/"
-            f"{urllib.parse.quote(branch, safe='')}/{quoted_path}"
-        )
+            f"{urllib.parse.quote(branch, safe='')}/{urllib.parse.quote(path, safe='/')}"
+            for path, _ in extra_files
+        ]
+        digest = hashlib.sha1(f"{owner}/{repo}".encode()).hexdigest()[:10]
+        stem = safe_stem(f"{owner}-{repo}-{digest}")
         feeds.append({
-            "name": label,
-            "source_url": raw_url,
+            "name": spec["name"],
+            "source_url": playlist_urls[0],
+            "source_urls": playlist_urls,
+            "upstream_paths": [path for path, _ in extra_files],
             "output_file": f"repo-{stem}-active.m3u",
             "unverified_file": f"repo-{stem}-Unverified.m3u",
             "report_file": f"repo-{stem}-report.json",
@@ -116,8 +123,6 @@ def discover(spec):
             "exclude_drm": True,
             "enabled": True,
             "repository_discovery": True,
-            "upstream_path": path,
-            "upstream_size": size,
         })
     return branch, feeds
 
