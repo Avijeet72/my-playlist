@@ -46,25 +46,40 @@ def normalize_name(value):
 
 def canonical_channel_name(value):
     identity=normalize_name(value)
-    # Quality/broadcast suffixes should not split the same channel into
-    # separate groups (e.g. Ekattor HD vs Ekattor TV, Channel I HD).
-    for suffix in ("ultrahd", "fullhd", "fhd", "uhd", "4k", "1080p", "720p", "hd", "sd", "live"):
-        if identity.endswith(suffix) and len(identity) > len(suffix) + 2:
-            identity = identity[:-len(suffix)]
-            break
+    # "& TV" is a channel name, not a generic TV suffix.
+    if identity in ("tv", "tvhd", "tvsd", "tvlive", "tvhdlive", "tvsdlive"):
+        return "andtv"
+
+    # Repeatedly remove quality/broadcast labels. Provider names can contain
+    # combinations such as "Channel I HD Live" or "Ekattor TV HD".
+    suffixes=("ultrahd", "fullhd", "1080p", "720p", "fhd", "uhd", "4k",
+              "hd", "sd", "live", "tv")
+    protected={"rtv": "rtv"}
+    if identity in protected:
+        return protected[identity]
+    changed=True
+    while changed:
+        changed=False
+        for suffix in suffixes:
+            if identity.endswith(suffix) and len(identity) > len(suffix):
+                identity=identity[:-len(suffix)]
+                changed=True
+                break
+
     aliases = {
-        "ekattor": "ekattortv", "ekattorhd": "ekattortv",
-        "ekattortv": "ekattortv", "channeli": "channeli",
-        "maasrangatv": "maasranga", "maasranga": "maasranga",
-        "rtv": "rtv", "globaltv": "globaltv",
-        "nexustv": "nexustv", "mohonatv": "mohonatv",
+        "ekattor": "ekattortv", "ekattortv": "ekattortv",
+        "channeli": "channeli", "maasranga": "maasranga",
+        "rtv": "rtv", "global": "globaltv", "globaltv": "globaltv",
+        "nexustv": "nexustv", "nexus": "nexustv",
+        "mohonatv": "mohonatv", "mohona": "mohonatv",
+        "andtv": "andtv",
     }
     return aliases.get(identity, identity)
 
 def channel_key(e):
-    # Match on the normalized channel identity, not provider-specific HD/SD
-    # naming, so AynaOTT streams attach to the user's existing channel card.
-    identity=canonical_channel_name(e.get("tvg_name") or e.get("name"))
+    # The channel's visible/display name is the primary identity. Provider
+    # tvg-name is only a fallback because it may contain provider-specific IDs.
+    identity=canonical_channel_name(e.get("name") or e.get("tvg_name"))
     return "name:"+identity if identity else "id:"+(e.get("tvg_id") or e["url"])
 
 def local_url(url):
