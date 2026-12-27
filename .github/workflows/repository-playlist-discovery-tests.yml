@@ -49,8 +49,8 @@ jobs:
               return 200, playlists[url], "application/vnd.apple.mpegurl"
           def fake_fetch(url, headers=None, timeout=12):
               return 200, b"stream-response", "video/mp2t"
-          module["fetch_source"] = fake_source
-          module["fetch"] = fake_fetch
+          module["process_tiered_source"].__globals__["fetch_source"] = fake_source
+          module["process_tiered_source"].__globals__["fetch"] = fake_fetch
           with tempfile.TemporaryDirectory() as tmp:
               previous = os.getcwd()
               os.chdir(tmp)
