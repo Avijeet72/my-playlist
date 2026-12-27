@@ -10,13 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ROOT / "playon-sources.json"
 TEMP = ROOT / "temporay.m3u"
 REPORT = ROOT / "reports" / "all-source-speed-latest.json"
-OUT = ROOT / "all-source-speed-ranked.m3u"
-TIER_FILES = {
-    "STRONG": ROOT / "Strong-PlayON.m3u",
-    "MEDIUM": ROOT / "Medium-PlayON.m3u",
-    "SLOW": ROOT / "Slow-PlayON.m3u",
-    "UNCERTAIN": ROOT / "Uncertain-PlayON.m3u",
-}
+OUT = ROOT / "PlayON.m3u"
 TIMEOUT, REPEATS, WORKERS = 8, 3, 40
 MAX_READ = 65536
 STRONG_MS, MEDIUM_MS = 1500, 3500
@@ -177,23 +171,22 @@ def main():
     for g in groups.values():
         g["sources"].sort(key=lambda r: (order[r["tier"]], r["median_ms"] if r["median_ms"] is not None else 10**12))
 
-    def render(allowed):
-        lines = ["#EXTM3U", "# PlayON all-source speed tiers; latency measured from GitHub Actions runner."]
+    def render():
+        # One EXTINF/logo record per channel; fallback order is STRONG > MEDIUM > SLOW.
+        lines = ["#EXTM3U", "# One consolidated playlist; source failover order: STRONG > MEDIUM > SLOW."]
         for g in sorted(groups.values(), key=lambda x: x["name"].casefold()):
-            chosen = [s for s in g["sources"] if s["tier"] in allowed]
+            chosen = [s for s in g["sources"] if s["tier"] in {"STRONG", "MEDIUM", "SLOW"}]
             if not chosen:
                 continue
             lines.append(g["extinf"])
-            for s in chosen:
-                ms = str(s["median_ms"]) if s["median_ms"] is not None else "NA"
-                server = s["servers"][0] if s["servers"] else s["server"]
-                lines.append(f"#PLAYON-SOURCE-TIER:{s['tier']}|success={s['successes']}/3|median_ms={ms}")
-                lines.append(f"#PLAYON-SOURCE:{server}|{s['url']}")
+            for source in chosen:
+                ms = str(source["median_ms"]) if source["median_ms"] is not None else "NA"
+                server = source["servers"][0] if source["servers"] else source["server"]
+                lines.append(f"#PLAYON-SOURCE-TIER:{source['tier']}|success={source['successes']}/3|median_ms={ms}")
+                lines.append(f"#PLAYON-SOURCE:{server}|{source['url']}")
         return "\n".join(lines) + "\n"
 
-    OUT.write_text(render({"STRONG", "MEDIUM", "SLOW", "UNCERTAIN"}), encoding="utf-8")
-    for tier, path in TIER_FILES.items():
-        path.write_text(render({tier}), encoding="utf-8")
+    OUT.write_text(render(), encoding="utf-8")
 
     counts = {t: sum(x["tier"] == t for x in tested) for t in ("STRONG", "MEDIUM", "SLOW", "UNCERTAIN", "DEAD")}
     report = {
@@ -215,7 +208,7 @@ def main():
             {"server": s["server"], "also_found_on": s["servers"], "url": s["url"],
              "tier": s["tier"], "successes": s["successes"], "median_ms": s["median_ms"],
              "details": s["details"]} for s in g["sources"]]} for g in groups.values()],
-        "safety": "This analyzer writes candidate playlists and reports only. It never overwrites Active-PlayON.m3u or any configured active source playlist.",
+        "safety": "This analyzer publishes one consolidated PlayON.m3u with one EXTINF per channel and STRONG > MEDIUM > SLOW fallback URLs. Uncertain and Dead sources are report-only.",
         "limitations": ["Runner latency is not the viewer's device/ISP startup time.", "Successful manifest/segment probes do not guarantee full playback, authorization, or uninterrupted viewing."]
     }
     REPORT.parent.mkdir(exist_ok=True)
