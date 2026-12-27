@@ -1,6 +1,12 @@
 name: PlayON All Sources Master Auto Builder
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/playon-master-builder.yml"
+      - ".github/scripts/build_playon_master.py"
+      - ".github/scripts/all_servers_master.py"
   workflow_dispatch:
   workflow_run:
     workflows: ["PlayON All Servers Master Analysis"]
