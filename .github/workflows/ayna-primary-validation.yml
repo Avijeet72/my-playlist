@@ -2,12 +2,16 @@ name: AynaOTT Primary PR Validation
 
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ["PlayON All Sources Master Auto Builder"]
+    types: [completed]
 
 permissions:
   contents: read
 
 jobs:
   validate:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
