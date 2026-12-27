@@ -186,9 +186,9 @@ def main():
             lines.append(g["extinf"])
             for s in chosen:
                 ms = str(s["median_ms"]) if s["median_ms"] is not None else "NA"
-                for server in s["servers"]:
-                    lines.append(f"#PLAYON-SOURCE-TIER:{s['tier']}|success={s['successes']}/3|median_ms={ms}")
-                    lines.append(f"#PLAYON-SOURCE:{server}|{s['url']}")
+                server = s["servers"][0] if s["servers"] else s["server"]
+                lines.append(f"#PLAYON-SOURCE-TIER:{s['tier']}|success={s['successes']}/3|median_ms={ms}")
+                lines.append(f"#PLAYON-SOURCE:{server}|{s['url']}")
         return "\n".join(lines) + "\n"
 
     OUT.write_text(render({"STRONG", "MEDIUM", "SLOW", "UNCERTAIN"}), encoding="utf-8")
