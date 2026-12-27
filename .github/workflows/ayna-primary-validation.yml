@@ -88,7 +88,7 @@ jobs:
               pin_tier = status["tier"]
               if actual[pin_index][0] != pin_tier:
                   raise SystemExit(f"AynaOTT tier mismatch for {item['name']}: report={pin_tier}, playlist={actual[pin_index][0]}")
-              if any(tier_rank.get(tier, 99) < tier_rank[pin_tier] for tier, _, _ in actual[:pin_index]):
+              if any(tier_rank.get(tier, 99) > tier_rank[pin_tier] for tier, _, _ in actual[:pin_index]):
                   raise SystemExit(f"Source tier order violated before AynaOTT for {item['name']}")
               if any(tier == pin_tier for tier, _ in actual[:pin_index]):
                   raise SystemExit(f"AynaOTT is not first within its {pin_tier} tier for {item['name']}")
