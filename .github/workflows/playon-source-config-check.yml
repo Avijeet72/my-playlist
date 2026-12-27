@@ -10,6 +10,7 @@ on:
       - ".github/scripts/build_playon_master.py"
       - ".github/scripts/all_servers_master.py"
       - ".github/scripts/all_source_speed_analyzer.py"
+      - "tests/test_channel_identity.py"
       - ".github/workflows/playon-source-config-check.yml"
   push:
     branches: [all-25-sources-sync-main-20261226]
@@ -29,6 +30,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check Python syntax
         run: python3 -m py_compile .github/scripts/update_playlist.py .github/scripts/build_playon_master.py .github/scripts/all_servers_master.py .github/scripts/all_source_speed_analyzer.py
+      - name: Test canonical channel matching
+        run: python3 -m unittest discover -s tests -p "test_*.py" -v
       - name: Validate source config and full submitted-link registry
         run: |
           python3 - <<'PY'
