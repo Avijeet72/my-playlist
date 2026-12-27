@@ -7,6 +7,7 @@ on:
     paths:
       - ".github/workflows/playon-auto-update.yml"
       - ".github/scripts/update_playlist.py"
+      - ".github/scripts/repository_playlist_discovery.py"
       - "playon-sources.json"
   schedule:
     - cron: "17 * * * *"
@@ -30,6 +31,12 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+
+      - name: Discover every playlist in configured GitHub repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONUNBUFFERED: "1"
+        run: python3 -u .github/scripts/repository_playlist_discovery.py
 
       - name: Check streams and build active playlists
         env:
