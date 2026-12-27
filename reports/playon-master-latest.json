@@ -1,30 +1,30 @@
 {
-  "generated_at_utc": "2026-12-27T13:26:58.682851+00:00",
-  "channel_count": 4272,
+  "generated_at_utc": "2026-12-27T13:42:51.337510+00:00",
+  "channel_count": 4271,
   "candidate_channel_count": 4289,
   "channels_in_temporay_order": 945,
-  "channels_without_kept_sources": 17,
+  "channels_without_kept_sources": 18,
   "tested_urls": 5941,
-  "kept_urls": 5729,
-  "channels_with_three_sources": 123,
-  "channels_with_fewer_than_three_sources": 4029,
+  "kept_urls": 5619,
+  "channels_with_three_sources": 120,
+  "channels_with_fewer_than_three_sources": 3966,
   "output_tier_counts": {
-    "STRONG": 5382,
-    "MEDIUM": 204,
-    "WEAK": 143
+    "STRONG": 5251,
+    "MEDIUM": 226,
+    "WEAK": 142
   },
   "unverified_tier_counts": {
-    "UNCERTAIN": 188
+    "UNCERTAIN": 297
   },
-  "unverified_urls": 188,
+  "unverified_urls": 297,
   "tested_tier_counts": {
-    "STRONG": 5382,
-    "MEDIUM": 204,
-    "WEAK": 143,
-    "UNCERTAIN": 188,
-    "DEAD": 24
+    "STRONG": 5251,
+    "MEDIUM": 226,
+    "WEAK": 142,
+    "UNCERTAIN": 297,
+    "DEAD": 25
   },
-  "dead_removed": 24,
+  "dead_removed": 25,
   "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
   "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
   "temporary_playlist_sources_included": true,
@@ -52,12 +52,12 @@
   "pinned_primary_status": {
     "Ekattor TV": {
       "url": "https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8",
-      "tier": "MEDIUM",
-      "selected_as_primary": false
+      "tier": "STRONG",
+      "selected_as_primary": true
     },
     "Channel I": {
       "url": "https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8",
-      "tier": "STRONG",
+      "tier": "MEDIUM",
       "selected_as_primary": true
     },
     "Maasranga TV": {
