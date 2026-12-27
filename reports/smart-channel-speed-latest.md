@@ -1,15 +1,15 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-27T12:43:36.545359+00:00
+- Generated UTC: 2026-12-27T12:53:50.611185+00:00
 - Configured playlists: 50
-- Playlist entries: 9329
-- Unique URLs found: 5533
+- Playlist entries: 9049
+- Unique URLs found: 5378
 - URLs tested: 2500
-- Fully passed (3/3): 1404
-- Partially passed: 91
-- Failed: 1005
+- Fully passed (3/3): 1403
+- Partially passed: 102
+- Failed: 995
 - Channels found: 1669
-- Channels with multiple testable sources: 174
+- Channels with multiple testable sources: 180
 
 ## Source loading
 - **PlayON** (Active-PlayON.m3u): LOADED; entries 215
@@ -48,7 +48,7 @@
 - **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries 256
 - **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries 200
 - **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries 160
-- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries 280
+- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOAD_FAILED; entries 0
 - **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOADED; entries 289
 - **Buddy Plex All** (Buddy-Plex-active.m3u): LOADED; entries 137
 - **Buddy Pluto All** (Buddy-Pluto-active.m3u): LOADED; entries 208
@@ -64,36 +64,36 @@
 - **Temporary current playlist** (temporay.m3u): LOADED; entries 49
 
 ## Fastest measured sources (first 30)
-- **Caze Tv HD 2** — NAFI-TV: 100.0% success; median 7.5 ms; rank 1 for this channel.
-- **FOX AQ 4** — NAFI-TV: 100.0% success; median 7.8 ms; rank 1 for this channel.
-- **FOX AQ 1** — NAFI-TV: 100.0% success; median 7.9 ms; rank 1 for this channel.
-- **D sports 2** — NAFI-TV: 100.0% success; median 8.2 ms; rank 1 for this channel.
-- **Fox HD 1** — NAFI-TV: 100.0% success; median 8.3 ms; rank 1 for this channel.
-- **Premier Sports 1** — NAFI-TV: 100.0% success; median 8.3 ms; rank 1 for this channel.
-- **TNT Sports 1** — NAFI-TV: 100.0% success; median 8.3 ms; rank 1 for this channel.
-- **FOX AQ 4k 1** — NAFI-TV: 100.0% success; median 8.4 ms; rank 1 for this channel.
-- **TNS AQ 1** — NAFI-TV: 100.0% success; median 8.5 ms; rank 1 for this channel.
-- **Bein Sports 3** — NAFI-TV: 100.0% success; median 8.6 ms; rank 1 for this channel.
-- **TNT 2** — NAFI-TV: 100.0% success; median 8.7 ms; rank 1 for this channel.
-- **Sportv** — NAFI-TV: 100.0% success; median 8.9 ms; rank 1 for this channel.
-- **Willow Sports** — NAFI-TV: 100.0% success; median 8.9 ms; rank 1 for this channel.
-- **TUDN Mexico** — NAFI-TV: 100.0% success; median 9.0 ms; rank 1 for this channel.
-- **D sports 1** — NAFI-TV: 100.0% success; median 9.1 ms; rank 1 for this channel.
-- **FOX AQ 3** — NAFI-TV: 100.0% success; median 9.2 ms; rank 1 for this channel.
-- **FOX AQ 5** — NAFI-TV: 100.0% success; median 9.6 ms; rank 1 for this channel.
-- **Movies Now HD** — EITV: 100.0% success; median 9.6 ms; rank 1 for this channel.
-- **Movies Now HD** — EITV: 100.0% success; median 9.6 ms; rank 2 for this channel.
-- **CTV AQ** — NAFI-TV: 100.0% success; median 9.7 ms; rank 1 for this channel.
-- **TNT 1** — NAFI-TV: 100.0% success; median 9.9 ms; rank 1 for this channel.
-- **MN+ HD** — EITV: 100.0% success; median 10.3 ms; rank 1 for this channel.
-- **TNT 3** — NAFI-TV: 100.0% success; median 10.3 ms; rank 1 for this channel.
-- **FOX AQ 4k 2** — NAFI-TV: 100.0% success; median 10.5 ms; rank 1 for this channel.
-- **FOX AQ 2** — NAFI-TV: 100.0% success; median 10.8 ms; rank 1 for this channel.
-- **MNX HD** — EITV: 100.0% success; median 11.0 ms; rank 1 for this channel.
-- **TNT 4** — NAFI-TV: 100.0% success; median 11.1 ms; rank 1 for this channel.
-- **Premier Sports 2** — NAFI-TV: 100.0% success; median 12.0 ms; rank 1 for this channel.
-- **TSN AQ 2** — NAFI-TV: 100.0% success; median 12.7 ms; rank 1 for this channel.
-- **Caze Tv HD 1** — NAFI-TV: 100.0% success; median 13.1 ms; rank 1 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 9.8 ms; rank 1 for this channel.
+- **Premier Sports 1** — NAFI-TV: 100.0% success; median 10.6 ms; rank 1 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 12.6 ms; rank 1 for this channel.
+- **MNX HD** — EITV: 100.0% success; median 12.8 ms; rank 1 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 15.3 ms; rank 1 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 15.8 ms; rank 2 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 15.9 ms; rank 2 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 16.4 ms; rank 3 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 16.4 ms; rank 4 for this channel.
+- **MN+ HD** — EITV: 100.0% success; median 17.4 ms; rank 5 for this channel.
+- **MNX HD** — EITV: 100.0% success; median 17.6 ms; rank 2 for this channel.
+- **Movies Now HD** — EITV: 100.0% success; median 18.1 ms; rank 3 for this channel.
+- **Program Promo** — FreeHunter: 100.0% success; median 21.0 ms; rank 1 for this channel.
+- **Star Jalsha HD** — Bypass 3: 100.0% success; median 21.6 ms; rank 1 for this channel.
+- **Star Maa Movies** — Bypass 3: 100.0% success; median 21.8 ms; rank 1 for this channel.
+- **Asianet Movies** — Neoxinic: 100.0% success; median 22.5 ms; rank 1 for this channel.
+- **Asianet HD KB** — PlayON: 100.0% success; median 22.7 ms; rank 1 for this channel.
+- **Zoom** — Aladin Television BD: 100.0% success; median 23.2 ms; rank 1 for this channel.
+- **CNA** — Aladin Television BD: 100.0% success; median 24.5 ms; rank 1 for this channel.
+- **DD Tripura** — Bypass 3: 100.0% success; median 24.6 ms; rank 1 for this channel.
+- **NDTV Good Times** — Bypass 3: 100.0% success; median 24.7 ms; rank 1 for this channel.
+- **DD Bangla** — PlayON: 100.0% success; median 25.0 ms; rank 1 for this channel.
+- **Ayush TV (576p)** — Doubo India: 100.0% success; median 25.1 ms; rank 1 for this channel.
+- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 25.2 ms; rank 1 for this channel.
+- **Zee 24 Ghanta** — Doubo Bangla: 100.0% success; median 25.5 ms; rank 1 for this channel.
+- **Caze Tv HD 2** — NAFI-TV: 100.0% success; median 25.9 ms; rank 1 for this channel.
+- **Salaam TV (720p)** — TV Chit: 100.0% success; median 26.1 ms; rank 1 for this channel.
+- **Wion** — PlayON: 100.0% success; median 26.2 ms; rank 1 for this channel.
+- **TNT Sports 1** — NAFI-TV: 100.0% success; median 26.3 ms; rank 1 for this channel.
+- **MNX HD** — EITV: 100.0% success; median 26.7 ms; rank 3 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
