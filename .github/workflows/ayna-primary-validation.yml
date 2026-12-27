@@ -24,7 +24,7 @@ jobs:
       - name: Compile and run focused regression tests
         run: |
           python -m py_compile .github/scripts/build_playon_master.py
-          python -m unittest discover -s .github/scripts -p "test_playon_primary_overrides.py"
+          python -m unittest discover -s .github/scripts -p "test_*.py"
       - name: Build playlist from PR branch and verify four pinned primaries
         run: |
           python .github/scripts/build_playon_master.py
