@@ -170,6 +170,9 @@ def main():
         tvg_id = re.search(r'\btvg-id="([^"]+)"', extinf, re.I)
         name = extinf.rsplit(",", 1)[-1].strip() if "," in extinf else r["server"]
         key = tvg_id.group(1).casefold() if tvg_id else norm(name)
+        if norm(name) in {"ekattorhd", "ekattortv"}:
+            name = "Ekattor TV"
+            extinf = extinf.rsplit(",", 1)[0] + "," + name if "," in extinf else extinf
         g = groups.setdefault(key, {"key": key, "extinf": extinf, "name": name, "sources": []})
         g["sources"].append(r)
 
@@ -177,7 +180,8 @@ def main():
     for g in groups.values():
         g["sources"].sort(key=lambda r: (
             order[r["tier"]],
-            0 if any("aynaott" in x.casefold() for x in r.get("servers", [])) else 1,
+            0 if any("aynaott" in x.casefold() for x in r.get("servers", [])) else
+            1 if any("akash" in x.casefold() and "ott" in x.casefold() for x in r.get("servers", [])) else 2,
             r["median_ms"] if r["median_ms"] is not None else 10**12
         ))
 
@@ -249,7 +253,7 @@ def main():
             {"server": s["server"], "also_found_on": s["servers"], "url": s["url"],
              "tier": s["tier"], "successes": s["successes"], "median_ms": s["median_ms"],
              "details": s["details"]} for s in g["sources"]]} for g in groups.values()],
-        "safety": "Publishes one consolidated PlayON.m3u with one EXTINF per tvg-id (or normalized name), STRONG > MEDIUM > SLOW URLs, AynaOTT first within each tier when present. Uncertain and Dead are report-only; output is validated before replacing the previous file.",
+        "safety": "Publishes one consolidated PlayON.m3u with one EXTINF per tvg-id (or normalized name), STRONG > MEDIUM > SLOW URLs, AynaOTT before Akash OTT within each tier when both are present. Uncertain and Dead are report-only; output is validated before replacing the previous file.",
         "limitations": ["Runner latency is not the viewer's device/ISP startup time.", "Successful manifest/segment probes do not guarantee full playback, authorization, or uninterrupted viewing."]
     }
     REPORT.parent.mkdir(exist_ok=True)
