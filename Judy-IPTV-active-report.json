@@ -1,19 +1,19 @@
 {
   "name": "Judy IPTV Combined",
-  "checked_at_utc": "2026-12-27T15:23:57.824117+00:00",
+  "checked_at_utc": "2026-12-27T21:13:13.601217+00:00",
   "source": "https://raw.githubusercontent.com/judy-gotv/iptv/main/combined-playlist.m3u",
   "output": "Judy-IPTV-active.m3u",
   "unverified_output": "Judy-IPTV-active-Unverified.m3u",
-  "total_checked": 14830,
-  "active": 3563,
-  "unverified": 6067,
-  "dead_removed": 5200,
+  "total_checked": 14828,
+  "active": 3478,
+  "unverified": 6182,
+  "dead_removed": 5168,
   "tier_counts": {
-    "STRONG": 3496,
-    "MEDIUM": 67,
+    "STRONG": 3438,
+    "MEDIUM": 40,
     "WEAK": 42,
-    "UNCERTAIN": 6025,
-    "DEAD": 5200
+    "UNCERTAIN": 6140,
+    "DEAD": 5168
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
