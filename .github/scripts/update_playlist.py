@@ -445,7 +445,7 @@ def process_tiered_source(item):
     for entry in entries:
         url = stream_url(entry) or ""
         extinf = next((line for line in entry if line.lstrip().startswith("#EXTINF")), "")
-        attrs = dict(re.findall(r'([\\w-]+)="([^"]*)"', extinf))
+        attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', extinf))
         display = extinf.rsplit(",", 1)[-1].strip() if "," in extinf else ""
         identity = (attrs.get("tvg-id") or attrs.get("tvg-name") or display).casefold().strip()
         pair = (identity, url)
