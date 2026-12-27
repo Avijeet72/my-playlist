@@ -70,7 +70,7 @@ def repository_specs(config):
     return list(specs.values())
 
 
-def discover(spec):
+def discover(spec, configured_urls):
     owner, repo = spec["owner"], spec["repo"]
     repo_data = api_json(f"{API}/repos/{owner}/{repo}")
     branch = spec.get("branch") or repo_data.get("default_branch") or "main"
@@ -134,7 +134,7 @@ def main():
     all_feeds, report, failures = [], [], []
     for spec in specs:
         try:
-            branch, feeds = discover(spec)
+            branch, feeds = discover(spec, configured_urls)
             # Keep existing explicitly configured feeds as-is; discover every
             # additional playlist path in the same repository.
             feeds = [feed for feed in feeds if feed["source_url"] not in configured_urls]
@@ -142,10 +142,11 @@ def main():
             report.append({
                 "repository": f"{spec['owner']}/{spec['repo']}",
                 "branch": branch, "status": "DISCOVERED",
-                "playlist_count": len(feeds),
-                "files": [feed["upstream_path"] for feed in feeds],
+                "playlist_count": sum(len(feed.get("upstream_paths", [])) for feed in feeds),
+                "files": [path for feed in feeds for path in feed.get("upstream_paths", [])],
             })
-            print(f"DISCOVERED {spec['owner']}/{spec['repo']}@{branch}: {len(feeds)} playlists")
+            file_count = sum(len(feed.get("upstream_paths", [])) for feed in feeds)
+            print(f"DISCOVERED {spec['owner']}/{spec['repo']}@{branch}: {file_count} playlist files in {len(feeds)} repository feed(s)")
         except Exception as exc:
             failures.append(f"{spec['owner']}/{spec['repo']}: {type(exc).__name__}: {exc}")
             report.append({
@@ -164,14 +165,14 @@ def main():
         "discovery_mode": "all recursive .m3u and .m3u8 files",
         "generated_by": "repository_playlist_discovery.py",
         "repository_count": len(specs),
-        "discovered_playlist_count": len(all_feeds),
+        "discovered_playlist_count": sum(len(feed.get("upstream_paths", [])) for feed in all_feeds),
         "repositories": report,
         "playlists": all_feeds,
     }
     temporary = MANIFEST.with_suffix(".json.tmp")
     temporary.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temporary.replace(MANIFEST)
-    print(f"Published discovery manifest: {len(specs)} repositories, {len(all_feeds)} playlists")
+    print(f"Published discovery manifest: {len(specs)} repositories, {manifest['discovered_playlist_count']} playlist files in {len(all_feeds)} grouped feeds")
 
 
 if __name__ == "__main__":
