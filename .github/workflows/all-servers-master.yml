@@ -2,10 +2,10 @@ name: PlayON All Servers Master Analysis
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "35 * * * *"
   workflow_run:
-    workflows: ["PlayON Auto Playlist Updater"]
+    workflows:
+      - "PlayON All-Source Speed Tier Analyzer"
+      - "PlayON Bangladesh India Source Discovery"
     types: [completed]
 
 permissions:

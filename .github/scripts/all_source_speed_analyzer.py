@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ROOT / "playon-sources.json"
 TEMP = ROOT / "temporay.m3u"
 REPORT = ROOT / "reports" / "all-source-speed-latest.json"
-OUT = ROOT / "PlayON.m3u"
+OUT = ROOT / "reports" / "all-source-speed-candidate.m3u"
 TIMEOUT, REPEATS, WORKERS = 8, 3, 40
 MAX_READ = 65536
 STRONG_MS, MEDIUM_MS = 1500, 3500
@@ -231,6 +231,7 @@ def main():
             raise SystemExit("Playlist validation failed: source tier order is incorrect.")
         if sum(1 for line in block.splitlines() if line.startswith("#EXTINF")) != 1:
             raise SystemExit("Playlist validation failed: duplicate EXTINF in channel block.")
+    OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(output_text, encoding="utf-8")
 
     counts = {t: sum(x["tier"] == t for x in tested) for t in ("STRONG", "MEDIUM", "SLOW", "UNCERTAIN", "DEAD")}
