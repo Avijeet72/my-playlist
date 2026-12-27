@@ -2,6 +2,8 @@ name: PlayON All Servers Master Analysis
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "35 * * * *"
 
 permissions:
   contents: write
