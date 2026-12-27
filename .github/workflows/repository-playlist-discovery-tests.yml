@@ -36,6 +36,45 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PYTHONUNBUFFERED: "1"
         run: python3 -u .github/scripts/repository_playlist_discovery.py
+      - name: Test grouped repository feed validation
+        run: |
+          python - <<'PY'
+          import os, runpy, tempfile
+          module = runpy.run_path(".github/scripts/update_playlist.py")
+          playlists = {
+              "https://upstream.example/one.m3u": b'#EXTM3U\n#EXTINF:-1 tvg-name="One",One\nhttps://stream.example/one.ts\n',
+              "https://upstream.example/two.m3u": b'#EXTM3U\n#EXTINF:-1 tvg-name="Two",Two\nhttps://stream.example/two.ts\n',
+          }
+          def fake_source(url, headers=None, timeout=12):
+              return 200, playlists[url], "application/vnd.apple.mpegurl"
+          def fake_fetch(url, headers=None, timeout=12):
+              return 200, b"stream-response", "video/mp2t"
+          module["fetch_source"] = fake_source
+          module["fetch"] = fake_fetch
+          with tempfile.TemporaryDirectory() as tmp:
+              previous = os.getcwd()
+              os.chdir(tmp)
+              try:
+                  module["process_tiered_source"]({
+                      "name": "fixture/repository",
+                      "source_url": "https://upstream.example/one.m3u",
+                      "source_urls": list(playlists),
+                      "upstream_paths": ["one.m3u", "two.m3u"],
+                      "output_file": "fixture-active.m3u",
+                      "unverified_file": "fixture-unverified.m3u",
+                      "report_file": "fixture-report.json",
+                      "validation_mode": "three_pass",
+                      "exclude_drm": True,
+                  })
+                  import json
+                  report = json.load(open("fixture-report.json", encoding="utf-8"))
+                  assert report["total_checked"] == 2
+                  assert report["source_playlist_count"] == 2
+                  assert report["active"] == 2
+              finally:
+                  os.chdir(previous)
+          print("Grouped multi-playlist repository validation passed.")
+          PY
       - name: Verify EITV repository-wide coverage
         run: |
           python - <<'PY'
