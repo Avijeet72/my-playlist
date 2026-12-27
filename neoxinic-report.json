@@ -1,19 +1,19 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-27T09:47:32.677618+00:00",
+  "checked_at_utc": "2026-12-27T12:59:08.993796+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
   "output": "neoxinic-active.m3u",
   "unverified_output": "neoxinic-active-Unverified.m3u",
   "total_checked": 514,
-  "active": 484,
-  "unverified": 19,
-  "dead_removed": 11,
+  "active": 492,
+  "unverified": 13,
+  "dead_removed": 9,
   "tier_counts": {
-    "STRONG": 462,
-    "MEDIUM": 22,
-    "WEAK": 10,
-    "UNCERTAIN": 9,
-    "DEAD": 11
+    "STRONG": 471,
+    "MEDIUM": 21,
+    "WEAK": 6,
+    "UNCERTAIN": 7,
+    "DEAD": 9
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
