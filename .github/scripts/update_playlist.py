@@ -25,10 +25,10 @@ MAX_PARALLEL_PLAYLISTS = 5
 USER_AGENT = "PlayON-Playlist-Monitor/2.0"
 
 
-def fetch(url, headers=None, timeout=TIMEOUT):
+def fetch(url, headers=None, timeout=TIMEOUT, max_bytes=8 * 1024 * 1024):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
     with urllib.request.urlopen(req, timeout=timeout) as response:
-        return response.status, response.read(8 * 1024 * 1024), response.headers.get("Content-Type", "")
+        return response.status, response.read(max_bytes), response.headers.get("Content-Type", "")
 
 
 # Private playlists in this repository are already present after actions/checkout.
@@ -43,8 +43,8 @@ def fetch_source(url, headers=None, timeout=TIMEOUT):
         if normalized.startswith("..") or os.path.isabs(normalized):
             raise ValueError("Invalid local playlist source path")
         with open(normalized, "rb") as source_file:
-            return 200, source_file.read(8 * 1024 * 1024), "application/vnd.apple.mpegurl"
-    return fetch(url, headers=headers, timeout=timeout)
+            return 200, source_file.read(64 * 1024 * 1024), "application/vnd.apple.mpegurl"
+    return fetch(url, headers=headers, timeout=timeout, max_bytes=64 * 1024 * 1024)
 
 
 def parse_playlist(text):
@@ -377,32 +377,75 @@ def process_tiered_source(item):
     unverified_file = item["unverified_file"]
     report_file = item["report_file"]
 
-    raw = b""
-    status = 0
-    source_error = "unknown"
-    for attempt in range(5):
-        try:
-            status, raw, _ = fetch_source(source_url)
-            if 200 <= status < 300 and raw:
-                break
-            source_error = f"HTTP {status}"
-        except urllib.error.HTTPError as exc:
-            source_error = f"HTTP {exc.code}"
-            if exc.code not in (408, 425, 429, 500, 502, 503, 504):
-                break
-        except Exception as exc:
-            source_error = f"{type(exc).__name__}: {exc}"
-        if attempt < 4:
-            time.sleep(min(2 ** attempt, 12))
-    if not 200 <= status < 300 or not raw:
+    source_urls = item.get("source_urls") or [source_url]
+    if not isinstance(source_urls, list) or not source_urls:
+        raise ValueError(f"{name}: source_urls must be a non-empty list")
+
+    def fetch_playlist(url):
+        status, raw, source_error = 0, b"", "unknown"
+        for attempt in range(5):
+            try:
+                status, raw, _ = fetch_source(url)
+                if 200 <= status < 300 and raw:
+                    return url, raw
+                source_error = f"HTTP {status}"
+            except urllib.error.HTTPError as exc:
+                source_error = f"HTTP {exc.code}"
+                if exc.code not in (408, 425, 429, 500, 502, 503, 504):
+                    break
+            except Exception as exc:
+                source_error = f"{type(exc).__name__}: {exc}"
+            if attempt < 4:
+                time.sleep(min(2 ** attempt, 12))
+        raise RuntimeError(f"Could not download {url} after 5 attempts ({source_error})")
+
+    downloaded, source_file_errors = {}, {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(WORKERS, len(source_urls))) as pool:
+        futures = {pool.submit(fetch_playlist, url): url for url in source_urls}
+        for future in concurrent.futures.as_completed(futures):
+            requested_url = futures[future]
+            try:
+                url, raw = future.result()
+                downloaded[url] = raw
+            except Exception as exc:
+                source_file_errors[requested_url] = f"{type(exc).__name__}: {exc}"
+
+    header, entries = "#EXTM3U", []
+    source_file_counts = {}
+    for url in source_urls:
+        if url not in downloaded:
+            continue
+        source_text = downloaded[url].decode("utf-8-sig", errors="replace")
+        source_header, source_entries = parse_playlist(source_text)
+        if not source_entries:
+            source_file_errors[url] = "no_EXTINF_entries"
+            continue
+        if not entries:
+            header = source_header
+        entries.extend(source_entries)
+        source_file_counts[url] = len(source_entries)
+    if not entries:
         raise RuntimeError(
-            f"Could not download {name} source {source_url} after 5 attempts ({source_error})"
+            f"{name}: no valid EXTINF entries across {len(source_urls)} source playlists; "
+            f"file_errors={len(source_file_errors)}"
         )
 
-    source_text = raw.decode("utf-8-sig", errors="replace")
-    header, entries = parse_playlist(source_text)
-    if not entries:
-        raise RuntimeError(f"{name} source contains no EXTINF entries: {source_url}")
+    # Remove repeated channel/URL pairs across the repository's many playlist
+    # files before the three-pass probes. Keep the same URL if it serves a
+    # genuinely different channel identity.
+    raw_entry_count = len(entries)
+    seen_pairs, unique_entries = set(), []
+    for entry in entries:
+        url = stream_url(entry) or ""
+        extinf = next((line for line in entry if line.lstrip().startswith("#EXTINF")), "")
+        attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', extinf))
+        display = extinf.rsplit(",", 1)[-1].strip() if "," in extinf else ""
+        identity = (attrs.get("tvg-id") or attrs.get("tvg-name") or display).casefold().strip()
+        pair = (identity, url)
+        if url and pair not in seen_pairs:
+            seen_pairs.add(pair)
+            unique_entries.append(entry)
+    entries = unique_entries
 
     # Exclude DRM/ClearKey, DASH/MPD, and URL-less items for opted-in feeds.
     excluded_entries = []
@@ -500,9 +543,17 @@ def process_tiered_source(item):
         "name": name,
         "checked_at_utc": datetime.now(timezone.utc).isoformat(),
         "source": source_url,
+        "source_urls": source_urls,
+        "upstream_paths": item.get("upstream_paths", []),
+        "source_playlist_count": len(source_urls),
+        "source_file_entry_counts": source_file_counts,
+        "source_file_errors": source_file_errors,
+        "source_files_loaded": len(source_file_counts),
+        "source_files_failed_or_empty": len(source_file_errors),
         "output": output_file,
         "unverified_output": unverified_file,
         "total_checked": len(entries),
+        "duplicate_channel_url_entries_removed": raw_entry_count - len(entries),
         "active": len(active_entries),
         "unverified": len(unverified_entries),
         "dead_removed": len(dead_entries),
@@ -629,7 +680,7 @@ def git_run(args, check=True):
 
 def publish_batch(generated_files, batch_number):
     """Commit and push only this batch's successful generated outputs."""
-    unique_files = list(dict.fromkeys(generated_files))
+    unique_files = list(dict.fromkeys(list(generated_files) + ["discovered-playlist-feeds.json"]))
     with open(MANIFEST_FILE, "w", encoding="utf-8") as manifest:
         manifest.write("\n".join(unique_files) + ("\n" if unique_files else ""))
 
@@ -698,6 +749,16 @@ def publish_batch(generated_files, batch_number):
 def main():
     with open(CONFIG_FILE, "r", encoding="utf-8") as f:
         config = json.load(f)
+    discovered_path = "discovered-playlist-feeds.json"
+    if os.path.isfile(discovered_path):
+        with open(discovered_path, "r", encoding="utf-8") as manifest_file:
+            discovered = json.load(manifest_file).get("playlists", [])
+        if not isinstance(discovered, list):
+            raise ValueError("Repository discovery manifest has an invalid playlists array")
+        configured_urls = {item.get("source_url") for item in config.get("playlists", [])}
+        added = [item for item in discovered if item.get("source_url") not in configured_urls]
+        config.setdefault("playlists", []).extend(added)
+        print(f"Repository auto-discovery: {len(added)} additional playlist files loaded.")
     all_playlists = validate_config(config)
     playlists = [item for item in all_playlists if item.get("enabled") is True]
     if not playlists:
