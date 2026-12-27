@@ -1,30 +1,30 @@
 {
-  "generated_at_utc": "2026-12-27T20:46:25.726790+00:00",
-  "channel_count": 3790,
-  "candidate_channel_count": 3799,
+  "generated_at_utc": "2026-12-27T21:23:28.519906+00:00",
+  "channel_count": 3751,
+  "candidate_channel_count": 3756,
   "channels_in_temporay_order": 945,
-  "channels_without_kept_sources": 9,
-  "tested_urls": 5575,
-  "kept_urls": 5291,
-  "channels_with_three_sources": 128,
-  "channels_with_fewer_than_three_sources": 3484,
+  "channels_without_kept_sources": 5,
+  "tested_urls": 5513,
+  "kept_urls": 5339,
+  "channels_with_three_sources": 120,
+  "channels_with_fewer_than_three_sources": 3536,
   "output_tier_counts": {
-    "STRONG": 5083,
-    "MEDIUM": 140,
-    "WEAK": 68
+    "STRONG": 5073,
+    "MEDIUM": 186,
+    "WEAK": 80
   },
   "unverified_tier_counts": {
-    "UNCERTAIN": 266
+    "UNCERTAIN": 161
   },
-  "unverified_urls": 266,
+  "unverified_urls": 161,
   "tested_tier_counts": {
-    "STRONG": 5083,
-    "MEDIUM": 140,
-    "WEAK": 68,
-    "UNCERTAIN": 266,
-    "DEAD": 18
+    "STRONG": 5073,
+    "MEDIUM": 186,
+    "WEAK": 80,
+    "UNCERTAIN": 161,
+    "DEAD": 13
   },
-  "dead_removed": 18,
+  "dead_removed": 13,
   "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
   "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
   "temporary_playlist_sources_included": true,
