@@ -149,6 +149,16 @@ def main():
     (ROOT/"reports").mkdir(exist_ok=True)
     cfg=json.loads(CONFIG.read_text(encoding="utf-8"))
     sources=[src for src in cfg.get("playlists",[]) if src.get("output_file") != "Active-PlayON.m3u"]+EXTRA
+    discovered_path = ROOT/"discovered-playlist-feeds.json"
+    if discovered_path.exists():
+        discovered = json.loads(discovered_path.read_text(encoding="utf-8"))
+        sources.extend(
+            {"name": item.get("name", "Discovered repository playlist"),
+             "output_file": item.get("output_file", "")}
+            for item in discovered.get("playlists", [])
+            if item.get("output_file")
+        )
+        print(f"Repository-discovered feeds loaded by all-server master: {len(discovered.get('playlists', []))}")
     entries=[]; source_report=[]
     for src in sources:
         server=src.get("name","Unnamed"); path=src.get("output_file","")
