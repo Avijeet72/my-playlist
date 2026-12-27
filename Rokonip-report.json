@@ -1,18 +1,14 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-27T13:07:56.925238+00:00",
+  "checked_at_utc": "2026-12-27T19:07:25.984001+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1399,
-  "active": 1205,
-  "unavailable": 194,
+  "active": 1214,
+  "unavailable": 185,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "Ananda TV HD",
-      "reason": "URLError"
-    },
     {
       "channel": "Asian TV",
       "reason": "http_403"
@@ -30,14 +26,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Bangla+ HD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "BHI Channel",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bijoy TV",
       "reason": "http_403"
     },
@@ -50,12 +38,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Channel i",
-      "reason": "http_403"
+      "channel": "Channel 52",
+      "reason": "http_404"
     },
     {
-      "channel": "Channel S",
-      "reason": "URLError"
+      "channel": "Channel i",
+      "reason": "http_403"
     },
     {
       "channel": "Colors Bangla Cinema",
@@ -68,10 +56,6 @@
     {
       "channel": "G-Series",
       "reason": "http_403"
-    },
-    {
-      "channel": "Global TV HD",
-      "reason": "URLError"
     },
     {
       "channel": "Maasranga HD",
@@ -106,10 +90,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "RTV",
-      "reason": "URLError"
-    },
-    {
       "channel": "DBC News HD",
       "reason": "http_403"
     },
@@ -120,14 +100,6 @@
     {
       "channel": "News24 BD",
       "reason": "http_403"
-    },
-    {
-      "channel": "Ekhon TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Channel 1",
-      "reason": "URLError"
     },
     {
       "channel": "Kolkata TV",
@@ -152,10 +124,6 @@
     {
       "channel": "CGTN",
       "reason": "http_403"
-    },
-    {
-      "channel": "ticker News",
-      "reason": "http_404"
     },
     {
       "channel": "CP 24",
@@ -200,6 +168,10 @@
     {
       "channel": "9X Tashan",
       "reason": "http_403"
+    },
+    {
+      "channel": "DS9 Music",
+      "reason": "http_404"
     },
     {
       "channel": "Discover Pakistan",
@@ -314,6 +286,10 @@
       "reason": "IncompleteRead"
     },
     {
+      "channel": "Vantage Music",
+      "reason": "http_404"
+    },
+    {
       "channel": "XITE",
       "reason": "http_403"
     },
@@ -335,10 +311,14 @@
     },
     {
       "channel": "Mi Musica Popular",
-      "reason": "URLError"
+      "reason": "http_404"
     },
     {
       "channel": "Cedros TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Mega TV Jaen",
       "reason": "http_404"
     },
     {
@@ -366,15 +346,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "Kiss TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Magic TV",
-      "reason": "URLError"
-    },
-    {
       "channel": "Generations TV",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Rouge TV",
       "reason": "http_302"
     },
     {
@@ -408,6 +384,30 @@
     {
       "channel": "Trace Urban Caribbean And Indian Ocean",
       "reason": "http_403"
+    },
+    {
+      "channel": "Trace Urban International HD",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Urban Southern Africa",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Vanilla Islands",
+      "reason": "http_403"
+    },
+    {
+      "channel": "TVM 3",
+      "reason": "http_302"
+    },
+    {
+      "channel": "TVM3",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Arabica TV",
+      "reason": "http_500"
     }
   ]
 }
