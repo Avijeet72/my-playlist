@@ -28,6 +28,20 @@ class PrimaryOverrideTests(unittest.TestCase):
         self.assertEqual({x["server"] for x in selected[1:]},
                          {"Existing backup 1", "Existing backup 2"})
 
+    def test_akash_go_is_last_within_its_tier_but_strong_stays_ahead_of_medium(self):
+        results = [
+            {"server": "Akash Go", "url": "https://akash.invalid/live.m3u8",
+             "tier": "STRONG", "median_ms": 50, "successes": 3},
+            {"server": "Other Strong", "url": "https://strong.invalid/live.m3u8",
+             "tier": "STRONG", "median_ms": 300, "successes": 3},
+            {"server": "Other Medium", "url": "https://medium.invalid/live.m3u8",
+             "tier": "MEDIUM", "median_ms": 100, "successes": 2},
+        ]
+        _, selected, uncertain = builder.rank_and_select_sources(results)
+        self.assertFalse(uncertain)
+        self.assertEqual([x["server"] for x in selected],
+                         ["Other Strong", "Akash Go", "Other Medium"])
+
     def test_pin_falls_back_only_when_confirmed_dead(self):
         dead_pin = {"server": "AynaOTT", "url": "https://primary.invalid/live.m3u8",
                     "tier": "DEAD", "median_ms": None, "successes": 0, "pinned_primary": True}
