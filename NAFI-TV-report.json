@@ -1,19 +1,19 @@
 {
   "name": "NAFI-TV",
-  "checked_at_utc": "2026-12-27T13:09:46.335703+00:00",
+  "checked_at_utc": "2026-12-27T19:10:36.604193+00:00",
   "source": "https://raw.githubusercontent.com/nafitv24-web/NAFI-TV/main/HOST%20Channel%20NF.m3u",
   "output": "NAFI-TV-active.m3u",
   "unverified_output": "NAFI-TV-Unverified.m3u",
   "total_checked": 51,
   "active": 2,
-  "unverified": 37,
-  "dead_removed": 12,
+  "unverified": 30,
+  "dead_removed": 19,
   "tier_counts": {
-    "STRONG": 2,
-    "MEDIUM": 0,
+    "STRONG": 0,
+    "MEDIUM": 2,
     "WEAK": 0,
-    "UNCERTAIN": 37,
-    "DEAD": 12
+    "UNCERTAIN": 30,
+    "DEAD": 19
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
