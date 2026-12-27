@@ -94,12 +94,19 @@ def source_is_blocked(channel_key_value, source, overrides):
     lowered_url = url.casefold()
     return any(fragment and fragment in lowered_url for fragment in blocked_fragments)
 
+def is_akash_go(source):
+    server = (source.get("server") or "").casefold()
+    url = (source.get("url") or "").casefold()
+    return "akash go" in server or "akashgo" in server or "akash" in server and "gpcdn.net" in url
+
 def rank_and_select_sources(results):
-    # AynaOTT is the preferred source family; within each family keep the
-    # required STRONG > MEDIUM > WEAK order. Uncertain and Dead never enter Active.
+    # STRONG > MEDIUM > WEAK always. Akash Go is the sole provider exception:
+    # it is placed after all non-Akash sources within its own tier.
+    # AynaOTT leads the remaining non-Akash sources within each tier.
     tier_order = ["STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD"]
     results.sort(key=lambda r: (
         tier_order.index(r["tier"]),
+        1 if is_akash_go(r) else 0,
         0 if ("aynaott" in (r.get("server") or "").casefold() or
               "ayna" in (r.get("server") or "").casefold()) else 1,
         0 if r.get("pinned_primary") else 1,
@@ -430,7 +437,7 @@ def main():
         "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
         "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
         "temporary_playlist_sources_included": True,
-        "primary_override_policy": "Tier order is strict: Strong, then Medium, then Weak. Within each tier, AynaOTT sources are listed before other providers; pinned AynaOTT sources lead their tier. Uncertain sources are written only to Unverified-PlayON.m3u; Dead sources are excluded.",
+        "primary_override_policy": "Tier order is strict: STRONG, then MEDIUM, then WEAK. Akash Go is the sole provider exception and is placed after non-Akash sources within its tier. Among non-Akash sources in each tier, AynaOTT leads. Uncertain sources are written only to Unverified-PlayON.m3u; Dead sources are excluded.",
         "fixed_channel_order": MASTER_CHANNEL_ORDER,
         "backup_policy": "The previous PlayON.m3u is copied to backups/production before each replacement.",
         "pinned_primary_status": pinned_primary_status
