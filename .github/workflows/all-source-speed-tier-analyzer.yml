@@ -7,8 +7,6 @@ on:
     paths:
       - '.github/scripts/all_source_speed_analyzer.py'
       - '.github/workflows/all-source-speed-tier-analyzer.yml'
-  schedule:
-    - cron: "50 * * * *"
   workflow_run:
     workflows: ["PlayON Auto Playlist Updater"]
     types: [completed]
