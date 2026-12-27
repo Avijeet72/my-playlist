@@ -1,6 +1,6 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-26T14:17:02.539278+00:00",
+  "checked_at_utc": "2026-12-27T12:52:51.472654+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
@@ -20,10 +20,6 @@
     {
       "channel": "BabyFirst Spanish (1080p)",
       "reason": "URLError"
-    },
-    {
-      "channel": "Balapan International (1080p)",
-      "reason": "http_503"
     },
     {
       "channel": "Bolajon (576p)",
@@ -96,6 +92,10 @@
     {
       "channel": "IRIB Omid",
       "reason": "URLError"
+    },
+    {
+      "channel": "JapanimTV (1080p)",
+      "reason": "http_404"
     },
     {
       "channel": "Kapitan Fantastika (1080p)",
