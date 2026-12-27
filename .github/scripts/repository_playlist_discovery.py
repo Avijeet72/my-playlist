@@ -25,7 +25,7 @@ HEADERS = {
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 if TOKEN:
     HEADERS["Authorization"] = f"Bearer {TOKEN}"
-MAX_PLAYLISTS_PER_REPO = 1000
+MAX_PLAYLISTS_PER_REPO = 10000
 MAX_FILE_BYTES = 8 * 1024 * 1024
 
 
