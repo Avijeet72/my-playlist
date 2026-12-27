@@ -1,7 +1,5 @@
 #!/usr/bin/env python3
-"""Probe every configured PlayON source feed and publish latency-tiered candidates.
-This is intentionally report/candidate-only: it never overwrites Active playlists.
-"""
+"""Probe configured PlayON feeds and publish one validated tier-ordered playlist."""
 import concurrent.futures, json, re, statistics, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -141,13 +139,19 @@ def main():
         source_rows.extend(rows)
         feed_results.append({"server": "Temporary current playlist", "file": TEMP.name, "status": "LOADED", "entries": len(rows)})
 
-    # Deduplicate URLs but preserve every server attribution and channel identity.
+    # Deduplicate per channel, not globally: one URL may legitimately serve
+    # different channels. Preserve all server attributions for each channel URL.
     unique = {}
     for row in source_rows:
         url = row.get("url")
         if not url:
             continue
-        entry = unique.setdefault(url, {**row, "servers": []})
+        extinf = row.get("extinf", "")
+        tvg_id = re.search(r'\\btvg-id="([^"]+)"', extinf, re.I)
+        display = extinf.rsplit(",", 1)[-1].strip() if "," in extinf else row.get("server", "")
+        channel_key = tvg_id.group(1).casefold() if tvg_id else norm(display)
+        key = (channel_key, url)
+        entry = unique.setdefault(key, {**row, "servers": []})
         if row["server"] not in entry["servers"]:
             entry["servers"].append(row["server"])
     sources = list(unique.values())
@@ -162,14 +166,20 @@ def main():
 
     groups = {}
     for r in tested:
-        name = r["extinf"].rsplit(",", 1)[-1].strip() if "," in r["extinf"] else r["server"]
-        key = norm(name)
-        g = groups.setdefault(key, {"extinf": r["extinf"], "name": name, "sources": []})
+        extinf = r["extinf"]
+        tvg_id = re.search(r'\\btvg-id="([^"]+)"', extinf, re.I)
+        name = extinf.rsplit(",", 1)[-1].strip() if "," in extinf else r["server"]
+        key = tvg_id.group(1).casefold() if tvg_id else norm(name)
+        g = groups.setdefault(key, {"extinf": extinf, "name": name, "sources": []})
         g["sources"].append(r)
 
     order = {"STRONG": 0, "MEDIUM": 1, "SLOW": 2, "UNCERTAIN": 3, "DEAD": 4}
     for g in groups.values():
-        g["sources"].sort(key=lambda r: (order[r["tier"]], r["median_ms"] if r["median_ms"] is not None else 10**12))
+        g["sources"].sort(key=lambda r: (
+            order[r["tier"]],
+            0 if any("aynaott" in x.casefold() for x in r.get("servers", [])) else 1,
+            r["median_ms"] if r["median_ms"] is not None else 10**12
+        ))
 
     def render():
         # One EXTINF/logo record per channel; fallback order is STRONG > MEDIUM > SLOW.
@@ -186,7 +196,24 @@ def main():
                 lines.append(f"#PLAYON-SOURCE:{server}|{source['url']}")
         return "\n".join(lines) + "\n"
 
-    OUT.write_text(render(), encoding="utf-8")
+    output_text = render()
+    # Validate the final artifact before touching the existing playlist.
+    blocks = re.split(r"(?m)(?=^#EXTINF)", output_text)
+    extinf_count = sum(1 for line in output_text.splitlines() if line.startswith("#EXTINF"))
+    if not output_text.startswith("#EXTM3U\\n") or extinf_count == 0:
+        raise SystemExit("Playlist validation failed: missing header or channel entries.")
+    for block in blocks:
+        if not block.startswith("#EXTINF"):
+            continue
+        tiers = [re.search(r"#PLAYON-SOURCE-TIER:([A-Z]+)", line).group(1)
+                 for line in block.splitlines() if line.startswith("#PLAYON-SOURCE-TIER:")]
+        if not tiers or any(t not in {"STRONG", "MEDIUM", "SLOW"} for t in tiers):
+            raise SystemExit("Playlist validation failed: invalid/empty channel source block.")
+        if tiers != sorted(tiers, key=lambda t: order[t]):
+            raise SystemExit("Playlist validation failed: source tier order is incorrect.")
+        if sum(1 for line in block.splitlines() if line.startswith("#EXTINF")) != 1:
+            raise SystemExit("Playlist validation failed: duplicate EXTINF in channel block.")
+    OUT.write_text(output_text, encoding="utf-8")
 
     counts = {t: sum(x["tier"] == t for x in tested) for t in ("STRONG", "MEDIUM", "SLOW", "UNCERTAIN", "DEAD")}
     report = {
@@ -208,7 +235,7 @@ def main():
             {"server": s["server"], "also_found_on": s["servers"], "url": s["url"],
              "tier": s["tier"], "successes": s["successes"], "median_ms": s["median_ms"],
              "details": s["details"]} for s in g["sources"]]} for g in groups.values()],
-        "safety": "This analyzer publishes one consolidated PlayON.m3u with one EXTINF per channel and STRONG > MEDIUM > SLOW fallback URLs. Uncertain and Dead sources are report-only.",
+        "safety": "Publishes one consolidated PlayON.m3u with one EXTINF per tvg-id (or normalized name), STRONG > MEDIUM > SLOW URLs, AynaOTT first within each tier when present. Uncertain and Dead are report-only; output is validated before replacing the previous file.",
         "limitations": ["Runner latency is not the viewer's device/ISP startup time.", "Successful manifest/segment probes do not guarantee full playback, authorization, or uninterrupted viewing."]
     }
     REPORT.parent.mkdir(exist_ok=True)
