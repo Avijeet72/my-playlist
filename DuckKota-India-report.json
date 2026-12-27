@@ -1,19 +1,19 @@
 {
   "name": "DuckKota India",
-  "checked_at_utc": "2026-12-26T14:35:40.121328+00:00",
+  "checked_at_utc": "2026-12-27T13:10:35.694158+00:00",
   "source": "https://DuckKota.github.io/iptv/playlists/country/in.m3u",
   "output": "DuckKota-India-active.m3u",
   "unverified_output": "DuckKota-India-Unverified.m3u",
-  "total_checked": 785,
-  "active": 693,
-  "unverified": 58,
-  "dead_removed": 34,
+  "total_checked": 800,
+  "active": 718,
+  "unverified": 52,
+  "dead_removed": 30,
   "tier_counts": {
-    "STRONG": 643,
-    "MEDIUM": 50,
-    "WEAK": 15,
+    "STRONG": 685,
+    "MEDIUM": 33,
+    "WEAK": 9,
     "UNCERTAIN": 43,
-    "DEAD": 34
+    "DEAD": 30
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
