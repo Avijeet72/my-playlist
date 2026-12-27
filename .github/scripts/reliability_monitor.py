@@ -31,10 +31,10 @@ WATCHED_WORKFLOWS = {
     "AynaOTT Primary PR Validation",
 }
 
-def request(url, method="GET", headers=None, data=None, timeout=TIMEOUT):
+def request(url, method="GET", headers=None, data=None, timeout=TIMEOUT, max_bytes=65536):
     req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
     with urllib.request.urlopen(req, timeout=timeout) as response:
-        return response.status, response.read(65536)
+        return response.status, response.read(max_bytes)
 
 def check_proxy():
     """Probe the Worker root without requesting or relaying any stream."""
@@ -173,7 +173,7 @@ def latest_watched_runs(runs):
 def check_workflow_runs(repo, token):
     """Create one incident per failing automation and close it after a successful rerun."""
     url = f"{GITHUB_API}/repos/{repo}/actions/runs?branch=main&per_page=100"
-    _, raw = request(url, headers=github_headers(token), timeout=20)
+    _, raw = request(url, headers=github_headers(token), timeout=20, max_bytes=1_000_000)
     document = json.loads(raw.decode("utf-8"))
     latest = latest_watched_runs(document.get("workflow_runs", []))
     for name, run in latest.items():
