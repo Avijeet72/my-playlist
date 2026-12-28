@@ -1,19 +1,31 @@
 {
   "name": "Neoxinic",
-  "checked_at_utc": "2026-12-27T18:59:56.850984+00:00",
+  "checked_at_utc": "2026-12-28T07:01:37.305679+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u",
+  "source_urls": [
+    "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u"
+  ],
+  "upstream_paths": [],
+  "source_playlist_count": 1,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/neoxinic.m3u": 514
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 1,
+  "source_files_failed_or_empty": 0,
   "output": "neoxinic-active.m3u",
   "unverified_output": "neoxinic-active-Unverified.m3u",
   "total_checked": 514,
-  "active": 486,
-  "unverified": 18,
-  "dead_removed": 10,
+  "duplicate_channel_url_entries_removed": 0,
+  "active": 488,
+  "unverified": 9,
+  "dead_removed": 17,
   "tier_counts": {
-    "STRONG": 446,
+    "STRONG": 448,
     "MEDIUM": 40,
-    "WEAK": 13,
-    "UNCERTAIN": 5,
-    "DEAD": 10
+    "WEAK": 6,
+    "UNCERTAIN": 3,
+    "DEAD": 17
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
