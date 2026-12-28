@@ -1,25 +1,53 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-28T06:57:17.368415+00:00",
+  "checked_at_utc": "2026-12-28T12:58:48.247106+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 742,
-  "unavailable": 59,
+  "active": 727,
+  "unavailable": 74,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "Amar Digital TV",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "Ananda TV HD",
+      "reason": "URLError"
+    },
+    {
+      "channel": "ATN Bangla UK",
+      "reason": "TimeoutError"
+    },
     {
       "channel": "Balurghat TV",
       "reason": "http_404"
     },
     {
-      "channel": "Bangla+ HD",
+      "channel": "BTV HD",
       "reason": "http_404"
+    },
+    {
+      "channel": "Channel S",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Channel S UK",
+      "reason": "TimeoutError"
     },
     {
       "channel": "Colors Bangla Cinema",
       "reason": "http_403"
+    },
+    {
+      "channel": "Global TV HD",
+      "reason": "URLError"
+    },
+    {
+      "channel": "GTV HD",
+      "reason": "TimeoutError"
     },
     {
       "channel": "Jalsha Movies HD",
@@ -30,7 +58,23 @@
       "reason": "http_404"
     },
     {
+      "channel": "Music Bangla",
+      "reason": "URLError"
+    },
+    {
+      "channel": "My TV HD",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "NRB HD TV",
+      "reason": "TimeoutError"
+    },
+    {
       "channel": "Sananda TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "SNB Cinema",
       "reason": "http_404"
     },
     {
@@ -38,8 +82,24 @@
       "reason": "http_404"
     },
     {
-      "channel": "Ananda Barta",
-      "reason": "http_404"
+      "channel": "Time Television",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "RTV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Ekhon TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Jago News 24",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "Channel 1",
+      "reason": "URLError"
     },
     {
       "channel": "RCTV Sangbad",
@@ -58,15 +118,7 @@
       "reason": "http_400"
     },
     {
-      "channel": "DS9 Music",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sana Plus",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Oscar Movies Bhojpuri",
+      "channel": "News 11 Bharat",
       "reason": "http_404"
     },
     {
@@ -78,16 +130,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
-      "reason": "http_403"
-    },
-    {
       "channel": "Movies Now",
       "reason": "http_404"
+    },
+    {
+      "channel": "American Horrors",
+      "reason": "URLError"
     },
     {
       "channel": "WTVJ NBC 6",
@@ -100,10 +148,6 @@
     {
       "channel": "Animal Planet",
       "reason": "http_404"
-    },
-    {
-      "channel": "Discovery World Brazil",
-      "reason": "http_403"
     },
     {
       "channel": "Amazing Discoveries TV",
@@ -140,6 +184,14 @@
     {
       "channel": "Cedros TV",
       "reason": "http_404"
+    },
+    {
+      "channel": "Latin Zone TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Metaleitor TV",
+      "reason": "http_403"
     },
     {
       "channel": "Teleritmo",
@@ -244,6 +296,14 @@
     {
       "channel": "DBM TV",
       "reason": "http_302"
+    },
+    {
+      "channel": "iON TV",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "Discover Pakistan TV",
+      "reason": "TimeoutError"
     }
   ]
 }
