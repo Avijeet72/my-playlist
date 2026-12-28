@@ -1,24 +1,24 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-28T12:56:18.099108+00:00",
+  "checked_at_utc": "2026-12-28T18:56:24.515300+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 576,
-  "unavailable": 18,
+  "active": 578,
+  "unavailable": 16,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
       "channel": "Aamar Bangla (720p)",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Namdhari (404p) [Not 24/7]",
       "reason": "http_404"
     },
     {
-      "channel": "News 11 (396p)",
+      "channel": "Swatantra TV (1080p)",
       "reason": "http_404"
     },
     {
@@ -34,24 +34,20 @@
       "reason": "http_416"
     },
     {
-      "channel": "IBC Tamil (1080p)",
+      "channel": "ATN Bangla UK (576p)",
       "reason": "http_404"
     },
     {
-      "channel": "ATN Bangla UK (576p)",
-      "reason": "TimeoutError"
-    },
-    {
       "channel": "Channel S",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "NAN TV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "My TV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "MKN Marathi (576p)",
@@ -59,10 +55,6 @@
     },
     {
       "channel": "Asianet HD (720p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Hosanna TV Hindi",
       "reason": "http_404"
     },
     {
@@ -74,11 +66,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "News Tamil 24x7 (576p)",
+      "channel": "Rupasi Bangla (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Pradesh24 Gujarati (1080p)",
+      "channel": "TV27 News (360p)",
       "reason": "http_404"
     }
   ]
