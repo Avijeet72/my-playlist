@@ -1,17 +1,29 @@
 {
   "name": "Buddy Tubi All",
-  "checked_at_utc": "2026-12-27T20:42:27.835231+00:00",
+  "checked_at_utc": "2026-12-28T08:50:36.120152+00:00",
   "source": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u",
+  "source_urls": [
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u"
+  ],
+  "upstream_paths": [],
+  "source_playlist_count": 1,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u": 177
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 1,
+  "source_files_failed_or_empty": 0,
   "output": "Buddy-Tubi-active.m3u",
   "unverified_output": "Buddy-Tubi-active-Unverified.m3u",
   "total_checked": 184,
-  "active": 37,
-  "unverified": 147,
+  "duplicate_channel_url_entries_removed": -7,
+  "active": 38,
+  "unverified": 146,
   "dead_removed": 0,
   "tier_counts": {
-    "STRONG": 37,
+    "STRONG": 38,
     "MEDIUM": 0,
-    "WEAK": 1,
+    "WEAK": 0,
     "UNCERTAIN": 146,
     "DEAD": 0
   },
