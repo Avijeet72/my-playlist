@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T22:16:22.683573+00:00",
+  "generated_at_utc": "2026-12-28T06:22:24.741759+00:00",
   "target_note": "Compared temporay-before-rank-20261227-102129-UTC.m3u against all configured active server playlists.",
   "discovery_scope": [
     "Bangladesh",
@@ -268,6 +268,38 @@
   "candidate_probe_limit": 300,
   "new_repository_discoveries": 150,
   "discovered_repositories": [
+    {
+      "repository": "Mrbotrx/BD-OTT-PLAYLIST",
+      "url": "https://github.com/Mrbotrx/BD-OTT-PLAYLIST",
+      "description": "Auto-updating IPTV M3U playlists for India & Bangladesh. Health-checked live TV links for Jalsha, Zee, Star, Sony, Sun TV, Bangla channels and more. Built with GitHub Actions by Kallyan Biswas.",
+      "last_updated": "2026-12-28T01:10:46Z",
+      "stars": 6,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "Bangla TV playlist",
+        "Bangladesh M3U playlist",
+        "Bangla IPTV M3U",
+        "iptv India",
+        "India M3U TV"
+      ]
+    },
+    {
+      "repository": "ElvanParthasarathy/tataplay-bingeplus-androidtv",
+      "url": "https://github.com/ElvanParthasarathy/tataplay-bingeplus-androidtv",
+      "description": "Turn Tata Play / Tata Sky Binge+ (Technicolor usw4026tat, Android 11) into a clean, fast Android TV box — unlock greyed-out USB debugging (ADB), remove recharge popups, debloat 33 packages (no root, 100% reversible), block ads, RAM report & Antigravity prompt.",
+      "last_updated": "2026-12-27T23:28:05Z",
+      "stars": 0,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "iptv India"
+      ]
+    },
     {
       "repository": "shamim0183/janala",
       "url": "https://github.com/shamim0183/janala",
@@ -588,25 +620,6 @@
       "matched_queries": [
         "iptv Bangladesh",
         "Bangla TV playlist"
-      ]
-    },
-    {
-      "repository": "Mrbotrx/BD-OTT-PLAYLIST",
-      "url": "https://github.com/Mrbotrx/BD-OTT-PLAYLIST",
-      "description": "Auto-updating IPTV M3U playlists for India & Bangladesh. Health-checked live TV links for Jalsha, Zee, Star, Sony, Sun TV, Bangla channels and more. Built with GitHub Actions by Kallyan Biswas.",
-      "last_updated": "2026-12-20T12:22:42Z",
-      "stars": 6,
-      "countries": [
-        "Bangladesh",
-        "India"
-      ],
-      "matched_queries": [
-        "iptv Bangladesh",
-        "Bangla TV playlist",
-        "Bangladesh M3U playlist",
-        "Bangla IPTV M3U",
-        "iptv India",
-        "India M3U TV"
       ]
     },
     {
@@ -2013,19 +2026,6 @@
       ],
       "matched_queries": [
         "Bangla IPTV M3U"
-      ]
-    },
-    {
-      "repository": "theindianiptvusa/Indian-IPTV-USA",
-      "url": "https://github.com/theindianiptvusa/Indian-IPTV-USA",
-      "description": "",
-      "last_updated": "2026-08-26T11:42:26Z",
-      "stars": 0,
-      "countries": [
-        "India"
-      ],
-      "matched_queries": [
-        "iptv India"
       ]
     },
     {

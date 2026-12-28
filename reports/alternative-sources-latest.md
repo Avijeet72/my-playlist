@@ -1,6 +1,6 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-27T22:16:22.683573+00:00
+- Generated: 2026-12-28T06:22:24.741759+00:00
 - Target channels across configured servers: 1
 - Repositories discovered: 336
 - Repositories selected for scan: 220
@@ -17,6 +17,20 @@ Target identification: Compared temporay-before-rank-20261227-102129-UTC.m3u aga
 
 ## Newly discovered Bangladesh / India repositories
 These are repository leads, not verified stream sources. Check the repository's license, update workflow, and stream permissions before use.
+
+### Mrbotrx/BD-OTT-PLAYLIST
+- Countries matched: Bangladesh, India
+- Last repository update: 2026-12-28T01:10:46Z
+- Stars: 6
+- Description: Auto-updating IPTV M3U playlists for India & Bangladesh. Health-checked live TV links for Jalsha, Zee, Star, Sony, Sun TV, Bangla channels and more. Built with GitHub Actions by Kallyan Biswas.
+- Repository: https://github.com/Mrbotrx/BD-OTT-PLAYLIST
+
+### ElvanParthasarathy/tataplay-bingeplus-androidtv
+- Countries matched: India
+- Last repository update: 2026-12-27T23:28:05Z
+- Stars: 0
+- Description: Turn Tata Play / Tata Sky Binge+ (Technicolor usw4026tat, Android 11) into a clean, fast Android TV box — unlock greyed-out USB debugging (ADB), remove recharge popups, debloat 33 packages (no root, 100% reversible), block ads, RAM report & Antigravity prompt.
+- Repository: https://github.com/ElvanParthasarathy/tataplay-bingeplus-androidtv
 
 ### shamim0183/janala
 - Countries matched: Bangladesh
@@ -171,13 +185,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 1
 - Description: Sportiva — A modern, mobile-friendly Bengali live TV streaming website with channel search, favorites, and a built-in video player. Powered by the iptv-org Bengali playlist.
 - Repository: https://github.com/Tahliluzzaman/Sportiva-bangladeshi-iptv
-
-### Mrbotrx/BD-OTT-PLAYLIST
-- Countries matched: Bangladesh, India
-- Last repository update: 2026-12-20T12:22:42Z
-- Stars: 6
-- Description: Auto-updating IPTV M3U playlists for India & Bangladesh. Health-checked live TV links for Jalsha, Zee, Star, Sony, Sun TV, Bangla channels and more. Built with GitHub Actions by Kallyan Biswas.
-- Repository: https://github.com/Mrbotrx/BD-OTT-PLAYLIST
 
 ### Mrbotrx/VIP-m3u-playlist
 - Countries matched: India
@@ -913,13 +920,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 0
 - Description: none
 - Repository: https://github.com/bangladeshdijital980-tech/M3U-IPTV-banglades-
-
-### theindianiptvusa/Indian-IPTV-USA
-- Countries matched: India
-- Last repository update: 2026-08-26T11:42:26Z
-- Stars: 0
-- Description: none
-- Repository: https://github.com/theindianiptvusa/Indian-IPTV-USA
 
 ### LS-Station/iptvpulse-news
 - Countries matched: Bangladesh
