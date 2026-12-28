@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-27T18:55:45.095572+00:00",
+  "checked_at_utc": "2026-12-28T06:57:17.368415+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 746,
-  "unavailable": 55,
+  "active": 742,
+  "unavailable": 59,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -14,7 +14,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "Channel 52",
+      "channel": "Bangla+ HD",
       "reason": "http_404"
     },
     {
@@ -38,6 +38,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Ananda Barta",
+      "reason": "http_404"
+    },
+    {
       "channel": "RCTV Sangbad",
       "reason": "http_404"
     },
@@ -58,11 +62,27 @@
       "reason": "http_404"
     },
     {
-      "channel": "Bharat AtoZ",
+      "channel": "Sana Plus",
       "reason": "http_404"
     },
     {
+      "channel": "Oscar Movies Bhojpuri",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Cinemax East",
+      "reason": "URLError"
+    },
+    {
       "channel": "Star Movies Select",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Warner Channel",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Star Channel Latin America",
       "reason": "http_403"
     },
     {
@@ -80,6 +100,10 @@
     {
       "channel": "Animal Planet",
       "reason": "http_404"
+    },
+    {
+      "channel": "Discovery World Brazil",
+      "reason": "http_403"
     },
     {
       "channel": "Amazing Discoveries TV",
@@ -118,20 +142,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Mega TV Jaen",
-      "reason": "http_404"
-    },
-    {
       "channel": "Teleritmo",
       "reason": "http_403"
     },
     {
       "channel": "Trace Ayiti",
       "reason": "http_403"
-    },
-    {
-      "channel": "Union TV",
-      "reason": "http_404"
     },
     {
       "channel": "BIZ Music",
@@ -226,8 +242,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "MediBizTV",
-      "reason": "http_404"
+      "channel": "DBM TV",
+      "reason": "http_302"
     }
   ]
 }
