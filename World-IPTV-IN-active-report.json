@@ -1,6 +1,6 @@
 {
   "name": "World IPTV India",
-  "checked_at_utc": "2026-12-28T07:38:34.552806+00:00",
+  "checked_at_utc": "2026-12-28T13:18:19.779332+00:00",
   "source": "https://raw.githubusercontent.com/Romaxa55/world_ip_tv/master/output/in.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/Romaxa55/world_ip_tv/master/output/in.m3u"
@@ -15,17 +15,17 @@
   "source_files_failed_or_empty": 0,
   "output": "World-IPTV-IN-active.m3u",
   "unverified_output": "World-IPTV-IN-active-Unverified.m3u",
-  "total_checked": 665,
-  "duplicate_channel_url_entries_removed": -10,
-  "active": 631,
-  "unverified": 20,
-  "dead_removed": 14,
+  "total_checked": 662,
+  "duplicate_channel_url_entries_removed": -7,
+  "active": 634,
+  "unverified": 16,
+  "dead_removed": 12,
   "tier_counts": {
-    "STRONG": 580,
-    "MEDIUM": 51,
-    "WEAK": 4,
-    "UNCERTAIN": 16,
-    "DEAD": 14
+    "STRONG": 596,
+    "MEDIUM": 38,
+    "WEAK": 7,
+    "UNCERTAIN": 9,
+    "DEAD": 12
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
