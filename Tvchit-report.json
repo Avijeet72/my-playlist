@@ -1,40 +1,28 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-28T06:55:53.444991+00:00",
+  "checked_at_utc": "2026-12-28T12:56:18.099108+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 575,
-  "unavailable": 19,
+  "active": 576,
+  "unavailable": 18,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "Aaryaa TV (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Ananda Barta (720p)",
-      "reason": "http_404"
+      "channel": "Aamar Bangla (720p)",
+      "reason": "TimeoutError"
     },
     {
       "channel": "Namdhari (404p) [Not 24/7]",
       "reason": "http_404"
     },
     {
-      "channel": "Oli TV (1080p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Sana Plus (1080p)",
+      "channel": "News 11 (396p)",
       "reason": "http_404"
     },
     {
       "channel": "The Movie Club (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Zainabia Channel",
       "reason": "http_404"
     },
     {
@@ -46,27 +34,39 @@
       "reason": "http_416"
     },
     {
-      "channel": "ETV Telugu USA (720p)",
-      "reason": "http_403"
+      "channel": "IBC Tamil (1080p)",
+      "reason": "http_404"
     },
     {
-      "channel": "Madani Channel Bangla (1080p)",
-      "reason": "http_404"
+      "channel": "ATN Bangla UK (576p)",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "Channel S",
+      "reason": "TimeoutError"
     },
     {
       "channel": "NAN TV",
-      "reason": "http_404"
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "My TV",
+      "reason": "TimeoutError"
     },
     {
       "channel": "MKN Marathi (576p)",
       "reason": "http_404"
     },
     {
-      "channel": "OM TV (576p)",
-      "reason": "http_403"
+      "channel": "Asianet HD (720p)",
+      "reason": "http_404"
     },
     {
-      "channel": "Asianet HD (720p)",
+      "channel": "Hosanna TV Hindi",
+      "reason": "http_404"
+    },
+    {
+      "channel": "4TV News (576p)",
       "reason": "http_404"
     },
     {
@@ -74,15 +74,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "DD Uttar Pradesh (720p)",
+      "channel": "News Tamil 24x7 (576p)",
       "reason": "http_404"
     },
     {
-      "channel": "Oscar Movies Bhojpuri (720p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Rupasi Bangla (720p)",
+      "channel": "Pradesh24 Gujarati (1080p)",
       "reason": "http_404"
     }
   ]
