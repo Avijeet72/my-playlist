@@ -1,19 +1,31 @@
 {
   "name": "MRM3UK Kichuna",
-  "checked_at_utc": "2026-12-27T20:34:32.819841+00:00",
+  "checked_at_utc": "2026-12-28T08:45:11.471613+00:00",
   "source": "https://raw.githubusercontent.com/MRM3UK/Kichuna/main/output/All.m3u",
+  "source_urls": [
+    "https://raw.githubusercontent.com/MRM3UK/Kichuna/main/output/All.m3u"
+  ],
+  "upstream_paths": [],
+  "source_playlist_count": 1,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/MRM3UK/Kichuna/main/output/All.m3u": 12956
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 1,
+  "source_files_failed_or_empty": 0,
   "output": "MRM3UK-Kichuna-active.m3u",
   "unverified_output": "MRM3UK-Kichuna-active-Unverified.m3u",
   "total_checked": 12956,
-  "active": 6558,
-  "unverified": 3,
-  "dead_removed": 6395,
+  "duplicate_channel_url_entries_removed": 0,
+  "active": 6557,
+  "unverified": 5,
+  "dead_removed": 6394,
   "tier_counts": {
-    "STRONG": 6513,
-    "MEDIUM": 45,
-    "WEAK": 0,
-    "UNCERTAIN": 3,
-    "DEAD": 6395
+    "STRONG": 6494,
+    "MEDIUM": 63,
+    "WEAK": 1,
+    "UNCERTAIN": 4,
+    "DEAD": 6394
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
