@@ -1,25 +1,21 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-28T12:58:48.247106+00:00",
+  "checked_at_utc": "2026-12-28T18:57:54.872227+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 727,
-  "unavailable": 74,
+  "active": 735,
+  "unavailable": 66,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
       "channel": "Amar Digital TV",
-      "reason": "TimeoutError"
-    },
-    {
-      "channel": "Ananda TV HD",
-      "reason": "URLError"
+      "reason": "http_404"
     },
     {
       "channel": "ATN Bangla UK",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Balurghat TV",
@@ -27,54 +23,42 @@
     },
     {
       "channel": "BTV HD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Channel S",
       "reason": "URLError"
     },
     {
       "channel": "Channel S UK",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Colors Bangla Cinema",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Global TV HD",
       "reason": "URLError"
     },
     {
+      "channel": "Deepto TV HD",
+      "reason": "http_404"
+    },
+    {
       "channel": "GTV HD",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     },
     {
       "channel": "Jalsha Movies HD",
-      "reason": "http_403"
+      "reason": "URLError"
     },
     {
       "channel": "Matribhumi TV",
       "reason": "http_404"
     },
     {
-      "channel": "Music Bangla",
-      "reason": "URLError"
-    },
-    {
       "channel": "My TV HD",
-      "reason": "TimeoutError"
-    },
-    {
-      "channel": "NRB HD TV",
-      "reason": "TimeoutError"
-    },
-    {
-      "channel": "Sananda TV",
       "reason": "http_404"
     },
     {
-      "channel": "SNB Cinema",
+      "channel": "NRB HD TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sananda TV",
       "reason": "http_404"
     },
     {
@@ -83,23 +67,11 @@
     },
     {
       "channel": "Time Television",
-      "reason": "TimeoutError"
-    },
-    {
-      "channel": "RTV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Ekhon TV",
-      "reason": "URLError"
+      "reason": "http_404"
     },
     {
       "channel": "Jago News 24",
-      "reason": "TimeoutError"
-    },
-    {
-      "channel": "Channel 1",
-      "reason": "URLError"
+      "reason": "http_404"
     },
     {
       "channel": "RCTV Sangbad",
@@ -107,7 +79,7 @@
     },
     {
       "channel": "Star Gold Select HD",
-      "reason": "http_403"
+      "reason": "URLError"
     },
     {
       "channel": "Pocket Films",
@@ -118,20 +90,12 @@
       "reason": "http_400"
     },
     {
-      "channel": "News 11 Bharat",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Cinemax East",
+      "channel": "Star Movies Select",
       "reason": "URLError"
     },
     {
-      "channel": "Star Movies Select",
-      "reason": "http_403"
-    },
-    {
       "channel": "Movies Now",
-      "reason": "http_404"
+      "reason": "URLError"
     },
     {
       "channel": "American Horrors",
@@ -162,8 +126,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
+      "channel": "Video Mix TV",
+      "reason": "http_404"
     },
     {
       "channel": "XITE Hits",
@@ -186,10 +150,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Latin Zone TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Metaleitor TV",
       "reason": "http_403"
     },
@@ -200,6 +160,10 @@
     {
       "channel": "Trace Ayiti",
       "reason": "http_403"
+    },
+    {
+      "channel": "Union TV",
+      "reason": "http_404"
     },
     {
       "channel": "BIZ Music",
@@ -299,11 +263,15 @@
     },
     {
       "channel": "iON TV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
+    },
+    {
+      "channel": "Kawanua TV",
+      "reason": "http_404"
     },
     {
       "channel": "Discover Pakistan TV",
-      "reason": "TimeoutError"
+      "reason": "http_404"
     }
   ]
 }
