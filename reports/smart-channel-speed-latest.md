@@ -1,15 +1,15 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-28T19:01:36.938481+00:00
+- Generated UTC: 2026-12-28T20:26:54.064286+00:00
 - Configured playlists: 50
 - Playlist entries: 9184
 - Unique URLs found: 5428
 - URLs tested: 2500
-- Fully passed (3/3): 1329
-- Partially passed: 79
-- Failed: 1092
+- Fully passed (3/3): 1342
+- Partially passed: 77
+- Failed: 1081
 - Channels found: 1742
-- Channels with multiple testable sources: 139
+- Channels with multiple testable sources: 138
 
 ## Source loading
 - **PlayON** (Active-PlayON.m3u): LOADED; entries 215
@@ -64,36 +64,36 @@
 - **Temporary current playlist** (temporay.m3u): LOADED; entries 49
 
 ## Fastest measured sources (first 30)
-- **Premier Sports 1** — NAFI-TV: 100.0% success; median 12.4 ms; rank 1 for this channel.
-- **Premier Sports 2** — NAFI-TV: 100.0% success; median 16.0 ms; rank 1 for this channel.
-- **Oman Sports TV HD** — PlayON: 100.0% success; median 20.6 ms; rank 1 for this channel.
-- **Aastha International** — Neoxinic: 100.0% success; median 22.2 ms; rank 1 for this channel.
-- **Ayush TV (576p)** — Doubo India: 100.0% success; median 23.4 ms; rank 1 for this channel.
-- **Asianet Movies** — Neoxinic: 100.0% success; median 24.1 ms; rank 1 for this channel.
-- **CTV AQ** — NAFI-TV: 100.0% success; median 24.4 ms; rank 1 for this channel.
-- **Willow Sports** — NAFI-TV: 100.0% success; median 24.7 ms; rank 1 for this channel.
-- **Wion** — PlayON: 100.0% success; median 24.9 ms; rank 1 for this channel.
-- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 25.1 ms; rank 1 for this channel.
-- **CBS News** — Bypass 3: 100.0% success; median 25.4 ms; rank 1 for this channel.
-- **Disney Channel Latin America (1080p)** — FreeHunter: 100.0% success; median 25.8 ms; rank 1 for this channel.
-- **Zee 24 Ghanta** — Doubo Bangla: 100.0% success; median 26.2 ms; rank 1 for this channel.
-- **Salaam TV (720p)** — TV Chit: 100.0% success; median 26.7 ms; rank 1 for this channel.
-- **Discovery Kids Latin America Brazil (720p) [Geo-blocked]** — FreeHunter: 100.0% success; median 26.8 ms; rank 1 for this channel.
-- **DD Tripura** — Bypass 3: 100.0% success; median 27.1 ms; rank 1 for this channel.
-- **Zoom** — Aladin Television BD: 100.0% success; median 27.1 ms; rank 1 for this channel.
-- **Star Jalsha HD** — Bypass 3: 100.0% success; median 27.2 ms; rank 1 for this channel.
-- **Cartoon Network Latin America Brazil (720p) [Geo-blocked]** — FreeHunter: 100.0% success; median 27.6 ms; rank 1 for this channel.
-- **Star Maa Movies** — Bypass 3: 100.0% success; median 28.0 ms; rank 1 for this channel.
-- **Asianet HD KB** — PlayON: 100.0% success; median 28.7 ms; rank 1 for this channel.
-- **CNA** — Aladin Television BD: 100.0% success; median 28.9 ms; rank 1 for this channel.
-- **Colors Cineplex** — Aladin Eamin TV: 100.0% success; median 30.0 ms; rank 1 for this channel.
-- **DD URDU** — Bypass 3: 100.0% success; median 30.5 ms; rank 1 for this channel.
-- **CNA International** — Bypass 3: 100.0% success; median 30.7 ms; rank 1 for this channel.
-- **speed sports 1** — Tunnabri BDIX: 100.0% success; median 30.7 ms; rank 1 for this channel.
-- **FOX AQ 3** — NAFI-TV: 100.0% success; median 30.9 ms; rank 1 for this channel.
-- **Channel 16** — Bypass 3: 100.0% success; median 31.2 ms; rank 1 for this channel.
-- **NDTV Good Times** — Bypass 3: 100.0% success; median 31.3 ms; rank 1 for this channel.
-- **Zee Bangla** — Aladin HK TV: 100.0% success; median 31.5 ms; rank 1 for this channel.
+- **Premier Sports 1** — NAFI-TV: 100.0% success; median 11.7 ms; rank 1 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 13.3 ms; rank 1 for this channel.
+- **Ayush TV (576p)** — Doubo India: 100.0% success; median 14.8 ms; rank 1 for this channel.
+- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 16.1 ms; rank 1 for this channel.
+- **Asianet Movies** — Neoxinic: 100.0% success; median 16.5 ms; rank 1 for this channel.
+- **Asianet HD KB** — PlayON: 100.0% success; median 16.7 ms; rank 1 for this channel.
+- **Wion** — PlayON: 100.0% success; median 17.6 ms; rank 1 for this channel.
+- **CNA** — Aladin Television BD: 100.0% success; median 17.7 ms; rank 1 for this channel.
+- **Star Maa Movies** — Bypass 3: 100.0% success; median 17.8 ms; rank 1 for this channel.
+- **Zoom** — Aladin Television BD: 100.0% success; median 18.0 ms; rank 1 for this channel.
+- **FOX AQ 5** — NAFI-TV: 100.0% success; median 18.4 ms; rank 1 for this channel.
+- **NDTV Good Times** — Bypass 3: 100.0% success; median 19.2 ms; rank 1 for this channel.
+- **CNA International** — Bypass 3: 100.0% success; median 19.7 ms; rank 1 for this channel.
+- **TNT Sports 1** — NAFI-TV: 100.0% success; median 20.2 ms; rank 1 for this channel.
+- **DD URDU** — Bypass 3: 100.0% success; median 20.3 ms; rank 1 for this channel.
+- **TNT 2** — NAFI-TV: 100.0% success; median 20.4 ms; rank 1 for this channel.
+- **ABP Majha** — Dearbulut India: 100.0% success; median 20.7 ms; rank 1 for this channel.
+- **FOX AQ 2** — NAFI-TV: 100.0% success; median 21.4 ms; rank 1 for this channel.
+- **Star Jalsha HD** — Bypass 3: 100.0% success; median 21.5 ms; rank 1 for this channel.
+- **FOX AQ 1** — NAFI-TV: 100.0% success; median 21.6 ms; rank 1 for this channel.
+- **DD Bangla** — PlayON: 100.0% success; median 21.9 ms; rank 1 for this channel.
+- **TNT 4** — NAFI-TV: 100.0% success; median 22.1 ms; rank 1 for this channel.
+- **Hindi Khabar** — Bypass 3: 100.0% success; median 22.2 ms; rank 1 for this channel.
+- **Bhojpuri Cinema (720p)** — Aladin Television BD: 100.0% success; median 22.4 ms; rank 1 for this channel.
+- **Salaam TV (720p)** — TV Chit: 100.0% success; median 22.5 ms; rank 1 for this channel.
+- **MTV** — TV Chit: 100.0% success; median 22.7 ms; rank 1 for this channel.
+- **INH 24x7 (396p)** — TV Chit: 100.0% success; median 22.8 ms; rank 1 for this channel.
+- **D sports 2** — NAFI-TV: 100.0% success; median 23.2 ms; rank 1 for this channel.
+- **YAHOO FINANCE** — Bypass 3: 100.0% success; median 23.5 ms; rank 1 for this channel.
+- **Argus News (576p)** — Doubo India: 100.0% success; median 23.8 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
