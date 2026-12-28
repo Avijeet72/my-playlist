@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="zb.cinema.(1080p)" tvg-name="ZB Cinema (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png" group-title="FAST Movies",ZB Cinema (1080p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 #EXTINF:-1 tvg-id="m3u.world.4k.(1080p)" tvg-name="M3U World 4K (1080p)" tvg-logo="" group-title="FAST Entertainment",M3U World 4K (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
 https://m3uworld4k.paid4k.workers.dev/index.m3u8
