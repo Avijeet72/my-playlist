@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-27T18:59:50.512900+00:00",
+  "checked_at_utc": "2026-12-28T07:00:50.558175+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 782,
-  "active": 715,
-  "unavailable": 67,
+  "active": 713,
+  "unavailable": 69,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -14,32 +14,16 @@
       "reason": "http_404"
     },
     {
-      "channel": "9X Jalwa",
-      "reason": "http_502"
-    },
-    {
-      "channel": "9X Jhakaas",
-      "reason": "http_502"
-    },
-    {
-      "channel": "9XM",
-      "reason": "http_502"
-    },
-    {
       "channel": "Anand Wari TV",
       "reason": "http_403"
     },
     {
+      "channel": "Ananda Barta",
+      "reason": "http_404"
+    },
+    {
       "channel": "Andy Haryana",
       "reason": "http_403"
-    },
-    {
-      "channel": "Argus News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bharat AtoZ",
-      "reason": "http_404"
     },
     {
       "channel": "Bollygold",
@@ -50,7 +34,15 @@
       "reason": "http_404"
     },
     {
+      "channel": "DD Jharkhand",
+      "reason": "http_404"
+    },
+    {
       "channel": "DD Kashir",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DD Uttar Pradesh",
       "reason": "http_404"
     },
     {
@@ -90,15 +82,19 @@
       "reason": "http_404"
     },
     {
-      "channel": "MediBizTV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Mojo TV",
       "reason": "http_403"
     },
     {
       "channel": "Movies Now (360p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Namdhari TV (360p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Namma Bangalore",
       "reason": "http_404"
     },
     {
@@ -118,15 +114,31 @@
       "reason": "http_404"
     },
     {
+      "channel": "NK TV 24x7",
+      "reason": "http_404"
+    },
+    {
       "channel": "NTC TV",
       "reason": "http_404"
+    },
+    {
+      "channel": "Oli TV",
+      "reason": "http_403"
     },
     {
       "channel": "Only Bharat",
       "reason": "http_403"
     },
     {
+      "channel": "Oscar Movies Bhojpuri",
+      "reason": "http_404"
+    },
+    {
       "channel": "Pocket Films",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Raatdin Bangla",
       "reason": "http_403"
     },
     {
@@ -144,6 +156,10 @@
     {
       "channel": "Sahana News",
       "reason": "http_403"
+    },
+    {
+      "channel": "Sana Plus",
+      "reason": "http_404"
     },
     {
       "channel": "Sathiyam TV",
@@ -170,10 +186,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Suriya TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Swadesh News",
       "reason": "http_403"
     },
@@ -186,10 +198,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "TNP News",
-      "reason": "http_404"
-    },
-    {
       "channel": "Travelxp",
       "reason": "http_503"
     },
@@ -198,15 +206,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "TV13 Gujarati",
-      "reason": "URLError"
-    },
-    {
-      "channel": "UP NOW",
-      "reason": "TimeoutError"
-    },
-    {
       "channel": "VCV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Vision",
       "reason": "http_404"
     },
     {
@@ -250,12 +254,12 @@
       "reason": "http_401"
     },
     {
-      "channel": "N Vision",
+      "channel": "AJ Net News",
       "reason": "http_404"
     },
     {
-      "channel": "Periyar Vision",
-      "reason": "http_503"
+      "channel": "N Vision",
+      "reason": "http_404"
     },
     {
       "channel": "Thanima",
@@ -268,6 +272,10 @@
     {
       "channel": "Powran Media",
       "reason": "http_503"
+    },
+    {
+      "channel": "TVN News",
+      "reason": "http_404"
     },
     {
       "channel": "Republic Business",
