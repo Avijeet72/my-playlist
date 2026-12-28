@@ -1,10 +1,22 @@
 {
   "name": "Azam Public IPTV",
-  "checked_at_utc": "2026-12-27T19:11:52.172726+00:00",
+  "checked_at_utc": "2026-12-28T07:15:10.561221+00:00",
   "source": "https://raw.githubusercontent.com/azamstv00-cpu/Public_Iptv_Channels/main/playlist.m3u8",
+  "source_urls": [
+    "https://raw.githubusercontent.com/azamstv00-cpu/Public_Iptv_Channels/main/playlist.m3u8"
+  ],
+  "upstream_paths": [],
+  "source_playlist_count": 1,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/azamstv00-cpu/Public_Iptv_Channels/main/playlist.m3u8": 31
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 1,
+  "source_files_failed_or_empty": 0,
   "output": "Azam-Public-active.m3u8",
   "unverified_output": "Azam-Public-active-Unverified.m3u",
   "total_checked": 4,
+  "duplicate_channel_url_entries_removed": 27,
   "active": 1,
   "unverified": 3,
   "dead_removed": 0,
