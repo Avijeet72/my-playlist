@@ -1,0 +1,54 @@
+{
+  "name": "sanjoykb/-kb-tv-playlist",
+  "checked_at_utc": "2026-12-28T12:31:23.978560+00:00",
+  "source": "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Adult%20Playlist%20v1.m3u",
+  "source_urls": [
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Adult%20Playlist%20v1.m3u",
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Anime.m3u",
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Latest%20Update%20Content.m3u",
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Live%20Sports.m3u",
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Movies.m3u",
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Series.m3u"
+  ],
+  "upstream_paths": [
+    "Adult Playlist v1.m3u",
+    "Anime.m3u",
+    "Latest Update Content.m3u",
+    "Live Sports.m3u",
+    "Movies.m3u",
+    "Series.m3u"
+  ],
+  "source_playlist_count": 6,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Adult%20Playlist%20v1.m3u": 7268,
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Anime.m3u": 251,
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Latest%20Update%20Content.m3u": 32,
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Live%20Sports.m3u": 1,
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Movies.m3u": 9,
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Series.m3u": 36
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 6,
+  "source_files_failed_or_empty": 0,
+  "output": "repo-sanjoykb--KB-TV-Playlist-4481d07ffc-active.m3u",
+  "unverified_output": "repo-sanjoykb--KB-TV-Playlist-4481d07ffc-Unverified.m3u",
+  "total_checked": 6213,
+  "duplicate_channel_url_entries_removed": 1384,
+  "active": 5634,
+  "unverified": 236,
+  "dead_removed": 343,
+  "tier_counts": {
+    "STRONG": 5625,
+    "MEDIUM": 9,
+    "WEAK": 2,
+    "UNCERTAIN": 234,
+    "DEAD": 343
+  },
+  "workers": 8,
+  "timeout_seconds_per_request": 6,
+  "probe_attempts_per_source": 3,
+  "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+  "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+  "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+  "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+}
