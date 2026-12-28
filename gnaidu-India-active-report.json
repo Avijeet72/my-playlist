@@ -1,19 +1,31 @@
 {
   "name": "gnaidu India Active",
-  "checked_at_utc": "2026-12-27T21:00:34.290012+00:00",
+  "checked_at_utc": "2026-12-28T09:10:27.983917+00:00",
   "source": "https://raw.githubusercontent.com/gnaidu05/Iptv/main/playlists/india-active.m3u",
+  "source_urls": [
+    "https://raw.githubusercontent.com/gnaidu05/Iptv/main/playlists/india-active.m3u"
+  ],
+  "upstream_paths": [],
+  "source_playlist_count": 1,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/gnaidu05/Iptv/main/playlists/india-active.m3u": 891
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 1,
+  "source_files_failed_or_empty": 0,
   "output": "gnaidu-India-active.m3u",
   "unverified_output": "gnaidu-India-active-Unverified.m3u",
   "total_checked": 891,
-  "active": 848,
-  "unverified": 17,
-  "dead_removed": 26,
+  "duplicate_channel_url_entries_removed": 0,
+  "active": 853,
+  "unverified": 11,
+  "dead_removed": 27,
   "tier_counts": {
-    "STRONG": 813,
-    "MEDIUM": 35,
-    "WEAK": 15,
-    "UNCERTAIN": 2,
-    "DEAD": 26
+    "STRONG": 803,
+    "MEDIUM": 50,
+    "WEAK": 6,
+    "UNCERTAIN": 5,
+    "DEAD": 27
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
