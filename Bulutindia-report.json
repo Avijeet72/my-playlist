@@ -1,14 +1,18 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-28T07:00:50.558175+00:00",
+  "checked_at_utc": "2026-12-28T13:00:53.802721+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 782,
-  "active": 713,
-  "unavailable": 69,
+  "active": 714,
+  "unavailable": 68,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "4TV News",
+      "reason": "http_404"
+    },
     {
       "channel": "9 Plus News",
       "reason": "http_404"
@@ -16,10 +20,6 @@
     {
       "channel": "Anand Wari TV",
       "reason": "http_403"
-    },
-    {
-      "channel": "Ananda Barta",
-      "reason": "http_404"
     },
     {
       "channel": "Andy Haryana",
@@ -39,10 +39,6 @@
     },
     {
       "channel": "DD Kashir",
-      "reason": "http_404"
-    },
-    {
-      "channel": "DD Uttar Pradesh",
       "reason": "http_404"
     },
     {
@@ -82,6 +78,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "MBC TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Mojo TV",
       "reason": "http_403"
     },
@@ -91,10 +91,6 @@
     },
     {
       "channel": "Namdhari TV (360p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Namma Bangalore",
       "reason": "http_404"
     },
     {
@@ -114,31 +110,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "NK TV 24x7",
-      "reason": "http_404"
-    },
-    {
       "channel": "NTC TV",
       "reason": "http_404"
-    },
-    {
-      "channel": "Oli TV",
-      "reason": "http_403"
     },
     {
       "channel": "Only Bharat",
       "reason": "http_403"
     },
     {
-      "channel": "Oscar Movies Bhojpuri",
-      "reason": "http_404"
-    },
-    {
       "channel": "Pocket Films",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Raatdin Bangla",
       "reason": "http_403"
     },
     {
@@ -156,10 +136,6 @@
     {
       "channel": "Sahana News",
       "reason": "http_403"
-    },
-    {
-      "channel": "Sana Plus",
-      "reason": "http_404"
     },
     {
       "channel": "Sathiyam TV",
@@ -180,6 +156,10 @@
     {
       "channel": "Soham TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Sun Gemini",
+      "reason": "http_404"
     },
     {
       "channel": "Sun Surya",
@@ -218,10 +198,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Zainabia Channel",
-      "reason": "http_404"
-    },
-    {
       "channel": "Zee Cine Classic",
       "reason": "http_403"
     },
@@ -246,6 +222,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Bhakti Play",
+      "reason": "http_504"
+    },
+    {
       "channel": "Parvasi TV",
       "reason": "http_404"
     },
@@ -262,11 +242,27 @@
       "reason": "http_404"
     },
     {
+      "channel": "CCTV Kunnamkulam",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Kerala Today TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Periyar Vision",
+      "reason": "http_404"
+    },
+    {
       "channel": "Thanima",
       "reason": "http_404"
     },
     {
       "channel": "CC NET",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Network Payyanur",
       "reason": "http_404"
     },
     {
