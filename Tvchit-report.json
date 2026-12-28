@@ -1,25 +1,37 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-27T18:54:32.588685+00:00",
+  "checked_at_utc": "2026-12-28T06:55:53.444991+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 579,
-  "unavailable": 15,
+  "active": 575,
+  "unavailable": 19,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
     {
-      "channel": "MediBizTV (720p)",
+      "channel": "Aaryaa TV (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Ananda Barta (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Namdhari (404p) [Not 24/7]",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Oli TV (1080p)",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Sana Plus (1080p)",
       "reason": "http_404"
     },
     {
       "channel": "The Movie Club (1080p)",
       "reason": "http_404"
-    },
-    {
-      "channel": "TV13 Gujarati (720p)",
-      "reason": "URLError"
     },
     {
       "channel": "Zainabia Channel",
@@ -50,23 +62,27 @@
       "reason": "http_404"
     },
     {
+      "channel": "OM TV (576p)",
+      "reason": "http_403"
+    },
+    {
       "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Hosanna TV Hindi",
-      "reason": "http_404"
-    },
-    {
-      "channel": "9X Jalwa (1080p)",
-      "reason": "http_502"
-    },
-    {
-      "channel": "7S Music (576p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "9 Plus News (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DD Uttar Pradesh (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Oscar Movies Bhojpuri (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Rupasi Bangla (720p)",
       "reason": "http_404"
     }
   ]
