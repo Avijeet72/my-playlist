@@ -1,0 +1,45 @@
+{
+  "name": "mrm3uk/kichuna",
+  "checked_at_utc": "2026-12-28T11:58:47.839155+00:00",
+  "source": "https://raw.githubusercontent.com/MRM3UK/Kichuna/main/output/Blovers.m3u",
+  "source_urls": [
+    "https://raw.githubusercontent.com/MRM3UK/Kichuna/main/output/Blovers.m3u",
+    "https://raw.githubusercontent.com/MRM3UK/Kichuna/main/output/ECG.m3u",
+    "https://raw.githubusercontent.com/MRM3UK/Kichuna/main/output/Kamadesi.m3u"
+  ],
+  "upstream_paths": [
+    "output/Blovers.m3u",
+    "output/ECG.m3u",
+    "output/Kamadesi.m3u"
+  ],
+  "source_playlist_count": 3,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/MRM3UK/Kichuna/main/output/Blovers.m3u": 449,
+    "https://raw.githubusercontent.com/MRM3UK/Kichuna/main/output/ECG.m3u": 1,
+    "https://raw.githubusercontent.com/MRM3UK/Kichuna/main/output/Kamadesi.m3u": 12506
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 3,
+  "source_files_failed_or_empty": 0,
+  "output": "repo-MRM3UK-Kichuna-cface481e1-active.m3u",
+  "unverified_output": "repo-MRM3UK-Kichuna-cface481e1-Unverified.m3u",
+  "total_checked": 12956,
+  "duplicate_channel_url_entries_removed": 0,
+  "active": 6558,
+  "unverified": 3,
+  "dead_removed": 6395,
+  "tier_counts": {
+    "STRONG": 6489,
+    "MEDIUM": 69,
+    "WEAK": 0,
+    "UNCERTAIN": 3,
+    "DEAD": 6395
+  },
+  "workers": 8,
+  "timeout_seconds_per_request": 6,
+  "probe_attempts_per_source": 3,
+  "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+  "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+  "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+  "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+}
