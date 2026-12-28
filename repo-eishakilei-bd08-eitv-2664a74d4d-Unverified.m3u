@@ -14,9 +14,6 @@ http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8
 #EXTINF:-1 ,Rouge TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_302;http_302;http_302
 http://event.vedge.infomaniak.com/livecast/event.stream/playlist.m3u8
-#EXTINF:-1 ,Кино 18+ International
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
-https://v2.catcast.tv/content/40381/index.m3u8
 #EXTINF:-1 group-title="18+",Playboy
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8
