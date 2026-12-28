@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-27T19:07:25.984001+00:00",
+  "checked_at_utc": "2026-12-28T07:09:31.669059+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1399,
-  "active": 1214,
-  "unavailable": 185,
+  "active": 1200,
+  "unavailable": 199,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,6 +26,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Bangla+ HD",
+      "reason": "http_404"
+    },
+    {
       "channel": "Bijoy TV",
       "reason": "http_403"
     },
@@ -36,10 +40,6 @@
     {
       "channel": "BTV Chattogram",
       "reason": "http_403"
-    },
-    {
-      "channel": "Channel 52",
-      "reason": "http_404"
     },
     {
       "channel": "Channel i",
@@ -106,6 +106,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Ananda Barta",
+      "reason": "http_404"
+    },
+    {
       "channel": "Sky News",
       "reason": "http_403"
     },
@@ -136,6 +140,10 @@
     {
       "channel": "&TV HD",
       "reason": "http_403"
+    },
+    {
+      "channel": "The Q TV",
+      "reason": "http_404"
     },
     {
       "channel": "Zee TV",
@@ -174,6 +182,14 @@
       "reason": "http_404"
     },
     {
+      "channel": "Sana Plus",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Oscar Movies Bhojpuri",
+      "reason": "http_404"
+    },
+    {
       "channel": "Discover Pakistan",
       "reason": "http_403"
     },
@@ -202,7 +218,19 @@
       "reason": "http_403"
     },
     {
+      "channel": "Cinemax East",
+      "reason": "URLError"
+    },
+    {
       "channel": "Star Movies Select",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Warner Channel",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Star Channel Latin America",
       "reason": "http_403"
     },
     {
@@ -255,6 +283,10 @@
     },
     {
       "channel": "Discovery Turbo",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Discovery World Brazil",
       "reason": "http_403"
     },
     {
@@ -318,10 +350,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Mega TV Jaen",
-      "reason": "http_404"
-    },
-    {
       "channel": "Mi Musica Romantica",
       "reason": "URLError"
     },
@@ -350,6 +378,10 @@
       "reason": "http_302"
     },
     {
+      "channel": "Kronehit",
+      "reason": "http_404"
+    },
+    {
       "channel": "Rouge TV",
       "reason": "http_302"
     },
@@ -376,38 +408,6 @@
     {
       "channel": "Trace Ngoma",
       "reason": "http_403"
-    },
-    {
-      "channel": "Trace Toca",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Urban Caribbean And Indian Ocean",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Urban International HD",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Urban Southern Africa",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Vanilla Islands",
-      "reason": "http_403"
-    },
-    {
-      "channel": "TVM 3",
-      "reason": "http_302"
-    },
-    {
-      "channel": "TVM3",
-      "reason": "http_302"
-    },
-    {
-      "channel": "Arabica TV",
-      "reason": "http_500"
     }
   ]
 }
