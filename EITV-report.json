@@ -1,6 +1,6 @@
 {
   "name": "EITV",
-  "checked_at_utc": "2026-12-28T07:46:32.090646+00:00",
+  "checked_at_utc": "2026-12-28T13:04:22.006148+00:00",
   "source": "https://raw.githubusercontent.com/eishakilei-bd08/eitv/main/ETV.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/eishakilei-bd08/eitv/main/ETV.m3u"
@@ -8,24 +8,24 @@
   "upstream_paths": [],
   "source_playlist_count": 1,
   "source_file_entry_counts": {
-    "https://raw.githubusercontent.com/eishakilei-bd08/eitv/main/ETV.m3u": 1033
+    "https://raw.githubusercontent.com/eishakilei-bd08/eitv/main/ETV.m3u": 52
   },
   "source_file_errors": {},
   "source_files_loaded": 1,
   "source_files_failed_or_empty": 0,
   "output": "EITV-active.m3u",
   "unverified_output": "EITV-Unverified.m3u",
-  "total_checked": 1012,
-  "duplicate_channel_url_entries_removed": 21,
-  "active": 714,
-  "unverified": 203,
-  "dead_removed": 95,
+  "total_checked": 248,
+  "duplicate_channel_url_entries_removed": -196,
+  "active": 32,
+  "unverified": 215,
+  "dead_removed": 1,
   "tier_counts": {
-    "STRONG": 697,
-    "MEDIUM": 17,
+    "STRONG": 31,
+    "MEDIUM": 1,
     "WEAK": 0,
-    "UNCERTAIN": 203,
-    "DEAD": 95
+    "UNCERTAIN": 215,
+    "DEAD": 1
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
