@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-28T13:00:53.802721+00:00",
+  "checked_at_utc": "2026-12-28T19:01:04.055657+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 782,
-  "active": 714,
-  "unavailable": 68,
+  "active": 713,
+  "unavailable": 69,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -122,6 +122,14 @@
       "reason": "http_403"
     },
     {
+      "channel": "Prameya News7",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Prime News",
+      "reason": "http_404"
+    },
+    {
       "channel": "RDX Goa",
       "reason": "http_401"
     },
@@ -158,10 +166,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Sun Gemini",
-      "reason": "http_404"
-    },
-    {
       "channel": "Sun Surya",
       "reason": "http_403"
     },
@@ -178,19 +182,19 @@
       "reason": "http_403"
     },
     {
+      "channel": "TNP News",
+      "reason": "http_404"
+    },
+    {
       "channel": "Travelxp",
       "reason": "http_503"
     },
     {
-      "channel": "Tunes 6",
+      "channel": "TV7 Bharat",
       "reason": "http_404"
     },
     {
       "channel": "VCV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Vision",
       "reason": "http_404"
     },
     {
@@ -250,8 +254,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Periyar Vision",
+      "channel": "Malappuram Cable Vision",
       "reason": "http_404"
+    },
+    {
+      "channel": "Periyar Vision",
+      "reason": "http_503"
     },
     {
       "channel": "Thanima",
@@ -259,10 +267,6 @@
     },
     {
       "channel": "CC NET",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Network Payyanur",
       "reason": "http_404"
     },
     {
