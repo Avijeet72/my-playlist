@@ -23,9 +23,9 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 #EXTINF:-1 tvg-name="Green TV" tvg-logo="https://i.postimg.cc/Y24STxCv/Green-TV-Logo.png" group-title="Entertainment",Green TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/index.m3u8
-#EXTINF:-1 tvg-name="NRB TV" tvg-logo="https://i.postimg.cc/kGh5nG6Z/unnamed.jpg" group-title="Entertainment",NRB TV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;http_404
-https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="SRK TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1746005940155.png" group-title="Entertainment",SRK TV
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="ENTER TV" tvg-logo="https://i.postimg.cc/QdmqDzwW/20260921-210313.jpg" group-title="Entertainment",ENTER TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_530;http_530;http_530
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
@@ -50,9 +50,6 @@ https://live20.bozztv.com/giatvplayout7/giatv-209627/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Shemaroo Music" tvg-logo="https://i.postimg.cc/d1h5twwj/channels4-profile-(8).jpg" group-title="Music",Shemaroo Music
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://runn-tv.keralive.workers.dev/shemaroo/stream/smrfgn/playlist.m3u8
-#EXTINF:-1 tvg-name="9XM Music" tvg-logo="https://i.postimg.cc/4xJBnm5z/20260921-214002.png" group-title="Music",9XM Music
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://wiselp.wiseplayout.com/9XM/master.m3u8#skym3u.dev
 #EXTINF:-1 tvg-name="MUSIC MASTII" tvg-logo="https://yt3.ggpht.com/ytc/AKedOLRD92lTNDFEe1iA-zJLoFb-mu28rBgjGIqs3qFS_w=s900-c-k-c0x00ffffff-no-rj" group-title="Music",MUSIC MASTII
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://live20.bozztv.com/giatvplayout7/giatv-209592/tracks-v1a1/mono.ts.m3u8

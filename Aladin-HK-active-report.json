@@ -1,19 +1,31 @@
 {
   "name": "Aladin HK TV",
-  "checked_at_utc": "2026-12-27T19:22:29.864014+00:00",
+  "checked_at_utc": "2026-12-28T07:23:54.840766+00:00",
   "source": "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/hk-tv.m3u",
+  "source_urls": [
+    "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/hk-tv.m3u"
+  ],
+  "upstream_paths": [],
+  "source_playlist_count": 1,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/hk-tv.m3u": 213
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 1,
+  "source_files_failed_or_empty": 0,
   "output": "Aladin-HK-active.m3u",
   "unverified_output": "Aladin-HK-active-Unverified.m3u",
   "total_checked": 213,
+  "duplicate_channel_url_entries_removed": 0,
   "active": 96,
-  "unverified": 55,
-  "dead_removed": 62,
+  "unverified": 54,
+  "dead_removed": 63,
   "tier_counts": {
-    "STRONG": 85,
-    "MEDIUM": 11,
-    "WEAK": 0,
-    "UNCERTAIN": 55,
-    "DEAD": 62
+    "STRONG": 86,
+    "MEDIUM": 10,
+    "WEAK": 1,
+    "UNCERTAIN": 53,
+    "DEAD": 63
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
