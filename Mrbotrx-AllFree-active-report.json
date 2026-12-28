@@ -1,19 +1,31 @@
 {
   "name": "Mrbotrx All Free TV",
-  "checked_at_utc": "2026-12-27T20:49:23.433721+00:00",
+  "checked_at_utc": "2026-12-28T08:57:52.705088+00:00",
   "source": "https://raw.githubusercontent.com/Mrbotrx/All-FREE-TV/main/combined_playlist.m3u",
+  "source_urls": [
+    "https://raw.githubusercontent.com/Mrbotrx/All-FREE-TV/main/combined_playlist.m3u"
+  ],
+  "upstream_paths": [],
+  "source_playlist_count": 1,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/Mrbotrx/All-FREE-TV/main/combined_playlist.m3u": 317
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 1,
+  "source_files_failed_or_empty": 0,
   "output": "Mrbotrx-AllFree-active.m3u",
   "unverified_output": "Mrbotrx-AllFree-active-Unverified.m3u",
-  "total_checked": 372,
-  "active": 161,
-  "unverified": 192,
-  "dead_removed": 19,
+  "total_checked": 379,
+  "duplicate_channel_url_entries_removed": -62,
+  "active": 164,
+  "unverified": 193,
+  "dead_removed": 22,
   "tier_counts": {
-    "STRONG": 156,
+    "STRONG": 159,
     "MEDIUM": 5,
-    "WEAK": 1,
-    "UNCERTAIN": 191,
-    "DEAD": 19
+    "WEAK": 0,
+    "UNCERTAIN": 193,
+    "DEAD": 22
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
