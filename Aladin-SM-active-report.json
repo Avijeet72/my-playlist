@@ -1,6 +1,6 @@
 {
   "name": "Aladin SM IPTV",
-  "checked_at_utc": "2026-12-28T07:27:26.213406+00:00",
+  "checked_at_utc": "2026-12-28T13:10:15.083161+00:00",
   "source": "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/sm-iptv.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/sm-iptv.m3u"
@@ -17,15 +17,15 @@
   "unverified_output": "Aladin-SM-active-Unverified.m3u",
   "total_checked": 231,
   "duplicate_channel_url_entries_removed": 0,
-  "active": 68,
-  "unverified": 79,
-  "dead_removed": 84,
+  "active": 70,
+  "unverified": 81,
+  "dead_removed": 80,
   "tier_counts": {
-    "STRONG": 56,
-    "MEDIUM": 12,
-    "WEAK": 1,
-    "UNCERTAIN": 78,
-    "DEAD": 84
+    "STRONG": 63,
+    "MEDIUM": 7,
+    "WEAK": 0,
+    "UNCERTAIN": 81,
+    "DEAD": 80
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
