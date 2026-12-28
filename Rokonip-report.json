@@ -1,14 +1,22 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-28T07:09:31.669059+00:00",
+  "checked_at_utc": "2026-12-28T13:10:33.540458+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1399,
-  "active": 1200,
-  "unavailable": 199,
+  "active": 1187,
+  "unavailable": 212,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
+    {
+      "channel": "Amar Digital TV",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "Ananda TV HD",
+      "reason": "URLError"
+    },
     {
       "channel": "Asian TV",
       "reason": "http_403"
@@ -18,16 +26,16 @@
       "reason": "http_403"
     },
     {
+      "channel": "ATN Bangla UK",
+      "reason": "TimeoutError"
+    },
+    {
       "channel": "Bangla TV",
       "reason": "http_403"
     },
     {
       "channel": "Bangla Vision",
       "reason": "http_403"
-    },
-    {
-      "channel": "Bangla+ HD",
-      "reason": "http_404"
     },
     {
       "channel": "Bijoy TV",
@@ -42,8 +50,20 @@
       "reason": "http_403"
     },
     {
+      "channel": "BTV HD",
+      "reason": "http_404"
+    },
+    {
       "channel": "Channel i",
       "reason": "http_403"
+    },
+    {
+      "channel": "Channel S",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Channel S UK",
+      "reason": "TimeoutError"
     },
     {
       "channel": "Colors Bangla Cinema",
@@ -58,6 +78,14 @@
       "reason": "http_403"
     },
     {
+      "channel": "Global TV HD",
+      "reason": "URLError"
+    },
+    {
+      "channel": "GTV HD",
+      "reason": "TimeoutError"
+    },
+    {
       "channel": "Maasranga HD",
       "reason": "http_403"
     },
@@ -70,8 +98,20 @@
       "reason": "http_403"
     },
     {
+      "channel": "My TV HD",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "NRB HD TV",
+      "reason": "TimeoutError"
+    },
+    {
       "channel": "NTV HD",
       "reason": "http_403"
+    },
+    {
+      "channel": "NTV TV UK",
+      "reason": "TimeoutError"
     },
     {
       "channel": "SA TV HD",
@@ -90,6 +130,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "RTV",
+      "reason": "URLError"
+    },
+    {
       "channel": "DBC News HD",
       "reason": "http_403"
     },
@@ -102,12 +146,20 @@
       "reason": "http_403"
     },
     {
-      "channel": "Kolkata TV",
-      "reason": "http_403"
+      "channel": "Ekhon TV",
+      "reason": "URLError"
     },
     {
-      "channel": "Ananda Barta",
-      "reason": "http_404"
+      "channel": "Jago News 24",
+      "reason": "TimeoutError"
+    },
+    {
+      "channel": "Channel 1",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Kolkata TV",
+      "reason": "http_403"
     },
     {
       "channel": "Sky News",
@@ -134,16 +186,16 @@
       "reason": "http_403"
     },
     {
+      "channel": "100% News",
+      "reason": "http_404"
+    },
+    {
       "channel": "OAN",
       "reason": "http_403"
     },
     {
       "channel": "&TV HD",
       "reason": "http_403"
-    },
-    {
-      "channel": "The Q TV",
-      "reason": "http_404"
     },
     {
       "channel": "Zee TV",
@@ -178,15 +230,11 @@
       "reason": "http_403"
     },
     {
-      "channel": "DS9 Music",
+      "channel": "News 11 Bharat",
       "reason": "http_404"
     },
     {
-      "channel": "Sana Plus",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Oscar Movies Bhojpuri",
+      "channel": "Tabbar Hits",
       "reason": "http_404"
     },
     {
@@ -226,14 +274,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Warner Channel",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Channel Latin America",
-      "reason": "http_403"
-    },
-    {
       "channel": "FX TV",
       "reason": "http_403"
     },
@@ -244,6 +284,10 @@
     {
       "channel": "EPIX TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "American Horrors",
+      "reason": "URLError"
     },
     {
       "channel": "LAFF TV",
@@ -283,10 +327,6 @@
     },
     {
       "channel": "Discovery Turbo",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Discovery World Brazil",
       "reason": "http_403"
     },
     {
@@ -368,46 +408,6 @@
     {
       "channel": "BIZ Music",
       "reason": "http_404"
-    },
-    {
-      "channel": "Muz TV Uzbekistan",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Generations TV",
-      "reason": "http_302"
-    },
-    {
-      "channel": "Kronehit",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Rouge TV",
-      "reason": "http_302"
-    },
-    {
-      "channel": "Trace Caribbean",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Ivoire",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Kitoko",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Mboa",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Muzika",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Ngoma",
-      "reason": "http_403"
     }
   ]
 }
