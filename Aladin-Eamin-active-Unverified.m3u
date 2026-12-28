@@ -14,9 +14,12 @@ https://toffee.sm-monirul-islam-rs.workers.dev/ekattor_tv/index.m3u8
 #EXTINF:-1 tvg-name="Independent" tvg-logo="https://i.postimg.cc/QtkYQSVr/20250529-071659.png" group-title="Bangla",Independent
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://toffee.sm-monirul-islam-rs.workers.dev/independent_tv/index.m3u8
-#EXTINF:-1 tvg-name="Nagorik" tvg-logo="https://i.postimg.cc/8zQ0DYBH/20250720-201346.png" group-title="Bangla",Nagorik
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
-https://nago.mirpur.cloud/nagorik_r/index.m3u8
+#EXTINF:-1 tvg-name="Channel i" tvg-logo="https://i.postimg.cc/J47vqwbY/20250529-101717.png" group-title="Bangla",Channel i
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
+#EXTINF:-1 tvg-name="Boishakhi" tvg-logo="https://i.postimg.cc/Y0MVZZT9/20250529-101947.png" group-title="Bangla",Boishakhi
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8
 #EXTINF:-1 tvg-name="Ekhon TV" tvg-logo="https://i.postimg.cc/sggzvQ6X/20250529-105045.png" group-title="Bangla",Ekhon TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://toffee.sm-monirul-islam-rs.workers.dev/ekhon_tv/index.m3u8
@@ -85,12 +88,6 @@ https://toffee.sm-monirul-islam-rs.workers.dev/cartoon_network_hd/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 #EXTVLCOPT:http-referrer=https://techandeat.online
 https://toffee.sm-monirul-islam-rs.workers.dev/sony_yay/index.m3u8
-#EXTINF:-1 tvg-name="9xm" tvg-logo="https://i.postimg.cc/P5yq7ncL/20250529-120144.png" group-title="Music",9xm
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://wiselp.wiseplayout.com/9XM/master.m3u8
-#EXTINF:-1 tvg-name="9xm Jalwa" tvg-logo="https://i.postimg.cc/gj7ghJrx/20250630-053007.png" group-title="Music",9xm Jalwa
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
 #EXTINF:-1 tvg-name="Music India" tvg-logo="https://i.postimg.cc/HsJZgQPX/20250630-052826.png" group-title="Music",Music India
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Musicindia2/default/main.m3u8
