@@ -73,7 +73,7 @@ def parse(text):
         line = raw.strip()
         if line.startswith("#EXTINF"):
             name = line.rsplit(",", 1)[-1].strip() if "," in line else ""
-            attrs = dict(re.findall(r'([\\w-]+)="([^"]*)"', line))
+            attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', line))
             current = {"extinf": line, "name": name or attrs.get("tvg-name", "Unknown"), "sources": []}
             rows.append(current)
         elif current and line.startswith("#PLAYON-SOURCE:"):
@@ -109,7 +109,7 @@ def probe(url):
                 raise ValueError("invalid_media_segment")
         elif not child:
             raise ValueError("empty_media_payload")
-    elif not (ctype.startswith(("video/", "audio/", "application/octet-stream")) or data[:1] == b"\\x47" or data.startswith((b"ID3", b"ftyp", b"FLV", b"OggS"))):
+    elif not (ctype.startswith(("video/", "audio/", "application/octet-stream")) or data[:1] == b"\x47" or data.startswith((b"ID3", b"ftyp", b"FLV", b"OggS"))):
         raise ValueError("not_media_or_hls")
     return (time.perf_counter() - start) * 1000
 
