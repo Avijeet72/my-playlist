@@ -19,6 +19,8 @@ OUT = ROOT / "playlists" / "Intelligent-Engine-Approved.m3u"
 UNVERIFIED_OUT = ROOT / "playlists" / "Intelligent-Engine-Unverified.m3u"
 REPORT = ROOT / "reports" / "intelligent-engine-latest.json"
 DEAD_REPORT = ROOT / "reports" / "intelligent-engine-dead-sources.json"
+STATUS_OUT = ROOT / "playlists" / "Intelligent-Engine-Status.m3u"
+DEAD_OUT = ROOT / "playlists" / "Intelligent-Engine-Dead.m3u"
 TIMEOUT = 7
 REPEATS = 3
 WORKERS = 12
@@ -168,6 +170,8 @@ def main():
     approved_lines = ["#EXTM3U", "# Strong/Medium only; allowlisted hosts and two independent origins required."]
     unverified_lines = ["#EXTM3U", "# Weak/Uncertain or not yet eligible; excluded from approved output."]
     report_rows, dead_rows = [], []
+    status_lines = ["#EXTM3U", "# Latest scan of every candidate source. STATUS lines are informational."]
+    dead_lines = ["#EXTM3U", "# Sources classified DEAD by the latest GitHub runner scan."]
     eligible = 0
     tier_counts = {tier: 0 for tier in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")}
 
@@ -175,10 +179,16 @@ def main():
         tested = results.get(id(row), [])
         for item in tested:
             tier_counts[item["tier"]] += 1
+            median_label = str(item["median_ms"]) + "ms" if item["median_ms"] is not None else "NA"
+            status_lines.append("#PLAYON-STATUS:" + item["tier"] + "|" + str(item["passes"]) + "/" + str(REPEATS) + "|" + median_label)
+            status_lines.append("#PLAYON-SOURCE:" + item["server"] + "|" + item["url"])
             if item["tier"] == "DEAD":
                 dead_rows.append({"channel": row["name"], "server": item["server"],
                                   "url": redact(item["url"]), "passes": item["passes"],
                                   "errors": item["errors"]})
+                if len(dead_lines) == 2 or not dead_lines[-1].startswith("#PLAYON-SOURCE:"):
+                    dead_lines.append(row["extinf"])
+                dead_lines.append("#PLAYON-SOURCE:" + item["server"] + "|" + item["url"])
 
         publishable = []
         for item in tested:
@@ -215,9 +225,13 @@ def main():
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     UNVERIFIED_OUT.parent.mkdir(parents=True, exist_ok=True)
+    STATUS_OUT.parent.mkdir(parents=True, exist_ok=True)
+    DEAD_OUT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("\n".join(approved_lines) + "\n", encoding="utf-8")
     UNVERIFIED_OUT.write_text("\n".join(unverified_lines) + "\n", encoding="utf-8")
+    STATUS_OUT.write_text("\n".join(status_lines) + "\n", encoding="utf-8")
+    DEAD_OUT.write_text("\n".join(dead_lines) + "\n", encoding="utf-8")
     generated = datetime.now(timezone.utc).isoformat()
     report = {
         "generated_at": generated,
@@ -230,6 +244,8 @@ def main():
         "eligible_channels": eligible, "tier_counts": tier_counts,
         "approved_playlist": str(OUT.relative_to(ROOT)),
         "unverified_playlist": str(UNVERIFIED_OUT.relative_to(ROOT)),
+        "status_playlist": str(STATUS_OUT.relative_to(ROOT)),
+        "dead_playlist": str(DEAD_OUT.relative_to(ROOT)),
         "dead_report": str(DEAD_REPORT.relative_to(ROOT)), "channels": report_rows
     }
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -240,7 +256,7 @@ def main():
     else:
         print(f"Strict approval passed: {eligible}/{len(rows)} channels.")
     print(f"Tier counts: {tier_counts}")
-    print(f"Generated: {OUT.name}, {UNVERIFIED_OUT.name}, {REPORT.name}, {DEAD_REPORT.name}")
+    print(f"Generated: {OUT.name}, {UNVERIFIED_OUT.name}, {STATUS_OUT.name}, {DEAD_OUT.name}, {REPORT.name}, {DEAD_REPORT.name}")
 
 if __name__ == "__main__":
     main()
