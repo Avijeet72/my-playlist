@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-29T07:09:42.515588+00:00",
+  "checked_at_utc": "2026-12-29T13:10:13.961865+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1399,
-  "active": 1204,
-  "unavailable": 195,
+  "active": 1206,
+  "unavailable": 193,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -44,10 +44,6 @@
     {
       "channel": "BTV Chattogram",
       "reason": "http_403"
-    },
-    {
-      "channel": "BTV HD",
-      "reason": "http_404"
     },
     {
       "channel": "Channel i",
@@ -110,16 +106,16 @@
       "reason": "http_404"
     },
     {
-      "channel": "SNB Cinema",
-      "reason": "http_404"
-    },
-    {
       "channel": "Sun Bangla HD",
       "reason": "http_404"
     },
     {
       "channel": "Thikana Television",
       "reason": "http_403"
+    },
+    {
+      "channel": "Travel XP Bangla",
+      "reason": "empty_response"
     },
     {
       "channel": "DBC News HD",
@@ -166,6 +162,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "100% News",
+      "reason": "http_404"
+    },
+    {
       "channel": "OAN",
       "reason": "http_403"
     },
@@ -210,12 +210,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "DS9 Music",
+      "channel": "HNN 24x7",
       "reason": "http_404"
     },
     {
-      "channel": "Tunes 6",
-      "reason": "http_404"
+      "channel": "MKN News",
+      "reason": "http_403"
     },
     {
       "channel": "Discover Pakistan",
@@ -274,10 +274,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "NACTV",
-      "reason": "http_404"
-    },
-    {
       "channel": "TV Direct 13",
       "reason": "URLError"
     },
@@ -322,8 +318,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "Play TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "SCTV11",
       "reason": "IncompleteRead"
+    },
+    {
+      "channel": "Vantage Music",
+      "reason": "http_404"
     },
     {
       "channel": "XITE",
@@ -366,6 +370,10 @@
       "reason": "URLError"
     },
     {
+      "channel": "Pronems TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Teleritmo",
       "reason": "http_403"
     },
@@ -399,14 +407,6 @@
     },
     {
       "channel": "Trace Ivoire",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Kitoko",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Mboa",
       "reason": "http_403"
     }
   ]
