@@ -1,4 +1,7 @@
 #EXTM3U x-tvg-url="https://doubo.tv/epg/doubo.xml.gz"
+#EXTINF:-1 tvg-id="JTBSClassic.in@Main" tvg-logo="https://jtbsclassic.dpdns.org/logo.png" tvg-country="IN" tvg-language="ben;eng" group-title="Religious;Culture",JTBS Classic
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://jtbsclassic.dpdns.org/live.m3u8
 #EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-logo="https://i.imgur.com/HUWEnc5.png" tvg-country="IN" tvg-language="eng;hin;ben;tam" group-title="Travel",Travelxp 4K HDR (2160p) [Geo-blocked]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
