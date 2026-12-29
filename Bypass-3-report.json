@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-29T00:59:39.103824+00:00",
+  "checked_at_utc": "2026-12-29T06:58:01.706646+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 727,
-  "unavailable": 74,
+  "active": 733,
+  "unavailable": 68,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -23,7 +23,7 @@
     },
     {
       "channel": "BTV HD",
-      "reason": "URLError"
+      "reason": "http_404"
     },
     {
       "channel": "Channel S UK",
@@ -58,6 +58,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "SNB Cinema",
+      "reason": "http_404"
+    },
+    {
       "channel": "Sun Bangla HD",
       "reason": "http_404"
     },
@@ -74,12 +78,8 @@
       "reason": "http_404"
     },
     {
-      "channel": "BBC News",
-      "reason": "URLError"
-    },
-    {
-      "channel": "DD Bharati",
-      "reason": "URLError"
+      "channel": "EAC News TV",
+      "reason": "http_404"
     },
     {
       "channel": "Star Gold Select HD",
@@ -90,12 +90,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "The Movie Club",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Mastiii",
-      "reason": "URLError"
+      "channel": "SRK Live Movies",
+      "reason": "http_404"
     },
     {
       "channel": "9X Jhakaas",
@@ -103,19 +99,15 @@
     },
     {
       "channel": "DS9 Music",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Sana Plus",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Tunes 6",
       "reason": "http_404"
     },
     {
-      "channel": "Network10",
-      "reason": "URLError"
+      "channel": "Bharat AtoZ",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Paramount Network",
+      "reason": "http_404"
     },
     {
       "channel": "Star Movies Select",
@@ -124,10 +116,6 @@
     {
       "channel": "Movies Now",
       "reason": "http_404"
-    },
-    {
-      "channel": "American Horrors",
-      "reason": "URLError"
     },
     {
       "channel": "WTVJ NBC 6",
@@ -140,18 +128,6 @@
     {
       "channel": "Animal Planet",
       "reason": "http_404"
-    },
-    {
-      "channel": "BBC Earth",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Love Nature HD",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Wild Earth",
-      "reason": "URLError"
     },
     {
       "channel": "Trace Urban",
@@ -175,7 +151,11 @@
     },
     {
       "channel": "Mi Musica Popular",
-      "reason": "URLError"
+      "reason": "http_404"
+    },
+    {
+      "channel": "Beats Radio",
+      "reason": "http_404"
     },
     {
       "channel": "Cedros TV",
@@ -190,15 +170,15 @@
       "reason": "http_403"
     },
     {
+      "channel": "Union TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "BIZ Music",
       "reason": "http_404"
     },
     {
       "channel": "Muz TV Uzbekistan",
-      "reason": "http_404"
-    },
-    {
-      "channel": "VIVA Russia",
       "reason": "http_404"
     },
     {
@@ -295,10 +275,6 @@
     },
     {
       "channel": "iON TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Kawanua TV",
       "reason": "http_404"
     },
     {
