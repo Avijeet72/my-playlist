@@ -1,31 +1,25 @@
 #EXTM3U x-nexonic-playlist="India"
-#EXTINF:-1 tvg-id="10TV.in@SD" tvg-name="10 TV" tvg-country="IN" tvg-language="Telugu" tvg-logo="https://dtil.tmsimg.com/assets/s142495_ld_h15_aa.png?lock=720x540" group-title="News" x-tier="community" x-status="verified" x-quality="720p",10 TV
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
-#EXTINF:-1 tvg-id="AaryaaTV.in@SD" tvg-name="Aaryaa TV" tvg-country="IN" tvg-language="Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/aryatvtamil.png" group-title="Music" x-tier="community" x-status="verified" x-quality="1080p",Aaryaa TV
+#EXTINF:-1 tvg-id="WayanadVision.in@SD" tvg-name="Wayanad Vision" tvg-country="IN" tvg-language="Malayalam" group-title="General",Wayanad Vision
+#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
+https://online.wayanadvision.in/hls/wayanadvision.m3u8
+#EXTINF:-1 tvg-id="DNN.in@SD" tvg-name="DNN" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.imgur.com/H5Kd0k6.png" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",DNN
 #PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://stream.ottlive.co.in/aryatvtamil/index.m3u8
-#EXTINF:-1 tvg-id="ChannelWIN.in@SD" tvg-name="Channel WIN" tvg-country="IN" tvg-language="Urdu" tvg-logo="https://i.imgur.com/yrBBCO4.png" group-title="Culture" x-tier="community" x-status="verified" x-quality="720p",Channel WIN
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
-https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8
-#EXTINF:-1 tvg-id="DDNews.in@SD" tvg-name="DD News" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://dtil.tmsimg.com/assets/s158254_ld_h15_aa.png?lock=720x540" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",DD News
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
-#EXTINF:-1 tvg-id="EkamraBharatOdia.in@SD" tvg-name="Ekamra Bharat Odia" tvg-country="IN" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" group-title="News" x-tier="community" x-status="verified" x-quality="sd",Ekamra Bharat Odia
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://live.ekamraott.com/bharat/bharat/index.m3u8
+https://stream.ottlive.co.in/dnnnews/index.m3u8
 #EXTINF:-1 tvg-id="HSTV.in@SD" tvg-name="HSTV" tvg-country="IN" tvg-language="Hindi;English" tvg-logo="https://ibb.co/Ng5nkX6F" group-title="General" x-tier="community" x-status="verified" x-quality="720p",HSTV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_504;TimeoutError;http_504
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;http_504;TimeoutError
 https://live.castmaxcloud.com/live/hstv.m3u8
-#EXTINF:-1 tvg-id="IshwarBhaktiTV.in@SD" tvg-name="Ishwar Bhakti TV" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://dtil.tmsimg.com/assets/s143213_ld_h9_aa.png?lock=720x540" group-title="Culture" x-tier="community" x-status="verified" x-quality="720p",Ishwar Bhakti TV
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8
-#EXTINF:-1 tvg-id="KBPTimes.in@SD" tvg-name="KBP Times" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png" group-title="News" x-tier="community" x-status="verified" x-quality="720p",KBP Times
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
+#EXTINF:-1 tvg-id="LiveTimes.in@SD" tvg-name="Live Times" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://www.livetimes.news/wp-content/uploads/2021/11/LT-logoConverted-01.png" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",Live Times
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
+https://stream.ottlive.co.in/livetimetv/index.m3u8
 #EXTINF:-1 tvg-id="NamdhariTV.in@SD" tvg-name="Namdhari TV" tvg-country="IN" tvg-language="Punjabi" tvg-logo="https://i.imgur.com/NalsXTo.png" group-title="Culture" x-tier="community" x-status="verified" x-quality="sd",Namdhari TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="NKTVBangla.in@SD" tvg-name="NK TV Bangla" tvg-country="IN" tvg-language="Bengali" tvg-logo="https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg" group-title="News" x-tier="community" x-status="verified" x-quality="720p",NK TV Bangla
+#EXTINF:-1 tvg-id="NewsLeader.in@SD" tvg-name="News Leader" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://img-cdn.publive.online/fit-in/360x280/filters:format(webp)/newsleaderlive/media/agency_attachments/2026/04/15/2026-04-15t100517555z-news-leader-640-480-1-sarvajeet-singh-chauhan-2026-04-15-15-35-17.png" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",News Leader
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://stream.ottlive.co.in/newsleader/index.m3u8
+#EXTINF:-1 tvg-id="RepublicKannada.in@SD" tvg-name="Republic Kannada" tvg-country="IN" tvg-language="Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s142883_ld_h15_aa.png?lock=720x540" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",Republic Kannada
 #PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
+https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8
+#EXTINF:-1 tvg-id="ZBBhakti.in@HD" tvg-name="ZB Bhakti" tvg-country="IN" tvg-language="Bengali" tvg-logo="https://i.imgur.com/MBaKNPC.jpeg" group-title="Culture" x-tier="community" x-status="verified" x-quality="1080p",ZB Bhakti
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://server.zillarbarta.com/zbbhakti/index.m3u8
