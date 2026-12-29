@@ -179,6 +179,9 @@ https://live.zoomnews.info/live/Zoom_playlist.m3u8
 #EXTINF:-1 tvg-name="Afroturk TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_19592dbb4ffcc259b63e2508c91dc065_playmist_afroturk_tv_400x400.jpg" group-title="English",Afroturk TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-name="Animal Planet HD" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a49ebd8c1eabd8e7cc20297a0fda92f5_playmist_animal_planet_hd_400x400.jpg" group-title="English",Animal Planet HD
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8
 #EXTINF:-1 tvg-name="ASPARK TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5b56c4f47c9ac4ea4291c193fd607cfa_playmist_aspark_tv_400x400.jpg" group-title="English",ASPARK TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://tvsen3.aynaott.com/zZ6EndAn/index.m3u8
@@ -197,9 +200,6 @@ https://tvsen6.aynaott.com/DreamTurk/index.m3u8
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_c5adf129be936d1f292d53f697e9e4ef_playmist_hbo400x400.jpg" group-title="English",HBO
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://tvsen7.aynaott.com/hbo/index.m3u8
-#EXTINF:-1 tvg-name="HGTV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e727287c291ebe1268550825f531f57c_playmist_hgtv_400x400.jpg" group-title="English",HGTV
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8
 #EXTINF:-1 tvg-name="Revolt" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_9979536baae6e22d6ab814dcbea12453_playmist_revolt_400x400.jpg" group-title="English",Revolt
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://tvsen6.aynaott.com/revolt/index.m3u8
@@ -218,9 +218,6 @@ https://tvsen3.aynaott.com/25FZdZrX/index.m3u8
 #EXTINF:-1 tvg-name="Kids Pang TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/17ba4c8d03335c590b01e900ba1d3a9a.jpg" group-title="Kids",Kids Pang TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://tvsen6.aynaott.com/KidsPrangTV/index.m3u8
-#EXTINF:-1 tvg-name="Kids TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_a183518a2fa3c3364313a8d04ff2feb4_playmist_pbs_kids_400x400.jpg" group-title="Kids",Kids TV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
-http://origin5.mediacdn.ru/live/kidstv/index.m3u8
 #EXTINF:-1 tvg-name="SKY CINEMA ANIMATION" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_57e943dc61890a17ae5c26ac1d8a5f26_playmist_sky_cinema_animation_400x400.jpg" group-title="Kids",SKY CINEMA ANIMATION
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://tvsen7.aynaott.com/skycinemanimation/index.m3u8
