@@ -8,6 +8,9 @@ http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8
 #EXTINF:-1 ,Rouge TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_302;http_302;http_302
 http://event.vedge.infomaniak.com/livecast/event.stream/playlist.m3u8
+#EXTINF:-1 ,Кино 18+ International
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
+https://v2.catcast.tv/content/40381/index.m3u8
 #EXTINF:-1 group-title="18+",Playboy
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8
@@ -165,7 +168,7 @@ https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/ts-eu-w1-n2/pla
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://livetv.shamon-cable.net:8443/T-Sports-FHD/index.m3u8
 #EXTINF:-1 group-title="ETV🍁" tvg-logo="https://mms.businesswire.com/media/20250109393255/en/2348228/4/WILLOW_2023_Primary-Stacked.jpg?utm_source=chatgpt.com",Willow
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://bosstv.click:8080/live/18012689/77561563/92702.m3u8
 #https://playztv-apps.pages.dev/willow-tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/yNfp63nv/Bangla-Vision.jpg" group-title="ETV🍁",BANGLA VISION
@@ -319,7 +322,7 @@ http://103.151.60.162:2122/play/a02m/index.m3u8?hls=
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://fs.uplink.kz/eurokino/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Pluto TV Action (Sweden) NO" tvg-logo="https://images.pluto.tv/channels/61c095861782bd000780e0ba/colorLogoPNG.png" group-title="Movies;Series",Pluto TV Action (Sweden) NO
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;http_414;http_414
 https://jmp2.uk/plu-61c1e270489a9c000874d209.m3u8
 #EXTINF:-1 tvg-name="AXN Asia Taiwan (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Movies;Series",AXN Asia Taiwan (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
@@ -358,7 +361,7 @@ http://88.212.15.19/live/film4_hun/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://stream.mcquack.net/108/index.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Action (Sweden) DK" tvg-logo="https://images.pluto.tv/channels/61c095861782bd000780e0ba/colorLogoPNG.png" group-title="Movies;Series",Pluto TV Action (Sweden) DK
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
 https://jmp2.uk/plu-61c095861782bd000780e0ba.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Movies" tvg-logo="https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoPNG.png" group-title="Movies",Pluto TV Movies
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
@@ -373,7 +376,7 @@ http://stream.mcquack.net/73/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://stream.mcquack.net/412/index.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Movies GB" tvg-logo="https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoPNG.png" group-title="Movies",Pluto TV Movies GB
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8
 #EXTINF:-1 tvg-name="Nashe muzhskoe HD (1080p)" tvg-logo="https://i.imgur.com/QRWKpmb.png" group-title="Movies",Nashe muzhskoe HD (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -403,10 +406,10 @@ https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
 https://jmp2.uk/plu-61c1e3a679a4390007c78136.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Komedi" tvg-logo="https://images.pluto.tv/channels/61c0b36d18447e000717d686/colorLogoPNG.png" group-title="Comedy;Movies",Pluto TV Komedi
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://jmp2.uk/plu-61c0b36d18447e000717d686.m3u8
 #EXTINF:-1 tvg-name="Medium (Germany)" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" group-title="Movies;Series",Medium (Germany)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.36' ,Kinoliving (1080p)" tvg-logo="https://i.imgur.com/9XJcmBY.png" ,like Gecko) Chrome/149.0.0.0 Safari/537.36" ,Kinoliving (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -424,10 +427,10 @@ https://freem3u.xyz/api/live/play.m3u8?vid=181
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
 http://88.212.15.19/live/axn_hun/index.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Film (Sweden)" tvg-logo="https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png" group-title="Movies",Pluto TV Film (Sweden)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://jmp2.uk/plu-61c0afa0a09bbe00078f8378.m3u8
 #EXTINF:-1 tvg-name="Paramount Movie Channel" tvg-logo="https://i.imgur.com/sj5h9bl.png" group-title="Movies",Paramount Movie Channel
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
 #EXTINF:-1 tvg-name="MAX4 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Max4_logo.png/960px-Max4_logo.png" group-title="Movies",MAX4 (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
@@ -481,7 +484,7 @@ http://stream.mcquack.net/107/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://190.61.47.54:8000/play/a035/index.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Star Trek (Germany)" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png" group-title="Movies;Series",Pluto TV Star Trek (Germany)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36' ,Enter-Film (1080p)" tvg-logo="https://i.imgur.com/wQbiGs6.png" ,like Gecko) Chrome/130.0.0.0 Safari/537.36" ,Enter-Film (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -490,13 +493,13 @@ http://stream.mcquack.net/322/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Action (Sweden)" tvg-logo="https://images.pluto.tv/channels/61c095861782bd000780e0ba/colorLogoPNG.png" group-title="Movies;Series",Pluto TV Action (Sweden)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://jmp2.uk/plu-61c0b0688a80a4000703fbcb.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3' ,FilmUADrama (1080p)" tvg-logo="https://i.imgur.com/Hnwsh5d.png" ,like Gecko) Chrome/149.0.0.0 Safari/537.3" ,FilmUADrama (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://88.99.215.227/FilmUADrama/index.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Film (Sweden) DK" tvg-logo="https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png" group-title="Movies",Pluto TV Film (Sweden) DK
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://jmp2.uk/plu-61c09515fbb4b50007d221f5.m3u8
 #EXTINF:-1 tvg-name="START World (576p)" tvg-logo="https://images.iptv.rt.ru/images/d6iist8mifeailfopupg.png" group-title="Movies",START World (576p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -517,13 +520,13 @@ http://88.212.15.19/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://stream.mcquack.net/421/index.m3u8
 #EXTINF:-1 tvg-name="Classic Movie Westerns" tvg-logo="https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png" group-title="Movies;Series",Classic Movie Westerns
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://jmp2.uk/plu-61f33318210549000806a530.m3u8
 #EXTINF:-1 tvg-name="4ever Cinema (1080p)" tvg-logo="https://i.imgur.com/vFOgVbG.png" group-title="Movies",4ever Cinema (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://stream.mcquack.net/258/index.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Humor (Sweden)" tvg-logo="https://images.pluto.tv/channels/61c0974945b45d0007aaa5ac/colorLogoPNG.png" group-title="Comedy;Movies",Pluto TV Humor (Sweden)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://jmp2.uk/plu-61c0974945b45d0007aaa5ac.m3u8
 #EXTINF:-1 tvg-name="Zee Cinema HD (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png" group-title="Movies",Zee Cinema HD (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -586,7 +589,7 @@ http://stream.mcquack.net/278/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
 http://88.212.15.19/live/fb_premium_hungary/index.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Paranormal (Germany)" tvg-logo="https://images.pluto.tv/channels/5f98487036af340008da1e37/colorLogoPNG.png" group-title="Movies",Pluto TV Paranormal (Germany)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_414
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://jmp2.uk/plu-5f98487036af340008da1e37.m3u8
 #EXTINF:-1 tvg-name="Star Movies HD (1080p)" group-title="",Star Movies HD (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
