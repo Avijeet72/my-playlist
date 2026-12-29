@@ -17,9 +17,6 @@ https://server1.jadubd.com/ktvbangla/ktvbangla/playlist.m3u8?Live-TV™
 #EXTINF:-1 tvg-name="JALSHA Bangla" tvg-logo="https://i.postimg.cc/jdwNgp3Q/20260928-172610.png" group-title="Entertainment",JALSHA Bangla
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://noisy-frost-934b.hksarverhksarver.workers.dev/stream?url=https%3A%2F%2Fdish.porosh.com.bd%2Fhls%2Fjalshabangla.m3u8&exp=1793687332&sig=d214afcafd43b119
-#EXTINF:-1 tvg-name="TBN 24" tvg-logo="https://i.postimg.cc/cJpsH7KJ/images-(23).jpg" group-title="News",TBN 24
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-http://cdn01.palki.tv/live/TBN24-M/index.m3u8
 #EXTINF:-1 tvg-name="ENTER TV" tvg-logo="https://i.postimg.cc/QdmqDzwW/20260921-210313.jpg" group-title="Entertainment",ENTER TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_530;http_530;http_530
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
@@ -53,9 +50,6 @@ https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
 #EXTINF:-1 tvg-name="Sonic BD" tvg-logo="https://i.postimg.cc/7PpyZHhh/20261003-043348.png" group-title="Entertainment",Sonic BD
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://stream.dplive.workers.dev/hls/GHJHhM4-jwDD01Ep2x4Syj0Xb8w8UDPfUcSCn3pew-gmS1UusNB8Oxy4l7_cI2zSHCL7T37EMTg9p_mj7qs6FZFpp-G7YVJR5_DYoaEs5cxX6dfhCJo/playlist.m3u8
-#EXTINF:-1 tvg-name="MADANI BANGLA" tvg-logo="https://i.ibb.co/Cpm5GKJZ/madanichannelbangla-1466448289-05.jpg" group-title="Islamic",MADANI BANGLA
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 #EXTINF:-1 tvg-name="National Geographic" tvg-logo="https://i.postimg.cc/7hbL9RYs/national-geographic-hero.jpg" group-title="Documentary",National Geographic
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://robitv.com/rn/http%3A%2F%2F103.185.24.134%3A3001%2FNATGEO-HD%2Ftracks-v1a1%2Fmono.m3u8
@@ -137,6 +131,9 @@ http://103.185.24.134:3001/Star-Movies/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="STAR MOVIES HD" tvg-logo="https://i.postimg.cc/8C1KwZC9/star-movies-logo-3-png.jpg" group-title="Movies",STAR MOVIES HD
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_521;http_521;http_521
 https://stream.dplive.workers.dev/hls/O4TPTiog4jZLTp_Xom48tT26lnWUAFcpVucGEKC6YUbAEEBKddNKzLOOJEkaEtOa4k4Pg_Kb8sXIg0J_XBEIK2JEGemfcjalc4knPizkkYxwI1Sw7z3YXjjrMETDKRbYpBE/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony Kal" tvg-logo="https://i.postimg.cc/bw8F9QyR/20260914-083650.jpg" group-title="Entertainment",Sony Kal
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_416;http_416;http_416
+https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-name="Nick Hindi" tvg-logo="https://i.postimg.cc/xTM7gxTt/20260924-005431.jpg" group-title="Kids",Nick Hindi
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://103.185.24.134:3001/NICK-JR/index.m3u8
