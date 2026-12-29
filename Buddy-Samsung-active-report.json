@@ -1,6 +1,6 @@
 {
   "name": "Buddy Samsung All",
-  "checked_at_utc": "2026-12-29T02:40:37.471090+00:00",
+  "checked_at_utc": "2026-12-29T09:06:50.288788+00:00",
   "source": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u"
@@ -8,24 +8,24 @@
   "upstream_paths": [],
   "source_playlist_count": 1,
   "source_file_entry_counts": {
-    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u": 2708
+    "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u": 5158
   },
   "source_file_errors": {},
   "source_files_loaded": 1,
   "source_files_failed_or_empty": 0,
   "output": "Buddy-Samsung-active.m3u",
   "unverified_output": "Buddy-Samsung-active-Unverified.m3u",
-  "total_checked": 2708,
+  "total_checked": 5158,
   "duplicate_channel_url_entries_removed": 0,
-  "active": 676,
-  "unverified": 234,
-  "dead_removed": 1798,
+  "active": 1135,
+  "unverified": 1043,
+  "dead_removed": 2980,
   "tier_counts": {
-    "STRONG": 676,
-    "MEDIUM": 0,
-    "WEAK": 0,
-    "UNCERTAIN": 234,
-    "DEAD": 1798
+    "STRONG": 1125,
+    "MEDIUM": 10,
+    "WEAK": 35,
+    "UNCERTAIN": 1008,
+    "DEAD": 2980
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
