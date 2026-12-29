@@ -97,6 +97,8 @@ https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
 https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
 #EXTINF:-1 tvg-id="bangla.jago.(720p)" tvg-name="Bangla Jago (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png" group-title="FAST News",Bangla Jago (720p)
 https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
+#EXTINF:-1 tvg-id="bhi.channel.(720p)" tvg-name="BHI Channel (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BHI.png" group-title="FAST News",BHI Channel (720p)
+https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
 #EXTINF:-1 tvg-id="ctvn.akd.plus.(1080p)" tvg-name="CTVN AKD Plus (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540" group-title="FAST News",CTVN AKD Plus (1080p)
 https://live.legitpro.co.in/ctvnakdplus/index.m3u8
 #EXTINF:-1 tvg-id="globe.tv.(720p)" tvg-name="Globe TV (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Globe_TV.png" group-title="FAST News",Globe TV (720p)
@@ -121,6 +123,8 @@ http://158.69.24.53:8080/probashi_tv/index.m3u8
 https://server.playontv.in/raatdinbangla/index.m3u8
 #EXTINF:-1 tvg-id="republic.bangla.(576p)" tvg-name="Republic Bangla (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RSYMDOT_BANGLA/images/LOGO_HD/image.png" group-title="FAST News",Republic Bangla (576p)
 https://cdn.pishow.tv/ott/live/270/master.m3u8
+#EXTINF:-1 tvg-id="tara.tv.(720p)" tvg-name="Tara TV (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tara_TV.png" group-title="FAST News",Tara TV (720p)
+https://stream.ottlive.co.in/taratv/index.m3u8
 #EXTINF:-1 tvg-id="tv9.bangla.(1080p)" tvg-name="TV9 Bangla (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BANGLA/images/LOGO_HD/image.png" group-title="FAST News",TV9 Bangla (1080p)
 https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8
 #EXTINF:-1 tvg-id="zillarbarta.news.(720p)" tvg-name="ZillarBarta News (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png" group-title="FAST News",ZillarBarta News (720p)
@@ -217,8 +221,6 @@ https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 #EXTINF:-1 tvg-id="tv9.bangla" tvg-name="TV9 Bangla" tvg-logo="https://s3.aynaott.com/storage/7b93f6be496c9fd25769b09970180c4c" group-title="FAST Entertainment",TV9 Bangla
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-id="r.plus" tvg-name="R Plus" tvg-logo="https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1" group-title="FAST Entertainment",R Plus
-https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 #EXTINF:-1 tvg-id="rongeen.tv" tvg-name="Rongeen TV" tvg-logo="https://s3.aynaott.com/storage/296b530024a470f52313692636810e04" group-title="FAST Entertainment",Rongeen TV
 https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 #EXTINF:-1 tvg-id="dd.bangla" tvg-name="DD Bangla" tvg-logo="https://s3.aynaott.com/storage/e5117c508d18adf0a3f2475eb1fd5a9d" group-title="FAST Entertainment",DD Bangla
@@ -233,8 +235,6 @@ http://stream.spicefmbd.com/stream.m3u8
 https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
 #EXTINF:-1 tvg-id="deshi.tv.(720p)" tvg-name="Deshi TV (720p)" tvg-logo="" group-title="FAST Entertainment",Deshi TV (720p)
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="m3u.world.4k.(1080p)" tvg-name="M3U World 4K (1080p)" tvg-logo="" group-title="FAST Entertainment",M3U World 4K (1080p)
-https://m3uworld4k.paid4k.workers.dev/index.m3u8
 #EXTINF:-1 tvg-id="rajdhani.tv.(1080p)" tvg-name="Rajdhani TV (1080p)" tvg-logo="" group-title="FAST Entertainment",Rajdhani TV (1080p)
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 #EXTINF:-1 tvg-id="rtv.(720p)" tvg-name="RTV (720p)" tvg-logo="" group-title="FAST Entertainment",RTV (720p)
@@ -267,20 +267,14 @@ https://cdn.pishow.tv/ott/live/425/master.m3u8
 https://cdn.pishow.tv/ott/live/395/master.m3u8
 #EXTINF:-1 tvg-id="cvr.om.spiritual.(576p)" tvg-name="CVR OM Spiritual (576p)" tvg-logo="" group-title="FAST Entertainment",CVR OM Spiritual (576p)
 https://cdn.pishow.tv/ott/live/957/master.m3u8
-#EXTINF:-1 tvg-id="dd.bharati.(720p)" tvg-name="DD Bharati (720p)" tvg-logo="" group-title="FAST Entertainment",DD Bharati (720p)
-https://cdn.pishow.tv/ott/live/10/master.m3u8
 #EXTINF:-1 tvg-id="dd.bihar.(720p)" tvg-name="DD Bihar (720p)" tvg-logo="" group-title="FAST Entertainment",DD Bihar (720p)
 https://cdn.pishow.tv/ott/live/35/master.m3u8
 #EXTINF:-1 tvg-id="dd.chhattisgarh.(720p)" tvg-name="DD Chhattisgarh (720p)" tvg-logo="" group-title="FAST Entertainment",DD Chhattisgarh (720p)
 https://cdn.pishow.tv/ott/live/15/master.m3u8
 #EXTINF:-1 tvg-id="dd.india.(no.logo).(576p)" tvg-name="DD India (no logo) (576p)" tvg-logo="" group-title="FAST Entertainment",DD India (no logo) (576p)
 https://cdn.pishow.tv/ott/live/23/master.m3u8
-#EXTINF:-1 tvg-id="dd.kisan.(720p)" tvg-name="DD Kisan (720p)" tvg-logo="" group-title="FAST Entertainment",DD Kisan (720p)
-https://cdn.pishow.tv/ott/live/9/master.m3u8
 #EXTINF:-1 tvg-id="dd.madhya.pradesh.(720p)" tvg-name="DD Madhya Pradesh (720p)" tvg-logo="" group-title="FAST Entertainment",DD Madhya Pradesh (720p)
 https://cdn.pishow.tv/ott/live/31/master.m3u8
-#EXTINF:-1 tvg-id="dd.national.sd.(576p)" tvg-name="DD National SD (576p)" tvg-logo="" group-title="FAST Entertainment",DD National SD (576p)
-https://cdn.pishow.tv/ott/live/11/master.m3u8
 #EXTINF:-1 tvg-id="dd.rajasthan.(720p)" tvg-name="DD Rajasthan (720p)" tvg-logo="" group-title="FAST Entertainment",DD Rajasthan (720p)
 https://cdn.pishow.tv/ott/live/34/master.m3u8
 #EXTINF:-1 tvg-id="dd.saptagiri.(576p)" tvg-name="DD Saptagiri (576p)" tvg-logo="" group-title="FAST Entertainment",DD Saptagiri (576p)
