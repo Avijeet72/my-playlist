@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-29T06:58:01.706646+00:00",
+  "checked_at_utc": "2026-12-29T12:58:31.220553+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 733,
-  "unavailable": 68,
+  "active": 734,
+  "unavailable": 67,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -19,10 +19,6 @@
     },
     {
       "channel": "Balurghat TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "BTV HD",
       "reason": "http_404"
     },
     {
@@ -70,6 +66,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Travel XP Bangla",
+      "reason": "empty_response"
+    },
+    {
       "channel": "Jago News 24",
       "reason": "http_404"
     },
@@ -98,15 +98,11 @@
       "reason": "http_400"
     },
     {
-      "channel": "DS9 Music",
-      "reason": "http_404"
+      "channel": "MKN News",
+      "reason": "http_403"
     },
     {
-      "channel": "Bharat AtoZ",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Paramount Network",
+      "channel": "Tabbar Hits",
       "reason": "http_404"
     },
     {
@@ -136,6 +132,14 @@
     {
       "channel": "Trace UK",
       "reason": "http_403"
+    },
+    {
+      "channel": "Play TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "SCTV11",
+      "reason": "IncompleteRead"
     },
     {
       "channel": "XITE Hits",
@@ -168,10 +172,6 @@
     {
       "channel": "Trace Ayiti",
       "reason": "http_403"
-    },
-    {
-      "channel": "Union TV",
-      "reason": "http_404"
     },
     {
       "channel": "BIZ Music",
@@ -240,10 +240,6 @@
     {
       "channel": "Trace Vanilla Islands",
       "reason": "http_403"
-    },
-    {
-      "channel": "Arabica TV",
-      "reason": "http_500"
     },
     {
       "channel": "Finest TV",
