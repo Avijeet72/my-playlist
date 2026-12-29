@@ -112,6 +112,15 @@ def rank_and_select_sources(results):
         0 if r.get("pinned_primary") else 1,
         r["median_ms"] if r["median_ms"] is not None else 10**12
     ))
+    # A pinned AynaOTT URL must pass at least 2 of 3 probes to enter
+    # the production playlist. A single success is not enough to keep a
+    # potentially stale primary ahead of working backup providers.
+    for result in results:
+        if result.get("pinned_primary") and result["tier"] == "WEAK":
+            result["probe_tier"] = "WEAK"
+            result["tier"] = "UNCERTAIN"
+            result["details"].append("pinned_primary_requires_at_least_2_of_3")
+
     active = [r for r in results if r["tier"] in ("STRONG", "MEDIUM", "WEAK")]
     uncertain = [r for r in results if r["tier"] == "UNCERTAIN"]
     return results, active, uncertain
@@ -453,7 +462,7 @@ def main():
         "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
         "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
         "temporary_playlist_sources_included": True,
-        "primary_override_policy": "Tier order is strict: STRONG, then MEDIUM, then WEAK. Akash Go is the sole provider exception and is placed after non-Akash sources within its tier. Among non-Akash sources in each tier, AynaOTT leads. Uncertain sources are written only to Unverified-PlayON.m3u; Dead sources are excluded.",
+        "primary_override_policy": "Tier order is strict: STRONG, then MEDIUM, then WEAK. A pinned AynaOTT primary must pass at least 2 of 3 probes; a 1-of-3 result is downgraded to UNCERTAIN and excluded from Active-PlayON.m3u. Akash Go is the sole provider exception and is placed after non-Akash sources within its tier. Among non-Akash sources in each tier, AynaOTT leads. Uncertain sources are written only to Unverified-PlayON.m3u; Dead sources are excluded.",
         "fixed_channel_order": MASTER_CHANNEL_ORDER,
         "backup_policy": "The previous PlayON.m3u is copied to backups/production before each replacement.",
         "pinned_primary_status": pinned_primary_status
