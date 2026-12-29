@@ -1,6 +1,9 @@
 name: PlayON Updater Syntax Checks
 
 on:
+  push:
+    branches:
+      - "fix/playlist-updater-batched-resume"
   pull_request:
     paths:
       - ".github/scripts/update_playlist.py"
