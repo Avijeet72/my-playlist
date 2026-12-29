@@ -77,9 +77,9 @@ jobs:
               if status is None:
                   raise SystemExit(f"Missing pin diagnostic for {item['name']}")
               primary_url = item["primary_url"]
-              if status["tier"] == "DEAD":
+              if status["tier"] in ("DEAD", "UNCERTAIN"):
                   if any(url == primary_url for _, _, url in actual):
-                      raise SystemExit(f"Confirmed-dead AynaOTT URL incorrectly selected for {item['name']}")
+                      raise SystemExit(f"Dead/unverified AynaOTT URL incorrectly selected for {item['name']}")
                   continue
 
               pin_index = next((i for i, (_, _, url) in enumerate(actual) if url == primary_url), None)
@@ -105,5 +105,5 @@ jobs:
                       for other_tier, other_server, _ in sources[i + 1:]
                   ):
                       raise SystemExit(f"Akash Go is not last within {tier} tier for {channel_name}")
-          print("Verified: STRONG > MEDIUM > WEAK order; Akash Go is last within its tier; AynaOTT leads non-Akash sources; dead-source exclusion.")
+          print("Verified: STRONG > MEDIUM > WEAK order; AynaOTT needs >=2/3 probes; dead/unverified AynaOTT excluded; Akash Go last within tier.")
           PY
