@@ -1,11 +1,11 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-29T12:58:31.220553+00:00",
+  "checked_at_utc": "2026-12-29T18:59:45.498324+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
   "output": "Bypass-3-active.m3u",
   "total": 801,
-  "active": 734,
-  "unavailable": 67,
+  "active": 730,
+  "unavailable": 71,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -19,6 +19,10 @@
     },
     {
       "channel": "Balurghat TV",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Bangla+ HD",
       "reason": "http_404"
     },
     {
@@ -28,6 +32,10 @@
     {
       "channel": "Colors Bangla Cinema",
       "reason": "http_403"
+    },
+    {
+      "channel": "Deepto TV HD",
+      "reason": "http_404"
     },
     {
       "channel": "GTV HD",
@@ -54,10 +62,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "SNB Cinema",
-      "reason": "http_404"
-    },
-    {
       "channel": "Sun Bangla HD",
       "reason": "http_404"
     },
@@ -66,15 +70,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Travel XP Bangla",
-      "reason": "empty_response"
-    },
-    {
       "channel": "Jago News 24",
       "reason": "http_404"
     },
     {
       "channel": "RCTV Sangbad",
+      "reason": "URLError"
+    },
+    {
+      "channel": "ticker News",
       "reason": "http_404"
     },
     {
@@ -98,12 +102,24 @@
       "reason": "http_400"
     },
     {
+      "channel": "Gangaur",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Tunes 6",
+      "reason": "http_404"
+    },
+    {
       "channel": "MKN News",
       "reason": "http_403"
     },
     {
-      "channel": "Tabbar Hits",
-      "reason": "http_404"
+      "channel": "HBO Hits",
+      "reason": "http_403"
+    },
+    {
+      "channel": "HBO Signature",
+      "reason": "http_403"
     },
     {
       "channel": "Star Movies Select",
@@ -134,14 +150,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Play TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "SCTV11",
-      "reason": "IncompleteRead"
-    },
-    {
       "channel": "XITE Hits",
       "reason": "http_403"
     },
@@ -155,10 +163,10 @@
     },
     {
       "channel": "Mi Musica Popular",
-      "reason": "http_404"
+      "reason": "URLError"
     },
     {
-      "channel": "Beats Radio",
+      "channel": "Audiokiss",
       "reason": "http_404"
     },
     {
@@ -182,16 +190,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "VIVA Russia",
+      "reason": "http_404"
+    },
+    {
       "channel": "Radio Norba TV",
       "reason": "http_404"
     },
     {
       "channel": "Generations TV",
       "reason": "http_302"
-    },
-    {
-      "channel": "Globo Tv",
-      "reason": "http_404"
     },
     {
       "channel": "Rouge TV",
@@ -242,6 +250,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "AFN TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Finest TV",
       "reason": "URLError"
     },
@@ -272,6 +284,10 @@
     {
       "channel": "iON TV",
       "reason": "http_404"
+    },
+    {
+      "channel": "Fortis TV",
+      "reason": "http_502"
     },
     {
       "channel": "Discover Pakistan TV",
