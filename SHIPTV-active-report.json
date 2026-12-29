@@ -1,6 +1,6 @@
 {
   "name": "SHIPTV",
-  "checked_at_utc": "2026-12-28T19:28:21.760597+00:00",
+  "checked_at_utc": "2026-12-29T01:26:02.608381+00:00",
   "source": "https://raw.githubusercontent.com/shiptv75/SHIPTV/main/playlist.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/shiptv75/SHIPTV/main/playlist.m3u"
@@ -17,15 +17,15 @@
   "unverified_output": "SHIPTV-active-Unverified.m3u",
   "total_checked": 463,
   "duplicate_channel_url_entries_removed": 191,
-  "active": 167,
-  "unverified": 127,
-  "dead_removed": 169,
+  "active": 196,
+  "unverified": 100,
+  "dead_removed": 167,
   "tier_counts": {
-    "STRONG": 150,
-    "MEDIUM": 17,
-    "WEAK": 0,
-    "UNCERTAIN": 127,
-    "DEAD": 169
+    "STRONG": 185,
+    "MEDIUM": 11,
+    "WEAK": 2,
+    "UNCERTAIN": 98,
+    "DEAD": 167
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
