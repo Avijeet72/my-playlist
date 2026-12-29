@@ -1,18 +1,14 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-28T18:55:23.449893+00:00",
+  "checked_at_utc": "2026-12-29T00:55:40.262776+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 139,
-  "unavailable": 52,
+  "active": 140,
+  "unavailable": 51,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "123TV (480p)",
-      "reason": "http_404"
-    },
     {
       "channel": "Afarin Baxcha (1080p)",
       "reason": "URLError"
@@ -63,7 +59,7 @@
     },
     {
       "channel": "Duronto TV (1080p)",
-      "reason": "URLError"
+      "reason": "http_403"
     },
     {
       "channel": "FMH Kids (720p)",
@@ -198,12 +194,12 @@
       "reason": "URLError"
     },
     {
-      "channel": "TRT Cocuk (1440p)",
-      "reason": "http_403"
-    },
-    {
       "channel": "V gostyakh u skazki (1080p)",
       "reason": "http_404"
+    },
+    {
+      "channel": "Watch it KID! (720p)",
+      "reason": "URLError"
     },
     {
       "channel": "WOW Kidz (720p)",
