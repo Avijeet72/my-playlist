@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add playlists/Intelligent-Engine-Approved.m3u playlists/Intelligent-Engine-Unverified.m3u reports/intelligent-engine-latest.json reports/intelligent-engine-dead-sources.json
+          git add playlists/Intelligent-Engine-Approved.m3u playlists/Intelligent-Engine-Unverified.m3u playlists/Intelligent-Engine-Status.m3u playlists/Intelligent-Engine-Dead.m3u reports/intelligent-engine-latest.json reports/intelligent-engine-dead-sources.json
           if git diff --cached --quiet; then
             echo "No generated artifact changes."
             exit 0
