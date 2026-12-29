@@ -1,6 +1,6 @@
 {
   "name": "World IPTV Bangladesh",
-  "checked_at_utc": "2026-12-29T13:13:56.513218+00:00",
+  "checked_at_utc": "2026-12-29T19:19:59.181296+00:00",
   "source": "https://raw.githubusercontent.com/Romaxa55/world_ip_tv/master/output/bd.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/Romaxa55/world_ip_tv/master/output/bd.m3u"
@@ -17,15 +17,15 @@
   "unverified_output": "World-IPTV-BD-active-Unverified.m3u",
   "total_checked": 18,
   "duplicate_channel_url_entries_removed": -1,
-  "active": 16,
+  "active": 15,
   "unverified": 2,
-  "dead_removed": 0,
+  "dead_removed": 1,
   "tier_counts": {
-    "STRONG": 16,
-    "MEDIUM": 0,
+    "STRONG": 14,
+    "MEDIUM": 1,
     "WEAK": 0,
     "UNCERTAIN": 2,
-    "DEAD": 0
+    "DEAD": 1
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
