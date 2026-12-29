@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-28T19:09:44.151583+00:00",
+  "checked_at_utc": "2026-12-29T01:11:17.642742+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1399,
-  "active": 1201,
-  "unavailable": 198,
+  "active": 1184,
+  "unavailable": 215,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -59,11 +59,7 @@
     },
     {
       "channel": "Colors Bangla Cinema",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Deepto TV HD",
-      "reason": "http_404"
+      "reason": "http_403"
     },
     {
       "channel": "Desh TV",
@@ -114,6 +110,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "SNB Cinema",
+      "reason": "http_404"
+    },
+    {
       "channel": "Sun Bangla HD",
       "reason": "http_404"
     },
@@ -142,6 +142,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "BBC News",
+      "reason": "URLError"
+    },
+    {
       "channel": "Sky News",
       "reason": "http_403"
     },
@@ -156,6 +160,10 @@
     {
       "channel": "CNN",
       "reason": "http_403"
+    },
+    {
+      "channel": "Bloomberg TV",
+      "reason": "URLError"
     },
     {
       "channel": "CGTN",
@@ -174,8 +182,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "The Q TV",
-      "reason": "http_404"
+      "channel": "DD Bharati",
+      "reason": "URLError"
     },
     {
       "channel": "Zee TV",
@@ -183,7 +191,7 @@
     },
     {
       "channel": "Star Gold Select HD",
-      "reason": "URLError"
+      "reason": "http_403"
     },
     {
       "channel": "& Pictures",
@@ -198,8 +206,16 @@
       "reason": "http_403"
     },
     {
+      "channel": "The Movie Club",
+      "reason": "URLError"
+    },
+    {
       "channel": "Zing",
       "reason": "http_403"
+    },
+    {
+      "channel": "Mastiii",
+      "reason": "URLError"
     },
     {
       "channel": "9X Jhakaas",
@@ -210,7 +226,23 @@
       "reason": "http_403"
     },
     {
-      "channel": "Tunes 6",
+      "channel": "DS9 Music",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Sana Plus",
+      "reason": "URLError"
+    },
+    {
+      "channel": "Network10",
+      "reason": "URLError"
+    },
+    {
+      "channel": "News 21",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Tabbar Hits",
       "reason": "http_404"
     },
     {
@@ -243,7 +275,7 @@
     },
     {
       "channel": "Star Movies Select",
-      "reason": "URLError"
+      "reason": "http_403"
     },
     {
       "channel": "FX TV",
@@ -286,6 +318,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "BBC Earth",
+      "reason": "URLError"
+    },
+    {
       "channel": "Nat Geo TV",
       "reason": "http_403"
     },
@@ -298,6 +334,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Love Nature HD",
+      "reason": "URLError"
+    },
+    {
       "channel": "Discovery Turbo",
       "reason": "http_403"
     },
@@ -306,12 +346,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Investigation Discovery HD",
-      "reason": "http_403"
+      "channel": "Wild Earth",
+      "reason": "URLError"
     },
     {
-      "channel": "Amazing Discoveries TV",
-      "reason": "http_404"
+      "channel": "Investigation Discovery HD",
+      "reason": "http_403"
     },
     {
       "channel": "Trace Urban",
@@ -322,15 +362,15 @@
       "reason": "http_403"
     },
     {
+      "channel": "Music Information Channel",
+      "reason": "http_404"
+    },
+    {
       "channel": "SCTV11",
       "reason": "IncompleteRead"
     },
     {
       "channel": "Vantage Music",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Video Mix TV",
       "reason": "http_404"
     },
     {
@@ -355,15 +395,11 @@
     },
     {
       "channel": "Mi Musica Popular",
-      "reason": "http_404"
+      "reason": "URLError"
     },
     {
       "channel": "Cedros TV",
       "reason": "http_404"
-    },
-    {
-      "channel": "Metaleitor TV",
-      "reason": "http_403"
     },
     {
       "channel": "Mi Musica Romantica",
@@ -372,42 +408,6 @@
     {
       "channel": "Mi Musica Salsa",
       "reason": "URLError"
-    },
-    {
-      "channel": "Teleritmo",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Ayiti",
-      "reason": "http_403"
-    },
-    {
-      "channel": "BIZ Music",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Muz TV Uzbekistan",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Нижний Новгород 24",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Generations TV",
-      "reason": "http_302"
-    },
-    {
-      "channel": "Rouge TV",
-      "reason": "http_302"
-    },
-    {
-      "channel": "Trace Caribbean",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Ivoire",
-      "reason": "http_403"
     }
   ]
 }
