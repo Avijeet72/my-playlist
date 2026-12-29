@@ -25,18 +25,26 @@ jobs:
       - name: Compile engine
         run: python -m py_compile .github/scripts/intelligent_iptv_engine.py
       - name: Run strict validation and gated publish
+        id: strict-validation
         env:
           PLAYON_PUBLISH_ALLOWED_HOSTS: ${{ vars.PLAYON_PUBLISH_ALLOWED_HOSTS }}
         run: python .github/scripts/intelligent_iptv_engine.py
-      - name: Publish separate engine artifact only
+      - name: Publish validation report and gated playlist
         if: success()
         run: |
-          if git diff --quiet -- playlists/Intelligent-Engine-Approved.m3u reports/intelligent-engine-latest.json; then
-            echo "No generated artifact changes."
+          git add reports/intelligent-engine-latest.json
+          if [ "${{ steps.strict-validation.outputs.published }}" = "true" ]; then
+            git add playlists/Intelligent-Engine-Approved.m3u
+            commit_message="Publish strict Intelligent Engine playlist"
+          else
+            echo "Strict gate closed: publishing diagnostic report only; approved playlist remains untouched."
+            commit_message="Record strict Intelligent Engine gate status"
+          fi
+          if git diff --cached --quiet; then
+            echo "No generated report or playlist changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add playlists/Intelligent-Engine-Approved.m3u reports/intelligent-engine-latest.json
-          git commit -m "Publish strict Intelligent Engine playlist"
+          git commit -m "$commit_message"
           git push origin HEAD:main

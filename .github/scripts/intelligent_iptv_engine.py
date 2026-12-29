@@ -189,12 +189,22 @@ def main():
     # Fail closed unless explicit operator allowlist exists and at least one
     # channel has two independent fully passing sources.
     if not allow or not eligible:
-        raise SystemExit("Strict publish gate closed: configure PLAYON_PUBLISH_ALLOWED_HOSTS and require eligible channels")
+        reason = "allowed-host allowlist is empty" if not allow else "no channel has two independent sources passing all three probes on allowlisted hosts"
+        print(f"Strict publish skipped safely: {reason}. No approved playlist was written.")
+        output_file = os.environ.get("GITHUB_OUTPUT")
+        if output_file:
+            with open(output_file, "a", encoding="utf-8") as handle:
+                handle.write("published=false\n")
+        return
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("\n".join(output) + "\n", encoding="utf-8")
     report["published"] = True
     report["published_playlist"] = str(OUT.relative_to(ROOT))
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    output_file = os.environ.get("GITHUB_OUTPUT")
+    if output_file:
+        with open(output_file, "a", encoding="utf-8") as handle:
+            handle.write("published=true\n")
     print(f"Strict publish passed: {eligible}/{len(rows)} channels -> {OUT.name}")
 
 if __name__ == "__main__":
