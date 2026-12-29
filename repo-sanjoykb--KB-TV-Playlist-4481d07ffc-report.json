@@ -1,6 +1,6 @@
 {
   "name": "sanjoykb/-kb-tv-playlist",
-  "checked_at_utc": "2026-12-28T23:41:17.902240+00:00",
+  "checked_at_utc": "2026-12-29T05:48:26.832175+00:00",
   "source": "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Adult%20Playlist%20v1.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Adult%20Playlist%20v1.m3u",
@@ -21,7 +21,7 @@
   "source_playlist_count": 6,
   "source_file_entry_counts": {
     "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Adult%20Playlist%20v1.m3u": 7268,
-    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Anime.m3u": 261,
+    "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Anime.m3u": 275,
     "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Latest%20Update%20Content.m3u": 32,
     "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Live%20Sports.m3u": 1,
     "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Movies.m3u": 9,
@@ -32,17 +32,17 @@
   "source_files_failed_or_empty": 0,
   "output": "repo-sanjoykb--KB-TV-Playlist-4481d07ffc-active.m3u",
   "unverified_output": "repo-sanjoykb--KB-TV-Playlist-4481d07ffc-Unverified.m3u",
-  "total_checked": 6223,
+  "total_checked": 6237,
   "duplicate_channel_url_entries_removed": 1384,
-  "active": 5623,
-  "unverified": 256,
-  "dead_removed": 344,
+  "active": 5662,
+  "unverified": 233,
+  "dead_removed": 342,
   "tier_counts": {
-    "STRONG": 5622,
-    "MEDIUM": 1,
-    "WEAK": 1,
-    "UNCERTAIN": 255,
-    "DEAD": 344
+    "STRONG": 5656,
+    "MEDIUM": 6,
+    "WEAK": 0,
+    "UNCERTAIN": 233,
+    "DEAD": 342
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
