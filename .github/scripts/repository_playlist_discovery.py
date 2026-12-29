@@ -130,6 +130,9 @@ def discover(spec, configured_urls):
             "report_file": f"repo-{stem}-report.json",
             "validation_mode": "three_pass",
             "exclude_drm": True,
+            # Discovered feeds use the same hourly checkpoint cadence as configured
+            # feeds, allowing later runs to resume without rescanning completed feeds.
+            "upstream_refresh": "hourly",
             "enabled": True,
             "repository_discovery": True,
         })
