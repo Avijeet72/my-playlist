@@ -1,64 +1,32 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-29T01:00:28.183615+00:00",
+  "checked_at_utc": "2026-12-29T06:57:01.228154+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 557,
-  "unavailable": 37,
+  "active": 576,
+  "unavailable": 18,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
-    {
-      "channel": "10 TV (720p)",
-      "reason": "URLError"
-    },
     {
       "channel": "Aamar Bangla (720p)",
       "reason": "http_404"
     },
     {
-      "channel": "Aastha Telugu (576p)",
-      "reason": "URLError"
+      "channel": "Hebron TV (1080p)",
+      "reason": "http_404"
     },
     {
-      "channel": "ABP Majha (576p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Adhyatm TV (720p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Divyavani TV (576p)",
-      "reason": "URLError"
+      "channel": "India Ahead (576p)",
+      "reason": "http_404"
     },
     {
       "channel": "Namdhari (404p) [Not 24/7]",
       "reason": "http_404"
     },
     {
-      "channel": "NTV Telugu (1080p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "PMC Telugu (1080p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Sana Plus (1080p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Swatantra TV (1080p)",
-      "reason": "URLError"
-    },
-    {
       "channel": "The Movie Club (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Zainabia Channel",
       "reason": "http_404"
     },
     {
@@ -86,23 +54,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "MKN Marathi (576p)",
-      "reason": "http_404"
-    },
-    {
       "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
     {
       "channel": "BRK News (720p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Hosanna TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Hosanna TV Hindi",
       "reason": "http_404"
     },
     {
@@ -114,31 +70,7 @@
       "reason": "http_404"
     },
     {
-      "channel": "CVR Health (576p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "CVR News (576p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "DD Kisan (1080p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "DD Madhya Pradesh (720p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Mahaa Max (1080p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Mahaa News (1080p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Mastiii (576p)",
+      "channel": "KBP Times (1080p)",
       "reason": "URLError"
     },
     {
@@ -146,16 +78,8 @@
       "reason": "URLError"
     },
     {
-      "channel": "Republic Kannada (720p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Shakthi TV (576p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Sai TV (576p)",
-      "reason": "URLError"
+      "channel": "Pradesh24 Gujarati (1080p)",
+      "reason": "http_404"
     }
   ]
 }
