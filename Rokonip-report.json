@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-29T01:11:17.642742+00:00",
+  "checked_at_utc": "2026-12-29T07:09:42.515588+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1399,
-  "active": 1184,
-  "unavailable": 215,
+  "active": 1204,
+  "unavailable": 195,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -47,7 +47,7 @@
     },
     {
       "channel": "BTV HD",
-      "reason": "URLError"
+      "reason": "http_404"
     },
     {
       "channel": "Channel i",
@@ -142,10 +142,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "BBC News",
-      "reason": "URLError"
-    },
-    {
       "channel": "Sky News",
       "reason": "http_403"
     },
@@ -162,10 +158,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Bloomberg TV",
-      "reason": "URLError"
-    },
-    {
       "channel": "CGTN",
       "reason": "http_403"
     },
@@ -180,10 +172,6 @@
     {
       "channel": "&TV HD",
       "reason": "http_403"
-    },
-    {
-      "channel": "DD Bharati",
-      "reason": "URLError"
     },
     {
       "channel": "Zee TV",
@@ -206,16 +194,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "The Movie Club",
-      "reason": "URLError"
+      "channel": "SRK Live Movies",
+      "reason": "http_404"
     },
     {
       "channel": "Zing",
       "reason": "http_403"
-    },
-    {
-      "channel": "Mastiii",
-      "reason": "URLError"
     },
     {
       "channel": "9X Jhakaas",
@@ -227,22 +211,10 @@
     },
     {
       "channel": "DS9 Music",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Sana Plus",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Network10",
-      "reason": "URLError"
-    },
-    {
-      "channel": "News 21",
       "reason": "http_404"
     },
     {
-      "channel": "Tabbar Hits",
+      "channel": "Tunes 6",
       "reason": "http_404"
     },
     {
@@ -290,10 +262,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "American Horrors",
-      "reason": "URLError"
-    },
-    {
       "channel": "LAFF TV",
       "reason": "http_403"
     },
@@ -318,10 +286,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "BBC Earth",
-      "reason": "URLError"
-    },
-    {
       "channel": "Nat Geo TV",
       "reason": "http_403"
     },
@@ -334,20 +298,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "Love Nature HD",
-      "reason": "URLError"
-    },
-    {
       "channel": "Discovery Turbo",
       "reason": "http_403"
     },
     {
       "channel": "Sony BBC Earth HD",
       "reason": "http_403"
-    },
-    {
-      "channel": "Wild Earth",
-      "reason": "URLError"
     },
     {
       "channel": "Investigation Discovery HD",
@@ -368,10 +324,6 @@
     {
       "channel": "SCTV11",
       "reason": "IncompleteRead"
-    },
-    {
-      "channel": "Vantage Music",
-      "reason": "http_404"
     },
     {
       "channel": "XITE",
@@ -395,7 +347,11 @@
     },
     {
       "channel": "Mi Musica Popular",
-      "reason": "URLError"
+      "reason": "http_404"
+    },
+    {
+      "channel": "Beats Radio",
+      "reason": "http_404"
     },
     {
       "channel": "Cedros TV",
@@ -408,6 +364,50 @@
     {
       "channel": "Mi Musica Salsa",
       "reason": "URLError"
+    },
+    {
+      "channel": "Teleritmo",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Ayiti",
+      "reason": "http_403"
+    },
+    {
+      "channel": "BIZ Music",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Muz TV Uzbekistan",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Generations TV",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Globo Tv",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Rouge TV",
+      "reason": "http_302"
+    },
+    {
+      "channel": "Trace Caribbean",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Ivoire",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Kitoko",
+      "reason": "http_403"
+    },
+    {
+      "channel": "Trace Mboa",
+      "reason": "http_403"
     }
   ]
 }
