@@ -1,6 +1,6 @@
 {
   "name": "Masumbill BD IPTV",
-  "checked_at_utc": "2026-12-29T14:44:04.971522+00:00",
+  "checked_at_utc": "2026-12-29T20:50:23.069020+00:00",
   "source": "https://raw.githubusercontent.com/masumbill/bdiptv/main/mix.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/masumbill/bdiptv/main/mix.m3u"
@@ -17,14 +17,14 @@
   "unverified_output": "Masumbill-BD-active-Unverified.m3u",
   "total_checked": 1035,
   "duplicate_channel_url_entries_removed": 117,
-  "active": 530,
-  "unverified": 398,
+  "active": 526,
+  "unverified": 402,
   "dead_removed": 107,
   "tier_counts": {
-    "STRONG": 524,
-    "MEDIUM": 6,
-    "WEAK": 1,
-    "UNCERTAIN": 397,
+    "STRONG": 521,
+    "MEDIUM": 5,
+    "WEAK": 2,
+    "UNCERTAIN": 400,
     "DEAD": 107
   },
   "workers": 8,
