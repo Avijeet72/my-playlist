@@ -1,11 +1,11 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-29T13:10:13.961865+00:00",
+  "checked_at_utc": "2026-12-29T19:11:29.329705+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "output": "Rokonip-active.m3u",
   "total": 1399,
-  "active": 1206,
-  "unavailable": 193,
+  "active": 1200,
+  "unavailable": 199,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -56,6 +56,10 @@
     {
       "channel": "Colors Bangla Cinema",
       "reason": "http_403"
+    },
+    {
+      "channel": "Deepto TV HD",
+      "reason": "http_404"
     },
     {
       "channel": "Desh TV",
@@ -114,10 +118,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "Travel XP Bangla",
-      "reason": "empty_response"
-    },
-    {
       "channel": "DBC News HD",
       "reason": "http_403"
     },
@@ -162,10 +162,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "100% News",
-      "reason": "http_404"
-    },
-    {
       "channel": "OAN",
       "reason": "http_403"
     },
@@ -174,7 +170,15 @@
       "reason": "http_403"
     },
     {
+      "channel": "The Q TV",
+      "reason": "http_404"
+    },
+    {
       "channel": "Zee TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Star Gold HD",
       "reason": "http_404"
     },
     {
@@ -210,10 +214,6 @@
       "reason": "http_403"
     },
     {
-      "channel": "HNN 24x7",
-      "reason": "http_404"
-    },
-    {
       "channel": "MKN News",
       "reason": "http_403"
     },
@@ -224,6 +224,10 @@
     {
       "channel": "SEE TV",
       "reason": "URLError"
+    },
+    {
+      "channel": "Falak TV",
+      "reason": "http_404"
     },
     {
       "channel": "GNN",
@@ -243,6 +247,14 @@
     },
     {
       "channel": "HBO 2",
+      "reason": "http_403"
+    },
+    {
+      "channel": "HBO Hits",
+      "reason": "http_403"
+    },
+    {
+      "channel": "HBO Signature",
       "reason": "http_403"
     },
     {
@@ -272,6 +284,10 @@
     {
       "channel": "WTVJ NBC 6",
       "reason": "http_403"
+    },
+    {
+      "channel": "NACTV",
+      "reason": "http_404"
     },
     {
       "channel": "TV Direct 13",
@@ -318,10 +334,6 @@
       "reason": "http_404"
     },
     {
-      "channel": "Play TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "SCTV11",
       "reason": "IncompleteRead"
     },
@@ -351,10 +363,10 @@
     },
     {
       "channel": "Mi Musica Popular",
-      "reason": "http_404"
+      "reason": "URLError"
     },
     {
-      "channel": "Beats Radio",
+      "channel": "Audiokiss",
       "reason": "http_404"
     },
     {
@@ -368,10 +380,6 @@
     {
       "channel": "Mi Musica Salsa",
       "reason": "URLError"
-    },
-    {
-      "channel": "Pronems TV",
-      "reason": "http_404"
     },
     {
       "channel": "Teleritmo",
@@ -390,24 +398,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "VIVA Russia",
+      "reason": "http_404"
+    },
+    {
       "channel": "Generations TV",
       "reason": "http_302"
     },
     {
-      "channel": "Globo Tv",
-      "reason": "http_404"
-    },
-    {
       "channel": "Rouge TV",
       "reason": "http_302"
-    },
-    {
-      "channel": "Trace Caribbean",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Ivoire",
-      "reason": "http_403"
     }
   ]
 }
