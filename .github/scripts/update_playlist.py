@@ -751,6 +751,7 @@ def publish_batch(generated_files, batch_number):
 
 def refresh_interval_seconds(item):
     """Return the configured upstream refresh interval, or None for every-run feeds."""
+    # Successful report timestamps are the resume checkpoint for rotating batches.
     # Feeds without an explicit cadence also use hourly refresh. This gives
     # every completed feed a report-based resume checkpoint instead of rescanning
     # it on every run and starving unfinished feeds.
