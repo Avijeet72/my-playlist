@@ -172,6 +172,7 @@ def main():
     report_rows, dead_rows = [], []
     status_lines = ["#EXTM3U", "# Latest scan of every candidate source. STATUS lines are informational."]
     dead_lines = ["#EXTM3U", "# Sources classified DEAD by the latest GitHub runner scan."]
+    dead_channel_id = None
     eligible = 0
     tier_counts = {tier: 0 for tier in ("STRONG", "MEDIUM", "WEAK", "UNCERTAIN", "DEAD")}
 
@@ -188,8 +189,9 @@ def main():
                 dead_rows.append({"channel": row["name"], "server": item["server"],
                                   "url": redact(item["url"]), "passes": item["passes"],
                                   "errors": item["errors"]})
-                if len(dead_lines) == 2 or not dead_lines[-1].startswith("#PLAYON-SOURCE:"):
+                if dead_channel_id != id(row):
                     dead_lines.append(row["extinf"])
+                    dead_channel_id = id(row)
                 dead_lines.append("#PLAYON-SOURCE:" + item["server"] + "|" + item["url"])
 
         publishable = []
