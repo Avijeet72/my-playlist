@@ -1,6 +1,6 @@
 {
   "name": "Aladin Television BD",
-  "checked_at_utc": "2026-12-28T19:14:28.140868+00:00",
+  "checked_at_utc": "2026-12-29T01:12:14.682459+00:00",
   "source": "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/television-bd.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/television-bd.m3u"
@@ -15,17 +15,17 @@
   "source_files_failed_or_empty": 0,
   "output": "Aladin-BD-active.m3u",
   "unverified_output": "Aladin-BD-active-Unverified.m3u",
-  "total_checked": 570,
-  "duplicate_channel_url_entries_removed": -220,
-  "active": 189,
-  "unverified": 348,
-  "dead_removed": 33,
+  "total_checked": 614,
+  "duplicate_channel_url_entries_removed": -264,
+  "active": 193,
+  "unverified": 387,
+  "dead_removed": 34,
   "tier_counts": {
-    "STRONG": 169,
-    "MEDIUM": 20,
+    "STRONG": 182,
+    "MEDIUM": 11,
     "WEAK": 0,
-    "UNCERTAIN": 348,
-    "DEAD": 33
+    "UNCERTAIN": 387,
+    "DEAD": 34
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
