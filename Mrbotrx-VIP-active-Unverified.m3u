@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="m3u.world.4k.(1080p)" tvg-name="M3U World 4K (1080p)" tvg-logo="" group-title="FAST Entertainment",M3U World 4K (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
-https://m3uworld4k.paid4k.workers.dev/index.m3u8
+#EXTINF:-1 tvg-id="globe.tv.(720p)" tvg-name="Globe TV (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Globe_TV.png" group-title="FAST News",Globe TV (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
 #EXTINF:-1 tvg-id="travelxp.hd.(1080p).[geo-blocked]" tvg-name="Travelxp HD (1080p) [Geo-blocked]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="FAST Entertainment",Travelxp HD (1080p) [Geo-blocked]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
 https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
