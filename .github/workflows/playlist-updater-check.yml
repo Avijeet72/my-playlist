@@ -1,0 +1,30 @@
+name: PlayON Updater Syntax Checks
+
+on:
+  push:
+    branches:
+      - "fix/playlist-updater-batched-resume"
+  pull_request:
+    paths:
+      - ".github/scripts/update_playlist.py"
+      - ".github/scripts/repository_playlist_discovery.py"
+      - "playon-sources.json"
+      - ".github/workflows/playlist-updater-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compile updater and discovery scripts
+        run: python -m py_compile .github/scripts/update_playlist.py .github/scripts/repository_playlist_discovery.py
+      - name: Validate playlist configuration JSON
+        run: python -m json.tool playon-sources.json > /dev/null

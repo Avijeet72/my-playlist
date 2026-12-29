@@ -22,6 +22,9 @@ PLAYON_WORKERS = 20
 PLAYON_TIMEOUT = 6
 RETRIES = 3
 MAX_PARALLEL_PLAYLISTS = 5
+# Process a bounded window per scheduled run. Successful feed reports become
+# the resume checkpoint because source_is_due() defers them until their next cadence.
+MAX_FEEDS_PER_RUN = 10
 USER_AGENT = "PlayON-Playlist-Monitor/2.0"
 
 
@@ -297,6 +300,9 @@ def process_playon_source(item):
 
     quarantine_output = header.rstrip() + "\n"
     for i, entry in enumerate(entries):
+        if results[i]["tier"] == "DEAD":
+            dead_output += "\n".join(entry).rstrip() + "\n"
+            continue
         if results[i]["tier"] not in ("WEAK", "UNCERTAIN"):
             continue
         item_result = results[i]
@@ -344,6 +350,13 @@ def process_playon_source(item):
         "active": len(active_entries),
         "unverified": len(quarantine_entries),
         "dead_removed": len(dead_entries),
+        "dead_output_count": len(dead_entries),
+        "dead_samples": [
+            {"channel": next((line.rsplit(",", 1)[-1] for line in entries[i]
+                              if line.startswith("#EXTINF")), "Unknown"),
+             "url": stream_url(entries[i])}
+            for i in range(len(entries)) if results[i]["tier"] == "DEAD"
+        ][:100],
         "tier_counts": tier_counts,
         "workers": PLAYON_WORKERS,
         "timeout_seconds_per_request": PLAYON_TIMEOUT,
@@ -374,7 +387,9 @@ def process_tiered_source(item):
     name = item.get("name") or item["output_file"]
     source_url = item["source_url"]
     output_file = item["output_file"]
-    unverified_file = item["unverified_file"]
+    stem = output_file[:-4] if output_file.lower().endswith(".m3u") else output_file
+    unverified_file = item.get("unverified_file") or f"{stem}-Unverified.m3u"
+    dead_file = item.get("dead_file") or f"{stem}-Dead.m3u"
     report_file = item["report_file"]
 
     source_urls = item.get("source_urls") or [source_url]
@@ -515,6 +530,7 @@ def process_tiered_source(item):
         active_output += "\n".join(entry).rstrip() + "\n"
 
     unverified_output = header.rstrip() + "\n"
+    dead_output = header.rstrip() + "\n"
     for i, entry in enumerate(entries):
         if results[i]["tier"] not in ("WEAK", "UNCERTAIN"):
             continue
@@ -534,6 +550,8 @@ def process_tiered_source(item):
         f.write(active_output)
     with open(unverified_file, "w", encoding="utf-8", newline="\n") as f:
         f.write(unverified_output)
+    with open(dead_file, "w", encoding="utf-8", newline="\n") as f:
+        f.write(dead_output)
 
     tier_counts = {
         tier: sum(1 for result in results.values() if result["tier"] == tier)
@@ -552,6 +570,7 @@ def process_tiered_source(item):
         "source_files_failed_or_empty": len(source_file_errors),
         "output": output_file,
         "unverified_output": unverified_file,
+        "dead_output": dead_file,
         "total_checked": len(entries),
         "duplicate_channel_url_entries_removed": raw_entry_count - len(entries),
         "active": len(active_entries),
@@ -573,14 +592,15 @@ def process_tiered_source(item):
         f"{name}: checked {len(entries)}; Active {len(active_entries)}, "
         f"Unverified {len(unverified_entries)}, Dead removed {len(dead_entries)}."
     )
-    return [output_file, unverified_file, report_file]
+    return [output_file, unverified_file, dead_file, report_file]
 
 
 def process_source(item):
     if item.get("output_file") == "Active-PlayON.m3u":
         return process_playon_source(item)
-    if item.get("validation_mode") == "three_pass":
-        return process_tiered_source(item)
+    # Apply the same three-pass stream checker to every non-PlayON feed.
+    # Missing/uncertain links are quarantined; confirmed dead links get a separate report playlist.
+    return process_tiered_source(item)
 
     name = item.get("name") or item["output_file"]
     source_url = item["source_url"]
@@ -748,7 +768,11 @@ def publish_batch(generated_files, batch_number):
 
 def refresh_interval_seconds(item):
     """Return the configured upstream refresh interval, or None for every-run feeds."""
-    cadence = item.get("upstream_refresh")
+    # Successful report timestamps are the resume checkpoint for rotating batches.
+    # Feeds without an explicit cadence also use hourly refresh. This gives
+    # every completed feed a report-based resume checkpoint instead of rescanning
+    # it on every run and starving unfinished feeds.
+    cadence = item.get("upstream_refresh") or "hourly"
     intervals = {
         "hourly": 60 * 60,
         "every-6-hours": 6 * 60 * 60,
@@ -801,16 +825,25 @@ def main():
         raise ValueError("No enabled playlists configured; refusing to publish an empty run.")
     print(f"Enabled source allowlist: {len(playlists)} of {len(all_playlists)} configured feeds.")
 
-    due_playlists = [
-        (index, item) for index, item in enumerate(playlists)
+    # Rotate the starting point each UTC hour so a repeatedly failing feed
+    # cannot permanently occupy the first slots and starve later feeds.
+    hour_slot = int(datetime.now(timezone.utc).timestamp() // 3600)
+    start_index = (hour_slot * MAX_FEEDS_PER_RUN) % len(playlists)
+    rotated = list(enumerate(playlists))[start_index:] + list(enumerate(playlists))[:start_index]
+    due_all = [
+        (index, item) for index, item in rotated
         if source_is_due(item)
     ]
-    skipped = len(playlists) - len(due_playlists)
+    due_playlists = due_all[:MAX_FEEDS_PER_RUN]
+    deferred_due = len(due_all) - len(due_playlists)
+    skipped = len(playlists) - len(due_all)
     print(
-        f"Starting completion-driven scan: {len(due_playlists)} due feeds "
-        f"of {len(playlists)} configured feeds; {skipped} deferred by "
-        "their upstream_refresh schedule. "
-        f"Up to {MAX_PARALLEL_PLAYLISTS} feeds run concurrently."
+        f"Starting resumable batch: {len(due_playlists)} feeds selected "
+        f"from {len(due_all)} due feeds ({len(playlists)} configured); "
+        f"{deferred_due} due feeds remain for later runs and {skipped} are "
+        "deferred by their upstream_refresh schedule. "
+        f"Up to {MAX_PARALLEL_PLAYLISTS} feeds run concurrently. "
+        f"UTC rotation slot={hour_slot}, start_index={start_index}."
     )
 
     if not due_playlists:
@@ -830,7 +863,22 @@ def main():
             index, item = future_to_item[future]
             name = item.get("name") or item.get("output_file", "unknown playlist")
             try:
-                generated_files = future.result()
+                # One feed-level retry for transient network failures. Stream-level
+                # probes already have their own independent retry policy.
+                try:
+                    generated_files = future.result()
+                except Exception as first_error:
+                    transient = isinstance(first_error, (TimeoutError, ConnectionError, urllib.error.URLError)) or any(
+                        marker in str(first_error).lower()
+                        for marker in ("timed out", "timeout", "connection reset", "connection aborted",
+                                       "temporary failure", "http 429", "http 500", "http 502",
+                                       "http 503", "http 504")
+                    )
+                    if not transient:
+                        raise
+                    print(f"RETRY FEED [{index + 1}/{len(playlists)}]: {name}; {first_error}")
+                    time.sleep(10)
+                    generated_files = process_source(item)
                 print(f"FINISHED [{index + 1}/{len(playlists)}]: {name}")
                 # Publish each successful feed immediately; failed feeds do not
                 # block successful outputs from being committed.
@@ -847,13 +895,13 @@ def main():
 
     if failures:
         raise RuntimeError(
-            f"{successful_count}/{len(due_playlists)} due feeds were successfully published; "
+            f"{successful_count}/{len(due_playlists)} feeds in this batch were successfully published; "
             f"{len(failures)} feed(s) need attention:\n" + "\n".join(failures)
         )
 
     print(
-        f"ALL DUE FEEDS SUCCESSFUL: {successful_count}/{len(due_playlists)} due feeds "
-        f"processed and individually published; {skipped} feeds deferred by schedule."
+        f"BATCH SUCCESSFUL: {successful_count}/{len(due_playlists)} selected feeds "
+        f"processed and individually published; {deferred_due} due feeds remain queued for later hourly runs; {skipped} feeds deferred by schedule."
     )
 
 
