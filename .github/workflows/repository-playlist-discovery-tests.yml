@@ -43,8 +43,8 @@ jobs:
           import os, runpy, tempfile
           module = runpy.run_path(".github/scripts/update_playlist.py")
           playlists = {
-              "https://upstream.example/one.m3u": b'#EXTM3U\\n#EXTINF:-1 tvg-name="One",One\\nhttps://stream.example/one.ts\\n',
-              "https://upstream.example/two.m3u": b'#EXTM3U\\n#EXTINF:-1 tvg-name="Two",Two\\nhttps://stream.example/two.ts\\n',
+              "https://upstream.example/one.m3u": b'#EXTM3U\n#EXTINF:-1 tvg-name="One",One\nhttps://stream.example/one.ts\n',
+              "https://upstream.example/two.m3u": b'#EXTM3U\n#EXTINF:-1 tvg-name="Two",Two\nhttps://stream.example/two.ts\n',
           }
           def fake_source(url, headers=None, timeout=12):
               return 200, playlists[url], "application/vnd.apple.mpegurl"
