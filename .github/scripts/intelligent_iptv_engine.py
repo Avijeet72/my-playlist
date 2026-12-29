@@ -177,6 +177,8 @@ def main():
 
     for row in rows:
         tested = results.get(id(row), [])
+        if tested:
+            status_lines.append(row["extinf"])
         for item in tested:
             tier_counts[item["tier"]] += 1
             median_label = str(item["median_ms"]) + "ms" if item["median_ms"] is not None else "NA"
