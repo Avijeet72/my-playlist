@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-29T07:01:45.676242+00:00",
+  "checked_at_utc": "2026-12-29T13:02:00.104782+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 782,
-  "active": 708,
-  "unavailable": 74,
+  "active": 710,
+  "unavailable": 72,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -26,20 +26,8 @@
       "reason": "http_403"
     },
     {
-      "channel": "APN",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bharat AtoZ",
-      "reason": "http_404"
-    },
-    {
-      "channel": "BIG TV",
-      "reason": "http_404"
-    },
-    {
       "channel": "Bollygold",
-      "reason": "TimeoutError"
+      "reason": "http_429"
     },
     {
       "channel": "CCV",
@@ -55,10 +43,10 @@
     },
     {
       "channel": "Divya Bhajan",
-      "reason": "http_502"
+      "reason": "http_429"
     },
     {
-      "channel": "DNN",
+      "channel": "Ekamra Bharat Odia (360p)",
       "reason": "http_404"
     },
     {
@@ -74,12 +62,20 @@
       "reason": "http_404"
     },
     {
-      "channel": "Hebron TV",
+      "channel": "GTC News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "HMTV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "HNN 24x7",
       "reason": "http_404"
     },
     {
       "channel": "HSTV",
-      "reason": "http_504"
+      "reason": "TimeoutError"
     },
     {
       "channel": "Janam TV",
@@ -90,19 +86,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "KBP Times",
-      "reason": "URLError"
-    },
-    {
       "channel": "Knock Bhakti",
       "reason": "URLError"
     },
     {
       "channel": "Laxmi TV Gujarati",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Live Times",
       "reason": "http_404"
     },
     {
@@ -127,22 +115,26 @@
     },
     {
       "channel": "News Nation 81",
-      "reason": "URLError"
-    },
-    {
-      "channel": "News State MP & CHG",
-      "reason": "TimeoutError"
-    },
-    {
-      "channel": "NH BollyFlix",
-      "reason": "TimeoutError"
-    },
-    {
-      "channel": "NH BollyRaga",
       "reason": "http_404"
     },
     {
+      "channel": "News State MP & CHG",
+      "reason": "http_404"
+    },
+    {
+      "channel": "NH BollyFlix",
+      "reason": "http_429"
+    },
+    {
+      "channel": "NH BollyRaga",
+      "reason": "http_429"
+    },
+    {
       "channel": "NTC TV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "One Paschima (360p)",
       "reason": "http_404"
     },
     {
@@ -154,12 +146,12 @@
       "reason": "http_403"
     },
     {
-      "channel": "RDX Goa",
-      "reason": "http_401"
+      "channel": "Prime News",
+      "reason": "http_404"
     },
     {
-      "channel": "Rozana Spokesman",
-      "reason": "http_404"
+      "channel": "RDX Goa",
+      "reason": "http_401"
     },
     {
       "channel": "Saang",
@@ -172,10 +164,6 @@
     {
       "channel": "Sahana News",
       "reason": "http_403"
-    },
-    {
-      "channel": "Santvani Channel",
-      "reason": "http_404"
     },
     {
       "channel": "Sathiyam TV",
@@ -210,12 +198,16 @@
       "reason": "http_403"
     },
     {
-      "channel": "Thendral TV",
+      "channel": "The Unmute",
       "reason": "http_404"
     },
     {
       "channel": "Times Now",
       "reason": "http_403"
+    },
+    {
+      "channel": "Top News Marathi",
+      "reason": "http_404"
     },
     {
       "channel": "Travelxp",
@@ -228,10 +220,6 @@
     {
       "channel": "Vissa TV",
       "reason": "http_403"
-    },
-    {
-      "channel": "World Punjabi TV",
-      "reason": "http_404"
     },
     {
       "channel": "Zee Cine Classic",
@@ -255,10 +243,6 @@
     },
     {
       "channel": "Zee Telugu",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Zingabad",
       "reason": "http_404"
     },
     {
@@ -290,7 +274,15 @@
       "reason": "http_404"
     },
     {
+      "channel": "Periyar Vision",
+      "reason": "http_404"
+    },
+    {
       "channel": "CC NET",
+      "reason": "http_404"
+    },
+    {
+      "channel": "IN 24 News",
       "reason": "http_404"
     },
     {
