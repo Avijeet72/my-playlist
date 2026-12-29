@@ -1,11 +1,11 @@
 {
   "name": "Bulutindia",
-  "checked_at_utc": "2026-12-29T13:02:00.104782+00:00",
+  "checked_at_utc": "2026-12-29T19:03:31.493959+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bulutindia.m3u",
   "output": "Bulutindia-active.m3u",
   "total": 782,
-  "active": 710,
-  "unavailable": 72,
+  "active": 705,
+  "unavailable": 77,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -31,6 +31,10 @@
     },
     {
       "channel": "CCV",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DD Bharati",
       "reason": "http_404"
     },
     {
@@ -62,20 +66,20 @@
       "reason": "http_404"
     },
     {
-      "channel": "GTC News",
-      "reason": "http_404"
+      "channel": "Gangaur TV",
+      "reason": "URLError"
     },
     {
-      "channel": "HMTV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "HNN 24x7",
+      "channel": "Gujarat First",
       "reason": "http_404"
     },
     {
       "channel": "HSTV",
-      "reason": "TimeoutError"
+      "reason": "http_504"
+    },
+    {
+      "channel": "IBC 24",
+      "reason": "URLError"
     },
     {
       "channel": "Janam TV",
@@ -91,6 +95,10 @@
     },
     {
       "channel": "Laxmi TV Gujarati",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Mahua Play",
       "reason": "http_404"
     },
     {
@@ -122,6 +130,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "News Tamil 24x7",
+      "reason": "http_404"
+    },
+    {
       "channel": "NH BollyFlix",
       "reason": "http_429"
     },
@@ -147,6 +159,10 @@
     },
     {
       "channel": "Prime News",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Punjabi Shorts",
       "reason": "http_404"
     },
     {
@@ -186,6 +202,10 @@
       "reason": "http_403"
     },
     {
+      "channel": "Steelbird Music",
+      "reason": "http_404"
+    },
+    {
       "channel": "Sun Surya",
       "reason": "http_403"
     },
@@ -198,20 +218,20 @@
       "reason": "http_403"
     },
     {
-      "channel": "The Unmute",
-      "reason": "http_404"
-    },
-    {
       "channel": "Times Now",
       "reason": "http_403"
     },
     {
-      "channel": "Top News Marathi",
+      "channel": "Travelxp",
+      "reason": "http_503"
+    },
+    {
+      "channel": "Tunes 6",
       "reason": "http_404"
     },
     {
-      "channel": "Travelxp",
-      "reason": "http_503"
+      "channel": "TV45",
+      "reason": "http_404"
     },
     {
       "channel": "VCV",
@@ -220,6 +240,10 @@
     {
       "channel": "Vissa TV",
       "reason": "http_403"
+    },
+    {
+      "channel": "Vyas Channel",
+      "reason": "TimeoutError"
     },
     {
       "channel": "Zee Cine Classic",
@@ -246,12 +270,12 @@
       "reason": "http_404"
     },
     {
-      "channel": "Bhakti Play",
-      "reason": "http_504"
-    },
-    {
       "channel": "Parvasi TV",
       "reason": "http_404"
+    },
+    {
+      "channel": "Vii MEDIA",
+      "reason": "URLError"
     },
     {
       "channel": "Discovery Science",
@@ -270,23 +294,19 @@
       "reason": "http_404"
     },
     {
+      "channel": "City Channel",
+      "reason": "http_404"
+    },
+    {
       "channel": "Kerala Today TV",
       "reason": "http_404"
     },
     {
       "channel": "Periyar Vision",
-      "reason": "http_404"
+      "reason": "http_503"
     },
     {
       "channel": "CC NET",
-      "reason": "http_404"
-    },
-    {
-      "channel": "IN 24 News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "TVN News",
       "reason": "http_404"
     },
     {
