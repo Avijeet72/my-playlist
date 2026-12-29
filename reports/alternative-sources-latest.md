@@ -1,14 +1,14 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-28T06:22:24.741759+00:00
+- Generated: 2026-12-29T19:57:32.330200+00:00
 - Target channels across configured servers: 1
-- Repositories discovered: 336
+- Repositories discovered: 338
 - Repositories selected for scan: 220
 - Playlist-file scan limit: 500
 - Candidate probe limit: 300
 - Configured target playlists loaded: 41
 - Playlist files scanned: 500
-- Candidate URLs: 1
+- Candidate URLs: 3
 - Passed initial HTTP/HLS probe: 0
 
 Target identification: Compared temporay-before-rank-20261227-102129-UTC.m3u against all configured active server playlists.
@@ -17,6 +17,27 @@ Target identification: Compared temporay-before-rank-20261227-102129-UTC.m3u aga
 
 ## Newly discovered Bangladesh / India repositories
 These are repository leads, not verified stream sources. Check the repository's license, update workflow, and stream permissions before use.
+
+### istiakrahman15/iptv-api
+- Countries matched: Bangladesh
+- Last repository update: 2026-12-29T06:34:47Z
+- Stars: 55
+- Description: 📺 Free IPTV Channels Database in JSON Format with Bangla, Sports, News, Kids, Movies, Music & International Live TV Streams.
+- Repository: https://github.com/istiakrahman15/iptv-api
+
+### Zaman-Topu/Ip-tv-Collection
+- Countries matched: Bangladesh
+- Last repository update: 2026-12-29T02:51:27Z
+- Stars: 34
+- Description: The Ultimate Free IPTV Playlist 2026. Auto-updating M3U links for BD Live TV, BDIX, Sports, and Movies.
+- Repository: https://github.com/Zaman-Topu/Ip-tv-Collection
+
+### marketermasud/bangla-iptv
+- Countries matched: Bangladesh
+- Last repository update: 2026-12-28T12:59:47Z
+- Stars: 0
+- Description: Auto-updated HD playlist of Bangla TV channels
+- Repository: https://github.com/marketermasud/bangla-iptv
 
 ### Mrbotrx/BD-OTT-PLAYLIST
 - Countries matched: Bangladesh, India
@@ -52,13 +73,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 2
 - Description: Free auto-updated India & Worldwide IPTV EPG (XMLTV) — JioTV Go, Open-EPG India & 28 global regions. Updated every 12h.
 - Repository: https://github.com/AyushRao/Iptv-epgV2
-
-### Zaman-Topu/Ip-tv-Collection
-- Countries matched: Bangladesh
-- Last repository update: 2026-12-27T07:53:26Z
-- Stars: 33
-- Description: The Ultimate Free IPTV Playlist 2026. Auto-updating M3U links for BD Live TV, BDIX, Sports, and Movies.
-- Repository: https://github.com/Zaman-Topu/Ip-tv-Collection
 
 ### saeidrahmanbd/BDIX-IPTV
 - Countries matched: Bangladesh, India
@@ -171,13 +185,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 0
 - Description: Chokh- Live TV & IPTV streaming app for Bangladesh
 - Repository: https://github.com/31imran/chokh
-
-### istiakrahman15/iptv-api
-- Countries matched: Bangladesh
-- Last repository update: 2026-12-22T08:05:43Z
-- Stars: 54
-- Description: 📺 Free IPTV Channels Database in JSON Format with Bangla, Sports, News, Kids, Movies, Music & International Live TV Streams.
-- Repository: https://github.com/istiakrahman15/iptv-api
 
 ### Tahliluzzaman/Sportiva-bangladeshi-iptv
 - Countries matched: Bangladesh
@@ -1061,19 +1068,28 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Description: A collection of free to air Bengali (Bangla) channels in the UK as an m3u link
 - Repository: https://github.com/forashm/freeBanglaIPTV
 
-### taukir007/TV-Playlists
-- Countries matched: Bangladesh
-- Last repository update: 2026-02-25T07:52:53Z
-- Stars: 1
-- Description: M3U8 playlist of various live TV channels (Bangla, Hindi, Sports). Requires BDIX/specific ISP access.
-- Repository: https://github.com/taukir007/TV-Playlists
-
-## C Malayalam TV (1080p)
-- Candidate channel: C Malayalam TV
-- Repository: saeidrahmanbd/BDIX-IPTV
-- Playlist file: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u
-- Stream URL: https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
+## News Nation 81 (1080p)
+- Candidate channel: News Nation 81 (1080p)
+- Repository: gnaidu05/Iptv
+- Playlist file: https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u
+- Stream URL: https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8
 - Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## News Nation 81 (1080p)
+- Candidate channel: News Nation 81 (1080p)
+- Repository: sarsx3/tv-api
+- Playlist file: https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u
+- Stream URL: https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8#skym3u.dev
+- Probe: FAILED (http_404)
+- Approval: DO_NOT_APPROVE
+
+## News Nation 81 (1080p)
+- Candidate channel: News Nation 81
+- Repository: nexonic-technologies/nexonic-iptv
+- Playlist file: https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/all.m3u
+- Stream URL: https://newsnation18.akamaized.net/newsnation18/master.m3u8
+- Probe: FAILED (http_400)
 - Approval: DO_NOT_APPROVE
 
 ## Sources requiring manual endpoint review
