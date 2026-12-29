@@ -2,6 +2,10 @@ name: Intelligent IPTV Engine - Strict Auto Publish
 
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/scripts/intelligent_iptv_engine.py"
+      - ".github/workflows/intelligent-iptv-engine-publish.yml"
   schedule:
     - cron: "23 */6 * * *"
 
@@ -18,18 +22,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.event.pull_request.head.sha || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Compile engine
         run: python -m py_compile .github/scripts/intelligent_iptv_engine.py
       - name: Run validation and generate quarantine outputs
+        if: github.event_name != 'pull_request'
         env:
           PLAYON_PUBLISH_ALLOWED_HOSTS: ${{ vars.PLAYON_PUBLISH_ALLOWED_HOSTS }}
         run: python .github/scripts/intelligent_iptv_engine.py
       - name: Publish engine artifacts and all diagnostic results
-        if: success()
+        if: success() && github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
