@@ -69,11 +69,6 @@ https://torongoplus-bd.netlify.app/api/live/ch1.m3u8?token=@torongoplus
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://torongoplus-bd.netlify.app/api/live/ch30.m3u8?token=@torongoplus
-#EXTINF:-1 tvg-logo="",EPTV HD
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_500;http_500;http_500
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://eptv.dth-oparator.workers.dev/hls/asian/cdnep/index.m3u8
 #EXTINF:-1 tvg-logo="",Euro Sports HD
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
@@ -145,7 +140,7 @@ https://nps1.iptv-network.workers.dev/live/sangeetbangla/1143_0.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://torongoplus-bd.netlify.app/api/live/ch11.m3u8?token=@torongoplus
 #EXTINF:-1 tvg-logo="",Travel Channel
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://server6.iptvchannels.workers.dev/travelxp/index.m3u8
@@ -190,7 +185,7 @@ https://flussonic.defineatoz.com/StarjalshaHD/tracks-v1a1/mono.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://flussonic.defineatoz.com/zeebangla/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Zq0JDBpg/20250529-110358.png" group-title="PRO✅",Zee Bangla Cinema
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
 https://toffee.sm-monirul-islam-rs.workers.dev/zee_bangla_cinema/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/13pfykGD/20250602-220936.png" group-title="PRO✅",Colors Bangla Cinema
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
@@ -403,10 +398,10 @@ http://176.61.157.250/TV1000/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Pluto TV Komedie" tvg-logo="https://images.pluto.tv/channels/61c1e3a679a4390007c78136/colorLogoPNG.png" group-title="Comedy;Movies",Pluto TV Komedie
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_429;http_429
 https://jmp2.uk/plu-61c1e3a679a4390007c78136.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Komedi" tvg-logo="https://images.pluto.tv/channels/61c0b36d18447e000717d686/colorLogoPNG.png" group-title="Comedy;Movies",Pluto TV Komedi
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_429;http_429
 https://jmp2.uk/plu-61c0b36d18447e000717d686.m3u8
 #EXTINF:-1 tvg-name="Medium (Germany)" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" group-title="Movies;Series",Medium (Germany)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
@@ -427,10 +422,10 @@ https://freem3u.xyz/api/live/play.m3u8?vid=181
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
 http://88.212.15.19/live/axn_hun/index.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Film (Sweden)" tvg-logo="https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png" group-title="Movies",Pluto TV Film (Sweden)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_429;http_429
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
 https://jmp2.uk/plu-61c0afa0a09bbe00078f8378.m3u8
 #EXTINF:-1 tvg-name="Paramount Movie Channel" tvg-logo="https://i.imgur.com/sj5h9bl.png" group-title="Movies",Paramount Movie Channel
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_414;http_429
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
 https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
 #EXTINF:-1 tvg-name="MAX4 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Max4_logo.png/960px-Max4_logo.png" group-title="Movies",MAX4 (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
@@ -520,7 +515,7 @@ http://88.212.15.19/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://stream.mcquack.net/421/index.m3u8
 #EXTINF:-1 tvg-name="Classic Movie Westerns" tvg-logo="https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png" group-title="Movies;Series",Classic Movie Westerns
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_429
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
 https://jmp2.uk/plu-61f33318210549000806a530.m3u8
 #EXTINF:-1 tvg-name="4ever Cinema (1080p)" tvg-logo="https://i.imgur.com/vFOgVbG.png" group-title="Movies",4ever Cinema (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -589,7 +584,7 @@ http://stream.mcquack.net/278/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
 http://88.212.15.19/live/fb_premium_hungary/index.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Paranormal (Germany)" tvg-logo="https://images.pluto.tv/channels/5f98487036af340008da1e37/colorLogoPNG.png" group-title="Movies",Pluto TV Paranormal (Germany)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_414;http_414;http_429
 https://jmp2.uk/plu-5f98487036af340008da1e37.m3u8
 #EXTINF:-1 tvg-name="Star Movies HD (1080p)" group-title="",Star Movies HD (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
