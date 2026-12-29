@@ -751,7 +751,10 @@ def publish_batch(generated_files, batch_number):
 
 def refresh_interval_seconds(item):
     """Return the configured upstream refresh interval, or None for every-run feeds."""
-    cadence = item.get("upstream_refresh")
+    # Feeds without an explicit cadence also use hourly refresh. This gives
+    # every completed feed a report-based resume checkpoint instead of rescanning
+    # it on every run and starving unfinished feeds.
+    cadence = item.get("upstream_refresh") or "hourly"
     intervals = {
         "hourly": 60 * 60,
         "every-6-hours": 6 * 60 * 60,
