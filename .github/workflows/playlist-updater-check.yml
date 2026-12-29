@@ -7,6 +7,7 @@ on:
   pull_request:
     paths:
       - ".github/scripts/update_playlist.py"
+      - ".github/scripts/repository_playlist_discovery.py"
       - "playon-sources.json"
       - ".github/workflows/playlist-updater-check.yml"
 
@@ -23,7 +24,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Compile updater
-        run: python -m py_compile .github/scripts/update_playlist.py
+      - name: Compile updater and discovery scripts
+        run: python -m py_compile .github/scripts/update_playlist.py .github/scripts/repository_playlist_discovery.py
       - name: Validate playlist configuration JSON
         run: python -m json.tool playon-sources.json > /dev/null
