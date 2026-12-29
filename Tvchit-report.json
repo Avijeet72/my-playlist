@@ -1,11 +1,11 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-29T12:58:31.056282+00:00",
+  "checked_at_utc": "2026-12-29T18:58:25.409021+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 574,
-  "unavailable": 20,
+  "active": 569,
+  "unavailable": 25,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -18,6 +18,10 @@
       "reason": "http_404"
     },
     {
+      "channel": "Gangaur TV (1080p)",
+      "reason": "URLError"
+    },
+    {
       "channel": "Namdhari (404p) [Not 24/7]",
       "reason": "http_404"
     },
@@ -26,8 +30,16 @@
       "reason": "http_404"
     },
     {
+      "channel": "Steelbird Music (720p) [Not 24/7]",
+      "reason": "http_404"
+    },
+    {
       "channel": "The Movie Club (1080p)",
       "reason": "http_404"
+    },
+    {
+      "channel": "Vyas NIC (576p)",
+      "reason": "TimeoutError"
     },
     {
       "channel": "Bollywood HD Russia (576p)",
@@ -66,7 +78,11 @@
       "reason": "http_404"
     },
     {
-      "channel": "All Time Movies (576p)",
+      "channel": "Hosanna TV Hindi",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Sharnam TV (576p)",
       "reason": "http_404"
     },
     {
@@ -75,6 +91,10 @@
     },
     {
       "channel": "9 Plus News (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "DD Bharati (720p)",
       "reason": "http_404"
     },
     {
