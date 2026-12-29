@@ -1,6 +1,6 @@
 {
   "name": "Aladin Eamin TV",
-  "checked_at_utc": "2026-12-29T01:12:39.041950+00:00",
+  "checked_at_utc": "2026-12-29T07:11:34.102014+00:00",
   "source": "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/eamin-tv.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/eamin-tv.m3u"
@@ -17,15 +17,15 @@
   "unverified_output": "Aladin-Eamin-active-Unverified.m3u",
   "total_checked": 117,
   "duplicate_channel_url_entries_removed": -2,
-  "active": 58,
+  "active": 56,
   "unverified": 40,
-  "dead_removed": 19,
+  "dead_removed": 21,
   "tier_counts": {
-    "STRONG": 56,
-    "MEDIUM": 2,
+    "STRONG": 53,
+    "MEDIUM": 3,
     "WEAK": 0,
     "UNCERTAIN": 40,
-    "DEAD": 19
+    "DEAD": 21
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
