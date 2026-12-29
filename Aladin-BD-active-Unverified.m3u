@@ -2,9 +2,15 @@
 #EXTINF:-1 tvg-id="ch_6" tvg-name="Ekattor TV" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/ekattor-tv.webp" group-title="News",Ekattor TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://prod-linear-media.toffeelive.com/cdn/live/ekattor_tv/playlist.m3u8?edge-cache-token=Expires=1798507843~Starts=1798504243~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=9IpyxVuWFmqQwckovNBJuHW1Wh_07bFDoKYcgwWtGdsb6pm0SMv21_bNy9xKhksDH1vHoW439AUdPCaJ5n1mCg
+#EXTINF:-1 tvg-id="ch_11" tvg-name="News 24" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/news-24.webp" group-title="News",News 24
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://tvsen6.aynaott.com/dsrhshRAfAv/index.m3u8
 #EXTINF:-1 tvg-id="ch_12" tvg-name="Enter TV" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/enter-tv.webp" group-title="Entertainment",Enter TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_530;http_530;http_530
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="ch_38" tvg-name="Ekushey ETV" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/ekushey-etv.webp" group-title="Entertainment",Ekushey ETV
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://tvsen6.aynaott.com/y4mEVZNAAEGNU/index.m3u8
 #EXTINF:-1 tvg-id="ch_41" tvg-name="Global Television HD" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/global-television-hd.webp" group-title="Entertainment",Global Television HD
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://prod-linear-media.toffeelive.com/cdn/live/globaltv/playlist.m3u8?edge-cache-token=Expires=1798507843~Starts=1798504243~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=9IpyxVuWFmqQwckovNBJuHW1Wh_07bFDoKYcgwWtGdsb6pm0SMv21_bNy9xKhksDH1vHoW439AUdPCaJ5n1mCg
@@ -63,7 +69,7 @@ http://live.balajibroadband.com:3500/live/1763.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://103.151.60.184:8000/play/btmz/index.m3u8?token=-dHbaV4P9kHxa72c
 #EXTINF:-1 tvg-id="ch_135" tvg-name="Star Gold Select" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/star-gold-select.webp" group-title="Movies",Star Gold Select
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_403;http_403;ok
 http://103.213.31.80:80/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny8xOS8yMDI2IDc6MDI6MDIgUE0maGFzaF92YWx1ZT1FOWl1U0czemRXbjg1eGZsZHJMM09BPT0mdmFsaWRtaW51dGVzPTYwJmlkPWV5SjBlWEFpT2lKS1YxUWlMQ0poYkdjaU9pSlNVekkxTmlKOS5leUpsZUhBaU9qRTNPRFEyTlRnME5qQXNJbk4xWW5OamNtbGlaWEpmYVdRaU9pSXlNREExTkRZeElpd2ljM1JpSWpvaU1EQXlNalpFT1RnMU56VXlJbjAuVHdCQ0dvOHpBRGNoWlg2aVN2MHVUTUZYSXNCME1lYmtNRVpGRmdLcHBGdw==
 #EXTINF:-1 tvg-id="ch_138" tvg-name="Zee Action" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/zee-action.webp" group-title="Entertainment",Zee Action
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
@@ -92,9 +98,6 @@ http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/33618.m3u8
 #EXTINF:-1 tvg-id="ch_154" tvg-name="Star Movies Select" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/star-movies-select.webp" group-title="Movies",Star Movies Select
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_401;http_401;http_401
 http://markethelp1.com:80/live/sree1602/9196sree/218.ts
-#EXTINF:-1 tvg-id="ch_158" tvg-name="Only Music" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/only-music.webp" group-title="Music",Only Music
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://mumbai-edge.smartplaytv.in/OnlyMusic/index.m3u8
 #EXTINF:-1 tvg-id="ch_165" tvg-name="B4U Music" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/b4u-music.webp" group-title="Music",B4U Music
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://prod-linear-media.toffeelive.com/cdn/live/b4u_music/playlist.m3u8?edge-cache-token=Expires=1798507843~Starts=1798504243~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=9IpyxVuWFmqQwckovNBJuHW1Wh_07bFDoKYcgwWtGdsb6pm0SMv21_bNy9xKhksDH1vHoW439AUdPCaJ5n1mCg
