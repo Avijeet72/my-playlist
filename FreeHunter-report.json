@@ -1,11 +1,11 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-29T12:56:31.804948+00:00",
+  "checked_at_utc": "2026-12-29T18:57:02.974515+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
   "output": "FreeHunter-active.m3u",
   "total": 191,
-  "active": 141,
-  "unavailable": 50,
+  "active": 140,
+  "unavailable": 51,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -16,10 +16,6 @@
     {
       "channel": "Aqlvoy",
       "reason": "http_404"
-    },
-    {
-      "channel": "Balapan International (1080p)",
-      "reason": "http_503"
     },
     {
       "channel": "Bolajon (576p)",
@@ -104,6 +100,10 @@
     {
       "channel": "Logos TV Kids (720p) [Not 24/7]",
       "reason": "http_404"
+    },
+    {
+      "channel": "Minika Go (720p)",
+      "reason": "http_502"
     },
     {
       "channel": "Mult i muzyka (576p)",
@@ -192,6 +192,10 @@
     {
       "channel": "ToonGoggles (720p)",
       "reason": "URLError"
+    },
+    {
+      "channel": "TRT Cocuk (1440p)",
+      "reason": "http_403"
     },
     {
       "channel": "V gostyakh u skazki (1080p)",
