@@ -1,11 +1,11 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2026-12-29T06:57:01.228154+00:00",
+  "checked_at_utc": "2026-12-29T12:58:31.056282+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "output": "Tvchit-active.m3u",
   "total": 594,
-  "active": 576,
-  "unavailable": 18,
+  "active": 574,
+  "unavailable": 20,
   "workers": 8,
   "retry_attempts": 3,
   "unavailable_samples": [
@@ -14,15 +14,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "Hebron TV (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "India Ahead (576p)",
+      "channel": "Ekamra Bharat Odia (400p)",
       "reason": "http_404"
     },
     {
       "channel": "Namdhari (404p) [Not 24/7]",
+      "reason": "http_404"
+    },
+    {
+      "channel": "One Paschima (400p)",
       "reason": "http_404"
     },
     {
@@ -54,11 +54,19 @@
       "reason": "http_404"
     },
     {
+      "channel": "MKN Marathi (576p)",
+      "reason": "http_404"
+    },
+    {
       "channel": "Asianet HD (720p)",
       "reason": "http_404"
     },
     {
       "channel": "BRK News (720p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "All Time Movies (576p)",
       "reason": "http_404"
     },
     {
@@ -70,15 +78,15 @@
       "reason": "http_404"
     },
     {
-      "channel": "KBP Times (1080p)",
-      "reason": "URLError"
-    },
-    {
       "channel": "News Nation 81 (1080p)",
-      "reason": "URLError"
+      "reason": "http_404"
     },
     {
       "channel": "Pradesh24 Gujarati (1080p)",
+      "reason": "http_404"
+    },
+    {
+      "channel": "Prime News (1080p)",
       "reason": "http_404"
     }
   ]
