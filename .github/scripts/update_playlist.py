@@ -300,6 +300,9 @@ def process_playon_source(item):
 
     quarantine_output = header.rstrip() + "\n"
     for i, entry in enumerate(entries):
+        if results[i]["tier"] == "DEAD":
+            dead_output += "\n".join(entry).rstrip() + "\n"
+            continue
         if results[i]["tier"] not in ("WEAK", "UNCERTAIN"):
             continue
         item_result = results[i]
@@ -347,6 +350,13 @@ def process_playon_source(item):
         "active": len(active_entries),
         "unverified": len(quarantine_entries),
         "dead_removed": len(dead_entries),
+        "dead_output_count": len(dead_entries),
+        "dead_samples": [
+            {"channel": next((line.rsplit(",", 1)[-1] for line in entries[i]
+                              if line.startswith("#EXTINF")), "Unknown"),
+             "url": stream_url(entries[i])}
+            for i in range(len(entries)) if results[i]["tier"] == "DEAD"
+        ][:100],
         "tier_counts": tier_counts,
         "workers": PLAYON_WORKERS,
         "timeout_seconds_per_request": PLAYON_TIMEOUT,
@@ -377,7 +387,9 @@ def process_tiered_source(item):
     name = item.get("name") or item["output_file"]
     source_url = item["source_url"]
     output_file = item["output_file"]
-    unverified_file = item["unverified_file"]
+    stem = output_file[:-4] if output_file.lower().endswith(".m3u") else output_file
+    unverified_file = item.get("unverified_file") or f"{stem}-Unverified.m3u"
+    dead_file = item.get("dead_file") or f"{stem}-Dead.m3u"
     report_file = item["report_file"]
 
     source_urls = item.get("source_urls") or [source_url]
@@ -518,6 +530,7 @@ def process_tiered_source(item):
         active_output += "\n".join(entry).rstrip() + "\n"
 
     unverified_output = header.rstrip() + "\n"
+    dead_output = header.rstrip() + "\n"
     for i, entry in enumerate(entries):
         if results[i]["tier"] not in ("WEAK", "UNCERTAIN"):
             continue
@@ -537,6 +550,8 @@ def process_tiered_source(item):
         f.write(active_output)
     with open(unverified_file, "w", encoding="utf-8", newline="\n") as f:
         f.write(unverified_output)
+    with open(dead_file, "w", encoding="utf-8", newline="\n") as f:
+        f.write(dead_output)
 
     tier_counts = {
         tier: sum(1 for result in results.values() if result["tier"] == tier)
@@ -555,6 +570,7 @@ def process_tiered_source(item):
         "source_files_failed_or_empty": len(source_file_errors),
         "output": output_file,
         "unverified_output": unverified_file,
+        "dead_output": dead_file,
         "total_checked": len(entries),
         "duplicate_channel_url_entries_removed": raw_entry_count - len(entries),
         "active": len(active_entries),
@@ -576,14 +592,15 @@ def process_tiered_source(item):
         f"{name}: checked {len(entries)}; Active {len(active_entries)}, "
         f"Unverified {len(unverified_entries)}, Dead removed {len(dead_entries)}."
     )
-    return [output_file, unverified_file, report_file]
+    return [output_file, unverified_file, dead_file, report_file]
 
 
 def process_source(item):
     if item.get("output_file") == "Active-PlayON.m3u":
         return process_playon_source(item)
-    if item.get("validation_mode") == "three_pass":
-        return process_tiered_source(item)
+    # Apply the same three-pass stream checker to every non-PlayON feed.
+    # Missing/uncertain links are quarantined; confirmed dead links get a separate report playlist.
+    return process_tiered_source(item)
 
     name = item.get("name") or item["output_file"]
     source_url = item["source_url"]
