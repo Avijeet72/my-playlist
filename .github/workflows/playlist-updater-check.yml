@@ -1,0 +1,26 @@
+name: PlayON Updater Syntax Checks
+
+on:
+  pull_request:
+    paths:
+      - ".github/scripts/update_playlist.py"
+      - "playon-sources.json"
+      - ".github/workflows/playlist-updater-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compile updater
+        run: python -m py_compile .github/scripts/update_playlist.py
+      - name: Validate playlist configuration JSON
+        run: python -m json.tool playon-sources.json > /dev/null
