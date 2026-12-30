@@ -167,6 +167,9 @@ http://172.16.29.3:8090/hls/sonymaxhd.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d7/StarPlus_Logo.png" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d7/StarPlus_Logo.png" group-title="",Star Plus
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://172.16.29.3:8090/hls/StarPlusHD.m3u8
+#EXTINF:-1 tvg-logo="https://dl.dropbox.com/s/xolazzofexo6ub8/boishakhi.png" group-title="BANGLA" tvg-logo="https://dl.dropbox.com/s/xolazzofexo6ub8/boishakhi.png" group-title="BANGLA",BOISHAKHI TV
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/srhady/CricketLive/main/posters/Pakistan%20vs%20Bangladesh.png" group-title="Live Cricket", Pakistan vs Bangladesh (PTVPK)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 #EXTVLCOPT:http-referrer=https://teachtrendhub.com/
@@ -191,3 +194,6 @@ https://cdn10.zohanayaan.com:1686/hls/hdchnl2.m3u8?md5=bCeDNT3aIKCsd-0zg3KoWw&ex
 # last_update: 08:45:17 AM 18-05-2026
 # ===== FANCODE =====
 #last update time: 08:45:18 AM 18-05-2026
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg" group-title="Live Sports",Northern Brave vs Central Stags - Men's Super Smash 2026/27
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://sonydaimenew.akamaized.net/hls/live/2120300/Criclive3012/ENG/master.m3u8?hdnea=exp=1798667034~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b1173ef56947a91d2a8b502f751ff851d6c2c9ca7ee42b3a3bd080c5f6578031
