@@ -1,6 +1,6 @@
 {
   "name": "KB TV M3U8 Update",
-  "checked_at_utc": "2026-12-30T13:50:08.072116+00:00",
+  "checked_at_utc": "2026-12-30T20:21:08.009170+00:00",
   "source": "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/KB%20M3u8%20Update.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/KB%20M3u8%20Update.m3u"
@@ -19,14 +19,14 @@
   "total_checked": 160,
   "duplicate_channel_url_entries_removed": 0,
   "active": 81,
-  "unverified": 44,
-  "dead_removed": 35,
+  "unverified": 43,
+  "dead_removed": 36,
   "tier_counts": {
-    "STRONG": 79,
-    "MEDIUM": 2,
+    "STRONG": 81,
+    "MEDIUM": 0,
     "WEAK": 0,
-    "UNCERTAIN": 44,
-    "DEAD": 35
+    "UNCERTAIN": 43,
+    "DEAD": 36
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
