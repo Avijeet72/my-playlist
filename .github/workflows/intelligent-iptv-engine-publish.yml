@@ -5,6 +5,8 @@ on:
   pull_request:
     paths:
       - ".github/scripts/intelligent_iptv_engine.py"
+      - ".github/scripts/adult_playlist_guard.py"
+      - ".github/scripts/test_adult_playlist_guard.py"
       - ".github/workflows/intelligent-iptv-engine-publish.yml"
   schedule:
     - cron: "23 */6 * * *"
