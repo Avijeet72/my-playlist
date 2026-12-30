@@ -1,15 +1,15 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-30T07:55:44.819767+00:00
+- Generated UTC: 2026-12-30T08:44:31.338504+00:00
 - Configured playlists: 50
-- Playlist entries: 9225
-- Unique URLs found: 5503
+- Playlist entries: 9194
+- Unique URLs found: 5493
 - URLs tested: 2500
-- Fully passed (3/3): 1327
-- Partially passed: 86
-- Failed: 1087
+- Fully passed (3/3): 1335
+- Partially passed: 87
+- Failed: 1078
 - Channels found: 1750
-- Channels with multiple testable sources: 137
+- Channels with multiple testable sources: 141
 
 ## Source loading
 - **PlayON** (Active-PlayON.m3u): LOADED; entries 215
@@ -32,10 +32,10 @@
 - **NAFI-TV** (NAFI-TV-active.m3u): LOADED; entries 94
 - **IPTVmax** (IPTVmax-active.m3u): LOADED; entries 403
 - **Azam Public IPTV** (Azam-Public-active.m3u8): LOADED; entries 33
-- **SonyLiv** (SonyLiv-active.m3u): LOADED; entries 1
+- **SonyLiv** (SonyLiv-active.m3u): LOADED; entries 0
 - **SRHADY Telegram Playlist** (SRHADY-Telegram-active.m3u): LOADED; entries 0
 - **Aladin Television BD** (Aladin-BD-active.m3u): LOADED; entries 236
-- **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOADED; entries 103
+- **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOADED; entries 73
 - **Aladin HK TV** (Aladin-HK-active.m3u): LOADED; entries 213
 - **Aladin SM IPTV** (Aladin-SM-active.m3u): LOADED; entries 224
 - **World IPTV Bangladesh** (World-IPTV-BD-active.m3u): LOADED; entries 16
@@ -64,36 +64,36 @@
 - **Temporary current playlist** (temporay.m3u): LOADED; entries 49
 
 ## Fastest measured sources (first 30)
-- **Premier Sports 2** — NAFI-TV: 100.0% success; median 9.9 ms; rank 1 for this channel.
-- **Premier Sports 1** — NAFI-TV: 100.0% success; median 11.2 ms; rank 1 for this channel.
-- **Willow Sports** — NAFI-TV: 100.0% success; median 20.7 ms; rank 1 for this channel.
-- **Ayush TV (576p)** — Doubo India: 100.0% success; median 20.9 ms; rank 1 for this channel.
-- **Star Jalsha HD** — Bypass 3: 100.0% success; median 21.2 ms; rank 1 for this channel.
-- **Program Promo** — FreeHunter: 100.0% success; median 21.8 ms; rank 1 for this channel.
-- **Asianet Movies** — Neoxinic: 100.0% success; median 21.9 ms; rank 1 for this channel.
-- **TNT 3** — NAFI-TV: 100.0% success; median 22.6 ms; rank 1 for this channel.
-- **Star Maa Movies** — Bypass 3: 100.0% success; median 22.7 ms; rank 1 for this channel.
-- **Zoom** — Aladin Television BD: 100.0% success; median 22.7 ms; rank 1 for this channel.
-- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 23.0 ms; rank 1 for this channel.
-- **Asianet HD KB** — PlayON: 100.0% success; median 23.2 ms; rank 1 for this channel.
-- **TNT Sports 1** — NAFI-TV: 100.0% success; median 23.2 ms; rank 1 for this channel.
-- **Wion** — PlayON: 100.0% success; median 24.3 ms; rank 1 for this channel.
-- **beIN SPORTS** — Aladin HK TV: 100.0% success; median 24.5 ms; rank 1 for this channel.
-- **Salaam TV (720p)** — TV Chit: 100.0% success; median 25.5 ms; rank 1 for this channel.
-- **Zee 24 Ghanta** — Doubo Bangla: 100.0% success; median 25.6 ms; rank 1 for this channel.
-- **DD Bangla** — PlayON: 100.0% success; median 25.7 ms; rank 1 for this channel.
-- **DD Tripura** — Bypass 3: 100.0% success; median 25.8 ms; rank 1 for this channel.
-- **D sports 2** — NAFI-TV: 100.0% success; median 26.1 ms; rank 1 for this channel.
-- **CNA** — Aladin Television BD: 100.0% success; median 26.3 ms; rank 1 for this channel.
-- **Zee Bangla** — Aladin HK TV: 100.0% success; median 27.0 ms; rank 1 for this channel.
-- **Channel 16** — Bypass 3: 100.0% success; median 27.3 ms; rank 1 for this channel.
-- **FOX AQ 3** — NAFI-TV: 100.0% success; median 27.5 ms; rank 1 for this channel.
-- **TUDN Mexico** — NAFI-TV: 100.0% success; median 28.0 ms; rank 1 for this channel.
-- **Aastha Tamil (480p)** — TV Chit: 100.0% success; median 28.1 ms; rank 1 for this channel.
-- **Sportv** — NAFI-TV: 100.0% success; median 28.4 ms; rank 1 for this channel.
-- **NDTV Profit (1080p)** — TV Chit: 100.0% success; median 28.5 ms; rank 1 for this channel.
-- **CBS News** — Bypass 3: 100.0% success; median 28.7 ms; rank 1 for this channel.
-- **CNA International** — Bypass 3: 100.0% success; median 28.8 ms; rank 1 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 25.2 ms; rank 1 for this channel.
+- **Premier Sports 1** — NAFI-TV: 100.0% success; median 26.8 ms; rank 1 for this channel.
+- **Program Promo** — FreeHunter: 100.0% success; median 47.9 ms; rank 1 for this channel.
+- **SABC News** — Bypass 3: 100.0% success; median 48.6 ms; rank 1 for this channel.
+- **CBS News** — Bypass 3: 100.0% success; median 50.9 ms; rank 1 for this channel.
+- **PPA Tour: Cary-Quarterfinals #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=2be100252a42be3a17d29c93e28eaacc:07c5e72df3602e9652dd06d839776e72** — NAFI-TV: 100.0% success; median 52.7 ms; rank 1 for this channel.
+- **Good News Today** — Bypass 3: 100.0% success; median 67.7 ms; rank 1 for this channel.
+- **Hiii** — Azam Public IPTV: 100.0% success; median 67.8 ms; rank 1 for this channel.
+- **Qello Concerts by Stingray (1080p)** — TV Chit: 100.0% success; median 68.4 ms; rank 1 for this channel.
+- **Asianet HD KB** — PlayON: 100.0% success; median 69.0 ms; rank 1 for this channel.
+- **Baby Shark TV (1080p)** — FreeHunter: 100.0% success; median 69.0 ms; rank 1 for this channel.
+- **CNA International** — Bypass 3: 100.0% success; median 69.0 ms; rank 1 for this channel.
+- **PBS Kids (720p)** — FreeHunter: 100.0% success; median 69.1 ms; rank 1 for this channel.
+- **PBS Kids Mountain (1080p)** — FreeHunter: 100.0% success; median 69.2 ms; rank 1 for this channel.
+- **PBS Kids Hawaii (720p)** — FreeHunter: 100.0% success; median 69.5 ms; rank 1 for this channel.
+- **Stingray Today's KPOP (1080p)** — TV Chit: 100.0% success; median 69.7 ms; rank 1 for this channel.
+- **Zee 24 Ghanta** — Doubo Bangla: 100.0% success; median 69.7 ms; rank 1 for this channel.
+- **NDTV Good Times** — Bypass 3: 100.0% success; median 69.9 ms; rank 1 for this channel.
+- **Stingray The Spa (1080p)** — TV Chit: 100.0% success; median 70.1 ms; rank 1 for this channel.
+- **beIN SPORTS** — Aladin HK TV: 100.0% success; median 70.2 ms; rank 1 for this channel.
+- **Salaam TV (720p)** — TV Chit: 100.0% success; median 70.5 ms; rank 1 for this channel.
+- **PBS Kids Alaska (1080p)** — FreeHunter: 100.0% success; median 70.6 ms; rank 1 for this channel.
+- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 70.9 ms; rank 1 for this channel.
+- **Star Maa Movies** — Bypass 3: 100.0% success; median 70.9 ms; rank 1 for this channel.
+- **Wion** — PlayON: 100.0% success; median 71.0 ms; rank 1 for this channel.
+- **PBS Kids Pacific (1080p)** — FreeHunter: 100.0% success; median 71.1 ms; rank 1 for this channel.
+- **Channel 16** — Bypass 3: 100.0% success; median 71.5 ms; rank 1 for this channel.
+- **Ninja Kidz TV (1080p)** — FreeHunter: 100.0% success; median 73.5 ms; rank 1 for this channel.
+- **Star Jalsha HD** — Bypass 3: 100.0% success; median 73.7 ms; rank 1 for this channel.
+- **Ayush TV (576p)** — Doubo India: 100.0% success; median 73.8 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
