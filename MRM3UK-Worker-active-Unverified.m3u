@@ -258,6 +258,9 @@ http://circleplaylists.geoclaster.xyz:8082/RTV/index.m3u8
 #EXTINF:-1, MADANI TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://tvsen7.aynaott.com/MadaniTV/index.m3u8?e=1784102568&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=53ed67e964fe885411421a49f01856fb
+#EXTINF:-1, Drama 24
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://vods2.aynaott.com/gseriesDrama/index.m3u8
 #EXTINF:-1, Enter TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_530;http_530;http_530
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
@@ -271,7 +274,7 @@ https://amg00966-amg00966c10-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playli
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
 #EXTINF:-1, 1. KidDo MATIX
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_504;http_504;http_504
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_504;http_504
 https://cc-le0kohm4qt3mk.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-le0kohm4qt3mk/OTM/OTM_KiddoMatix-SCTE_SAMSUNG/playlist.m3u8
 #EXTINF:-1, Taaza TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -306,9 +309,12 @@ https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91e
 #EXTINF:-1, MU | Jalwa
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/playlist.m3u8
-#EXTINF:-1, BD | TBN 24 USA
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-http://cdn01.palki.tv/live/TBN24-M/index.m3u8
+#EXTINF:-1, NEWS | Zee Hindustan
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8
+#EXTINF:-1, IN | Calcutta News
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://legitpro.co.in/cnnnews/index.m3u8
 #EXTINF:-1, NEWS | Lahore Rang
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/lhrrang-179/playlist.m3u8
@@ -321,6 +327,9 @@ https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEar
 #EXTINF:-1, Outdoor Channel
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg" group-title="Live Sports",Northern Brave vs Central Stags - Men's Super Smash 2026/27
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://sonydaimenew.akamaized.net/hls/live/2120300/Criclive3012/ENG/master.m3u8?hdnea=exp=1798667034~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b1173ef56947a91d2a8b502f751ff851d6c2c9ca7ee42b3a3bd080c5f6578031
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798284293776871_SuperSmash_Womens_Northern_Brave_vs_Central_Hinds_landscape_thumb.jpg" group-title="Live Sports",Northern Brave vs Central Hinds - Women's Super Smash 2026/27
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://sonydaimenew.akamaized.net/hls/live/2120299/Criclive2912/ENG/master.m3u8?hdnea=exp=1798643552~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=57c04d5d2ef6ec0b8e0567bbbb11dc06154378e5af8fa9c17aa0915ee6f80482
