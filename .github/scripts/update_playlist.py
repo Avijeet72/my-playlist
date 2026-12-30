@@ -700,7 +700,16 @@ def git_run(args, check=True):
 
 def publish_batch(generated_files, batch_number):
     """Commit and push only this batch's successful generated outputs."""
-    unique_files = list(dict.fromkeys(list(generated_files) + ["discovered-playlist-feeds.json"]))
+    playlist_files = [path for path in generated_files if str(path).lower().endswith((".m3u", ".m3u8"))]
+    if playlist_files:
+        subprocess.run(
+            ["python3", ".github/scripts/adult_playlist_guard.py", *playlist_files],
+            check=True
+        )
+    unique_files = list(dict.fromkeys(
+        list(generated_files) + ["discovered-playlist-feeds.json",
+        "playlists/Quarantined-Adult-PlayON.m3u"]
+    ))
     with open(MANIFEST_FILE, "w", encoding="utf-8") as manifest:
         manifest.write("\n".join(unique_files) + ("\n" if unique_files else ""))
 
