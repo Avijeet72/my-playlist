@@ -1,15 +1,15 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-30T01:03:54.401620+00:00
+- Generated UTC: 2026-12-30T01:13:53.859532+00:00
 - Configured playlists: 50
 - Playlist entries: 9100
-- Unique URLs found: 5496
+- Unique URLs found: 5500
 - URLs tested: 2500
-- Fully passed (3/3): 1336
-- Partially passed: 84
-- Failed: 1080
-- Channels found: 1744
-- Channels with multiple testable sources: 143
+- Fully passed (3/3): 1315
+- Partially passed: 59
+- Failed: 1126
+- Channels found: 1743
+- Channels with multiple testable sources: 128
 
 ## Source loading
 - **PlayON** (Active-PlayON.m3u): LOADED; entries 215
@@ -64,36 +64,36 @@
 - **Temporary current playlist** (temporay.m3u): LOADED; entries 49
 
 ## Fastest measured sources (first 30)
-- **CNA** — Aladin Television BD: 100.0% success; median 15.2 ms; rank 1 for this channel.
-- **TNT Sports 1** — NAFI-TV: 100.0% success; median 15.3 ms; rank 1 for this channel.
-- **Ayush TV (576p)** — Doubo India: 100.0% success; median 16.2 ms; rank 1 for this channel.
-- **DD Tripura** — Bypass 3: 100.0% success; median 16.9 ms; rank 1 for this channel.
-- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 17.0 ms; rank 1 for this channel.
-- **Asianet Movies** — Neoxinic: 100.0% success; median 17.1 ms; rank 1 for this channel.
-- **Asianet HD KB** — PlayON: 100.0% success; median 17.5 ms; rank 1 for this channel.
-- **DD URDU** — Bypass 3: 100.0% success; median 17.7 ms; rank 1 for this channel.
-- **Star Maa Movies** — Bypass 3: 100.0% success; median 18.1 ms; rank 1 for this channel.
-- **Premier Sports 2** — NAFI-TV: 100.0% success; median 18.4 ms; rank 1 for this channel.
-- **Star Jalsha HD** — Bypass 3: 100.0% success; median 18.5 ms; rank 1 for this channel.
-- **beIN SPORTS** — Aladin HK TV: 100.0% success; median 19.0 ms; rank 1 for this channel.
-- **NDTV Good Times** — Bypass 3: 100.0% success; median 19.1 ms; rank 1 for this channel.
-- **Wion** — PlayON: 100.0% success; median 19.2 ms; rank 1 for this channel.
-- **Zoom** — Aladin Television BD: 100.0% success; median 19.6 ms; rank 1 for this channel.
-- **TNT 1** — NAFI-TV: 100.0% success; median 21.0 ms; rank 1 for this channel.
-- **Disha TV (360p)** — Bulutindia: 100.0% success; median 21.5 ms; rank 1 for this channel.
-- **CNA International** — Bypass 3: 100.0% success; median 21.6 ms; rank 1 for this channel.
-- **Bharat Samachar TV** — Bypass 3: 100.0% success; median 21.7 ms; rank 1 for this channel.
-- **Khabrain Abhi Tak (396p)** — TV Chit: 100.0% success; median 21.7 ms; rank 1 for this channel.
-- **TUDN Mexico** — NAFI-TV: 100.0% success; median 22.2 ms; rank 1 for this channel.
-- **Argus News (576p)** — Doubo India: 100.0% success; median 22.5 ms; rank 1 for this channel.
-- **DD Bangla** — PlayON: 100.0% success; median 22.6 ms; rank 1 for this channel.
-- **Zee Bangla** — Aladin HK TV: 100.0% success; median 22.7 ms; rank 1 for this channel.
-- **DD Goa (504p)** — TV Chit: 100.0% success; median 23.0 ms; rank 1 for this channel.
-- **Pasand TV (576p)** — TV Chit: 100.0% success; median 23.0 ms; rank 1 for this channel.
-- **Colors Kannada** — Neoxinic: 100.0% success; median 23.1 ms; rank 1 for this channel.
-- **Willow Sports** — NAFI-TV: 100.0% success; median 23.1 ms; rank 1 for this channel.
-- **ABP Ganga KB** — PlayON: 100.0% success; median 23.4 ms; rank 1 for this channel.
-- **DD Chhattisgarh** — Bypass 3: 100.0% success; median 23.6 ms; rank 1 for this channel.
+- **TUDN Mexico** — NAFI-TV: 100.0% success; median 7.9 ms; rank 1 for this channel.
+- **FOX AQ 1** — NAFI-TV: 100.0% success; median 8.1 ms; rank 1 for this channel.
+- **Sportv** — NAFI-TV: 100.0% success; median 8.6 ms; rank 1 for this channel.
+- **FOX AQ 4k 1** — NAFI-TV: 100.0% success; median 8.9 ms; rank 1 for this channel.
+- **TNT Sports 1** — NAFI-TV: 100.0% success; median 9.1 ms; rank 1 for this channel.
+- **Caze Tv HD 2** — NAFI-TV: 100.0% success; median 9.2 ms; rank 1 for this channel.
+- **Fox HD 1** — NAFI-TV: 100.0% success; median 9.3 ms; rank 1 for this channel.
+- **FOX AQ 4** — NAFI-TV: 100.0% success; median 9.6 ms; rank 1 for this channel.
+- **FOX AQ 3** — NAFI-TV: 100.0% success; median 9.7 ms; rank 1 for this channel.
+- **FOX AQ 4k 2** — NAFI-TV: 100.0% success; median 10.0 ms; rank 1 for this channel.
+- **FOX AQ 2** — NAFI-TV: 100.0% success; median 10.1 ms; rank 1 for this channel.
+- **D sports 1** — NAFI-TV: 100.0% success; median 10.2 ms; rank 1 for this channel.
+- **FOX 1 HD** — NAFI-TV: 100.0% success; median 10.3 ms; rank 1 for this channel.
+- **TNT 1** — NAFI-TV: 100.0% success; median 10.4 ms; rank 1 for this channel.
+- **D sports 2** — NAFI-TV: 100.0% success; median 10.7 ms; rank 1 for this channel.
+- **CTV AQ** — NAFI-TV: 100.0% success; median 10.8 ms; rank 1 for this channel.
+- **TNS AQ 1** — NAFI-TV: 100.0% success; median 10.8 ms; rank 1 for this channel.
+- **TNT 4** — NAFI-TV: 100.0% success; median 11.3 ms; rank 1 for this channel.
+- **Willow Sports** — NAFI-TV: 100.0% success; median 11.4 ms; rank 1 for this channel.
+- **Bein Sports 3** — NAFI-TV: 100.0% success; median 11.7 ms; rank 1 for this channel.
+- **TNT 2** — NAFI-TV: 100.0% success; median 11.8 ms; rank 1 for this channel.
+- **FOX AQ 5** — NAFI-TV: 100.0% success; median 12.0 ms; rank 1 for this channel.
+- **TSN AQ 2** — NAFI-TV: 100.0% success; median 12.7 ms; rank 1 for this channel.
+- **TVE La 1** — NAFI-TV: 100.0% success; median 13.2 ms; rank 1 for this channel.
+- **TNT 3** — NAFI-TV: 100.0% success; median 13.6 ms; rank 1 for this channel.
+- **Caze Tv HD 1** — NAFI-TV: 100.0% success; median 14.5 ms; rank 1 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 14.5 ms; rank 1 for this channel.
+- **Ayush TV (576p)** — Doubo India: 100.0% success; median 17.0 ms; rank 1 for this channel.
+- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 17.6 ms; rank 1 for this channel.
+- **Asianet Movies** — Neoxinic: 100.0% success; median 18.1 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
