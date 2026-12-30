@@ -42,7 +42,7 @@ def parse_entries(text: str):
 def channel_label(entry):
     extinf = next((line for line in entry if line.lstrip().startswith("#EXTINF")), "")
     display = extinf.rsplit(",", 1)[-1] if "," in extinf else ""
-    attrs = " ".join(re.findall(r'([\w-]+)="([^"]*)"', extinf))
+    attrs = " ".join(re.findall(r'[\\w-]+="[^"]*"', extinf))
     return " ".join([display, extinf, attrs, *entry])
 
 def adult_reason(entry):
@@ -56,9 +56,11 @@ def adult_reason(entry):
 def sanitize_playlist_text(text: str):
     header, entries = parse_entries(text)
     safe_entries, quarantined = [], []
+    quarantine_count = 0
     for entry in entries:
         reason = adult_reason(entry)
         if reason:
+            quarantine_count += 1
             extinf = next((line for line in entry if line.lstrip().startswith("#EXTINF")), "#EXTINF:-1,Unknown")
             # Keep identifying metadata only. Never copy stream URLs, credentials or tokens.
             metadata = [line for line in entry if line.lstrip().startswith("#") and not line.lstrip().startswith("#PLAYON-SOURCE:")]
@@ -70,7 +72,7 @@ def sanitize_playlist_text(text: str):
             safe_entries.append(entry)
     safe_text = "\n".join(header + [line for entry in safe_entries for line in entry]) + "\n"
     quarantine_text = "\n".join(quarantined)
-    return safe_text, quarantine_text, len(quarantined) // 3 if quarantined else 0
+    return safe_text, quarantine_text, quarantine_count
 
 def main(paths):
     quarantine_entries = []
@@ -88,10 +90,12 @@ def main(paths):
             quarantine_entries.append(f"# Source file: {raw_path}\n{quarantine_text}")
             total_removed += removed
         print(f"ADULT GUARD: {raw_path}: quarantined {removed} entry(s)")
+    QUARANTINE.parent.mkdir(parents=True, exist_ok=True)
+    existing = QUARANTINE.read_text(encoding="utf-8") if QUARANTINE.exists() else "#EXTM3U\n# PlayON adult-labelled quarantine; URLs intentionally withheld\n"
     if quarantine_entries:
-        QUARANTINE.parent.mkdir(parents=True, exist_ok=True)
-        existing = QUARANTINE.read_text(encoding="utf-8") if QUARANTINE.exists() else "#EXTM3U\n# PlayON adult-labelled quarantine; URLs intentionally withheld\n"
         QUARANTINE.write_text(existing.rstrip() + "\n" + "\n".join(quarantine_entries) + "\n", encoding="utf-8", newline="\n")
+    elif not QUARANTINE.exists():
+        QUARANTINE.write_text(existing, encoding="utf-8", newline="\n")
     print(f"ADULT GUARD COMPLETE: {total_removed} adult-labelled channel(s) removed from generated playlists.")
     return total_removed
 
