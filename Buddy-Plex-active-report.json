@@ -1,6 +1,6 @@
 {
   "name": "Buddy Plex All",
-  "checked_at_utc": "2026-12-29T20:38:20.064465+00:00",
+  "checked_at_utc": "2026-12-30T07:18:03.800454+00:00",
   "source": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u"
@@ -15,17 +15,18 @@
   "source_files_failed_or_empty": 0,
   "output": "Buddy-Plex-active.m3u",
   "unverified_output": "Buddy-Plex-active-Unverified.m3u",
-  "total_checked": 8867,
-  "duplicate_channel_url_entries_removed": -5991,
-  "active": 523,
-  "unverified": 7963,
-  "dead_removed": 381,
+  "dead_output": "Buddy-Plex-active-Dead.m3u",
+  "total_checked": 8226,
+  "duplicate_channel_url_entries_removed": -5350,
+  "active": 420,
+  "unverified": 7511,
+  "dead_removed": 295,
   "tier_counts": {
-    "STRONG": 382,
-    "MEDIUM": 141,
-    "WEAK": 150,
-    "UNCERTAIN": 7813,
-    "DEAD": 381
+    "STRONG": 338,
+    "MEDIUM": 82,
+    "WEAK": 140,
+    "UNCERTAIN": 7371,
+    "DEAD": 295
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
