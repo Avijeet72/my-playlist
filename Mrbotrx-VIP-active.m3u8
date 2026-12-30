@@ -53,6 +53,8 @@ https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
 https://ekusheyserver.com/etvlivesn.m3u8
 #EXTINF:-1 tvg-id="news.21.bangla.tv.(1080p)" tvg-name="News 21 Bangla TV (1080p)" tvg-logo="" group-title="FAST News",News 21 Bangla TV (1080p)
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
+#EXTINF:-1 tvg-id="4tv.news.(576p)" tvg-name="4TV News (576p)" tvg-logo="" group-title="FAST News",4TV News (576p)
+https://cdn.pishow.tv/ott/live/1007/master.m3u8
 #EXTINF:-1 tvg-id="akd.calcutta.news.(576p)" tvg-name="AKD Calcutta News (576p)" tvg-logo="" group-title="FAST News",AKD Calcutta News (576p)
 https://cdn.pishow.tv/ott/live/237/master.m3u8
 #EXTINF:-1 tvg-id="bansal.news.(576p)" tvg-name="Bansal News (576p)" tvg-logo="" group-title="FAST News",Bansal News (576p)
@@ -89,6 +91,8 @@ https://cdn.pishow.tv/ott/live/389/master.m3u8
 https://cdn.pishow.tv/ott/live/1271/master.m3u8
 #EXTINF:-1 tvg-id="abp.ananda.(1080p)" tvg-name="ABP Ananda (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png?lock=720x540" group-title="FAST News",ABP Ananda (1080p)
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
+#EXTINF:-1 tvg-id="akd.calcutta.news.(1080p)" tvg-name="AKD Calcutta News (1080p)" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png" group-title="FAST News",AKD Calcutta News (1080p)
+https://live.legitpro.co.in/cnnnews/index.m3u8
 #EXTINF:-1 tvg-id="akhon.kolkata.(478p)" tvg-name="Akhon Kolkata (478p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png" group-title="FAST News",Akhon Kolkata (478p)
 https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
 #EXTINF:-1 tvg-id="ananda.barta.(720p)" tvg-name="Ananda Barta (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_Barta.png" group-title="FAST News",Ananda Barta (720p)
@@ -169,14 +173,10 @@ https://s.emisoras.tv:8081/diostevekids/index.m3u8
 https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
 #EXTINF:-1 tvg-id="zb.cartoon.(1080p)" tvg-name="ZB Cartoon (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbcatun.png" group-title="FAST Kids",ZB Cartoon (1080p)
 https://server.zillarbarta.com/zbcatun/video.m3u8
-#EXTINF:-1 tvg-id="discovery.channel.(india).(576p)" tvg-name="Discovery Channel (India) (576p)" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002E9L1W.png?lock=720x540" group-title="FAST Documentary",Discovery Channel (India) (576p)
-http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="discovery.channel.(india).hd.(1080p)" tvg-name="Discovery Channel (India) HD (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s159106_ld_h15_aa.png?lock=720x540" group-title="FAST Documentary",Discovery Channel (India) HD (1080p)
 http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
 #EXTINF:-1 tvg-id="azan.tv" tvg-name="Azan TV" tvg-logo="https://i.imgur.com/JlqS6I4.jpeg" group-title="FAST Religious",Azan TV
 https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
-#EXTINF:-1 tvg-id="jtbs.classic" tvg-name="JTBS Classic" tvg-logo="https://jtbsclassic.dpdns.org/logo.png" group-title="FAST Religious",JTBS Classic
-https://jtbsclassic.dpdns.org/live.m3u8
 #EXTINF:-1 tvg-id="madani.channel.bangla.(1080p)" tvg-name="Madani Channel Bangla (1080p)" tvg-logo="https://i.imgur.com/vIJTVia.png" group-title="FAST Religious",Madani Channel Bangla (1080p)
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
 #EXTINF:-1 tvg-id="mta1.world.(1080p)" tvg-name="MTA1 World (1080p)" tvg-logo="https://i.imgur.com/bYiRfAg.png" group-title="FAST Religious",MTA1 World (1080p)
@@ -193,6 +193,8 @@ https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
 https://server.zillarbarta.com/zbbhakti/index.m3u8
 #EXTINF:-1 tvg-id="drama.24" tvg-name="Drama 24" tvg-logo="https://s3.aynaott.com/storage/08773290bf83a917aebc07810f12ed49" group-title="FAST Entertainment",Drama 24
 https://vods2.aynaott.com/gseriesDrama/index.m3u8
+#EXTINF:-1 tvg-id="thikana" tvg-name="Thikana" tvg-logo="https://s3.aynaott.com/storage/6d1aaa03b84a69992940873fc11af8fc" group-title="FAST Entertainment",Thikana
+https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 #EXTINF:-1 tvg-id="court.tv" tvg-name="Court TV" tvg-logo="https://s3.aynaott.com/storage/7deacf82c7f75cf7aaee5e0935c3d2c8" group-title="FAST Entertainment",Court TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 #EXTINF:-1 tvg-id="adventure.earth" tvg-name="Adventure Earth" tvg-logo="https://s3.aynaott.com/storage/13c04e44967d653c70eac9670b47fa5d" group-title="FAST Entertainment",Adventure Earth
@@ -229,8 +231,8 @@ http://stream.spicefmbd.com/stream.m3u8
 https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
 #EXTINF:-1 tvg-id="deshi.tv.(720p)" tvg-name="Deshi TV (720p)" tvg-logo="" group-title="FAST Entertainment",Deshi TV (720p)
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="m3u.world.4k.(1080p)" tvg-name="M3U World 4K (1080p)" tvg-logo="" group-title="FAST Entertainment",M3U World 4K (1080p)
-https://m3uworld4k.paid4k.workers.dev/index.m3u8
+#EXTINF:-1 tvg-id="matribhumi.tv.(720p)" tvg-name="Matribhumi TV (720p)" tvg-logo="" group-title="FAST Entertainment",Matribhumi TV (720p)
+http://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:-1 tvg-id="rajdhani.tv.(1080p)" tvg-name="Rajdhani TV (1080p)" tvg-logo="" group-title="FAST Entertainment",Rajdhani TV (1080p)
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 #EXTINF:-1 tvg-id="rtv.(720p)" tvg-name="RTV (720p)" tvg-logo="" group-title="FAST Entertainment",RTV (720p)
@@ -269,10 +271,6 @@ https://cdn.pishow.tv/ott/live/10/master.m3u8
 https://cdn.pishow.tv/ott/live/35/master.m3u8
 #EXTINF:-1 tvg-id="dd.chhattisgarh.(720p)" tvg-name="DD Chhattisgarh (720p)" tvg-logo="" group-title="FAST Entertainment",DD Chhattisgarh (720p)
 https://cdn.pishow.tv/ott/live/15/master.m3u8
-#EXTINF:-1 tvg-id="dd.india.(no.logo).(576p)" tvg-name="DD India (no logo) (576p)" tvg-logo="" group-title="FAST Entertainment",DD India (no logo) (576p)
-https://cdn.pishow.tv/ott/live/23/master.m3u8
-#EXTINF:-1 tvg-id="dd.kisan.(720p)" tvg-name="DD Kisan (720p)" tvg-logo="" group-title="FAST Entertainment",DD Kisan (720p)
-https://cdn.pishow.tv/ott/live/9/master.m3u8
 #EXTINF:-1 tvg-id="dd.madhya.pradesh.(720p)" tvg-name="DD Madhya Pradesh (720p)" tvg-logo="" group-title="FAST Entertainment",DD Madhya Pradesh (720p)
 https://cdn.pishow.tv/ott/live/31/master.m3u8
 #EXTINF:-1 tvg-id="dd.national.sd.(576p)" tvg-name="DD National SD (576p)" tvg-logo="" group-title="FAST Entertainment",DD National SD (576p)
@@ -341,6 +339,8 @@ https://cdn.pishow.tv/ott/live/439/master.m3u8
 https://cdn.pishow.tv/ott/live/1231/master.m3u8
 #EXTINF:-1 tvg-id="raj.musix.telugu.(720p)" tvg-name="Raj Musix Telugu (720p)" tvg-logo="" group-title="FAST Entertainment",Raj Musix Telugu (720p)
 https://cdn.pishow.tv/ott/live/1213/master.m3u8
+#EXTINF:-1 tvg-id="rupasi.bangla.(720p)" tvg-name="Rupasi Bangla (720p)" tvg-logo="" group-title="FAST Entertainment",Rupasi Bangla (720p)
+https://cdn.pishow.tv/ott/live/1039/master.m3u8
 #EXTINF:-1 tvg-id="saam.tv.(576p)" tvg-name="Saam TV (576p)" tvg-logo="" group-title="FAST Entertainment",Saam TV (576p)
 https://cdn.pishow.tv/ott/live/437/master.m3u8
 #EXTINF:-1 tvg-id="sankara.tv.(576p)" tvg-name="Sankara TV (576p)" tvg-logo="" group-title="FAST Entertainment",Sankara TV (576p)
@@ -383,8 +383,6 @@ https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg0
 https://server.playontv.in/friendstv/index.m3u8
 #EXTINF:-1 tvg-id="jonmobhumi.tv.(720p)" tvg-name="JonmoBhumi TV (720p)" tvg-logo="https://i.imgur.com/2snahLk.png" group-title="FAST Entertainment",JonmoBhumi TV (720p)
 https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="ktv.bangla.(1080p)" tvg-name="KTV Bangla (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/2f8e3b371c660faa2f43a7f0942948a4.png" group-title="FAST Entertainment",KTV Bangla (1080p)
-https://stream.ottlive.co.in/ktvbangla/index.m3u8
 #EXTINF:-1 tvg-id="r.plus.(1080p)" tvg-name="R Plus (1080p)" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="FAST Entertainment",R Plus (1080p)
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
 #EXTINF:-1 tvg-id="r.plus.gold.(1080p)" tvg-name="R Plus Gold (1080p)" tvg-logo="https://i.imgur.com/dpI7XPC.png" group-title="FAST Entertainment",R Plus Gold (1080p)
