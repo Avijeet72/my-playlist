@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T06:18:01.114512+00:00",
+  "generated_at_utc": "2026-12-30T19:31:56.327949+00:00",
   "target_note": "Compared temporay-before-rank-20261227-102129-UTC.m3u against all configured active server playlists.",
   "discovery_scope": [
     "Bangladesh",
@@ -147,37 +147,37 @@
     {
       "server": "MRM3UK IPTV Worker",
       "file": "MRM3UK-Worker-active.m3u",
-      "channels": 303
+      "channels": 304
     },
     {
       "server": "MRM3UK Kichuna",
       "file": "MRM3UK-Kichuna-active.m3u",
-      "channels": 6552
+      "channels": 6554
     },
     {
       "server": "KB TV Auto Update",
       "file": "KB-TV-Auto-active.m3u",
-      "channels": 138
+      "channels": 137
     },
     {
       "server": "KB TV M3U8 Update",
       "file": "KB-TV-M3U8-active.m3u",
-      "channels": 82
+      "channels": 81
     },
     {
       "server": "Judy IPTV Combined",
       "file": "Judy-IPTV-active.m3u",
-      "channels": 1567
+      "channels": 1559
     },
     {
       "server": "Mahdiridoy IPTV",
       "file": "Mahdiridoy-active.m3u",
-      "channels": 3971
+      "channels": 3926
     },
     {
       "server": "Buddy Plex All",
       "file": "Buddy-Plex-active.m3u",
-      "channels": 523
+      "channels": 420
     },
     {
       "server": "Buddy Samsung All",
@@ -192,7 +192,7 @@
     {
       "server": "Mrbotrx VIP",
       "file": "Mrbotrx-VIP-active.m3u8",
-      "channels": 206
+      "channels": 204
     },
     {
       "server": "Mrbotrx All Free TV",
@@ -202,12 +202,12 @@
     {
       "server": "Masumbill BD IPTV",
       "file": "Masumbill-BD-active.m3u",
-      "channels": 528
+      "channels": 529
     },
     {
       "server": "gnaidu India Active",
       "file": "gnaidu-India-active.m3u",
-      "channels": 831
+      "channels": 832
     },
     {
       "server": "Temporary current playlist",
@@ -268,6 +268,20 @@
   "candidate_probe_limit": 300,
   "new_repository_discoveries": 150,
   "discovered_repositories": [
+    {
+      "repository": "Kamleshpaul/apna-tv",
+      "url": "https://github.com/Kamleshpaul/apna-tv",
+      "description": "Live Indian TV app for Android TV, Android phones, Mac and Windows. JioTV, Samsung TV Plus, free IPTV and your own M3U playlists, with a TV guide, kids mode and full remote control support. Built with Flutter.",
+      "last_updated": "2026-12-30T16:17:46Z",
+      "stars": 4,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "Indian IPTV playlist",
+        "Indian free live TV playlist"
+      ]
+    },
     {
       "repository": "kananinirav/Indian-IPTV-App",
       "url": "https://github.com/kananinirav/Indian-IPTV-App",
@@ -475,20 +489,6 @@
         "iptv India",
         "Indian IPTV playlist",
         "India M3U TV"
-      ]
-    },
-    {
-      "repository": "Kamleshpaul/apna-tv",
-      "url": "https://github.com/Kamleshpaul/apna-tv",
-      "description": "Live Indian TV app for Android TV, Android phones, Mac and Windows. JioTV, Samsung TV Plus, free IPTV and your own M3U playlists, with a TV guide, kids mode and full remote control support. Built with Flutter.",
-      "last_updated": "2026-12-24T15:54:25Z",
-      "stars": 3,
-      "countries": [
-        "India"
-      ],
-      "matched_queries": [
-        "Indian IPTV playlist",
-        "Indian free live TV playlist"
       ]
     },
     {

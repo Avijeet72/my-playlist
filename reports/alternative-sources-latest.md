@@ -1,6 +1,6 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-30T06:18:01.114512+00:00
+- Generated: 2026-12-30T19:31:56.327949+00:00
 - Target channels across configured servers: 1
 - Repositories discovered: 338
 - Repositories selected for scan: 220
@@ -17,6 +17,13 @@ Target identification: Compared temporay-before-rank-20261227-102129-UTC.m3u aga
 
 ## Newly discovered Bangladesh / India repositories
 These are repository leads, not verified stream sources. Check the repository's license, update workflow, and stream permissions before use.
+
+### Kamleshpaul/apna-tv
+- Countries matched: India
+- Last repository update: 2026-12-30T16:17:46Z
+- Stars: 4
+- Description: Live Indian TV app for Android TV, Android phones, Mac and Windows. JioTV, Samsung TV Plus, free IPTV and your own M3U playlists, with a TV guide, kids mode and full remote control support. Built with Flutter.
+- Repository: https://github.com/Kamleshpaul/apna-tv
 
 ### kananinirav/Indian-IPTV-App
 - Countries matched: India
@@ -115,13 +122,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 49
 - Description: Various M3U TV playlists, primarily for South Asian TV services.
 - Repository: https://github.com/amazeyourself/m3u
-
-### Kamleshpaul/apna-tv
-- Countries matched: India
-- Last repository update: 2026-12-24T15:54:25Z
-- Stars: 3
-- Description: Live Indian TV app for Android TV, Android phones, Mac and Windows. JioTV, Samsung TV Plus, free IPTV and your own M3U playlists, with a TV guide, kids mode and full remote control support. Built with Flutter.
-- Repository: https://github.com/Kamleshpaul/apna-tv
 
 ### justjibon/NAZ-IPTV
 - Countries matched: Bangladesh, India
