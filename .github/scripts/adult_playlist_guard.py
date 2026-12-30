@@ -42,7 +42,7 @@ def parse_entries(text: str):
 def channel_label(entry):
     extinf = next((line for line in entry if line.lstrip().startswith("#EXTINF")), "")
     display = extinf.rsplit(",", 1)[-1] if "," in extinf else ""
-    attrs = " ".join(re.findall(r'[\\w-]+="[^"]*"', extinf))
+    attrs = " ".join(re.findall(r'[\w-]+="[^"]*"', extinf))
     return " ".join([display, extinf, attrs, *entry])
 
 def adult_reason(entry):
