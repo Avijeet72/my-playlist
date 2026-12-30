@@ -1,15 +1,15 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-30T08:44:31.338504+00:00
+- Generated UTC: 2026-12-30T13:56:27.985330+00:00
 - Configured playlists: 50
-- Playlist entries: 9194
-- Unique URLs found: 5493
+- Playlist entries: 9123
+- Unique URLs found: 5416
 - URLs tested: 2500
-- Fully passed (3/3): 1335
-- Partially passed: 87
-- Failed: 1078
-- Channels found: 1750
-- Channels with multiple testable sources: 141
+- Fully passed (3/3): 1334
+- Partially passed: 86
+- Failed: 1080
+- Channels found: 1755
+- Channels with multiple testable sources: 144
 
 ## Source loading
 - **PlayON** (Active-PlayON.m3u): LOADED; entries 215
@@ -20,7 +20,7 @@
 - **Rokonip** (Rokonip-active.m3u): LOADED; entries 262
 - **Bulutindia** (Bulutindia-active.m3u): LOADED; entries 191
 - **AynaOTT** (AynaOTT-active.m3u): LOADED; entries 192
-- **Doubo Bangla** (Doubo-Bangla-active.m3u): LOADED; entries 26
+- **Doubo Bangla** (Doubo-Bangla-active.m3u): LOADED; entries 34
 - **Doubo India** (Doubo-India-active.m3u): LOADED; entries 240
 - **Dearbulut India** (Dearbulut-India-active.m3u): LOADED; entries 187
 - **Dearbulut Bangladesh** (Dearbulut-Bangladesh-active.m3u): LOADED; entries 27
@@ -53,9 +53,9 @@
 - **Buddy Plex All** (Buddy-Plex-active.m3u): LOADED; entries 137
 - **Buddy Pluto All** (Buddy-Pluto-active.m3u): LOADED; entries 208
 - **Buddy Roku All** (Buddy-Roku-active.m3u): LOADED; entries 141
-- **Buddy Samsung All** (Buddy-Samsung-active.m3u): LOADED; entries 224
-- **Buddy Tubi All** (Buddy-Tubi-active.m3u): LOADED; entries 224
-- **Mrbotrx VIP** (Mrbotrx-VIP-active.m3u8): LOADED; entries 210
+- **Buddy Samsung All** (Buddy-Samsung-active.m3u): LOADED; entries 191
+- **Buddy Tubi All** (Buddy-Tubi-active.m3u): LOADED; entries 177
+- **Mrbotrx VIP** (Mrbotrx-VIP-active.m3u8): LOADED; entries 211
 - **Mrbotrx All Free TV** (Mrbotrx-AllFree-active.m3u): LOADED; entries 260
 - **Masumbill BD IPTV** (Masumbill-BD-active.m3u): LOADED; entries 312
 - **gnaidu India Active** (gnaidu-India-active.m3u): LOADED; entries 268
@@ -64,36 +64,36 @@
 - **Temporary current playlist** (temporay.m3u): LOADED; entries 49
 
 ## Fastest measured sources (first 30)
-- **Premier Sports 2** — NAFI-TV: 100.0% success; median 25.2 ms; rank 1 for this channel.
-- **Premier Sports 1** — NAFI-TV: 100.0% success; median 26.8 ms; rank 1 for this channel.
-- **Program Promo** — FreeHunter: 100.0% success; median 47.9 ms; rank 1 for this channel.
-- **SABC News** — Bypass 3: 100.0% success; median 48.6 ms; rank 1 for this channel.
-- **CBS News** — Bypass 3: 100.0% success; median 50.9 ms; rank 1 for this channel.
-- **PPA Tour: Cary-Quarterfinals #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=2be100252a42be3a17d29c93e28eaacc:07c5e72df3602e9652dd06d839776e72** — NAFI-TV: 100.0% success; median 52.7 ms; rank 1 for this channel.
-- **Good News Today** — Bypass 3: 100.0% success; median 67.7 ms; rank 1 for this channel.
-- **Hiii** — Azam Public IPTV: 100.0% success; median 67.8 ms; rank 1 for this channel.
-- **Qello Concerts by Stingray (1080p)** — TV Chit: 100.0% success; median 68.4 ms; rank 1 for this channel.
-- **Asianet HD KB** — PlayON: 100.0% success; median 69.0 ms; rank 1 for this channel.
-- **Baby Shark TV (1080p)** — FreeHunter: 100.0% success; median 69.0 ms; rank 1 for this channel.
-- **CNA International** — Bypass 3: 100.0% success; median 69.0 ms; rank 1 for this channel.
-- **PBS Kids (720p)** — FreeHunter: 100.0% success; median 69.1 ms; rank 1 for this channel.
-- **PBS Kids Mountain (1080p)** — FreeHunter: 100.0% success; median 69.2 ms; rank 1 for this channel.
-- **PBS Kids Hawaii (720p)** — FreeHunter: 100.0% success; median 69.5 ms; rank 1 for this channel.
-- **Stingray Today's KPOP (1080p)** — TV Chit: 100.0% success; median 69.7 ms; rank 1 for this channel.
-- **Zee 24 Ghanta** — Doubo Bangla: 100.0% success; median 69.7 ms; rank 1 for this channel.
-- **NDTV Good Times** — Bypass 3: 100.0% success; median 69.9 ms; rank 1 for this channel.
-- **Stingray The Spa (1080p)** — TV Chit: 100.0% success; median 70.1 ms; rank 1 for this channel.
-- **beIN SPORTS** — Aladin HK TV: 100.0% success; median 70.2 ms; rank 1 for this channel.
-- **Salaam TV (720p)** — TV Chit: 100.0% success; median 70.5 ms; rank 1 for this channel.
-- **PBS Kids Alaska (1080p)** — FreeHunter: 100.0% success; median 70.6 ms; rank 1 for this channel.
-- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 70.9 ms; rank 1 for this channel.
-- **Star Maa Movies** — Bypass 3: 100.0% success; median 70.9 ms; rank 1 for this channel.
-- **Wion** — PlayON: 100.0% success; median 71.0 ms; rank 1 for this channel.
-- **PBS Kids Pacific (1080p)** — FreeHunter: 100.0% success; median 71.1 ms; rank 1 for this channel.
-- **Channel 16** — Bypass 3: 100.0% success; median 71.5 ms; rank 1 for this channel.
-- **Ninja Kidz TV (1080p)** — FreeHunter: 100.0% success; median 73.5 ms; rank 1 for this channel.
-- **Star Jalsha HD** — Bypass 3: 100.0% success; median 73.7 ms; rank 1 for this channel.
-- **Ayush TV (576p)** — Doubo India: 100.0% success; median 73.8 ms; rank 1 for this channel.
+- **TUDN Mexico** — NAFI-TV: 100.0% success; median 39.5 ms; rank 1 for this channel.
+- **TNS AQ 1** — NAFI-TV: 100.0% success; median 49.8 ms; rank 1 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 50.4 ms; rank 1 for this channel.
+- **Willow Sports** — NAFI-TV: 100.0% success; median 51.4 ms; rank 1 for this channel.
+- **Caze Tv HD 1** — NAFI-TV: 100.0% success; median 55.5 ms; rank 1 for this channel.
+- **Caze Tv HD 2** — NAFI-TV: 100.0% success; median 56.2 ms; rank 1 for this channel.
+- **TSN AQ 2** — NAFI-TV: 100.0% success; median 56.3 ms; rank 1 for this channel.
+- **D sports 1** — NAFI-TV: 100.0% success; median 56.4 ms; rank 1 for this channel.
+- **TNT Sports 1** — NAFI-TV: 100.0% success; median 57.2 ms; rank 1 for this channel.
+- **D sports 2** — NAFI-TV: 100.0% success; median 58.1 ms; rank 1 for this channel.
+- **TVE La 1** — NAFI-TV: 100.0% success; median 58.8 ms; rank 1 for this channel.
+- **TNT 1** — NAFI-TV: 100.0% success; median 65.6 ms; rank 1 for this channel.
+- **Bein Sports 3** — NAFI-TV: 100.0% success; median 66.2 ms; rank 1 for this channel.
+- **FOX AQ 1** — NAFI-TV: 100.0% success; median 67.1 ms; rank 1 for this channel.
+- **FOX AQ 4k 1** — NAFI-TV: 100.0% success; median 67.1 ms; rank 1 for this channel.
+- **FOX AQ 4** — NAFI-TV: 100.0% success; median 67.9 ms; rank 1 for this channel.
+- **FOX AQ 3** — NAFI-TV: 100.0% success; median 68.2 ms; rank 1 for this channel.
+- **CTV AQ** — NAFI-TV: 100.0% success; median 68.6 ms; rank 1 for this channel.
+- **Premier Sports 1** — NAFI-TV: 100.0% success; median 70.1 ms; rank 1 for this channel.
+- **FOX AQ 4k 2** — NAFI-TV: 100.0% success; median 70.6 ms; rank 1 for this channel.
+- **TNT 2** — NAFI-TV: 100.0% success; median 71.0 ms; rank 1 for this channel.
+- **TNT 3** — NAFI-TV: 100.0% success; median 72.1 ms; rank 1 for this channel.
+- **FOX AQ 2** — NAFI-TV: 100.0% success; median 74.4 ms; rank 1 for this channel.
+- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 75.4 ms; rank 1 for this channel.
+- **ABP Majha** — Dearbulut India: 100.0% success; median 75.7 ms; rank 1 for this channel.
+- **TNT 4** — NAFI-TV: 100.0% success; median 77.0 ms; rank 1 for this channel.
+- **Aastha International** — Neoxinic: 100.0% success; median 80.7 ms; rank 1 for this channel.
+- **CBS News** — Bypass 3: 100.0% success; median 85.0 ms; rank 1 for this channel.
+- **Asianet HD KB** — PlayON: 100.0% success; median 86.0 ms; rank 1 for this channel.
+- **United Arab Emirates vs. Indonesia #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247** — NAFI-TV: 100.0% success; median 87.7 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
