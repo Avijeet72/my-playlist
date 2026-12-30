@@ -18,5 +18,18 @@ class AdultPlaylistGuardTests(unittest.TestCase):
         self.assertIn("Adult Swim", safe)
         self.assertEqual(quarantine, "")
 
+    def test_obfuscated_adult_label_is_blocked(self):
+        source = "#EXTM3U\n#EXTINF:-1 group-title=\"Entertainment\",P.O.R.N Channel\nhttps://example.org/live.m3u8\n"
+        safe, quarantine, count = sanitize_playlist_text(source)
+        self.assertEqual(count, 1)
+        self.assertNotIn("P.O.R.N", safe)
+        self.assertIn("content_safety", quarantine)
+
+    def test_encoded_url_keyword_is_blocked(self):
+        source = "#EXTM3U\n#EXTINF:-1,Movie Channel\nhttps://example.org/live?category=%78%78%78\n"
+        safe, quarantine, count = sanitize_playlist_text(source)
+        self.assertEqual(count, 1)
+        self.assertNotIn("Movie Channel", safe)
+
 if __name__ == "__main__":
     unittest.main()
