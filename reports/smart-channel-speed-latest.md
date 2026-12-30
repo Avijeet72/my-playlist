@@ -1,15 +1,15 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-30T13:56:27.985330+00:00
+- Generated UTC: 2026-12-30T14:54:09.057672+00:00
 - Configured playlists: 50
-- Playlist entries: 9123
-- Unique URLs found: 5416
+- Playlist entries: 9115
+- Unique URLs found: 5411
 - URLs tested: 2500
-- Fully passed (3/3): 1334
-- Partially passed: 86
-- Failed: 1080
-- Channels found: 1755
-- Channels with multiple testable sources: 144
+- Fully passed (3/3): 1293
+- Partially passed: 120
+- Failed: 1087
+- Channels found: 1750
+- Channels with multiple testable sources: 140
 
 ## Source loading
 - **PlayON** (Active-PlayON.m3u): LOADED; entries 215
@@ -20,7 +20,7 @@
 - **Rokonip** (Rokonip-active.m3u): LOADED; entries 262
 - **Bulutindia** (Bulutindia-active.m3u): LOADED; entries 191
 - **AynaOTT** (AynaOTT-active.m3u): LOADED; entries 192
-- **Doubo Bangla** (Doubo-Bangla-active.m3u): LOADED; entries 34
+- **Doubo Bangla** (Doubo-Bangla-active.m3u): LOADED; entries 26
 - **Doubo India** (Doubo-India-active.m3u): LOADED; entries 240
 - **Dearbulut India** (Dearbulut-India-active.m3u): LOADED; entries 187
 - **Dearbulut Bangladesh** (Dearbulut-Bangladesh-active.m3u): LOADED; entries 27
@@ -64,36 +64,36 @@
 - **Temporary current playlist** (temporay.m3u): LOADED; entries 49
 
 ## Fastest measured sources (first 30)
-- **TUDN Mexico** — NAFI-TV: 100.0% success; median 39.5 ms; rank 1 for this channel.
-- **TNS AQ 1** — NAFI-TV: 100.0% success; median 49.8 ms; rank 1 for this channel.
-- **Premier Sports 2** — NAFI-TV: 100.0% success; median 50.4 ms; rank 1 for this channel.
-- **Willow Sports** — NAFI-TV: 100.0% success; median 51.4 ms; rank 1 for this channel.
-- **Caze Tv HD 1** — NAFI-TV: 100.0% success; median 55.5 ms; rank 1 for this channel.
-- **Caze Tv HD 2** — NAFI-TV: 100.0% success; median 56.2 ms; rank 1 for this channel.
-- **TSN AQ 2** — NAFI-TV: 100.0% success; median 56.3 ms; rank 1 for this channel.
-- **D sports 1** — NAFI-TV: 100.0% success; median 56.4 ms; rank 1 for this channel.
-- **TNT Sports 1** — NAFI-TV: 100.0% success; median 57.2 ms; rank 1 for this channel.
-- **D sports 2** — NAFI-TV: 100.0% success; median 58.1 ms; rank 1 for this channel.
-- **TVE La 1** — NAFI-TV: 100.0% success; median 58.8 ms; rank 1 for this channel.
-- **TNT 1** — NAFI-TV: 100.0% success; median 65.6 ms; rank 1 for this channel.
-- **Bein Sports 3** — NAFI-TV: 100.0% success; median 66.2 ms; rank 1 for this channel.
-- **FOX AQ 1** — NAFI-TV: 100.0% success; median 67.1 ms; rank 1 for this channel.
-- **FOX AQ 4k 1** — NAFI-TV: 100.0% success; median 67.1 ms; rank 1 for this channel.
-- **FOX AQ 4** — NAFI-TV: 100.0% success; median 67.9 ms; rank 1 for this channel.
-- **FOX AQ 3** — NAFI-TV: 100.0% success; median 68.2 ms; rank 1 for this channel.
-- **CTV AQ** — NAFI-TV: 100.0% success; median 68.6 ms; rank 1 for this channel.
-- **Premier Sports 1** — NAFI-TV: 100.0% success; median 70.1 ms; rank 1 for this channel.
-- **FOX AQ 4k 2** — NAFI-TV: 100.0% success; median 70.6 ms; rank 1 for this channel.
-- **TNT 2** — NAFI-TV: 100.0% success; median 71.0 ms; rank 1 for this channel.
-- **TNT 3** — NAFI-TV: 100.0% success; median 72.1 ms; rank 1 for this channel.
-- **FOX AQ 2** — NAFI-TV: 100.0% success; median 74.4 ms; rank 1 for this channel.
-- **Nepal 1 (396p)** — TV Chit: 100.0% success; median 75.4 ms; rank 1 for this channel.
-- **ABP Majha** — Dearbulut India: 100.0% success; median 75.7 ms; rank 1 for this channel.
-- **TNT 4** — NAFI-TV: 100.0% success; median 77.0 ms; rank 1 for this channel.
-- **Aastha International** — Neoxinic: 100.0% success; median 80.7 ms; rank 1 for this channel.
-- **CBS News** — Bypass 3: 100.0% success; median 85.0 ms; rank 1 for this channel.
-- **Asianet HD KB** — PlayON: 100.0% success; median 86.0 ms; rank 1 for this channel.
-- **United Arab Emirates vs. Indonesia #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247** — NAFI-TV: 100.0% success; median 87.7 ms; rank 1 for this channel.
+- **D sports 2** — NAFI-TV: 100.0% success; median 26.2 ms; rank 1 for this channel.
+- **Sportv** — NAFI-TV: 100.0% success; median 26.9 ms; rank 1 for this channel.
+- **D sports 1** — NAFI-TV: 100.0% success; median 27.6 ms; rank 1 for this channel.
+- **Caze Tv HD 1** — NAFI-TV: 100.0% success; median 28.8 ms; rank 1 for this channel.
+- **Caze Tv HD 2** — NAFI-TV: 100.0% success; median 29.8 ms; rank 1 for this channel.
+- **FOX AQ 4k 2** — NAFI-TV: 100.0% success; median 31.7 ms; rank 1 for this channel.
+- **TNT 2** — NAFI-TV: 100.0% success; median 32.0 ms; rank 1 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 32.4 ms; rank 1 for this channel.
+- **CTV AQ** — NAFI-TV: 100.0% success; median 32.5 ms; rank 1 for this channel.
+- **Fox HD 1** — NAFI-TV: 100.0% success; median 32.5 ms; rank 1 for this channel.
+- **FOX 1 HD** — NAFI-TV: 100.0% success; median 32.8 ms; rank 1 for this channel.
+- **FOX AQ 4k 1** — NAFI-TV: 100.0% success; median 32.8 ms; rank 1 for this channel.
+- **TUDN Mexico** — NAFI-TV: 100.0% success; median 33.4 ms; rank 1 for this channel.
+- **TNT 3** — NAFI-TV: 100.0% success; median 33.5 ms; rank 1 for this channel.
+- **TNS AQ 1** — NAFI-TV: 100.0% success; median 33.7 ms; rank 1 for this channel.
+- **TNT 4** — NAFI-TV: 100.0% success; median 34.4 ms; rank 1 for this channel.
+- **FOX AQ 2** — NAFI-TV: 100.0% success; median 34.8 ms; rank 1 for this channel.
+- **Premier Sports 1** — NAFI-TV: 100.0% success; median 35.1 ms; rank 1 for this channel.
+- **FOX AQ 3** — NAFI-TV: 100.0% success; median 35.4 ms; rank 1 for this channel.
+- **TSN AQ 2** — NAFI-TV: 100.0% success; median 35.4 ms; rank 1 for this channel.
+- **FOX AQ 5** — NAFI-TV: 100.0% success; median 36.0 ms; rank 1 for this channel.
+- **Willow Sports** — NAFI-TV: 100.0% success; median 36.0 ms; rank 1 for this channel.
+- **TVE La 1** — NAFI-TV: 100.0% success; median 36.2 ms; rank 1 for this channel.
+- **TNT 1** — NAFI-TV: 100.0% success; median 36.3 ms; rank 1 for this channel.
+- **FOX AQ 1** — NAFI-TV: 100.0% success; median 36.6 ms; rank 1 for this channel.
+- **Aastha (UK)** — Neoxinic: 100.0% success; median 36.7 ms; rank 1 for this channel.
+- **FOX AQ 4** — NAFI-TV: 100.0% success; median 38.3 ms; rank 1 for this channel.
+- **ONE Friday Fights 169 #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d** — NAFI-TV: 100.0% success; median 42.0 ms; rank 1 for this channel.
+- **TNT Sports 1** — NAFI-TV: 100.0% success; median 42.0 ms; rank 1 for this channel.
+- **PPA Tour: Cary-Quarterfinals #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=2be100252a42be3a17d29c93e28eaacc:07c5e72df3602e9652dd06d839776e72** — NAFI-TV: 100.0% success; median 44.4 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
