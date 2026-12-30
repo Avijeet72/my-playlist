@@ -1,10 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://i.imgur.com/47IKxmt.png" group-title="Andorra",AXN White (United States) (576i)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;ok;TimeoutError
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rnd.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="Andorra",La 2 (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
-https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/BVN_logo.svg/512px-BVN_logo.svg.png" group-title="Anguilla",BVN
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://viamotionhsi.netplus.ch/live/eds/bvn/browser-HLS8/bvn.m3u8
@@ -23,9 +20,6 @@ https://backend.energeek.cl/webtv/egradioweb/index.m3u8?token=ZZDemoIPTVGH
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/512px-LOGO_i24NEWS.png" group-title="Anguilla",I24 News English (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_400;http_400;http_400
 https://bcovlive-a.akamaihd.net/ecf224f43f3b43e69471a7b626481af0/eu-central-1/5377161796001/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Albania",Disney Channel EMEA (576p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CMImqQY.png" group-title="Ciudad Autonoma de Buenos Aires",Magic Kids (486p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://magicstream.ddns.net/magicstream/stream.m3u8
@@ -45,7 +39,7 @@ https://5f700d5b2c46f.streamlock.net/madryntv/madryntv/playlist.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://5f700d5b2c46f.streamlock.net/canal22/canal22/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Poz3xfi.png" group-title="Mendoza",CGTN Español (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;http_404;TimeoutError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YwUVTmS.png" group-title="Mendoza",Enlace (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;http_503;http_503
@@ -95,30 +89,42 @@ https://thema-vivekanald-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://new.opencaster.com/uploads/logos/logo_306_1756336707.png" group-title="Argentina",Canal Pulpo TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Argentina",Comedy Central Latin America (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a01d/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Argentina",Disney Channel Latin America (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a03h/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="Argentina",Plim Plim (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a03l/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Argentina",TyC Sports (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_500;http_500;http_500
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vSz2WEp.png" group-title="American Samoa",BBC News Asia Pacific (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://tv.ddns.vn/tv/bbcworldnews/index.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4300003MR_20251209T125847SQUARE.png" group-title="Austria",Nachrichten 360 (1080p) [Geo-blocked]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/r4FzxSg.png" group-title="Azerbaijan",Baku.TV (1080p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" group-title="Azerbaijan",Ayaz TV (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uVFenKm.png" group-title="Bosnia and Herzegovina",AXN Spin (576i)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;ok;TimeoutError
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/astdRrE.png" group-title="Bosnia and Herzegovina",Federalna televizija (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=empty_response;empty_response;empty_response
 http://185.81.240.65:15000/udp/233.233.233.39:12000
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9UmR6cs.png" group-title="Belgium",BAM-TV (1080p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
-https://bamlive.tv/hls/bamtv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AhkKr7Y.png" group-title="Belgium",Fun Vision (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_302;http_302;http_302
 https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NFsWTVp.png" group-title="Bulgaria",Diema Sport (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
 https://cdn.bulgariatv.workers.dev/diemasport.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Aws11wj.jpeg" group-title="Benin",ICONE TV (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8Ff5b3e.png" group-title="Bermuda",Channel 82
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eBmnWbRkKKsu3nqabm9GlX02JOj3CDNXzodJMDEN2dk3/a_bq9clxfbupwg.m3u8
@@ -131,9 +137,39 @@ https://d1211whpimeups.cloudfront.net/smil:rtbgo/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WpMGnTr.png" group-title="Brunei",RTB Sukmaindera (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Bolivia",A&E Latin America (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a012/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Bolivia",AXN Latin America Andes (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a03e/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Bolivia",Cinecanal Pacific (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a03c/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.trabajopolis.bo/attachment/images/cw600_ch315_sw585_sh300_clfff_q100_id618378_8e3aaf1db590f10.jpeg" group-title="Bolivia",EL DEBER (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
 https://master.tucableip.com/eldebertv/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Bolivia",ESPN 3 Latin America (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a01l/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Bolivia",ESPN 4 Latin America (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a03i/index.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Bolivia",ESPN 6 Latin America (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a01a/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Bolivia",Investigation Discovery Latin America (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a03f/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="Bolivia",Studio Universal Latin America (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a010/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Bolivia",TNT Latin America Pacific (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a03b/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" group-title="Bolivia",Universal TV Latin America (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://38.250.174.39:8199/play/a01f/index.m3u8
 #EXTINF:-1 tvg-logo="https://awtv.com.br/wp-content/uploads/2024/10/LOGO-AWTV-1080X1080-300x300.png" group-title="Goias",AWTV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://acesso.ecast.site:3070/live/awtvlive.m3u8
@@ -143,9 +179,6 @@ https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/w9R9IIX.png" group-title="Goias",Canal Rural (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://607d2a1a47b1f.streamlock.net/crur/smil:canalrural.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1eHNe91.png" group-title="Goias",ElyTV (360p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://stmv1.srvsite.com/ely/ely/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jML1u4O.png" group-title="Goias",Geekdot (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://stream.ichibantv.com:3764/hybrid/play.m3u8
@@ -191,9 +224,6 @@ https://video01.kshost.com.br/bdctv/bdctv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GrjGwKM.png" group-title="Brazil",COM Brasil (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
-#EXTINF:-1 tvg-logo="https://www.fishtv.com/public/site/images/logos/fishtv.svg" group-title="Brazil",Fish TV (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NICK_JUNIOR/images/LOGO_HD/image.png" group-title="Bhutan",Nick Jr. (India) (576p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://103.185.24.134:3001/NICK-JR/index.m3u8
@@ -218,6 +248,9 @@ https://live.relentlessinnovations.net:1936/afghannobel/afghannobel/playlist.m3u
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0Mb1ZQC/IMG-20230628-133738.jpg" group-title="Nova Scotia",Afghan Nobel TV (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://live.relentlessinnovations.net:1936/afghannobeltv/afghannobeltv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/di3XX5L.png" group-title="Nova Scotia",Az Star TV (1080p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bJ7ygTq.png" group-title="Nova Scotia",Cable 14 Hamilton
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://flowcaster1-ch.cdn.clearcable.net/C14/smil:C14.smil/playlist.m3u8?iimae0UC2aendtime=1665196120&iimae0UC2ahash=NzcDbuotaJAVf1DsNxuGHBlfCXSvHDIt5sqMUMgrRMU=&iimae0UC2astarttime=1665181720
@@ -236,6 +269,9 @@ https://fl3.moveonjoy.com/CRAVE_4/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Lgux6Ik.png" group-title="Nova Scotia",Golf Channel
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://fl3.moveonjoy.com/GOLF/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mIih39Y.png" group-title="Nova Scotia",IIPC TV (480p) [Geo-blocked]
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://uni10rtmp.tulix.tv/iipctv/iipctv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/1d/Love_Nature_TV.png/512px-Love_Nature_TV.png" group-title="Nova Scotia",Love Nature HD (1080i)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://78.130.250.2:8023/play/a02m/index.m3u8
@@ -291,7 +327,7 @@ http://69.64.57.208/canal2international/playlist.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://streaming1.medi1tv.com/live/smil:medi1fr.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EauXR22.png" group-title="Brazzaville",REFLET TV (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://edge-a3.evrideo.tv/8f37c9f0-fe22-44f4-b64a-76ad11730daf_1000026630_HLS/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/r4B5zq4.png" group-title="Brazzaville",Tele Congo
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
@@ -306,7 +342,7 @@ https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_302;http_302;http_302
 https://onefmhd.vedge.infomaniak.com/livecast/ik:onefmhd/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/C4e8cjt.png" group-title="Switzerland",Carac 3 (1080p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_302;http_302;ok
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_302;http_302;http_302
 https://lfmhd.vedge.infomaniak.com/livecast/lfmhd/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/giDfku4.png" group-title="Switzerland",Carac 5 (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_302;http_302;http_302
@@ -326,39 +362,51 @@ https://alba-cl-lared-lared.stream.mediatiquestream.com/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3g6SbSt.png" group-title="Coquimbo",Telecanal (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://45.232.210.1:8029/play/a00s/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BdZGS66.png" group-title="Coquimbo",Universidad Autónoma Temuco (UATV) (1080p) [Not 24/7]
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zNscEST.png" group-title="Los Lagos",MTV Hits Europe
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://45.88.92.3/tr3_MTVHits_SD/index.m3u8?token=test
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UAKLJAt.png" group-title="Chile",Pauta (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;TimeoutError;http_404
-https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/pautatv/pautatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AVfTwNw.png" group-title="Chile",ADN TV (720p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
+https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/sxrYc3Q.png" group-title="Chile",Agricultura TV (1080p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;TimeoutError;TimeoutError
+https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0aoI5Zd.jpeg" group-title="Chile",La Metro TV (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;TimeoutError;TimeoutError
+https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1495_Mas_Radio_TV.png" group-title="Chile",Mas Radio TV (1080p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=URLError;ok;URLError
+https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1552_Nina_TV.png" group-title="Chile",Nina TV (720p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://tv1.ninatv.cl/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0ELjva6.png" group-title="Chile",Osorno TV (1080p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;TimeoutError;TimeoutError
+https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4exfvPt.png" group-title="Chile",Polar TV (Chile) (1080p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_500;ok;IncompleteRead
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_500;http_500;http_500
 https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/z94YCpH.png" group-title="Chile",San Nicolas TV (720p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://v4.tustreaming.cl/sannicolastv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oYQoWAB.png" group-title="Chile",Sensacion Costa (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_500;IncompleteRead;http_500
+https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XuSeHBt.png" group-title="Chile",Turno (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;http_404;TimeoutError
+https://redirector.dps.live/hls/turno/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aZyKsyN.png" group-title="Cameroon",ACN TV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=hls_child_http_200;hls_child_http_200;hls_child_http_200
 https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EqOzhYw.png" group-title="Cameroon",Balafon TV [Geo-blocked]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
-https://broadcasting-channels.com:9044/hls/test.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/U8d4Is6.png" group-title="China",CCTV+ 1 (600p) [Not 24/7]
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
-https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.tvchinese.net/uploads/tv/csxwpd.jpg" group-title="China",Changsha News Channel
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="China",Fujian Children's Channel
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="China",Fujian Straits TV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 tvg-logo="https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg" group-title="China",Jingmen Comprehensive News Channel
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vDwOXvz.png" group-title="China",Xiamen Star TV China
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/w35ICn7.png" group-title="Atlantico",CTV Barranquilla (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://live.ctvbarranquilla.com/live/ctv-4ad31c89f3764bf0980e642bc12fd00a.m3u8
@@ -407,36 +455,15 @@ http://192.144.113.132:1935/live/ViveTV/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3qxBDhV.png" group-title="Tolima",Canal PyC (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://live20.bozztv.com/akamaissh101/ssh101/pyctelevision/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RuQDwTt.jpeg" group-title="Colombia",Canica TV (240p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
-https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pCz7ifY.jpg" group-title="Boa Vista",Radio TV Sal One (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://lon.rtsp.me/r3ZnG6WN2HIRxPARhAirIQ/1713628621/hls/9QdykDAy.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vmX8Qin.png" group-title="Germany",Juwelo (Germany) (720p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=hls_segment_http_200;ok;hls_segment_http_200
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;hls_segment_http_200;hls_segment_http_200
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/g4QeXwF.png" group-title="Germany",Sonnenklar TV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1rQaROm.png" group-title="Dominican Republic",Global TV (Dominican Republic) (720p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://vtm1.msinteractiva.com/globaltv/globaltv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/m9WCrlw.jpg" group-title="Dominican Republic",JARABACOA TV (1080p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://streaming.jarabacoatv.com/Jarabacoa_tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/wMl1fNZ.png" group-title="Dominican Republic",Microvision 10 (720p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ZONPQhR.png" group-title="Dominican Republic",Ready TV Canal 6 (720p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hEJ6lZ9.png" group-title="Dominican Republic",Telecanal 28 (1080p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/lNpgFAU.png" group-title="Dominican Republic",Vallevision (720p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://streaming.telecablecentral.com.do/Vallevision/ValleHD/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3qGSAT3.png" group-title="Orellana",Loreto TV (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8
@@ -566,12 +593,15 @@ https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/K4lOHNw.png" group-title="Gabon",Gabon 1ere (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://vps112773.serveur-vps.net/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dnnwFvd.png" group-title="Ghana",Amenuveve TV (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;http_503;TimeoutError
-https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZsTuADb.png" group-title="Gambia",QTV Gambia (720p) [Not 24/7]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://player.qtv.gm/hls/live.stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oYRPfZm.png" group-title="Greece",Astra TV (1080p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
+https://server.gointernet.gr/live/livestream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/m7gb941.png" group-title="Greece",Choice (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
+https://eu1.streams.gr:8081/choicetv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7xtz1Jo.png" group-title="Greece",Faros TV2 (480p) [Geo-blocked]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://s1.cystream.net/live/faros2/playlist.m3u8
@@ -590,45 +620,21 @@ https://inliveserver.com:1936/8392/8392/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://totovision.net/wp-content/uploads/2022/05/cropped-LOGO-PAGINA-22.png" group-title="Totonicapan",Totovision
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://cdn.streamhispanatv.net:3652/live/totovisiongtlive.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oPJlbNf.png" group-title="Guatemala",Vea Canal (720p)
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2202.png" group-title="Ireland",Challenge (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://181.78.106.127:5000/play/ca090/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UCZVQgj.png" group-title="Honduras",ICN Digital
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_403;http_403;ok
-https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0TEeEFG.jpg" group-title="Honduras",RCV TV (712p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;URLError;URLError
-https://59d39900ebfb8.streamlock.net/rcv/rcv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2zCOXmH.png" group-title="Hungary",Mezokovesdi Televizio (360p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://cloudfront44.lexanetwork.com:1344/freerelay/mezokovesdvtv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/wPqCtwR.png" group-title="Hungary",Zuglo TV (360p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;hls_playlist_has_no_child;TimeoutError
-https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/mIDWIQk.png" group-title="Jawa Timur",JTV Kediri (1080p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jawa_Pos_TV_2024.svg/960px-Jawa_Pos_TV_2024.svg.png" group-title="Jakarta Raya",Jawa Pos TV Jakarta (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/P5erWzm.png" group-title="Kalimantan Barat",PONTV (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/lo7YXnW.png" group-title="Riau",Batam TV (480p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1g8FtJi.png" group-title="Riau",Riau TV (1080p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/mkuXxRK.png" group-title="Sulawesi Selatan",Fajar TV (720p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png" group-title="Indonesia",Kawanua TV (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RVtQTed.png" group-title="Israel",Makan 33 (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
-https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
+http://94.130.33.171:8089/56/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CDsoyjN.png" group-title="Ireland",DMAX (United Kingdom) (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/72/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eOybZMU.png" group-title="Ireland",Premier Sports 1 (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/160/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png" group-title="Ireland",Sky Arts (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/20/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LK2NFst.png" group-title="Ireland",True Crime (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/49/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/05gwtk2.png" group-title="Ancash",Antares Televisión (720p) [Not 24/7]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://5c3fb01839654.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8
@@ -671,21 +677,12 @@ https://cdnhd.iblups.com/hls/ee2450c81e554f4cae0e6292106993c2.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/512px-TV_Per%C3%BA_Noticias_-_2019_logo.png" group-title="Ancash",TV Perú Noticias
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://cdnhd.iblups.com/hls/902c1a0395264f269f1160efa00660e4.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="Bangladesh",M3U World 4K (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
-https://m3uworld4k.paid4k.workers.dev/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zwZASOB.png" group-title="Busan-gwangyeoksi",CGNTV South Korea (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://du35ivadp6cxj.cloudfront.net/out/v1/81781d23cbbf490990b2aa9181d4ce19/CGNWebLiveKR.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1v913gn/logo-goodtv.png" group-title="Busan-gwangyeoksi",GoodTV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://mobliestream.c3tv.com:1935/live/goodtv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png" group-title="Cambodia",EBC General Education (720p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=hls_child_http_200;hls_child_http_200;hls_child_http_200
-https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
-#EXTINF:-1 tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png" group-title="Cambodia",EBC Lifelong Learning (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=hls_child_http_200;hls_child_http_200;hls_child_http_200
-https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iMZLyoX.png" group-title="Cambodia",TV5 Cambodia
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=hls_child_http_200;hls_child_http_200;hls_child_http_200
 https://ip.pdtvhd.com/Khmer/streams/CTV5.m3u8
@@ -701,6 +698,9 @@ https://servilive.com:3380/live/v3n6thy7glive.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LnyVa5H.png" group-title="Cusco",ATV Sur (720p) [Not 24/7]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://alba-pe-atv-atvsur.stream.mediatiquestream.com/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="Florida",NBC WTVJ (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
+https://nbculocallive.akamaized.net/hls/live/2037498/miami/stream1/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/u8N6uoj.png" group-title="French Polynesia",France 24 (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
 https://freem3u.xyz/api/live/play.m3u8?vid=10007
@@ -746,18 +746,12 @@ https://futuretoday-afv-family-2-be.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3VWF3sj.png" group-title="Guam",AlbDreams TV (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://live.albavision.net:1123/live/albdreams.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/90ykspa.png" group-title="Guam",Alkarma TV Australia (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://5a8308add0b31.streamlock.net/alkarmatv.com/alkarmaau.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OjLCew5.png" group-title="Guam",AMC All Weddings
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://d85lu9l3axp7b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-49b4g6287mnav/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/512px-AMC_logo_2019.svg.png" group-title="Guam",AMC East (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://fl5.moveonjoy.com/AMC_NETWORK/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png" group-title="Guam",American Horrors (480p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
-http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KXdvPum.png" group-title="Guam",Amu TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://fl1002.bozztv.com/gin-amutv/tracks-v1a1/mono.m3u8
@@ -1013,9 +1007,6 @@ https://fl3.moveonjoy.com/ION_TV/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2XzghdT.png" group-title="Guam",Kajou TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://dvrfl03.bozztv.com/hdirect/hdirect-kajoutv/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4Pn0ADQ.png" group-title="Guam",KidsFlix (1080p) [Not 24/7]
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_400;http_400;ok
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LXMlbda.png" group-title="Guam",Kweli TV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://amg00562-amg00562c1-kwelitv-worldwide-3293.playouts.now.amagi.tv/playlist.m3u8
@@ -1283,18 +1274,12 @@ https://fl1002.bozztv.com/gf-zarintv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="Guanajuato",Canal 6 CDMX
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/652e91fd6208700008dcaf7blivestitch/master.m3u8?advertisingId={PSID}&appVersion=unknown&deviceDNT={TARGETOPT}&deviceId={PSID}&deviceLat=0&deviceLon=0&deviceMake=samsung&deviceModel=samsung&deviceType=samsung-tvplus&deviceVersion=unknown&embedPartner=samsung-tvplus&profileFloor=&profileLimit=&profilesFromStream=true&samsung_app_domain={APP_DOMAIN}&samsung_app_name={APP_NAME}&us_privacy=1YNY
-#EXTINF:-1 tvg-logo="https://i.imgur.com/kFVVGrg.png" group-title="Guanajuato",Expresa TV (720p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
-https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3lOZWeD.png" group-title="Guanajuato",Fox Sports Premium (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://live20.bozztv.com/akamaissh101/ssh101/foxsports/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TG1T5Oh.png" group-title="Guanajuato",Milenio Television
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/652e922db4b047000825f975livestitch/master.m3u8?advertisingId={PSID}&appVersion=unknown&deviceDNT={TARGETOPT}&deviceId={PSID}&deviceLat=0&deviceLon=0&deviceMake=samsung&deviceModel=samsung&deviceType=samsung-tvplus&deviceVersion=unknown&embedPartner=samsung-tvplus&profileFloor=&profileLimit=&profilesFromStream=true&samsung_app_domain={APP_DOMAIN}&samsung_app_name={APP_NAME}&us_privacy=1YNY
-#EXTINF:-1 tvg-logo="https://i.imgur.com/TcB37yV.png" group-title="Guanajuato",MVS TV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;empty_response;empty_response
-https://mvs.daioncdn.net/mvstv/mvstv.m3u8?app=web
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/512px-Sony_Channel_Logo.png" group-title="Guanajuato",Sony Channel
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://fl3.moveonjoy.com/Sony_Movie_Channel/index.m3u8
@@ -1313,57 +1298,159 @@ https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oWB3ApR.png" group-title="Gyeonggi-do",HLQS-DTV (540p) [Not 24/7]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://vod.obs.co.kr:444/live/obsstream1/tv.stream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://bhaktiplay.com/images/icons/logo.png" group-title="India",Bhakti Play (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_504;http_504;http_504
-https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CHANNEL_WIN/images/LOGO_HD/image.png" group-title="India",Channel WIN (720p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/x56WJEa.png" group-title="India",DD Kisan (1080p)
+#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_10TV/images/LOGO_HD/image.png" group-title="India",10 TV (720p)
 #PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8
-#EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" group-title="India",Ekamra Bharat Odia (400p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://live.ekamraott.com/bharat/bharat/index.m3u8
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gangaur.png" group-title="India",Gangaur TV (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
-#EXTINF:-1 tvg-logo="https://www.medibiztv.com/assets/logo-E76jcvP9.png" group-title="India",MediBizTV (720p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
-https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.nktv.in/wp-content/uploads/2023/01/NEW-LOGO-NEW.png" group-title="India",NK TV 24x7 (1080p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://stream.ottlive.co.in/nktv/index.m3u8
-#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/Oh0y8uEVV7LIlMBig3mi5xthzsUeOMWXxkHh6CpNf8uousEVwTCCEgLnNIYPPOd5aWw5f7lAWOqPqP93y2H7" group-title="India",Periyar Vision (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
-https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
+https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png" group-title="India",ABC News (India) (1080p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
+https://stream.ottlive.co.in/abcnews/index.m3u8
+#EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png" group-title="India",AKD Calcutta News (1080p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://live.legitpro.co.in/cnnnews/index.m3u8
+#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_MALAYALAM_24X7/images/LOGO_HD/image.png" group-title="India",News Malayalam 24x7 (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PitaaraComedy.png" group-title="India",Pitaara Comedy (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://janya-pitaaralive.akamaized.net/ptnr-monitoring/v1/vglive-sk-217489/live/PitaaraComedy_15/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rongeen_TV.png" group-title="India",Rongeen TV (720p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="India",Travelxp HD (1080p) [Geo-blocked]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
 https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg" group-title="India",TV7 Bharat (1080p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.yupptv.com/seo_img/UGC_GEC_big.jpg" group-title="India",Vyas Channel (576p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png" group-title="India",ZillarBarta News (720p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
-https://server.zillarbarta.com/zillarbarta/index.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230P1R.png?lock=720x540" group-title="India",Zee 24 Kalak (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230QBL.png?lock=720x540" group-title="India",Zee Bharat (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230YYJ.png?lock=720x540" group-title="India",Zee Business (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0023166M.png?lock=720x540" group-title="India",Zee Delhi NCR Haryana (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002316X5.png?lock=720x540" group-title="India",Zee Madhya Pradesh Chhattisgarh (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022KHKS.png?lock=720x540" group-title="India",Zee Punjab Haryana Himachal (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00231732.png?lock=720x540" group-title="India",Zee Rajasthan (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/27/WWAY_logo.png" group-title="Indiana",CBS 22 South Bend IN (WSBT) (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_500;http_500;http_500
 https://linear-693.frequency.stream/dist/stirr/693/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://direct.animationvideophoto.fr/logo/logo-webtv.png" group-title="International",AnimationVideoPhoto WebTV (720p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" group-title="International",ANTENNA 70s Movies
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" group-title="International",ANTENNA 80s Movies
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" group-title="International",ANTENNA 2000s Movies
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png" group-title="International",ANTENNA Action Comedy
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" group-title="International",ANTENNA Adventure
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png" group-title="International",ANTENNA Amoral
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" group-title="International",ANTENNA Anime
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png" group-title="International",ANTENNA Cartoons
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png" group-title="International",ANTENNA China & Hong Kong
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png" group-title="International",ANTENNA Comedy
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" group-title="International",ANTENNA Crime
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png" group-title="International",ANTENNA Detective
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png" group-title="International",ANTENNA Disaster Movies
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" group-title="International",ANTENNA Epics & Legends
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png" group-title="International",ANTENNA Family
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" group-title="International",ANTENNA Fantasy
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png" group-title="International",ANTENNA German Cinema
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" group-title="International",ANTENNA History Movies
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_502;http_502;ok
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png" group-title="International",ANTENNA Hollywood Classics
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_502;http_502;ok
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png" group-title="International",ANTENNA Horror
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png" group-title="International",ANTENNA Horror Comedy
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" group-title="International",ANTENNA Kids
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png" group-title="International",ANTENNA Korean Cinema
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png" group-title="International",ANTENNA Monsters & Zombies
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_502;http_502
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" group-title="International",ANTENNA New Releases
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" group-title="International",ANTENNA Noir
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png" group-title="International",ANTENNA War
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="International",Bloomberg TV Europe (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/78/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="International",Disney Channel (Romania) (576i)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="International",Disney Junior (Romania) (576i)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
-#EXTINF:-1 tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-south-tyrol.png" group-title="International",Peer TV South Tyrol (1280p)
+#EXTINF:-1 tvg-logo="https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png" group-title="International",EnerGeek (1080p) [Geo-blocked]
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
+#EXTINF:-1 tvg-logo="https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png" group-title="International",EnerGeek FAN (720p) [Geo-blocked]
+#PLAYON-STATUS:WEAK|success=1/3|reason=URLError;URLError;ok
+https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ClmWqE5.png" group-title="International",Myanmar International TV
+#PLAYON-STATUS:WEAK|success=1/3|reason=URLError;ok;URLError
+https://mrtvott.com/cache/MITV/master.m3u8
+#EXTINF:-1 tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png" group-title="International",Peer TV Alto Adige (1280p)
 #PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_429;http_429
-https://iptv.peer.biz/live/peertv-en.m3u8
-#EXTINF:-1 tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-suedtirol.png" group-title="International",Peer TV Sudtirol (1080p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_429;http_429
-https://iptv.peer.biz/live/peertv.m3u8
+https://iptv.peer.biz/live/peertv-it.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="International",WION (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/3/39/Abadan_tv.png" group-title="Iran",Abadan TV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.ir/abadan/live/playlist.m3u8
@@ -1377,28 +1464,28 @@ https://ncdn.telewebion.ir/aftab/live/playlist.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.ir/alborz/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Amouzesh_TV_logo_%282023%29.svg/500px-Amouzesh_TV_logo_%282023%29.svg.png" group-title="Iran",Amouzesh TV (576p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;TimeoutError
 https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/dwSHt2SG/Ara.png" group-title="Iran",Ara TV (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;TimeoutError
 https://ncdn.telewebion.ir/ara/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/28/Bojnourd_ATRAK_TV.svg/960px-Bojnourd_ATRAK_TV.svg.png" group-title="Iran",Atrak TV (576p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.ir/atrak/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/b/b9/TV_Baran.svg/500px-TV_Baran.svg.png" group-title="Iran",Baran TV (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;TimeoutError;URLError
 https://ncdn.telewebion.ir/baran/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/9/94/Bushehr_TV.svg/500px-Bushehr_TV.svg.png" group-title="Iran",Boushehr TV (576p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.ir/bushehr/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/1/1c/Yasuj_DENA.svg/960px-Yasuj_DENA.svg.png" group-title="Iran",Dena TV (576p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;TimeoutError;URLError
 https://ncdn.telewebion.ir/dena/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/9c150d8a-c4ab-4f72-9fb6-4e3fb65fc5ee/default" group-title="Iran",Energy (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;TimeoutError;URLError
 https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3AM7W8mE877olzjDXmTN_Sxn_cmR_WAlDKPmE62G8E3cJPJwKdRnIa42quYie9z71Lwo&usqp=CAU" group-title="Iran",Eshragh Network (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;URLError;URLError
 https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/7/7b/Iribfars.png" group-title="Iran",Fars TV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
@@ -1425,13 +1512,13 @@ https://ncdn.telewebion.ir/ilam/live/playlist.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.ir/tv1/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" group-title="Iran",IRIB 2 (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;TimeoutError;URLError
 https://ncdn.telewebion.ir/tv2/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png" group-title="Iran",IRIB 3 (1082p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.ir/tv3/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_TV4_logo.svg/960px-IRIB_TV4_logo.svg.png" group-title="Iran",IRIB 4 (576p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;TimeoutError;URLError
 https://ncdn.telewebion.ir/tv4/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/8/89/Mostanad-tv.png" group-title="Iran",IRIB Mostanad (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
@@ -1440,10 +1527,10 @@ https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.ir/omid/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/960px-IRIB_FARATAR_UHD.png" group-title="Iran",IRIB UHD (2160p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;TimeoutError;URLError
 https://ncdn.telewebion.ir/faratar/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8tzsC9h.png" group-title="Iran",IRINN 2 (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;URLError;URLError
 https://ncdn.telewebion.ir/irinn2/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8tzsC9h.png" group-title="Iran",IRINN (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
@@ -1548,7 +1635,7 @@ https://ncdn.telewebion.ir/tehran/live/playlist.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.ir/nava/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" group-title="Iran",Varzesh TV (1082p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;URLError;URLError
 https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.telewebion.com/channelsLogo/ae05de5b-9fe4-4012-900a-4d0763d6fafc/default" group-title="Iran",Velayat TV (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
@@ -1557,29 +1644,35 @@ https://ncdn.telewebion.ir/velayat/live/playlist.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Yazd_taban.svg/960px-Yazd_taban.svg.png" group-title="Iran",Yazd TV (576p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://ncdn.telewebion.ir/taban/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png" group-title="Iran",Zagros TV (Iran) (576p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;TimeoutError
 https://ncdn.telewebion.ir/zagros/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="Iraq",Afarin TV (720p) [Not 24/7]
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9OroocT.png" group-title="Islamabad",Hum News (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8qQouTW.jpg" group-title="Iraq",Al Iraqia (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://116.90.120.151:8000/play/a024/index.m3u8
+https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
+#EXTINF:-1 tvg-logo="https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png" group-title="Iraq",Al Iraqia Kurdish (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/feQTXeZ.jpg" group-title="Iraq",Al Iraqia News (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="Iraq",Al Iraqia Sport (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/T3r1khc.png" group-title="Italy",Juwelo (Italy) (480p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;hls_segment_http_200;hls_segment_http_200
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=hls_segment_http_200;hls_segment_http_200;hls_segment_http_200
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/7841/7841_264_live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sgrEt9z.png" group-title="Itapua",MiTV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://190.128.214.97:64333/play/a02w/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dPSFrCs.png" group-title="Junin",Miel TV (720p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;TimeoutError;TimeoutError
-https://live-evg5.tv360.bitel.com.pe/bitel/mieltvSRT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iVhdcS7.png" group-title="Kazakhstan",TDK 42 (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;TimeoutError;http_503
 https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="Lebanon",Al-Manar (576p) [Not 24/7]
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://edge.fastpublish.me/live/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sSW7d8e.png" group-title="Loreto",Amazonia TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://servilive.com:3199/live/amazoniatvlive.m3u8
@@ -1589,30 +1682,30 @@ https://streams.comclark.com/pknhd/lotus_macau_hd/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/27/WWAY_logo.png" group-title="Maine",ABC 8 Portland ME (WMTW) (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://livetv-fa.tubi.video/wmtw/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ntK4D64.png" group-title="Mexico",BAMOS TV (1080p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
-https://video2.getstreamhosting.com:19360/8092/8092.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Mexico",Bandamax (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://181.78.106.127:5000/play/ca064/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GBeBWNR.png" group-title="Michigan",iHolyfield TV WHPS-CD (614p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yY2RhEB.png" group-title="Moldova",Agro TV Moldova (1080p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;TimeoutError;TimeoutError
+https://live.agrotv.md/hls/agrotv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wDe9gL2.png" group-title="Moldova",TVR Moldova HD (1440p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;http_403;http_403
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bbhgIN4.png" group-title="Moquegua",Telesur Moquegua [Not 24/7]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://telesurnew.b-cdn.net/hls/moquegua.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uyv7oJH.png" group-title="Myanmar (Burma)",MRTV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://mrtvott.com/cache/MRTV-HD/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/c9q6oT0.png" group-title="Myanmar (Burma)",MRTV Entertainment
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Gffq8ks.png" group-title="Myanmar (Burma)",Hluttaw S & D
+#PLAYON-STATUS:WEAK|success=1/3|reason=URLError;URLError;ok
+https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/f4PWvrW.jpg" group-title="Myanmar (Burma)",MRTV Farmer
+#PLAYON-STATUS:WEAK|success=1/3|reason=URLError;ok;URLError
+https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5aLFslk.jpg" group-title="Myanmar (Burma)",MRTV NRC
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ljVGMWV.png" group-title="Netherlands",Sleutelstad TV (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_500;http_500;http_500
-https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cFTR4kC.png" group-title="Myanmar (Burma)",MRTV Sports [Not 24/7]
+#PLAYON-STATUS:WEAK|success=1/3|reason=URLError;URLError;ok
+https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/X9fezZ8.png" group-title="Netherlands",Tweede Kamer: Actualiteitenkanaal (1080p) [Not 24/7]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://livestreaming.b67buv2.tweedekamer.nl/live/evenementenkanaal/index.m3u8?hd=1&keyframes=1&subtitles=live
@@ -1646,9 +1739,6 @@ https://livestreaming.b67buv2.tweedekamer.nl/live/troelstrazaal/index.m3u8?hd=1&
 #EXTINF:-1 tvg-logo="https://i.imgur.com/X9fezZ8.png" group-title="Netherlands",Tweede Kamer: Wttewaall van Stoetwegenzaal (1080p) [Not 24/7]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://livestreaming.b67buv2.tweedekamer.nl/live/wttewaallvanstoetwegenzaal/index.m3u8?hd=1&keyframes=1&subtitles=live
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HoO9Urd.jpg" group-title="Nigeria",Fortis TV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
-https://stream.fortistv.com/hls/fortis-news/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/m80uxdz.png" group-title="North Dakota",BEK News (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_421;http_421;http_421
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
@@ -1658,69 +1748,21 @@ https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playli
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="Osaka",NHK G (Osaka) (544p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx06
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/kidsenglish.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV Arabic
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV Chinese
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV Urdu
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Arabic
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/Arabic.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Chinese
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV English
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/EnglishStreaming.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Hindi
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Punjabi
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/PunjabiStreaming.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Tagalog
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/Tagalog.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Urdu
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://online.godstands.tv:5443/WebRTCApp/streams/UrduStreaming.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eYXqkyN.png" group-title="Peru",Imperial Television (720p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
-https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FiptbGQ.png" group-title="Peru",Via Television (720p) [Not 24/7]
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Poland",Disney Junior (Poland) (576p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-http://111.88.7.92:8000/play/a00o/index.m3u8
+#EXTINF:-1 tvg-logo="https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png" group-title="Palestine",Holy Quran Radio Nablus (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
+http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="Poland",Monster Jam (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_416;http_416;http_416
+https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/Polsat_X_2025_gradient_rekonstrukcja.svg/revision/latest?cb=20250424120345" group-title="Poland",Polsat X
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=empty_response;empty_response;empty_response
 https://bingbang.kotmiuaczek.workers.dev/?id=1594464
 #EXTINF:-1 tvg-logo="https://i.ibb.co/vxntQD60/twojatv-hd-online.png" group-title="Poland",Twoja.TV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=RemoteDisconnected;RemoteDisconnected;RemoteDisconnected
 https://stream.twoja.tv/ttv_hls/live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/H9AZgJq.png" group-title="Portugal",TVI (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" group-title="Portugal",TVI Ficcao (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q0qt0h5/x-SCWAc-Jfp3.png" group-title="Puerto Rico",Triunfo 96.9 FM (360p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_403;http_403
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://59825a54e4454.streamlock.net:8443/william652/william652/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RyOsV0g.png" group-title="Romania",Alba Carolina TV (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
-https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Romania",AMC Europe Romania (576i)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8
@@ -1787,69 +1829,36 @@ https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Romania",HBO (Romania) (576i)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/HGTV_2015_Blue.svg/revision/latest?cb=20170704124128" group-title="Romania",HGTV (Romania) (576i)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Minimax_2021.svg" group-title="Romania",Minimax (Romania) (576i)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Romania",National Geographic (Romania) (576i)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Romania",National Geographic Wild (Romania) HD (1080i)
-#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
-https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521" group-title="Romania",Pro Cinema (576i)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/porkynema/usergenrnd0ek16ane0rfkew4l.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Profi_24_TV.png/revision/latest?cb=20251020190432" group-title="Romania",PROFI 24 TV (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_530;http_530;http_530
-https://live.ro24tv.ro/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626" group-title="Romania",SkyShowtime 1
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646" group-title="Romania",SkyShowtime 2
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3fuXBHT.png" group-title="Romania",TV Paprika (Romania) (576i)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/papi/usergendxs3jk0s9nd.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" group-title="Romania",Viasat Epic Drama Romania (576i)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" group-title="Romania",Viasat Explore (Romania) (576i)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg" group-title="Romania",Viasat History (Romania) (576i)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" group-title="Romania",Viasat Nature (Romania) (576i)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="Russia",360° News (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/MHuwct2.png" group-title="Russia",BRIDGE Rock (576p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yrN0Vl6.png" group-title="Russia",Groznyj (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qU9ohQu.png" group-title="Russia",Leomax 24 (1080p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
 https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7orZOJA.png" group-title="Russia",Otkritiy mir. Zdorove (576p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://v4.proofix.ru/0mir/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg" group-title="Russia",RT Balkan (1080p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="Russia",Sportivnyy (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
+https://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nSmSnH6.png" group-title="Russia",TV 21 (576p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+http://178.134.1.158:8081/TVXXI/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GBYK36W.png" group-title="Samoa",TV1 Samoa (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://anystrument.com:5443/LiveApp/streams/DfywyaY3DcWf1709948634332.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Lhz1Egi.png" group-title="Seoul-teukbyeolsi",WBS TV (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://157.245.196.186/live/livestream.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/8ugnFa3.png" group-title="Serbia",TV Pi Kanal (576p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://stream.pikanal.rs/pikanal/pgm.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/8wbTnNW.png" group-title="Serbia",ZICO TV (720p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Q20rqnX.png" group-title="South Korea",MBC Drama (South Korea) (480p) [Geo-blocked]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=empty_response;empty_response;empty_response
 http://mytv.dothome.co.kr/ch/catv/26.php
@@ -1859,15 +1868,12 @@ http://mytv.dothome.co.kr/ch/catv/28.php
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QpWjbMq.png" group-title="South Sudan",SSBC TV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_401;http_401;http_401
 http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/aMxID9Q.png" group-title="Sudan",Alzarga TV (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
-https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WmRbudc.png" group-title="Swaziland",TV5Monde France Belgium Switzerland Monaco HD
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
 https://viamotionhsi.netplus.ch/live/eds/tv5mondefbs/browser-HLS8/tv5mondefbs.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/6/6e/Arak_AFTAB.svg/274px-Arak_AFTAB.svg.png" group-title="Tehran",Aftab
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LkLCHpf.png" group-title="Tehran",Aflak
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;URLError;http_404
-https://lenz.splus.ir/PLTV/88888888/224/3221226899/index.m3u8
+https://lenz.splus.ir/PLTV/88888888/224/3221226675/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Alborz_TV_logo.svg/310px-Alborz_TV_logo.svg.png" group-title="Tehran",Alborz
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/alborz/live/playlist.m3u8
@@ -1926,7 +1932,7 @@ https://live.presstv.ir/hls/presstv_5_482/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/faratar/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/IsfahanTV.svg/242px-IsfahanTV.svg.png" group-title="Tehran",Isfahan
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;http_404;http_404
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;URLError;http_404
 https://lenz.splus.ir/PLTV/88888888/224/3221226652/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/pvLQmQK7/itv.png" group-title="Tehran",ITV Life (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
@@ -1940,9 +1946,6 @@ https://ncdn.telewebion.com/jahanbin/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/WpjKp2z4/jam.png" group-title="Tehran",Jam TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/jam/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Kerman_irib_logo_%28blue_version%29.png/240px-Kerman_irib_logo_%28blue_version%29.png" group-title="Tehran",Kerman
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;URLError;http_404
-https://lenz.splus.ir/PLTV/88888888/224/3221226856/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/7/7c/Bandar_KHALI_J_e_FARS_TV.svg/290px-Bandar_KHALI_J_e_FARS_TV.svg.png" group-title="Tehran",Khalij-e Fars
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/khalijefars/live/playlist.m3u8
@@ -1955,27 +1958,18 @@ https://ncdn.telewebion.com/khorasanrazavi/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/1/14/Kish_tv.svg/320px-Kish_tv.svg.png" group-title="Tehran",Kish
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/kish/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/2c/Sanandaj_KORDESTAN.svg/240px-Sanandaj_KORDESTAN.svg.png" group-title="Tehran",Kordestan
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;http_404;URLError
-https://lenz.splus.ir/PLTV/88888888/224/3221226647/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/c/cb/Mahabad_tv.png" group-title="Tehran",Mahabad
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/mahabad/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/IRIB_Mazandaran_Last_Orange_Logo.png/240px-IRIB_Mazandaran_Last_Orange_Logo.png" group-title="Tehran",Mazandaran TV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;URLError;http_404
-https://lenz.splus.ir/PLTV/88888888/224/3221226786/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/WvrqnrZ5/nama.png" group-title="Tehran",Nama TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/nama/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Namayesh_TV_logo.svg/300px-Namayesh_TV_logo.svg.png" group-title="Tehran",Namayesh
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;URLError;http_404
+https://lenz.splus.ir/PLTV/88888888/224/3221226148/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/c/ce/Qum_Noor_TV.svg/288px-Qum_Noor_TV.svg.png" group-title="Tehran",Noor
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/noor/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/fe/Ofogh_TV_logo.svg/320px-Ofogh_TV_logo.svg.png" group-title="Tehran",Ofogh
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;http_404;http_404
-https://lenz.splus.ir/PLTV/88888888/224/3221226143/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/512px-IRIB_Omid.svg.png" group-title="Tehran",Omid
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;URLError;http_404
-https://lenz.splus.ir/PLTV/88888888/224/3221226159/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/svrZNZTX/Palestine.png" group-title="Tehran",Palestine
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/palestine/live/playlist.m3u8
@@ -1988,18 +1982,15 @@ https://twohls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png" group-title="Tehran",Pooya TV Plus
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/javaneh/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png" group-title="Tehran",Quran
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;http_404
-https://lenz.splus.ir/PLTV/88888888/224/3221226144/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/QazvinTV.svg/320px-QazvinTV.svg.png" group-title="Tehran",Qazvin
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;http_404;http_404
+https://lenz.splus.ir/PLTV/88888888/224/3221226888/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/f/f2/Ardabil_SABALAN.png" group-title="Tehran",Sabalan
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/sabalan/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Logo_Golestan.png/240px-Logo_Golestan.png" group-title="Tehran",Sabz
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/sabz/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/3/37/Tabriz_Sahand.svg/320px-Tabriz_Sahand.svg.png" group-title="Tehran",Sahand
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;URLError;http_404
-https://lenz.splus.ir/PLTV/88888888/224/3221226423/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/3/35/Semnan_TV.png" group-title="Tehran",Semnan
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/semnan/live/playlist.m3u8
@@ -2010,34 +2001,37 @@ https://simaytv.akamaized.net/hls/live/2043550/simayhls/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/nava/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Yazd_taban.svg/382px-Yazd_taban.svg.png" group-title="Tehran",Yazd
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;http_404;URLError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;URLError;http_404
 https://lenz.splus.ir/PLTV/88888888/224/3221227023/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/240px-Kermanshah_Zaghros.svg.png" group-title="Tehran",Zagros
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://ncdn.telewebion.com/zagros/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tSMtDlz.png" group-title="Texas",ATXN1 (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tSMtDlz.png" group-title="Texas",ATXN2 (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tSMtDlz.png" group-title="Texas",ATXN3 (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FvEp1S2.png" group-title="Thailand",13 Siam Thai (1080p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+https://live.x2.co.th/live/13livetv-th.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="Tokyo",JOAK-DTV (544p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd01
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="Turkey",ATV (Turkiye) (1080p)
+#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0gq9xOm.png" group-title="Turkey",Kanal 7 (1080p) [Not 24/7]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_401;http_401;http_401
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Turkey",TGRT Haber (720p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
-https://canli.tgrthaber.com/tgrt.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Turkey",TJK TV (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
-https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Turkey",Show TV (1080p) [Geo-blocked]
+#PLAYON-STATUS:WEAK|success=1/3|reason=TimeoutError;TimeoutError;ok
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Turkey",TRT 2 (1440p) [Geo-blocked]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
 https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-title="Turkey",TRT Spor Yildiz (1440p) [Geo-blocked]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
@@ -2048,21 +2042,60 @@ https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&c
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OcwFU3W.png" group-title="U.S. Virgin Islands",WVGN-LD1
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://fl7.moveonjoy.com/Virgin_Islands_NBC/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yCHNZXD.png" group-title="Uganda",Ark TV (1080p) [Not 24/7]
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/l5FEP9w.png" group-title="Ukraine",Glas (576p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_500;http_500;http_500
-http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PggQk7F.png" group-title="United States",FYI (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Fpaxyop.png" group-title="United Kingdom",4seven (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/29/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/5Action_logo.svg/960px-5Action_logo.svg.png" group-title="United Kingdom",5Action (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/54/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg" group-title="United Kingdom",5Drama (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/33/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PI11s9s.png" group-title="United Kingdom",5STAR (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/31/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Pi7so2l.png" group-title="United Kingdom",5USA (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/32/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="United Kingdom",BBC One (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/1/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png" group-title="United Kingdom",CNBC UK (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/202/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb4266.png" group-title="United Kingdom",GREAT! tv (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/60/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DYI4IA2.png" group-title="United Kingdom",ITV4 (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/25/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cx5YcAU.png" group-title="United Kingdom",More4 (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/28/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lY5sFgo.png" group-title="United Kingdom",Really (576p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/55/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hHEz5rq.png" group-title="United Kingdom",Sky Mix (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/43/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="United Kingdom",TLC (United Kingdom) (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/37/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cGBJx59.png" group-title="United Kingdom",U&Drama (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/61/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/puBkpGj.png" group-title="United Kingdom",U&W (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/30/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/r3pqSHl.png" group-title="United Kingdom",U&Yesterday (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://94.130.33.171:8089/44/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/960px-Ion_logo.svg.png" group-title="United States",ION TV (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_416;http_416;http_416
 https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9Qq8DKh.png" group-title="United States",Sony KAL Hindi (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_416;http_416;http_416
-https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://new.opencaster.com/uploads/logos/logo_14_1752798826.png" group-title="United States",Metaleitor TV
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SnZOiER.png" group-title="United States",Stadium (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_416;http_416;http_416
 https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
@@ -2090,12 +2123,6 @@ https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/H1Aap4E.png" group-title="United States",Vevo Retro Rock (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg" group-title="Venezuela",Aguacate TV (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://stream.aguacatetv.com:3949/hybrid/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="Venezuela",AS3 Sport TV (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8i5DXIg.png" group-title="Vietnam",SCTV2 SD (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
@@ -2103,28 +2130,28 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/bsod999cuteptgyoutuber/1234567890/manifest/sctv3/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qkZhzQq.png" group-title="Vietnam",SCTV4 (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;IncompleteRead;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2oOVS42.png" group-title="Vietnam",SCTV6 (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv6/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xbIUZYd.png" group-title="Vietnam",SCTV7 (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;IncompleteRead;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OJMbhow.png" group-title="Vietnam",SCTV9 (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZmFfy9o.png" group-title="Vietnam",SCTV11 (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
+#PLAYON-STATUS:WEAK|success=1/3|reason=IncompleteRead;IncompleteRead;ok
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5pDFkH0.png" group-title="Vietnam",SCTV12 (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
+#PLAYON-STATUS:WEAK|success=1/3|reason=IncompleteRead;IncompleteRead;ok
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aoz1iDw.png" group-title="Vietnam",SCTV13 (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rIqmRNK.png" group-title="Vietnam",SCTV14 (720p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
+#PLAYON-STATUS:WEAK|success=1/3|reason=IncompleteRead;ok;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ldCYtvt.png" group-title="Vietnam",SCTV16 (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
@@ -2133,14 +2160,11 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/master.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yBAFZRs.png" group-title="Vietnam",SCTV19 (720p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;IncompleteRead;IncompleteRead
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7ABZhfZ.png" group-title="Vietnam",SCTV20 (720p)
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;IncompleteRead;IncompleteRead
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=IncompleteRead;IncompleteRead;IncompleteRead
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="Yemen",Al Masirah Mubacher (642p) [Not 24/7]
-#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_404;http_404
-https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9Q9FuVr.png" group-title="Zambia",Crown TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119690/crowntv/playlist.m3u8
@@ -2183,6 +2207,120 @@ https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119689/znbc3/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/unlfiVq.png" group-title="Zambia",ZNBC TV 4
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119690/znbc4/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="China",Fujian Children's Channel
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="China",Fujian Straits TV
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vDwOXvz.png" group-title="China",Xiamen Star TV China
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RuQDwTt.jpeg" group-title="Colombia",Canica TV (240p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/m9WCrlw.jpg" group-title="Dominican Republic",JARABACOA TV (1080p) [Not 24/7]
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://streaming.jarabacoatv.com/Jarabacoa_tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oPJlbNf.png" group-title="Guatemala",Vea Canal (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://181.78.106.127:5000/play/ca090/index.m3u8
+#EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" group-title="India",Ekamra Bharat Odia (400p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://live.ekamraott.com/bharat/bharat/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9OroocT.png" group-title="Islamabad",Hum News (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://116.90.120.151:8000/play/a024/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ntK4D64.png" group-title="Mexico",BAMOS TV (1080p) [Not 24/7]
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://video2.getstreamhosting.com:19360/8092/8092.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Mexico",Bandamax (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+http://181.78.106.127:5000/play/ca064/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ljVGMWV.png" group-title="Netherlands",Sleutelstad TV (720p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_500;http_500;http_500
+https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HoO9Urd.jpg" group-title="Nigeria",Fortis TV
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_502;http_502;http_502
+https://stream.fortistv.com/hls/fortis-news/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/kidsenglish.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV Arabic
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV Chinese
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV Urdu
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Arabic
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/Arabic.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Chinese
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV English
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/EnglishStreaming.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Hindi
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Punjabi
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/PunjabiStreaming.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Tagalog
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/Tagalog.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Urdu
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://online.godstands.tv:5443/WebRTCApp/streams/UrduStreaming.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/HGTV_2015_Blue.svg/revision/latest?cb=20170704124128" group-title="Romania",HGTV (Romania) (576i)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Minimax_2021.svg" group-title="Romania",Minimax (Romania) (576i)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Romania",National Geographic Wild (Romania) HD (1080i)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521" group-title="Romania",Pro Cinema (576i)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/porkynema/usergenrnd0ek16ane0rfkew4l.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626" group-title="Romania",SkyShowtime 1
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646" group-title="Romania",SkyShowtime 2
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3fuXBHT.png" group-title="Romania",TV Paprika (Romania) (576i)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/papi/usergendxs3jk0s9nd.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" group-title="Romania",Viasat Epic Drama Romania (576i)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" group-title="Romania",Viasat Explore (Romania) (576i)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg" group-title="Romania",Viasat History (Romania) (576i)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" group-title="Romania",Viasat Nature (Romania) (576i)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8ugnFa3.png" group-title="Serbia",TV Pi Kanal (576p) [Not 24/7]
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+https://stream.pikanal.rs/pikanal/pgm.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Turkey",TJK TV (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_404;http_404;TimeoutError
+https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PggQk7F.png" group-title="United States",FYI (1080p)
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_503;http_503;http_503
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DvBboqe.png" group-title="Bulgaria",TV Zagora (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://zagoratv.ddns.net/tvzagora.m3u8
@@ -2208,7 +2346,7 @@ https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://shls-live-enc.edgenextcdn.net/out/v1/948c54279b594944adde578c95f1d7d1/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AkFFrS7.png" group-title="Djibouti",CGTN Arabic (1080p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;http_404;TimeoutError
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;http_404
 https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.dmi.gov.ae/content/dam/corporate/dev/2023/elogos-ar/dubaione-logo.png" group-title="Djibouti",Dubai One (1080p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
@@ -2243,9 +2381,6 @@ https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1f0EC7t.png" group-title="Jawa Tengah",TATV (720p) [Not 24/7]
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://v2.siar.us/tatv/live.sdp/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/B4JW54M.png" group-title="Kalimantan Selatan",Duta TV (360p) [Not 24/7]
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://dutatv.siar.us/dutatv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KMEf0Cc.png" group-title="Indonesia",Ficom Channel (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://v3.siar.us/ficomchannel/live/playlist.m3u8
@@ -2259,7 +2394,7 @@ https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Italy",Sportitalia Solocalcio (1080p)
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
+#PLAYON-STATUS:WEAK|success=1/3|reason=URLError;URLError;ok
 https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/i3FRml2.png" group-title="Kuwait",Al-Bawadi TV (720p)
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_401;http_401;http_401
