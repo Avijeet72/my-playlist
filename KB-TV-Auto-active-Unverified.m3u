@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://i.imgur.com/gxL05Y4.png", Boishakhi TV
-#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
-https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-bangla-hd.png", Colors Bangla
+#PLAYON-STATUS:WEAK|success=1/3|reason=ok;http_403;http_502
+http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://imglink.cc/cdn/5tDvvUEpWx.png", Sony Aath
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=empty_response;empty_response;empty_response
 https://xtream.kbhub.online/live/kblivetv/kblivetv/4083.ts
