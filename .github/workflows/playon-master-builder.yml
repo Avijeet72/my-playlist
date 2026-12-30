@@ -40,6 +40,9 @@ jobs:
       - name: Build and rank all source URLs
         run: python .github/scripts/build_playon_master.py
 
+      - name: Apply adult-channel publication gate
+        run: python3 .github/scripts/adult_playlist_guard.py PlayON.m3u Unverified-PlayON.m3u
+
       - name: Commit PlayON master playlist and report
         run: |
           git config user.name "github-actions[bot]"
