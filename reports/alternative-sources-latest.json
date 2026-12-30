@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T19:57:32.330200+00:00",
+  "generated_at_utc": "2026-12-30T06:18:01.114512+00:00",
   "target_note": "Compared temporay-before-rank-20261227-102129-UTC.m3u against all configured active server playlists.",
   "discovery_scope": [
     "Bangladesh",
@@ -137,7 +137,7 @@
     {
       "server": "Rokon IPTV Upstream",
       "file": "Rokon-IPTV-Upstream-active.m3u",
-      "channels": 1234
+      "channels": 1214
     },
     {
       "server": "SHIPTV",
@@ -152,7 +152,7 @@
     {
       "server": "MRM3UK Kichuna",
       "file": "MRM3UK-Kichuna-active.m3u",
-      "channels": 6557
+      "channels": 6552
     },
     {
       "server": "KB TV Auto Update",
@@ -167,17 +167,17 @@
     {
       "server": "Judy IPTV Combined",
       "file": "Judy-IPTV-active.m3u",
-      "channels": 1561
+      "channels": 1567
     },
     {
       "server": "Mahdiridoy IPTV",
       "file": "Mahdiridoy-active.m3u",
-      "channels": 3968
+      "channels": 3971
     },
     {
       "server": "Buddy Plex All",
       "file": "Buddy-Plex-active.m3u",
-      "channels": 362
+      "channels": 523
     },
     {
       "server": "Buddy Samsung All",
@@ -187,27 +187,27 @@
     {
       "server": "Buddy Tubi All",
       "file": "Buddy-Tubi-active.m3u",
-      "channels": 37
+      "channels": 38
     },
     {
       "server": "Mrbotrx VIP",
       "file": "Mrbotrx-VIP-active.m3u8",
-      "channels": 207
+      "channels": 206
     },
     {
       "server": "Mrbotrx All Free TV",
       "file": "Mrbotrx-AllFree-active.m3u",
-      "channels": 170
+      "channels": 171
     },
     {
       "server": "Masumbill BD IPTV",
       "file": "Masumbill-BD-active.m3u",
-      "channels": 530
+      "channels": 528
     },
     {
       "server": "gnaidu India Active",
       "file": "gnaidu-India-active.m3u",
-      "channels": 843
+      "channels": 831
     },
     {
       "server": "Temporary current playlist",
@@ -268,6 +268,19 @@
   "candidate_probe_limit": 300,
   "new_repository_discoveries": 150,
   "discovered_repositories": [
+    {
+      "repository": "kananinirav/Indian-IPTV-App",
+      "url": "https://github.com/kananinirav/Indian-IPTV-App",
+      "description": "Watch 500+ live india TV channels with IPTV Android Application",
+      "last_updated": "2026-12-29T21:05:02Z",
+      "stars": 355,
+      "countries": [
+        "India"
+      ],
+      "matched_queries": [
+        "India M3U TV"
+      ]
+    },
     {
       "repository": "istiakrahman15/iptv-api",
       "url": "https://github.com/istiakrahman15/iptv-api",
@@ -396,19 +409,6 @@
         "Bangladesh M3U playlist",
         "Bangla IPTV M3U",
         "Indian IPTV playlist"
-      ]
-    },
-    {
-      "repository": "kananinirav/Indian-IPTV-App",
-      "url": "https://github.com/kananinirav/Indian-IPTV-App",
-      "description": "Watch 500+ live india TV channels with IPTV Android Application",
-      "last_updated": "2026-12-27T06:11:24Z",
-      "stars": 354,
-      "countries": [
-        "India"
-      ],
-      "matched_queries": [
-        "India M3U TV"
       ]
     },
     {

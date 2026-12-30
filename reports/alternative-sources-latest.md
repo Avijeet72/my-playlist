@@ -1,6 +1,6 @@
 # PlayON Alternative Source Discovery Report
 
-- Generated: 2026-12-29T19:57:32.330200+00:00
+- Generated: 2026-12-30T06:18:01.114512+00:00
 - Target channels across configured servers: 1
 - Repositories discovered: 338
 - Repositories selected for scan: 220
@@ -17,6 +17,13 @@ Target identification: Compared temporay-before-rank-20261227-102129-UTC.m3u aga
 
 ## Newly discovered Bangladesh / India repositories
 These are repository leads, not verified stream sources. Check the repository's license, update workflow, and stream permissions before use.
+
+### kananinirav/Indian-IPTV-App
+- Countries matched: India
+- Last repository update: 2026-12-29T21:05:02Z
+- Stars: 355
+- Description: Watch 500+ live india TV channels with IPTV Android Application
+- Repository: https://github.com/kananinirav/Indian-IPTV-App
 
 ### istiakrahman15/iptv-api
 - Countries matched: Bangladesh
@@ -80,13 +87,6 @@ These are repository leads, not verified stream sources. Check the repository's 
 - Stars: 37
 - Description: Free Bangladesh IPTV M3U/M3U8 playlists featuring Bangla TV, Indian, Pakistani, Sports, and international channels, with organized groups, local logos, backup streams, and XMLTV EPG.
 - Repository: https://github.com/saeidrahmanbd/BDIX-IPTV
-
-### kananinirav/Indian-IPTV-App
-- Countries matched: India
-- Last repository update: 2026-12-27T06:11:24Z
-- Stars: 354
-- Description: Watch 500+ live india TV channels with IPTV Android Application
-- Repository: https://github.com/kananinirav/Indian-IPTV-App
 
 ### Benzom666/india-iptv
 - Countries matched: India
