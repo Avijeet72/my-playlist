@@ -1,6 +1,6 @@
 {
   "name": "eishakilei-bd08/eitv",
-  "checked_at_utc": "2026-12-30T01:06:46.957949+00:00",
+  "checked_at_utc": "2026-12-30T07:56:59.175713+00:00",
   "source": "https://raw.githubusercontent.com/eishakilei-bd08/eitv/main/dd.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/eishakilei-bd08/eitv/main/dd.m3u",
@@ -48,14 +48,14 @@
   "total_checked": 49,
   "duplicate_channel_url_entries_removed": 471,
   "active": 33,
-  "unverified": 14,
-  "dead_removed": 2,
+  "unverified": 15,
+  "dead_removed": 1,
   "tier_counts": {
-    "STRONG": 33,
-    "MEDIUM": 0,
+    "STRONG": 32,
+    "MEDIUM": 1,
     "WEAK": 0,
-    "UNCERTAIN": 14,
-    "DEAD": 2
+    "UNCERTAIN": 15,
+    "DEAD": 1
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
