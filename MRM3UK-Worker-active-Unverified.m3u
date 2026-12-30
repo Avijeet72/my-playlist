@@ -119,9 +119,6 @@ http://172.19.17.34:80/play/JmU-3pCgErAiWP5dU8MsA6CpThaCwJXt8sAB8qrVF-s/ts
 #EXTINF:-1 tvg-logo="https://nagorik.com/wp-content/uploads/2024/03/jsdvhsdjFFF-150x50-1.png.webp" group-title="Entertainment",Nagorik TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 http://172.19.17.34:80/play/JmU-3pCgErAiWP5dU8MsA6HPuuqZ9RhYrp9fjXh2mLU/ts
-#EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084" group-title="Others",Hindi Movie Classic 24
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://vods2.aynaott.com/hindimovies/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fC9Xe8c.png" group-title="India",Sheemaroo Bollywood
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_500;http_500;http_500
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8
@@ -264,9 +261,9 @@ https://tvsen7.aynaott.com/MadaniTV/index.m3u8?e=1784102568&u=ee5437a7-c16b-4700
 #EXTINF:-1, Enter TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_530;http_530;http_530
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
-#EXTINF:-1, MOV | ZB Cinema
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
-https://server.zillarbarta.com/ZBCINEMA/index.m3u8
+#EXTINF:-1, R Plus Gold
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;TimeoutError
+https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8
 #EXTINF:-1, FIGHT | FIGHT NETWORK
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://amg00966-amg00966c10-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00966-amg00966c10-amgplt0201/playlist.m3u8
@@ -291,9 +288,6 @@ https://newyork.zeuscdn724.com:443/H9/index.m3u8
 #EXTINF:-1, AR | SEE TV
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/playlist.m3u8
-#EXTINF:-1, EN | Kronehit HD
-#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
-https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
 #EXTINF:-1, EN | XITE
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://xite-rakuten.amagi.tv/playlist.m3u8
@@ -312,6 +306,9 @@ https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91e
 #EXTINF:-1, MU | Jalwa
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/playlist.m3u8
+#EXTINF:-1, BD | TBN 24 USA
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;http_404;ok
+http://cdn01.palki.tv/live/TBN24-M/index.m3u8
 #EXTINF:-1, NEWS | Lahore Rang
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/lhrrang-179/playlist.m3u8
@@ -324,3 +321,6 @@ https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEar
 #EXTINF:-1, Outdoor Channel
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=URLError;URLError;URLError
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798284293776871_SuperSmash_Womens_Northern_Brave_vs_Central_Hinds_landscape_thumb.jpg" group-title="Live Sports",Northern Brave vs Central Hinds - Women's Super Smash 2026/27
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
+https://sonydaimenew.akamaized.net/hls/live/2120299/Criclive2912/ENG/master.m3u8?hdnea=exp=1798643552~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=57c04d5d2ef6ec0b8e0567bbbb11dc06154378e5af8fa9c17aa0915ee6f80482
