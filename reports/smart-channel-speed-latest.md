@@ -1,15 +1,15 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2026-12-30T21:34:56.432785+00:00
+- Generated UTC: 2026-12-30T22:34:48.062097+00:00
 - Configured playlists: 50
-- Playlist entries: 9115
-- Unique URLs found: 5414
+- Playlist entries: 8988
+- Unique URLs found: 5411
 - URLs tested: 2500
-- Fully passed (3/3): 1325
-- Partially passed: 81
-- Failed: 1094
+- Fully passed (3/3): 1335
+- Partially passed: 80
+- Failed: 1085
 - Channels found: 1751
-- Channels with multiple testable sources: 138
+- Channels with multiple testable sources: 141
 
 ## Source loading
 - **PlayON** (Active-PlayON.m3u): LOADED; entries 215
@@ -48,7 +48,7 @@
 - **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries 256
 - **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries 200
 - **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries 160
-- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries 279
+- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries 152
 - **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOADED; entries 293
 - **Buddy Plex All** (Buddy-Plex-active.m3u): LOADED; entries 137
 - **Buddy Pluto All** (Buddy-Pluto-active.m3u): LOADED; entries 208
@@ -64,36 +64,36 @@
 - **Temporary current playlist** (temporay.m3u): LOADED; entries 49
 
 ## Fastest measured sources (first 30)
-- **TNT 3** — NAFI-TV: 100.0% success; median 10.9 ms; rank 1 for this channel.
-- **CTV AQ** — NAFI-TV: 100.0% success; median 11.8 ms; rank 1 for this channel.
-- **Willow Sports** — NAFI-TV: 100.0% success; median 12.1 ms; rank 1 for this channel.
-- **Fox HD 1** — NAFI-TV: 100.0% success; median 12.3 ms; rank 1 for this channel.
-- **TNT 4** — NAFI-TV: 100.0% success; median 12.3 ms; rank 1 for this channel.
-- **FOX AQ 1** — NAFI-TV: 100.0% success; median 12.6 ms; rank 1 for this channel.
-- **TSN AQ 2** — NAFI-TV: 100.0% success; median 12.6 ms; rank 1 for this channel.
-- **TUDN Mexico** — NAFI-TV: 100.0% success; median 13.1 ms; rank 1 for this channel.
+- **TNT Sports 1** — NAFI-TV: 100.0% success; median 10.9 ms; rank 1 for this channel.
+- **TUDN Mexico** — NAFI-TV: 100.0% success; median 11.5 ms; rank 1 for this channel.
+- **CTV AQ** — NAFI-TV: 100.0% success; median 11.7 ms; rank 1 for this channel.
+- **FOX 1 HD** — NAFI-TV: 100.0% success; median 12.1 ms; rank 1 for this channel.
+- **TNT 1** — NAFI-TV: 100.0% success; median 12.2 ms; rank 1 for this channel.
+- **FOX AQ 4k 2** — NAFI-TV: 100.0% success; median 12.6 ms; rank 1 for this channel.
+- **TNT 3** — NAFI-TV: 100.0% success; median 12.8 ms; rank 1 for this channel.
+- **TNT 2** — NAFI-TV: 100.0% success; median 12.9 ms; rank 1 for this channel.
 - **Caze Tv HD 2** — NAFI-TV: 100.0% success; median 13.4 ms; rank 1 for this channel.
-- **TVE La 1** — NAFI-TV: 100.0% success; median 13.6 ms; rank 1 for this channel.
-- **FOX AQ 2** — NAFI-TV: 100.0% success; median 14.4 ms; rank 1 for this channel.
-- **FOX AQ 3** — NAFI-TV: 100.0% success; median 14.4 ms; rank 1 for this channel.
-- **Premier Sports 1** — NAFI-TV: 100.0% success; median 14.7 ms; rank 1 for this channel.
-- **D sports 1** — NAFI-TV: 100.0% success; median 15.1 ms; rank 1 for this channel.
-- **TNT Sports 1** — NAFI-TV: 100.0% success; median 15.6 ms; rank 1 for this channel.
-- **FOX AQ 4k 2** — NAFI-TV: 100.0% success; median 15.8 ms; rank 1 for this channel.
-- **FOX AQ 4** — NAFI-TV: 100.0% success; median 16.5 ms; rank 1 for this channel.
-- **FOX 1 HD** — NAFI-TV: 100.0% success; median 16.6 ms; rank 1 for this channel.
-- **TNT 1** — NAFI-TV: 100.0% success; median 17.0 ms; rank 1 for this channel.
-- **Bein Sports 3** — NAFI-TV: 100.0% success; median 17.9 ms; rank 1 for this channel.
-- **Sportv** — NAFI-TV: 100.0% success; median 18.2 ms; rank 1 for this channel.
-- **TNT 2** — NAFI-TV: 100.0% success; median 19.7 ms; rank 1 for this channel.
-- **Premier Sports 2** — NAFI-TV: 100.0% success; median 19.9 ms; rank 1 for this channel.
-- **FOX AQ 5** — NAFI-TV: 100.0% success; median 21.0 ms; rank 1 for this channel.
-- **Caze Tv HD 1** — NAFI-TV: 100.0% success; median 22.3 ms; rank 1 for this channel.
-- **Oman Sports TV HD** — PlayON: 100.0% success; median 23.5 ms; rank 1 for this channel.
-- **Ayush TV (576p)** — Doubo India: 100.0% success; median 24.1 ms; rank 1 for this channel.
-- **Disney Channel Latin America (1080p)** — FreeHunter: 100.0% success; median 25.0 ms; rank 1 for this channel.
-- **Star Jalsha HD** — Bypass 3: 100.0% success; median 25.6 ms; rank 1 for this channel.
-- **ONE Friday Fights 169 #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d** — NAFI-TV: 100.0% success; median 26.2 ms; rank 1 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 13.6 ms; rank 1 for this channel.
+- **Caze Tv HD 1** — NAFI-TV: 100.0% success; median 14.0 ms; rank 1 for this channel.
+- **FOX AQ 5** — NAFI-TV: 100.0% success; median 14.3 ms; rank 1 for this channel.
+- **TSN AQ 2** — NAFI-TV: 100.0% success; median 14.4 ms; rank 1 for this channel.
+- **Sportv** — NAFI-TV: 100.0% success; median 15.1 ms; rank 1 for this channel.
+- **Willow Sports** — NAFI-TV: 100.0% success; median 15.9 ms; rank 1 for this channel.
+- **D sports 1** — NAFI-TV: 100.0% success; median 16.2 ms; rank 1 for this channel.
+- **TVE La 1** — NAFI-TV: 100.0% success; median 16.4 ms; rank 1 for this channel.
+- **FOX AQ 2** — NAFI-TV: 100.0% success; median 17.0 ms; rank 1 for this channel.
+- **TNS AQ 1** — NAFI-TV: 100.0% success; median 17.3 ms; rank 1 for this channel.
+- **Bein Sports 3** — NAFI-TV: 100.0% success; median 17.6 ms; rank 1 for this channel.
+- **FOX AQ 1** — NAFI-TV: 100.0% success; median 17.6 ms; rank 1 for this channel.
+- **D sports 2** — NAFI-TV: 100.0% success; median 18.1 ms; rank 1 for this channel.
+- **FOX AQ 3** — NAFI-TV: 100.0% success; median 19.6 ms; rank 1 for this channel.
+- **Premier Sports 1** — NAFI-TV: 100.0% success; median 20.7 ms; rank 1 for this channel.
+- **Fox HD 1** — NAFI-TV: 100.0% success; median 21.0 ms; rank 1 for this channel.
+- **DD Tripura** — Bypass 3: 100.0% success; median 22.1 ms; rank 1 for this channel.
+- **HUM Masala** — Aladin Television BD: 100.0% success; median 22.5 ms; rank 1 for this channel.
+- **FOX AQ 4k 1** — NAFI-TV: 100.0% success; median 22.7 ms; rank 1 for this channel.
+- **FOX AQ 4** — NAFI-TV: 100.0% success; median 23.0 ms; rank 1 for this channel.
+- **Salaam TV (720p)** — TV Chit: 100.0% success; median 23.2 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
