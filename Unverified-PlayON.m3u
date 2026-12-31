@@ -51,45 +51,36 @@
 #EXTINF:-1 tvg-name="Durunto" tvg-logo="https://i.postimg.cc/s2WM2BPR/20251127-095726.png" group-title="Kids",Durunto
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|http://103.205.132.29:8081/Duronto/index.m3u8
-#EXTINF:-1 group-title="Bangla" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002316X5.png?lock=720x540?ref=skym3u.dev",Zee Madhya Pradesh Chhattisgarh (720p)
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8
 #EXTINF:-1 tvg-id="ch_96" tvg-name="Enterr10 Bangla" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/enterr10-bangla.webp" group-title="Entertainment",Enterr10 Bangla
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|http://103.165.93.31:8095/enter10Bangla/index.m3u8
-#EXTINF:-1 group-title="India" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022KHKS.png?lock=720x540?ref=skym3u.dev",Zee Punjab Haryana Himachal (720p)
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8
-#EXTINF:-1 group-title="India" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0023166M.png?lock=720x540?ref=skym3u.dev",Zee Delhi NCR Haryana (720p)
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8
+#EXTINF:-1 tvg-id="GlobalIndia.in" tvg-name="Global India" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/global_india.png" group-title="India",Global India
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Bypass 3
+#PLAYON-SOURCE:Bypass 3|https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8
 #EXTINF:-1 group-title="Movies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/p_pktflm.png?ref=skym3u.dev",Pocket Films
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8
-#EXTINF:-1 group-title="News" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230P1R.png?lock=720x540?ref=skym3u.dev",Zee 24 Kalak (720p)
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8
-#EXTINF:-1 tvg-id="PunjabiShorts.in" tvg-name="Punjabi Shorts" tvg-logo="https://www.thegtcnetwork.com/punjabi-shorts.jpg" group-title="Movies",Punjabi Shorts (1080p)
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://vglivessai.akamaized.net/ptnr-yupptv/title-Punjabi_Shorts/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/27c3fd7a-b01f-4b00-ac03-557ac77acd47/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-logo="https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540?ref=skym3u.dev",Discovery Science (India) (1080p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
-#EXTINF:-1 group-title="Other" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00231732.png?lock=720x540?ref=skym3u.dev",Zee Rajasthan (720p)
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8
-#EXTINF:-1 group-title="Other" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230QBL.png?lock=720x540?ref=skym3u.dev",Zee Bharat (720p)
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8
-#EXTINF:-1 tvg-id="ZeeBusiness.in@SD" tvg-name="Zee Business (720p)" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230YYJ.png?lock=720x540" group-title="Business",Zee Business (720p)
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8
-#EXTINF:-1 tvg-id="MahaaMax.in" tvg-name="Mahaa Max" tvg-logo="https://objectstorage.ap-mumbai-1.oraclecloud.com/p/7Eg7LPw1gBcncVDrfwf__7yyrg13awaU6DmMk4gutavGYZgoAuAziv8e0aSEdU4G/n/bmaqqlwez184/b/GTPL_CHANNEL_LOGO/o/gtpl/MAHAA+MAX+LOGO.png" group-title="Entertainment",Mahaa Max
+#EXTINF:-1 tvg-id="MahaaMax.in@SD" tvg-name="Mahaa Max (1080p)" tvg-logo="https://objectstorage.ap-mumbai-1.oraclecloud.com/p/7Eg7LPw1gBcncVDrfwf__7yyrg13awaU6DmMk4gutavGYZgoAuAziv8e0aSEdU4G/n/bmaqqlwez184/b/GTPL_CHANNEL_LOGO/o/gtpl/MAHAA+MAX+LOGO.png" group-title="Entertainment",Mahaa Max (1080p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8
 #EXTINF:-1 group-title="Other" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png?ref=skym3u.dev",Zoom (India) (720p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+#EXTINF:-1 tvg-id="PunjabiHits.in" tvg-name="Punjabi Hits" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/punjabi_hits.png" group-title="India",Punjabi Hits
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Bypass 3
+#PLAYON-SOURCE:Bypass 3|https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
+#EXTINF:-1 tvg-name="Sony Kal" tvg-logo="https://i.postimg.cc/L5TmcvqR/hridoytvgate-(14).webp" group-title="Indian Hindi",Sony Kal
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Aladin HK TV
+#PLAYON-SOURCE:Aladin HK TV|https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-name="National Geo HD" tvg-logo="https://i.postimg.cc/Zn4KK0kW/20251031-210443.png" group-title="Documentory",National Geo HD
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
+#PLAYON-SOURCE:Temporary current playlist|http://dvltv.cc:80/live/Bellal22/Bellal222/142365.ts
+#EXTINF:-1 tvg-id="CTVNAKDPlus.in@SD" tvg-name="CTVN AKD Plus" tvg-logo="https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540" group-title="News",CTVN AKD Plus
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Neoxinic
+#PLAYON-SOURCE:Neoxinic|https://live.legitpro.co.in/ctvnakdplus/index.m3u8
 #EXTINF:-1 tvg-id="9ab9aa29-3d3b-4527-ab47-d9b69f0ea80c" tvg-name="Duronto TV" tvg-logo="https://s3.aynaott.com/storage/51f1530c076c027e431bf18a49613f0b" group-title="Bangla",Duronto TV
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://livetv.shamon-cable.net:8443/Duronto/index.m3u8
@@ -107,21 +98,24 @@
 #EXTINF:-1 tvg-id="019de785-39f1-7e14-93de-7debf3a4fc03" tvg-name="KTV Sport Plus" tvg-logo="https://s3.aynaott.com/storage/44c0d062e5dda8b8a4f2e9933165cd91" group-title="Sports",KTV Sport Plus
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="019de785-3c21-7676-9739-791cdaf8bcfc" tvg-name="CMAC TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_790f38211d0c5efaa8f792145e5dc383_playmist_cmac_tv400x400.jpg" group-title="English",CMAC TV
+#EXTINF:-1 tvg-id="019de785-3bc1-763c-b24e-c328f7336861" tvg-name="HISTORY TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5996545c3aa998805349c10a3677c877_playmist_history_channel_400x400.jpg" group-title="English",HISTORY TV
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8
+#PLAYON-SOURCE:Temporary current playlist|https://tvsen5.aynaott.com/historyen/index.m3u8
 #EXTINF:-1 tvg-id="019de785-3a32-7736-87ef-a8588bdc159f" tvg-name="Kids TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_a183518a2fa3c3364313a8d04ff2feb4_playmist_pbs_kids_400x400.jpg" group-title="Kids",Kids TV
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|http://origin5.mediacdn.ru/live/kidstv/index.m3u8
 #EXTINF:-1 tvg-name="PBS Kids" tvg-logo="https://i.imgur.com/q4cUQKW.png" group-title="Kids",PBS Kids
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
-#EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-name="9X Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Music",9X Jhakaas
+#EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-name="9X Jhakaas (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Uncategorized",9X Jhakaas (1080p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt03.tangotv.in/Dsly5z3H9XJHAKAAS/index.m3u8
 #EXTINF:-1 tvg-id="24News.in@SD" tvg-name="24 News (396p)" group-title="Uncategorized",24 News (396p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8
+#EXTINF:-1 tvg-id="ANBNews.in" tvg-name="ANB News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ANB%20News.png" group-title="News",ANB News
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Dearbulut India
+#PLAYON-SOURCE:Dearbulut India|https://server.livelegitpro.in:9899/anbnews/anbnews/index.m3u8
 #EXTINF:-1 tvg-id="AyushTV.in@SD" tvg-chno="47" tvg-logo="https://dtil.tmsimg.com/assets/s142692_ld_h15_aa.png?lock=720x540" tvg-language="Kannada" group-title="Lifestyle",Ayush TV (360p) [Not 24/7]
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.sdp/index.m3u8
@@ -131,6 +125,9 @@
 #EXTINF:-1 tvg-id="BharatSamachar.in@SD" tvg-name="Bharat Samachar (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHARAT_SAMACHAR/images/LOGO_HD/image.png" group-title="News",Bharat Samachar (576p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8
+#EXTINF:-1 tvg-id="CnewsBharat.in" tvg-name="Cnews Bharat" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnews_bharat.png" group-title="India",Cnews Bharat
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Bypass 3
+#PLAYON-SOURCE:Bypass 3|https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="EkamraBharatOdia.in@SD" tvg-chno="98" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" tvg-language="Odia" group-title="News",Ekamra Bharat Odia (400p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://live.ekamraott.com/bharat/bharat/index.m3u8
@@ -152,19 +149,30 @@
 #EXTINF:-1 tvg-id="News11.in@SD" tvg-name="News 11 (396p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News11.png" group-title="General",News 11 (396p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt07.tangotv.in/zHjX9OFlNEWS11BHARAT/index.m3u8
+#EXTINF:-1 tvg-id="Prime9News.in@SD" tvg-name="Prime9 News (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_9_News.png" group-title="News",Prime9 News (1080p)
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=DuckKota India
+#PLAYON-SOURCE:DuckKota India|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/25259c4f-6592-4611-b1cd-8955943617c6/index.m3u8
 #EXTINF:-1 tvg-id="SadhnaPlusNews.in@SD" tvg-name="Sadhna Plus News (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sadhna_News_Plus.png" group-title="News",Sadhna Plus News (720p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt03.tangotv.in/Dsly5z3HSADHNAPLUSNEWS/index.m3u8
 #EXTINF:-1 tvg-id="ShubhsandeshTV.in@SD" tvg-name="Shubhsandesh TV (720p) [Not 24/7]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHUBHSANDESH_TV/images/LOGO_HD/image.png" group-title="Religious",Shubhsandesh TV (720p) [Not 24/7]
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt03.tangotv.in/Dsly5z3HSHUBHSANDESH/index.m3u8
+#EXTINF:-1 tvg-id="SudarshanNews.in" tvg-name="Sudarshan News" tvg-logo="https://dtil.tmsimg.com/assets/s143870_ld_h15_aa.png?lock=720x540" group-title="News",Sudarshan News (1080p)
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Dearbulut India
+#PLAYON-SOURCE:Dearbulut India|https://ott.livelegitpro.in/sudarshannews/sudarshannews/index.m3u8
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
+#PLAYON-SOURCE:Temporary current playlist|https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="Zoom.in@SD" tvg-name="Zoom (720p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png" group-title="Music",Zoom (720p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Aladin Television BD
 #PLAYON-SOURCE:Aladin Television BD|https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=TV Chit
-#PLAYON-SOURCE:TV Chit|https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Bulutindia
 #PLAYON-SOURCE:Bulutindia|https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=TV Chit
+#PLAYON-SOURCE:TV Chit|https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+#EXTINF:-1 tvg-id="OMTV.in@SD" tvg-chno="431" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/OM_TV.png" tvg-language="Tamil" group-title="Religious",OM TV (576p)
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
+#PLAYON-SOURCE:Temporary current playlist|https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8
 #EXTINF:-1 tvg-id="ThanthiTV.in@SD" tvg-name="Thanthi TV (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s144000_ld_h15_aa.png?lock=720x540" group-title="News",Thanthi TV (576p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt03.tangotv.in/Dsly5z3HTHANTHITV/index.m3u8
@@ -183,6 +191,9 @@
 #EXTINF:-1 tvg-id="Zoom.in@Nepal" tvg-chno="686" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png" tvg-language="Hindi" group-title="Music",Zoom (India) Nepal (720p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+#EXTINF:-1 tvg-id="BHI Channel" tvg-name="BHI Channel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bhi_channel.png" group-title="Bangla",BHI Channel
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
+#PLAYON-SOURCE:Temporary current playlist|https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
 #EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-chno="749" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" tvg-language="Punjabi" group-title="Religious",BTL TV (Netherlands) (720p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
@@ -231,16 +242,10 @@
 #EXTINF:-1 tvg-id="MHOneMovies.in@SD" tvg-chno="768" tvg-logo="" tvg-language="Hindi" group-title="Movies",MH One Movies (576p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8
-#EXTINF:-1 tvg-id="NewsMalayalam24x7.in" tvg-name="News Malayalam 24x7" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NM-Logo_2000_X_1125_Transpharent.png" group-title="News",News Malayalam 24x7
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8
 #EXTINF:-1 tvg-id="NewsXWorld.in@HD" tvg-chno="774" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_X_World.png" tvg-language="English" group-title="News",NewsX World (576p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8
-#EXTINF:-1 tvg-id="PitaaraComedy.in@SD" tvg-chno="776" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PitaaraComedy.png" tvg-language="Punjabi" group-title="Comedy",Pitaara Comedy (1080p)
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://vglivessai.akamaized.net/ptnr-lgtv/title-Pitaara_Comedy_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5a5410c0-1b79-4adc-9243-0139b249798b/playlist.m3u8
-#EXTINF:-1 tvg-id="PrameyaNews7.in@SD" tvg-chno="777" tvg-logo="https://dtil.tmsimg.com/assets/s143578_ld_h15_aa.png?lock=720x540" tvg-language="Odia" group-title="News",Prameya News7 (720p)
+#EXTINF:-1 tvg-id="PrameyaNews7.in" tvg-name="Prameya News7" tvg-logo="https://dtil.tmsimg.com/assets/s143578_ld_h15_aa.png?lock=720x540" group-title="News",Prameya News7
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt03.tangotv.in/Dsly5z3HPRAMEYANEWS7/index.m3u8
 #EXTINF:-1 tvg-id="PuthiyaThalaimurai.in@SD" tvg-name="Puthiya Thalaimurai (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143692_ld_h15_aa.png?lock=720x540" group-title="News",Puthiya Thalaimurai (576p)
@@ -258,9 +263,6 @@
 #EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png?lock=720x540" group-title="Entertainment",Aakaash Aath (576p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8
-#EXTINF:-1 tvg-id="BhaktiPlay.in@SD" tvg-name="Bhakti Play" tvg-logo="https://bhaktiplay.com/images/icons/logo.png" group-title="Culture",Bhakti Play
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
-#PLAYON-SOURCE:Temporary current playlist|https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8
 #EXTINF:-1 tvg-id="KNewsIndia.in@SD" tvg-chno="823" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/K_News_India.png" tvg-language="Hindi" group-title="News",K News India (576p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Temporary current playlist
 #PLAYON-SOURCE:Temporary current playlist|https://mumt07.tangotv.in/zHjX9OFlKNEWSINDIA/index.m3u8
@@ -369,7 +371,10 @@
 #EXTINF:-1 tvg-id="2TV.lt@SD" tvg-name="2TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/2tv.png" group-title="Music",2TV
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Bypass 3
 #PLAYON-SOURCE:Bypass 3|https://lnk5511.bstrm.net/live/687e3ff1679c8d4d68fab6c5/hd/manifest.mpd
-#EXTINF:-1 tvg-id="019de785-3947-7f58-bf5b-525377fb71bd" tvg-name="ATN News" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c788f2e0bc6f83a4fdde6022843368a_playmist_atn_news_400x400.jpg" group-title="Bangla",ATN News
+#EXTINF:-1 tvg-id="AnandTV.in@SD" tvg-name="Anand TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_TV.png" group-title="Culture",Anand TV
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Neoxinic
+#PLAYON-SOURCE:Neoxinic|https://live.legitpro.co.in/anandtv/index.m3u8
+#EXTINF:-1 tvg-name="ATN NEWS" tvg-logo="https://i.postimg.cc/Hkwgd73V/20261005-140636.png" group-title="News",ATN NEWS
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Aladin HK TV
 #PLAYON-SOURCE:Aladin HK TV|https://live-xo.lovable.app/api/public/stream?u=https%3A%2F%2Ftvsen6.aynaott.com%2Fda6WMXAk%2Findex.m3u8
 #EXTINF:-1 tvg-name="Australia vs South Africa - A Sports HD" tvg-logo="https://raw.githubusercontent.com/srhady/CricketLive/main/posters/Australia%20vs%20South%20Africa.png" group-title="Australia tour of South Africa, 2026",Australia vs South Africa - A Sports HD
@@ -387,6 +392,9 @@
 #EXTINF:-1 tvg-name="Australia vs South Africa - Willow Cricket" tvg-logo="https://raw.githubusercontent.com/srhady/CricketLive/main/posters/Australia%20vs%20South%20Africa.png" group-title="Australia tour of South Africa, 2026",Australia vs South Africa - Willow Cricket
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK IPTV Worker
 #PLAYON-SOURCE:MRM3UK IPTV Worker|https://playerso.top/embed2.php?id=willow
+#EXTINF:-1 tvg-id="AutenticTravel.intl" tvg-name="Autentic Travel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3200006AZ_20251111T012215SQUARE.png" group-title="Travel",Autentic Travel
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Rokonip
+#PLAYON-SOURCE:Rokonip|https://jmp2.uk/stvp-GB3200006AZ
 #EXTINF:-1 tvg-name="Bangladesh vs Afghanistan - CricGo 3" tvg-logo="https://raw.githubusercontent.com/srhady/CricketLive/main/posters/Bangladesh%20vs%20Afghanistan.png" group-title="Afghanistan vs Bangladesh in UAE, 2026",Bangladesh vs Afghanistan - CricGo 3
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK IPTV Worker
 #PLAYON-SOURCE:MRM3UK IPTV Worker|https://playerso.top/embed2.php?id=cricgo3
@@ -396,120 +404,137 @@
 #EXTINF:-1 tvg-name="Bangladesh vs Afghanistan - Willow Xtra" tvg-logo="https://raw.githubusercontent.com/srhady/CricketLive/main/posters/Bangladesh%20vs%20Afghanistan.png" group-title="Afghanistan vs Bangladesh in UAE, 2026",Bangladesh vs Afghanistan - Willow Xtra
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK IPTV Worker
 #PLAYON-SOURCE:MRM3UK IPTV Worker|https://playerso.top/embed2.php?id=willowextra
-#EXTINF:-1 tvg-name="BL 21.08.28 Reena Sky Phil Dangers 2160p" tvg-logo="https://pixeldrain.com/api/file/vopjfRz6/thumbnail" group-title="Blovers [2160P]",BL 21.08.28 Reena Sky Phil Dangers 2160p
+#EXTINF:-1 tvg-name="BCA-SyndeeBelle-AJ-HD720" tvg-logo="https://pixeldrain.com/api/file/5jEdYnqN/thumbnail" group-title="Blovers",BCA-SyndeeBelle-AJ-HD720
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/vopjfRz6
-#EXTINF:-1 tvg-name="BL Valerie White Derek Skeeter 1080p" tvg-logo="https://pixeldrain.com/api/file/FB3Suw8P/thumbnail" group-title="Blovers",BL Valerie White Derek Skeeter 1080p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/5jEdYnqN
+#EXTINF:-1 tvg-name="BlackCockAuditions-SyndeeBelle-Cash-HD" tvg-logo="https://pixeldrain.com/api/file/yAJfAzMk/thumbnail" group-title="Blovers",BlackCockAuditions-SyndeeBelle-Cash-HD
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/FB3Suw8P
-#EXTINF:-1 tvg-name="BrothaLovers 13.10.14 Jessie Rogers & Lowtru 1080p" tvg-logo="https://pixeldrain.com/api/file/oi8QwhWL/thumbnail" group-title="Blovers",BrothaLovers 13.10.14 Jessie Rogers & Lowtru 1080p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/yAJfAzMk
+#EXTINF:-1 tvg-name="BrothaLovers.15.02.06.Diane.Limber.And.Blake.1080" tvg-logo="https://pixeldrain.com/api/file/Mo4NAtvB/thumbnail" group-title="Blovers",BrothaLovers.15.02.06.Diane.Limber.And.Blake.1080
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/oi8QwhWL
-#EXTINF:-1 tvg-name="BROTHA LOVERS 15.04.28 Nikki Peyton & Johnny Love" tvg-logo="https://pixeldrain.com/api/file/Qrybpksn/thumbnail" group-title="Blovers",BROTHA LOVERS 15.04.28 Nikki Peyton & Johnny Love
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/Mo4NAtvB
+#EXTINF:-1 tvg-name="BrothaLovers 15.02.12 Alice Green and Lowtru 1080p" tvg-logo="https://pixeldrain.com/api/file/ZXp6BnVX/thumbnail" group-title="Blovers",BrothaLovers 15.02.12 Alice Green and Lowtru 1080p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/Qrybpksn
-#EXTINF:-1 tvg-name="Brothalovers 15.07.28 Lynna Nilsson - Cash 1080p" tvg-logo="https://pixeldrain.com/api/file/gTA3qFJe/thumbnail" group-title="Blovers",Brothalovers 15.07.28 Lynna Nilsson - Cash 1080p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/ZXp6BnVX
+#EXTINF:-1 tvg-name="BrothaLovers 15.02.12 Alice Green and Lowtru 2160p" tvg-logo="https://pixeldrain.com/api/file/g99DxJgk/thumbnail" group-title="Blovers [2160P]",BrothaLovers 15.02.12 Alice Green and Lowtru 2160p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/gTA3qFJe
-#EXTINF:-1 tvg-name="BrothaLovers 16.11.17 Tia Cyrus & Cash 1080p" tvg-logo="https://pixeldrain.com/api/file/x3BfN1nD/thumbnail" group-title="Blovers",BrothaLovers 16.11.17 Tia Cyrus & Cash 1080p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/g99DxJgk
+#EXTINF:-1 tvg-name="BrothaLovers 16.04.22 Lynna Nilsson Jovan Jordan 2160p" tvg-logo="https://pixeldrain.com/api/file/83JJPoGw/thumbnail" group-title="Blovers [2160P]",BrothaLovers 16.04.22 Lynna Nilsson Jovan Jordan 2160p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/x3BfN1nD
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/83JJPoGw
 #EXTINF:-1 tvg-name="BrothaLovers 16.12.27 Kate England & John E Depth 2160p" tvg-logo="https://pixeldrain.com/api/file/izoLGwHs/thumbnail" group-title="Blovers [2160P]",BrothaLovers 16.12.27 Kate England & John E Depth 2160p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
 #PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/izoLGwHs
-#EXTINF:-1 tvg-name="BrothaLovers 17.04.24 Lynna Nilsson - Pipe Laya 1440p" tvg-logo="https://pixeldrain.com/api/file/BwMcGhSq/thumbnail" group-title="Blovers [2160P]",BrothaLovers 17.04.24 Lynna Nilsson - Pipe Laya 1440p
+#EXTINF:-1 tvg-name="⁪BrothaLovers.20.11.05.Diane.Limber.And.Imphamous" tvg-logo="https://pixeldrain.com/api/file/VFLLEaeU/thumbnail" group-title="Blovers",⁪BrothaLovers.20.11.05.Diane.Limber.And.Imphamous
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/BwMcGhSq
-#EXTINF:-1 tvg-name="BrothaLovers 17.10.16 Pristine Edge Lowtru 1080p" tvg-logo="https://pixeldrain.com/api/file/rDZXGgbP/thumbnail" group-title="Blovers",BrothaLovers 17.10.16 Pristine Edge Lowtru 1080p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/VFLLEaeU
+#EXTINF:-1 tvg-name="BrothaLovers 2019.10.16 Cadence Lux & HN Amazin 1080p" tvg-logo="https://pixeldrain.com/api/file/Y1TsAVHL/thumbnail" group-title="Blovers",BrothaLovers 2019.10.16 Cadence Lux & HN Amazin 1080p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/rDZXGgbP
-#EXTINF:-1 tvg-name="BrothaLovers 18.04.05 Brooke Wylde Lowtru 2 1080p no SQ" tvg-logo="https://pixeldrain.com/api/file/mWwjGHWM/thumbnail" group-title="Blovers",BrothaLovers 18.04.05 Brooke Wylde Lowtru 2 1080p no SQ
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/Y1TsAVHL
+#EXTINF:-1 tvg-name="BrothaLovers 2019.10.16 Cadence Lux & HN Amazin 2160p" tvg-logo="https://pixeldrain.com/api/file/BjekHS7s/thumbnail" group-title="Blovers [2160P]",BrothaLovers 2019.10.16 Cadence Lux & HN Amazin 2160p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/mWwjGHWM
-#EXTINF:-1 tvg-name="BrothaLovers 18.04.05 Brooke Wylde Lowtru 2 2160p" tvg-logo="https://pixeldrain.com/api/file/ZrE1TjzK/thumbnail" group-title="Blovers [2160P]",BrothaLovers 18.04.05 Brooke Wylde Lowtru 2 2160p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/BjekHS7s
+#EXTINF:-1 tvg-name="BrothaLovers 2022.07.24 Jenna Marie & HN Amazin 2 1080p" tvg-logo="https://pixeldrain.com/api/file/Z5D3Fk2A/thumbnail" group-title="Blovers",BrothaLovers 2022.07.24 Jenna Marie & HN Amazin 2 1080p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/ZrE1TjzK
-#EXTINF:-1 tvg-name="BrothaLovers 18.08.17 Reena Sky Cash 2160p" tvg-logo="https://pixeldrain.com/api/file/3sWkRPkY/thumbnail" group-title="Blovers [2160P]",BrothaLovers 18.08.17 Reena Sky Cash 2160p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/Z5D3Fk2A
+#EXTINF:-1 tvg-name="BrothaLovers 2022.12.29 Angelina Diamanti & Cash 1080p" tvg-logo="https://pixeldrain.com/api/file/4q11jZuh/thumbnail" group-title="Blovers",BrothaLovers 2022.12.29 Angelina Diamanti & Cash 1080p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/3sWkRPkY
-#EXTINF:-1 tvg-name="BrothaLovers 20.12.31 Lila Fray & Jemarcus Jackson 2160p" tvg-logo="https://pixeldrain.com/api/file/8CYnLwAN/thumbnail" group-title="Blovers [2160P]",BrothaLovers 20.12.31 Lila Fray & Jemarcus Jackson 2160p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/4q11jZuh
+#EXTINF:-1 tvg-name="BrothaLovers 21.01.13 Jenna Fireworks And Louie Smalls 1080p" tvg-logo="https://pixeldrain.com/api/file/B5JSMxqi/thumbnail" group-title="Blovers",BrothaLovers 21.01.13 Jenna Fireworks And Louie Smalls 1080p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/8CYnLwAN
-#EXTINF:-1 tvg-name="BrothaLovers 2017.06.20 Niki Snow & Lowtru 1080p" tvg-logo="https://pixeldrain.com/api/file/93dWKNfh/thumbnail" group-title="Blovers",BrothaLovers 2017.06.20 Niki Snow & Lowtru 1080p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/B5JSMxqi
+#EXTINF:-1 tvg-name="BrothaLovers 21.03.26 Kinsley Anne & Davin King 2160p." tvg-logo="https://pixeldrain.com/api/file/UbgcLF6f/thumbnail" group-title="Blovers [2160P]",BrothaLovers 21.03.26 Kinsley Anne & Davin King 2160p.
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/93dWKNfh
-#EXTINF:-1 tvg-name="BrothaLovers 2019.07.25 Angelina Diamanti & Davin King 1080p" tvg-logo="https://pixeldrain.com/api/file/2w1cVutf/thumbnail" group-title="Blovers",BrothaLovers 2019.07.25 Angelina Diamanti & Davin King 1080p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/UbgcLF6f
+#EXTINF:-1 tvg-name="BrothaLovers 21.06.18 Kashae Technique & Boyd Banks 1080p" tvg-logo="https://pixeldrain.com/api/file/W9rKdS8M/thumbnail" group-title="Blovers",BrothaLovers 21.06.18 Kashae Technique & Boyd Banks 1080p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/2w1cVutf
-#EXTINF:-1 tvg-name="BrothaLovers 21.09.17 Sophia Leone & Phil Dangers 1080p" tvg-logo="https://pixeldrain.com/api/file/cDAQHVx2/thumbnail" group-title="Blovers",BrothaLovers 21.09.17 Sophia Leone & Phil Dangers 1080p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/W9rKdS8M
+#EXTINF:-1 tvg-name="BrothaLovers 21.08.06 Candy White & Phil Dangers 2160p" tvg-logo="https://pixeldrain.com/api/file/kmZVfx8t/thumbnail" group-title="Blovers [2160P]",BrothaLovers 21.08.06 Candy White & Phil Dangers 2160p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/cDAQHVx2
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/kmZVfx8t
 #EXTINF:-1 tvg-name="BrothaLovers 22.01.01 Kate England & Damion Dayski 2160p" tvg-logo="https://pixeldrain.com/api/file/CNCe5aud/thumbnail" group-title="Blovers [2160P]",BrothaLovers 22.01.01 Kate England & Damion Dayski 2160p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
 #PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/CNCe5aud
-#EXTINF:-1 tvg-name="BrothaLovers 22.08.11 Amber.Moore & Damion Dayski" tvg-logo="https://pixeldrain.com/api/file/86B3iQz6/thumbnail" group-title="Blovers",BrothaLovers 22.08.11 Amber.Moore & Damion Dayski
+#EXTINF:-1 tvg-name="BrothaLovers 22.03.06 Angelina Diamanti & Jemarcus Jackson 2160p" tvg-logo="https://pixeldrain.com/api/file/gVNiAxVg/thumbnail" group-title="Blovers [2160P]",BrothaLovers 22.03.06 Angelina Diamanti & Jemarcus Jackson 2160p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/86B3iQz6
-#EXTINF:-1 tvg-name="BrothaLovers 23.07.06 Kaylee Hilton Pipe Laya 2 1080p" tvg-logo="https://pixeldrain.com/api/file/TfhfYWJi/thumbnail" group-title="Blovers",BrothaLovers 23.07.06 Kaylee Hilton Pipe Laya 2 1080p
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/TfhfYWJi
-#EXTINF:-1 tvg-name="BrothaLovers 24.03.08 Angelina Diamanti & Lowtru 2 2160p" tvg-logo="https://pixeldrain.com/api/file/tTZ34z4y/thumbnail" group-title="Blovers [2160P]",BrothaLovers 24.03.08 Angelina Diamanti & Lowtru 2 2160p
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/tTZ34z4y
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/gVNiAxVg
 #EXTINF:-1 tvg-name="BrothaLovers 24.09.13 Kate England & Javonte Stone 2 1080p" tvg-logo="https://pixeldrain.com/api/file/mLVSw5vT/thumbnail" group-title="Blovers",BrothaLovers 24.09.13 Kate England & Javonte Stone 2 1080p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
 #PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/mLVSw5vT
-#EXTINF:-1 tvg-name="BrothaLovers24.09.29VeronicaAvluv.&Lowtru.1080p" tvg-logo="https://pixeldrain.com/api/file/nwMRXH64/thumbnail" group-title="Blovers",BrothaLovers24.09.29VeronicaAvluv.&Lowtru.1080p
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/nwMRXH64
 #EXTINF:-1 tvg-name="BrothaLovers24.09.29VeronicaAvluv.&Lowtru.2160p" tvg-logo="https://pixeldrain.com/api/file/Dv5DbhiU/thumbnail" group-title="Blovers [2160P]",BrothaLovers24.09.29VeronicaAvluv.&Lowtru.2160p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
 #PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/Dv5DbhiU
-#EXTINF:-1 tvg-name="BrothaLovers 25.11.29 Savannah Stevens & Mr Belinci 2 720p" tvg-logo="https://pixeldrain.com/api/file/vVARJGRR/thumbnail" group-title="Blovers",BrothaLovers 25.11.29 Savannah Stevens & Mr Belinci 2 720p
+#EXTINF:-1 tvg-name="BrothaLovers 24.12.30 Kate England Karter Krazy 1080p" tvg-logo="https://pixeldrain.com/api/file/or7zzyKG/thumbnail" group-title="Blovers",BrothaLovers 24.12.30 Kate England Karter Krazy 1080p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/vVARJGRR
-#EXTINF:-1 tvg-name="BrothaLovers 25.11.29 Savannah Stevens & Mr Belinci 2 2160p" tvg-logo="https://pixeldrain.com/api/file/NGMigGPD/thumbnail" group-title="Blovers [2160P]",BrothaLovers 25.11.29 Savannah Stevens & Mr Belinci 2 2160p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/or7zzyKG
+#EXTINF:-1 tvg-name="BrothaLovers 26.06.12 Caitlin Bell & Boswell Black 1080p" tvg-logo="https://pixeldrain.com/api/file/h7ztGi1B/thumbnail" group-title="Blovers",BrothaLovers 26.06.12 Caitlin Bell & Boswell Black 1080p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/NGMigGPD
-#EXTINF:-1 tvg-name="brothalovers.26.07.03.angelina.diamanti.and.jigga.johnson.4k" tvg-logo="https://pixeldrain.com/api/file/GPVFdNHV/thumbnail" group-title="Blovers [2160P]",brothalovers.26.07.03.angelina.diamanti.and.jigga.johnson.4k
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/h7ztGi1B
+#EXTINF:-1 tvg-name="BrothaLovers 26.09.01 Angelina Diamanti & Karter Krazy 1080p" tvg-logo="https://pixeldrain.com/api/file/MwjfV1AH/thumbnail" group-title="Blovers",BrothaLovers 26.09.01 Angelina Diamanti & Karter Krazy 1080p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/GPVFdNHV
-#EXTINF:-1 tvg-name="BrothaLovers.26.09.15.Anna.Kolba.&.Jigga.Johnson.1080p" tvg-logo="https://pixeldrain.com/api/file/ZUBKmH9F/thumbnail" group-title="Blovers",BrothaLovers.26.09.15.Anna.Kolba.&.Jigga.Johnson.1080p
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/MwjfV1AH
+#EXTINF:-1 tvg-name="BrothaLovers 26.09.01 Angelina Diamanti & Karter Krazy 2160p" tvg-logo="https://pixeldrain.com/api/file/45UgZDqg/thumbnail" group-title="Blovers [2160P]",BrothaLovers 26.09.01 Angelina Diamanti & Karter Krazy 2160p
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/ZUBKmH9F
-#EXTINF:-1 tvg-name="BrothaLovers Kate England & Sevyan Harden 2160p no SQ" tvg-logo="https://pixeldrain.com/api/file/2XLMTiN2/thumbnail" group-title="Blovers [2160P]",BrothaLovers Kate England & Sevyan Harden 2160p no SQ
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/45UgZDqg
+#EXTINF:-1 tvg-name="BrothaLovers - Emily.Austin Davin.King" tvg-logo="https://pixeldrain.com/api/file/5Wc7fJsb/thumbnail" group-title="Blovers",BrothaLovers - Emily.Austin Davin.King
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/2XLMTiN2
-#EXTINF:-1 tvg-id="MPlus.sa" tvg-name="Drive In Movie Channel" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/drive-in-movie-channel.png" group-title="Movies",Drive In Movie Channel
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/5Wc7fJsb
+#EXTINF:-1 tvg-name="CandyCotton-Andre-HD" tvg-logo="https://pixeldrain.com/api/file/wVCocoCL/thumbnail" group-title="Blovers",CandyCotton-Andre-HD
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/wVCocoCL
+#EXTINF:-1 tvg-id="GujaratFirst.in@SD" tvg-name="Gujarat First (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png" group-title="News",Gujarat First (1080p)
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Doubo India
+#PLAYON-SOURCE:Doubo India|https://live1.ottlive.co.in/gujaratfirst/index.m3u8
+#EXTINF:-1 tvg-id="HNN24x7.in" tvg-name="HNN 24x7" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hnn_24x7.png" group-title="India",HNN 24x7
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Bypass 3
-#PLAYON-SOURCE:Bypass 3|https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/manifest.m3u8?ads.channel=6594&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=MOVIES&ads.channel_name=DriveInMovieChannel&ads.language=ENG&ads.user=0
+#PLAYON-SOURCE:Bypass 3|https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8
+#EXTINF:-1 tvg-name="IN | Calcutta News" group-title="Uncategorized",IN | Calcutta News
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK IPTV Worker
+#PLAYON-SOURCE:MRM3UK IPTV Worker|https://legitpro.co.in/cnnnews/index.m3u8
+#EXTINF:-1 tvg-name="MayaHills-FlashBrown-HD" tvg-logo="https://pixeldrain.com/api/file/ZJVReRoQ/thumbnail" group-title="Blovers",MayaHills-FlashBrown-HD
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/ZJVReRoQ
 #EXTINF:-1 tvg-name="M-Net Kids (720p)" tvg-logo="https://i.imgur.com/SbKkpuH.png" group-title="Kids",M-Net Kids (720p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=FreeHunter
 #PLAYON-SOURCE:FreeHunter|http://ares.mnet.mk/hls/mnet-kids.m3u8
 #EXTINF:-1 tvg-name="Nepal vs Canada - CricGo 6" tvg-logo="https://raw.githubusercontent.com/srhady/CricketLive/main/posters/Nepal%20vs%20Canada.png" group-title="ICC Cricket World Cup League Two 2023-27",Nepal vs Canada - CricGo 6
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK IPTV Worker
 #PLAYON-SOURCE:MRM3UK IPTV Worker|https://playerso.top/embed2.php?id=cricgo6
+#EXTINF:-1 tvg-id="News11.intl" tvg-name="News11" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/news11.png" group-title="India",News11
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Bypass 3
+#PLAYON-SOURCE:Bypass 3|https://live1.ottlive.co.in/news11/news11/index.m3u8
 #EXTINF:-1 tvg-id="NickHDPlus.in@SD" tvg-name="NickOnline Bob Esponja" tvg-logo="https://x1colegal.com/nickonlinebobesponja.png" group-title="Kids",NickOnline Bob Esponja
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Rokonip
 #PLAYON-SOURCE:Rokonip|https://x1colegal.com/hls/stream.m3u8
 #EXTINF:-1 tvg-name="ORF Kids (720p)" tvg-logo="https://i.imgur.com/Zxuah2b.png" group-title="Kids",ORF Kids (720p)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=FreeHunter
 #PLAYON-SOURCE:FreeHunter|https://web12.mdn.ors.at/orf/web12/qxa/manifest.mpd
-#EXTINF:-1 tvg-name="Portia.Banks.&.Karter.KrazyUHD4K" tvg-logo="https://pixeldrain.com/api/file/1ESgEVo1/thumbnail" group-title="Blovers",Portia.Banks.&.Karter.KrazyUHD4K
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
-#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/1ESgEVo1
-#EXTINF:-1 tvg-id="PowranMedia.in" tvg-name="Powran Media" tvg-logo="https://i.ibb.co/XrBb1DNZ/1000153157.png" group-title="Entertainment",Powran Media
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Bulutindia
-#PLAYON-SOURCE:Bulutindia|https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
+#EXTINF:-1 tvg-id="PrudentMedia.in@SD" tvg-name="Prudent Media (1080p)" tvg-logo="https://i.imgur.com/DG0x4UD.png" group-title="News",Prudent Media (1080p)
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=TV Chit
+#PLAYON-SOURCE:TV Chit|https://prudentmcdn.rixcast.com/prudentm.m3u8
 #EXTINF:-1 tvg-id="Sport 1 HD" tvg-name="Sport 1 HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sport_1_hd.png" group-title="Sports",Sport 1 HD
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Rokonip
 #PLAYON-SOURCE:Rokonip|https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
+#EXTINF:-1 tvg-name="SyndeeBelle-Gangbang1-DirectorsCut-HD" tvg-logo="https://pixeldrain.com/api/file/kiE1ZdBo/thumbnail" group-title="Blovers",SyndeeBelle-Gangbang1-DirectorsCut-HD
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/kiE1ZdBo
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/Q7eUuMjT
+#EXTINF:-1 tvg-name="SyndeeBelle-MrBig-HD720" tvg-logo="https://pixeldrain.com/api/file/eYWfb4Ts/thumbnail" group-title="Blovers",SyndeeBelle-MrBig-HD720
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/eYWfb4Ts
+#EXTINF:-1 tvg-id="custom.taratv" tvg-name="Tara TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tara_tv.png" group-title="Bangla",Tara TV
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Bypass 3
+#PLAYON-SOURCE:Bypass 3|https://legitpro.co.in/taratv/taratv/index.m3u8
+#EXTINF:-1 tvg-name="TaylorLynn-MackRigid-HD1080" tvg-logo="https://pixeldrain.com/api/file/GcecBBjU/thumbnail" group-title="Blovers",TaylorLynn-MackRigid-HD1080
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/GcecBBjU
+#EXTINF:-1 tvg-name="TaylorLynn-MrBig-HD1080" tvg-logo="https://pixeldrain.com/api/file/XtHj44fR/thumbnail" group-title="Blovers",TaylorLynn-MrBig-HD1080
+#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=MRM3UK Kichuna
+#PLAYON-SOURCE:MRM3UK Kichuna|https://pixeldrain.com/api/file/XtHj44fR
 #EXTINF:-1 tvg-id="VijayTakkar.in@APAC" tvg-name="Vijay Takkar (APAC)" tvg-logo="https://dtil.tmsimg.com/assets/s144078_ld_h15_aa.png?lock=720x540" group-title="Music",Vijay Takkar (APAC)
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Neoxinic
 #PLAYON-SOURCE:Neoxinic|https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
 #EXTINF:-1 tvg-name="ZOOM MUSIC" tvg-logo="https://otapp.store/uploads/tv_image/sm/zoom.png" group-title="Music",ZOOM MUSIC
 #PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Aladin HK TV
 #PLAYON-SOURCE:Aladin HK TV|https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-#EXTINF:-1 tvg-id="Muzyka1.ru@International" tvg-name="Музыка 1 International" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_international.png" group-title="Music",Музыка 1 International
-#PLAYON-SOURCE-TIER:UNCERTAIN|success=0/3|server=Rokonip
-#PLAYON-SOURCE:Rokonip|https://kino-1.catcast.tv/content/37745/index.m3u8
