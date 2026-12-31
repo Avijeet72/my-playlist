@@ -2,6 +2,8 @@ name: PlayON All Servers Master Analysis
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "47 * * * *"
   workflow_run:
     workflows:
       - "PlayON All-Source Speed Tier Analyzer"
@@ -18,7 +20,8 @@ concurrency:
 
 jobs:
   build-master:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    # Never block recovery just because an upstream workflow failed or was skipped.
+    # This job consumes the latest available source playlists and preserves existing outputs on failure.
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
@@ -50,4 +53,3 @@ jobs:
             sleep 10
           done
           exit 1
-# Manual recovery trigger: keep scheduled workflow definition active.
