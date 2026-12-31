@@ -1,6 +1,6 @@
 {
   "name": "Mrbotrx All Free TV",
-  "checked_at_utc": "2026-12-31T04:27:36.693207+00:00",
+  "checked_at_utc": "2026-12-31T11:37:03.257639+00:00",
   "source": "https://raw.githubusercontent.com/Mrbotrx/All-FREE-TV/main/combined_playlist.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/Mrbotrx/All-FREE-TV/main/combined_playlist.m3u"
@@ -18,15 +18,15 @@
   "dead_output": "Mrbotrx-AllFree-active-Dead.m3u",
   "total_checked": 385,
   "duplicate_channel_url_entries_removed": -63,
-  "active": 172,
+  "active": 171,
   "unverified": 193,
-  "dead_removed": 20,
+  "dead_removed": 21,
   "tier_counts": {
     "STRONG": 166,
-    "MEDIUM": 6,
+    "MEDIUM": 5,
     "WEAK": 1,
     "UNCERTAIN": 192,
-    "DEAD": 20
+    "DEAD": 21
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
