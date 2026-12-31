@@ -1,6 +1,6 @@
 {
   "name": "Doubo India",
-  "checked_at_utc": "2026-12-29T13:10:32.913013+00:00",
+  "checked_at_utc": "2026-12-31T14:29:12.678679+00:00",
   "source": "https://iptv-org.github.io/iptv/countries/in.m3u",
   "source_urls": [
     "https://iptv-org.github.io/iptv/countries/in.m3u"
@@ -8,24 +8,25 @@
   "upstream_paths": [],
   "source_playlist_count": 1,
   "source_file_entry_counts": {
-    "https://iptv-org.github.io/iptv/countries/in.m3u": 834
+    "https://iptv-org.github.io/iptv/countries/in.m3u": 833
   },
   "source_file_errors": {},
   "source_files_loaded": 1,
   "source_files_failed_or_empty": 0,
   "output": "Doubo-India-active.m3u",
   "unverified_output": "Doubo-India-Unverified.m3u",
-  "total_checked": 841,
+  "dead_output": "Doubo-India-active-Dead.m3u",
+  "total_checked": 840,
   "duplicate_channel_url_entries_removed": -7,
-  "active": 725,
-  "unverified": 77,
-  "dead_removed": 39,
+  "active": 730,
+  "unverified": 72,
+  "dead_removed": 38,
   "tier_counts": {
-    "STRONG": 685,
-    "MEDIUM": 40,
-    "WEAK": 10,
-    "UNCERTAIN": 67,
-    "DEAD": 39
+    "STRONG": 691,
+    "MEDIUM": 39,
+    "WEAK": 7,
+    "UNCERTAIN": 65,
+    "DEAD": 38
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
