@@ -299,6 +299,7 @@ def process_playon_source(item):
         active_output += "\n".join(entry).rstrip() + "\n"
 
     quarantine_output = header.rstrip() + "\n"
+    dead_output = header.rstrip() + "\n"
     for i, entry in enumerate(entries):
         if results[i]["tier"] == "DEAD":
             dead_output += "\n".join(entry).rstrip() + "\n"
@@ -902,16 +903,37 @@ def main():
                 failures.append(message)
                 print(f"ERROR: {message}")
 
-    if failures:
-        raise RuntimeError(
-            f"{successful_count}/{len(due_playlists)} feeds in this batch were successfully published; "
-            f"{len(failures)} feed(s) need attention:\n" + "\n".join(failures)
-        )
+    # Keep a durable failure summary without failing the whole workflow.
+    # Failed feeds retain their previous successful report timestamp, so
+    # source_is_due() selects them again on the next scheduled run.
+    failure_report_file = "playlist-update-failures.json"
+    failure_report = {
+        "checked_at_utc": datetime.now(timezone.utc).isoformat(),
+        "run_selected": len(due_playlists),
+        "successful": successful_count,
+        "failed": len(failures),
+        "retry_policy": "Failed feeds are not given a success checkpoint and are retried on the next scheduled run.",
+        "failures": failures,
+    }
+    with open(failure_report_file, "w", encoding="utf-8") as report_file:
+        json.dump(failure_report, report_file, ensure_ascii=False, indent=2)
 
-    print(
-        f"BATCH SUCCESSFUL: {successful_count}/{len(due_playlists)} selected feeds "
-        f"processed and individually published; {deferred_due} due feeds remain queued for later hourly runs; {skipped} feeds deferred by schedule."
-    )
+    # Publish the summary separately so a feed-level safety stop or upstream
+    # outage does not prevent successful feeds from remaining published.
+    publish_batch([failure_report_file], "failure-summary")
+
+    if failures:
+        print(
+            f"BATCH PARTIAL: {successful_count}/{len(due_playlists)} feeds published; "
+            f"{len(failures)} feed(s) will be retried on the next scheduled run."
+        )
+        for failure in failures:
+            print(f"RETRY QUEUED: {failure}")
+    else:
+        print(
+            f"BATCH SUCCESSFUL: {successful_count}/{len(due_playlists)} selected feeds "
+            f"processed and individually published; {deferred_due} due feeds remain queued for later hourly runs; {skipped} feeds deferred by schedule."
+        )
 
 
 if __name__ == "__main__":
