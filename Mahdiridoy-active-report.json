@@ -1,6 +1,6 @@
 {
   "name": "Mahdiridoy IPTV",
-  "checked_at_utc": "2026-12-31T11:21:54.559405+00:00",
+  "checked_at_utc": "2026-12-31T18:13:39.242876+00:00",
   "source": "https://raw.githubusercontent.com/mahdiridoy/Tv/main/ridoyiptv.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/mahdiridoy/Tv/main/ridoyiptv.m3u"
@@ -16,17 +16,17 @@
   "output": "Mahdiridoy-active.m3u",
   "unverified_output": "Mahdiridoy-active-Unverified.m3u",
   "dead_output": "Mahdiridoy-active-Dead.m3u",
-  "total_checked": 4300,
-  "duplicate_channel_url_entries_removed": -113,
-  "active": 3973,
-  "unverified": 218,
-  "dead_removed": 109,
+  "total_checked": 4290,
+  "duplicate_channel_url_entries_removed": -103,
+  "active": 3937,
+  "unverified": 241,
+  "dead_removed": 112,
   "tier_counts": {
-    "STRONG": 3895,
-    "MEDIUM": 78,
-    "WEAK": 17,
-    "UNCERTAIN": 201,
-    "DEAD": 109
+    "STRONG": 3887,
+    "MEDIUM": 50,
+    "WEAK": 25,
+    "UNCERTAIN": 216,
+    "DEAD": 112
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
