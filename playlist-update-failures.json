@@ -1,13 +1,12 @@
 {
-  "checked_at_utc": "2026-12-31T18:15:21.225345+00:00",
+  "checked_at_utc": "2026-12-31T23:32:14.479352+00:00",
   "run_selected": 10,
-  "successful": 6,
-  "failed": 4,
+  "successful": 7,
+  "failed": 3,
   "retry_policy": "Failed feeds are not given a success checkpoint and are retried on the next scheduled run.",
   "failures": [
-    "MRM3UK Auto Playlist: RuntimeError: Safety stop for MRM3UK-Auto-active.m3u: only 0/3 streams passed Strong/Medium. Existing Doubo outputs were not replaced.",
-    "Buddy Plex All: RuntimeError: Safety stop for Buddy-Plex-active.m3u: only 597/13354 streams passed Strong/Medium. Existing Doubo outputs were not replaced.",
-    "Buddy Roku All: RuntimeError: Safety stop for Buddy-Roku-active.m3u: only 0/267 streams passed Strong/Medium. Existing Doubo outputs were not replaced.",
-    "Buddy Pluto All: RuntimeError: Safety stop for Buddy-Pluto-active.m3u: only 0/2687 streams passed Strong/Medium. Existing Doubo outputs were not replaced."
+    "azamstv00-cpu/public_iptv_channels: RuntimeError: Safety stop for repo-azamstv00-cpu-Public_Iptv_Channels-7b2be371f2-active.m3u: only 0/3 streams passed Strong/Medium. Existing Doubo outputs were not replaced.",
+    "srhady/join_telegram_chennal-livesportsplay: RuntimeError: Safety stop for repo-srhady-join_telegram_chennal-livesportsplay-32581a40-active.m3u: only 0/22138 streams passed Strong/Medium. Existing Doubo outputs were not replaced.",
+    "iptvmaxmupro/iptvmaxm3upro: RuntimeError: Safety stop for repo-iptvmaxmupro-Iptvmaxm3upro-8337bd4371-active.m3u: only 2202/75024 streams passed Strong/Medium. Existing Doubo outputs were not replaced."
   ]
 }
