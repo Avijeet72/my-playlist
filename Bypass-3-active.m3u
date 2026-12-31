@@ -5,6 +5,8 @@ https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
 http://103.172.152.218:8086/0.ts
 #EXTINF:-1 tvg-id="ANANDATV.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ananda_tv.png" group-title="Bangla",Ananda TV HD
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8
+#EXTINF:-1 tvg-id="BanglaPlusHD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bangla_plus_hd.png" group-title="Bangla",Bangla+ HD
+https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 #EXTINF:-1 tvg-id="btv.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/btv_hd.svg" group-title="Bangla",BTV HD
 http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:-1 tvg-id="CBNTVUSA.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cbn_tv_usa.png" group-title="Bangla",CBN TV USA
@@ -65,8 +67,6 @@ https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
 https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 #EXTINF:-1 tvg-id="SanandaBangladesh.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sananda_bangladesh.png" group-title="Bangla",Sananda Bangladesh
 http://115.187.41.216:8080/hls/sanandatv/index.m3u8
-#EXTINF:-1 tvg-id="SNBCinema.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/snb_cinema.png" group-title="Bangla",SNB Cinema
-http://103.182.83.246/hls/snbcinema.m3u8
 #EXTINF:-1 tvg-id="SonarBangla.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonar_bangla.png" group-title="Bangla",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="sonyaathhd.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_aath_hd.png" group-title="Bangla",Sony Aath HD
@@ -89,8 +89,6 @@ https://ethersoftwaresolution.com/live/sgcnmusic/index.m3u8
 https://ranacable.duckdns.org/RanaCableTV/index.m3u8
 #EXTINF:-1 tvg-id="BanglaPlusHD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png" group-title="Bangla",B Prime Bangla
 https://ranacable.duckdns.org/Bprimebangla/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="banglatv.bd" tvg-logo="https://yt3.googleusercontent.com/3JlJn-DN-H_pvVPOQKSYztOEM5BpeMBrP73UYWwsAKATSgIkfiGuMDNXgVAds5lfY6227t0g8g=s900-c-k-c0x00ffffff-no-rj" group-title="Bangla",Desh Bangla Tv
-https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8
 #EXTINF:-1 tvg-id="HKMusicTV" tvg-logo="https://raw.githubusercontent.com/saemon068/iptv-auto-scraper/refs/heads/main/ranacablelgo/Picsart_26-07-03_17-41-02-882.png" group-title="Bangla",Rana Cable Music
 https://ranacable.duckdns.org/RanaCableMusic/index.m3u8
 #EXTINF:-1 tvg-id="rtv.bd" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d6c5ece652161d2d88ed547f00343687_playmist_rtv_400x400.jpg" group-title="Bangla",RTV
@@ -187,6 +185,8 @@ https://amg02703-leadstory-leadstory-samsungau-rr75f.amagi.tv/ts-eu-w1-n2/playli
 https://fta.ektv.in/live/610/master.m3u8
 #EXTINF:-1 tvg-id="TOIGlobal.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/times_of_india.png" group-title="International News",TOI Global
 https://live.sli.ke/live/npnhm84gz9/fhd/stream.m3u8
+#EXTINF:-1 tvg-id="tickerNews.au" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ticker_news.png" group-title="International News",ticker News
+https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
 #EXTINF:-1 tvg-id="CityNews247.ca" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/citynews_24_7.png" group-title="International News",City News 24/7
 https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/Video-2Mbps.m3u8
 #EXTINF:-1 tvg-id="CityNewsCalgary.ca" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/citynews_calgary.png" group-title="International News",CityNews Calgary
@@ -351,6 +351,8 @@ https://livestream.unlimitedcdn.com/agm-dc/desi-channel/tracks-v1a1/mono.m3u8
 https://mumbai-edge.smartplaytv.in/Ds9music/index.m3u8
 #EXTINF:-1 tvg-id="EpicMusic.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/epic_music.png" group-title="India",Epic Music
 https://fta.ektv.in/live/469/master.m3u8
+#EXTINF:-1 tvg-id="gangaur" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/gangaur.webp" group-title="India",Gangaur
+https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
 #EXTINF:-1 tvg-id="HindiHits.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_discovery_kids_hindi.jpg" group-title="India",Hindi Hits HD
 https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="IsaiAruvi" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_isai_aruvi.png" group-title="India",Isai Aruvi
@@ -479,6 +481,8 @@ https://newsliveindia.com:4433/itn/index.m3u8
 https://stream.ottlive.co.in/lokmatbharat/index.m3u8
 #EXTINF:-1 tvg-id="Mh1Prime.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mh_one_prime.png" group-title="India",MH One Prime
 https://streams.tangotv.in/MHONE/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="MKNNews.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mkn_news.png" group-title="India",MKN News
+https://5dd3981940faa.streamlock.net/mknnews/mknnews/playlist.m3u8
 #EXTINF:-1 tvg-id="MNSNews.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mns_news.png" group-title="India",MNS News
 https://account23.livebox.co.in/Mnsnewshls/live.m3u8
 #EXTINF:-1 tvg-id="NDTV24x7.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ndtv_24x7.png" group-title="India",NDTV 24x7
@@ -511,12 +515,8 @@ https://fta.ektv.in/live/95/95_0.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3NEWS9/index.m3u8
 #EXTINF:-1 tvg-id="NorthEastLive.in" tvg-logo="" group-title="India",North East Live
 https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="Pulse24.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pulse_24.png" group-title="India",Pulse 24
-https://stream.ottlive.co.in/pulse24news/index.m3u8
 #EXTINF:-1 tvg-id="RepublicTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png" group-title="India",Republic TV
 https://fta.ektv.in/live/115/115_0.m3u8
-#EXTINF:-1 tvg-id="SBNews24x7.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sb_news_24x7.png" group-title="India",SB News 24x7
-https://sbnews.livebox.co.in/sbnewshls/live.m3u8
 #EXTINF:-1 tvg-id="SuryaSamachar.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/surya_samachar.png" group-title="India",Surya Samachar
 https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8
 #EXTINF:-1 tvg-id="SwarajExpressSMBC.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/swaraj_express_smbc.png" group-title="India",Swaraj Express SMBC
@@ -771,8 +771,6 @@ http://88.212.7.14/live/discovery_hungary/index.m3u8
 https://mumbai-edge.smartplaytv.in/BBCEarth/index.m3u8
 #EXTINF:-1 tvg-id="LoveNatureHD.docu" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/love_nature_hd.png" group-title="Educational",Love Nature HD
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
-#EXTINF:-1 tvg-id="SkyNature.docu" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sky_nature.png" group-title="Educational",Sky Nature
-https://tvsen6.aynaott.com/skynature/index.m3u8
 #EXTINF:-1 tvg-id="Adventure Earth" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/adventure_earth.png" group-title="Educational",Adventure Earth
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Autentic Adventure Earth English German" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/autentic_adventure_earth_english_german.png" group-title="Educational",Autentic Adventure Earth
@@ -925,8 +923,6 @@ http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8
 https://radioclubdj.pro/stream/tv.m3u8
 #EXTINF:-1 tvg-id="RJTV.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/rjtv.png" group-title="Music",RJTV
 https://rjtvhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="SCTV11.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sctv11.png" group-title="Music",SCTV11
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8
 #EXTINF:-1 tvg-id="Totalmusic80s.uk@HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/totalmusic_80s.png" group-title="Music",Totalmusic 80s
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="V2Beat" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_v2beat.png" group-title="Music",V2Beat
@@ -959,6 +955,8 @@ https://musichls.persiana.live/hls/stream.m3u8
 http://k3.usastreams.com/CableLatino/88stereo/chunklist_w190584519.m3u8
 #EXTINF:-1 tvg-id="ActivaTV.es@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/activa_tv.png" group-title="Music",Activa TV
 https://streamtv.mediasector.es/hls/activatv/index.m3u8
+#EXTINF:-1 tvg-id="Audiokiss.bo@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/audiokiss.png" group-title="Music",Audiokiss
+https://master.tucableip.com/audiokisstv/index.m3u8
 #EXTINF:-1 tvg-id="BeatsRadio.ar@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/beats_radio.png" group-title="Music",Beats Radio
 https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
 #EXTINF:-1 tvg-id="BotflixRadioo.us@HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/botflix_radioo.png" group-title="Music",Botflix Radioo
@@ -975,8 +973,6 @@ https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
 https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="LatinZone.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/latin_zone_tv.png" group-title="Music",Latin Zone TV
 https://cdn.streamingcpanel.com:3784/live/latinzonetvlive.m3u8
-#EXTINF:-1 tvg-id="LimonTV.cr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/limn_tv.png" group-title="Music",Limón TV
-http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
 #EXTINF:-1 tvg-id="Mas23TV.pa@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mas23_tv.png" group-title="Music",Mas23 TV
 https://movil.ejeserver.com/live/mas23tv.m3u8
 #EXTINF:-1 tvg-id="MegaTVJaen.pe@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mega_tv_jaen.png" group-title="Music",Mega TV Jaen
@@ -1189,6 +1185,8 @@ https://sonhls.persiana.live/hls/stream.m3u8
 https://raphls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MPlus.sa" tvg-logo="https://www.parsatv.com/index_files/channels/4u.png" group-title="Music",4U Family
 https://familyhls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AFNTV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ar_afn_tv.png" group-title="Music",AFN TV
+https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
 #EXTINF:-1 tvg-id="AfraFilm.ir@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/afra_film.png" group-title="Music",Afra Film
 https://afrafhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AvangTV.us@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/avang_tv.png" group-title="Music",Avang TV
@@ -1199,8 +1197,6 @@ https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="MedMuzik.tr@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/med_muzik.png" group-title="Music",Med Muzik
 http://54.36.110.140/live3/live3.m3u8
-#EXTINF:-1 tvg-id="MPlus.sa" tvg-logo="https://www.parsatv.com/index_files/channels/xxx.png" group-title="Music",Music Time
-https://2nbyjj2by53k-hls-live.5centscdn.com/783_push_403/9dd8b07c957bd058ddcf9fd698c3406b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="NavahangTV.fi@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/navahang_tv.png" group-title="Music",Navahang TV
 https://hls.navahang.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SUNMUSIC" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ar_sun_music.png" group-title="Music",SUN MUSIC

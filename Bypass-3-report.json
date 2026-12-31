@@ -1,297 +1,38 @@
 {
   "name": "Bypass 3",
-  "checked_at_utc": "2026-12-29T18:59:45.498324+00:00",
+  "checked_at_utc": "2026-12-31T14:19:35.687313+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u",
+  "source_urls": [
+    "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u"
+  ],
+  "upstream_paths": [],
+  "source_playlist_count": 1,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Bypass-3.m3u": 801
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 1,
+  "source_files_failed_or_empty": 0,
   "output": "Bypass-3-active.m3u",
-  "total": 801,
-  "active": 730,
-  "unavailable": 71,
+  "unverified_output": "Bypass-3-active-Unverified.m3u",
+  "dead_output": "Bypass-3-active-Dead.m3u",
+  "total_checked": 801,
+  "duplicate_channel_url_entries_removed": 0,
+  "active": 729,
+  "unverified": 39,
+  "dead_removed": 33,
+  "tier_counts": {
+    "STRONG": 711,
+    "MEDIUM": 18,
+    "WEAK": 0,
+    "UNCERTAIN": 39,
+    "DEAD": 33
+  },
   "workers": 8,
-  "retry_attempts": 3,
-  "unavailable_samples": [
-    {
-      "channel": "Amar Digital TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "ATN Bangla UK",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Balurghat TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Bangla+ HD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Channel S UK",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Colors Bangla Cinema",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Deepto TV HD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "GTV HD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Jalsha Movies HD",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Matribhumi TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "My TV HD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "NRB HD TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sananda TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Sun Bangla HD",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Time Television",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Jago News 24",
-      "reason": "http_404"
-    },
-    {
-      "channel": "RCTV Sangbad",
-      "reason": "URLError"
-    },
-    {
-      "channel": "ticker News",
-      "reason": "http_404"
-    },
-    {
-      "channel": "EAC News TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Star Gold Select HD",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Pocket Films",
-      "reason": "http_403"
-    },
-    {
-      "channel": "SRK Live Movies",
-      "reason": "http_404"
-    },
-    {
-      "channel": "9X Jhakaas",
-      "reason": "http_400"
-    },
-    {
-      "channel": "Gangaur",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Tunes 6",
-      "reason": "http_404"
-    },
-    {
-      "channel": "MKN News",
-      "reason": "http_403"
-    },
-    {
-      "channel": "HBO Hits",
-      "reason": "http_403"
-    },
-    {
-      "channel": "HBO Signature",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Star Movies Select",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Movies Now",
-      "reason": "http_404"
-    },
-    {
-      "channel": "WTVJ NBC 6",
-      "reason": "http_403"
-    },
-    {
-      "channel": "TV Direct 13",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Animal Planet",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Trace Urban",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace UK",
-      "reason": "http_403"
-    },
-    {
-      "channel": "XITE Hits",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Brazuca",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Latina",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Mi Musica Popular",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Audiokiss",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Cedros TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Teleritmo",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Ayiti",
-      "reason": "http_403"
-    },
-    {
-      "channel": "BIZ Music",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Muz TV Uzbekistan",
-      "reason": "http_404"
-    },
-    {
-      "channel": "VIVA Russia",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Radio Norba TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Generations TV",
-      "reason": "http_302"
-    },
-    {
-      "channel": "Rouge TV",
-      "reason": "http_302"
-    },
-    {
-      "channel": "Trace Caribbean",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Ivoire",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Kitoko",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Mboa",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Muzika",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Ngoma",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Toca",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Urban Caribbean And Indian Ocean",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Urban International HD",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Urban Southern Africa",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Vanilla Islands",
-      "reason": "http_403"
-    },
-    {
-      "channel": "AFN TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Finest TV",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Trace Naija",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Mziki",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Afrikora",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Jama",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Trace Urban Africa Franco",
-      "reason": "http_403"
-    },
-    {
-      "channel": "DBM TV",
-      "reason": "http_302"
-    },
-    {
-      "channel": "iON TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Fortis TV",
-      "reason": "http_502"
-    },
-    {
-      "channel": "Discover Pakistan TV",
-      "reason": "http_404"
-    }
-  ]
+  "timeout_seconds_per_request": 6,
+  "probe_attempts_per_source": 3,
+  "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+  "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+  "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+  "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
 }
