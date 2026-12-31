@@ -44,7 +44,20 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python3 -u .github/scripts/update_playlist.py
 
-      - name: Commit updated playlists and reports
+      - name: Enforce adult-content quarantine on every generated M3U before publication
+        shell: bash
+        run: |
+          if [ ! -f .playon-generated-files.txt ]; then
+            echo "Generated-file manifest is missing; refusing publication."
+            exit 1
+          fi
+          mapfile -t playlists < <(grep -Ei '\.m3u8?$' .playon-generated-files.txt | sort -u)
+          if [ "${#playlists[@]}" -gt 0 ]; then
+            python3 .github/scripts/adult_playlist_guard.py "${playlists[@]}"
+          fi
+          echo "Adult-labelled entries are quarantined before any generated playlist is staged."
+
+      - name: Commit updated playlists, quarantine and reports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -57,12 +70,13 @@ jobs:
           while IFS= read -r file; do
             [ -n "$file" ] && git add -f -- "$file"
           done < .playon-generated-files.txt
+          git add -f -- playlists/Quarantined-Adult-PlayON.m3u
 
           if git diff --cached --quiet; then
             echo "No playlist changes."
             exit 0
           fi
-          git commit -m "Update PlayON server playlists and reports"
+          git commit -m "Update PlayON playlists with adult-content quarantine"
 
           # Generated playlists/reports may be updated by another commit
           # while stream checks are running. Resolve conflicts only for files
