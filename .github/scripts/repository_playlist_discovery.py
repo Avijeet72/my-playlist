@@ -91,6 +91,12 @@ def discover(spec, configured_urls):
         lower = path.casefold()
         if node.get("type") != "blob" or not lower.endswith((".m3u", ".m3u8")):
             continue
+        # Exclude adult-labelled upstream playlist files before creating feeds.
+        path_tokens = re.sub(r"[^a-z0-9]+", " ", lower).split()
+        blocked_tokens = {"adult", "xxx", "porn", "pornography", "nsfw", "erotic", "hentai", "18plus"}
+        if blocked_tokens.intersection(path_tokens):
+            print(f"EXCLUDED ADULT-LABELLED UPSTREAM PLAYLIST: {owner}/{repo}/{path}")
+            continue
         size = int(node.get("size") or 0)
         if size > MAX_FILE_BYTES:
             raise RuntimeError(
