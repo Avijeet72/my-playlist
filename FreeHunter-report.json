@@ -1,217 +1,38 @@
 {
   "name": "FreeHunter",
-  "checked_at_utc": "2026-12-29T18:57:02.974515+00:00",
+  "checked_at_utc": "2026-12-31T14:11:10.229617+00:00",
   "source": "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u",
+  "source_urls": [
+    "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u"
+  ],
+  "upstream_paths": [],
+  "source_playlist_count": 1,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/ahan443/FreeHunter/6818129ff8cae015282f65acbf25dce1b927d673/uyycbr.m3u": 191
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 1,
+  "source_files_failed_or_empty": 0,
   "output": "FreeHunter-active.m3u",
-  "total": 191,
+  "unverified_output": "FreeHunter-active-Unverified.m3u",
+  "dead_output": "FreeHunter-active-Dead.m3u",
+  "total_checked": 191,
+  "duplicate_channel_url_entries_removed": 0,
   "active": 140,
-  "unavailable": 51,
+  "unverified": 38,
+  "dead_removed": 13,
+  "tier_counts": {
+    "STRONG": 137,
+    "MEDIUM": 3,
+    "WEAK": 1,
+    "UNCERTAIN": 37,
+    "DEAD": 13
+  },
   "workers": 8,
-  "retry_attempts": 3,
-  "unavailable_samples": [
-    {
-      "channel": "Afarin Baxcha (1080p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Aqlvoy",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Bolajon (576p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Box Kids TV (720p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Cartoon Network Asia Thailand",
-      "reason": "http_403"
-    },
-    {
-      "channel": "CBeebies (Poland) (576p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Chinola TV (480p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "DeA Kids",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Detskiy (576p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Disney Channel (Germany) (576p)",
-      "reason": "http_441"
-    },
-    {
-      "channel": "Disney Channel Latin America Panregional HD (1080p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Duronto TV (1080p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "FMH Kids (720p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "God Stands Kids Club TV",
-      "reason": "empty_response"
-    },
-    {
-      "channel": "God Stands Kids Club TV Arabic",
-      "reason": "empty_response"
-    },
-    {
-      "channel": "God Stands Kids Club TV Chinese",
-      "reason": "empty_response"
-    },
-    {
-      "channel": "God Stands Kids Club TV Urdu",
-      "reason": "empty_response"
-    },
-    {
-      "channel": "Gulli Girl (720p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Hop! (1080p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "IRIB Omid",
-      "reason": "URLError"
-    },
-    {
-      "channel": "JapanimTV (1080p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Kapitan Fantastika (1080p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Logos TV Kids (720p) [Not 24/7]",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Minika Go (720p)",
-      "reason": "http_502"
-    },
-    {
-      "channel": "Mult i muzyka (576p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Nick Jr. (Poland) (576i)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Nick Jr. (Russia) (576p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Nickelodeon (Russia) (576p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Nickelodeon CIS (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Nicktoons (Poland) (576i)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Nicktoons CIS (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Niki Junior (1080p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Niki Kids (1080p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "O! (576p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "O! International (720p)",
-      "reason": "http_503"
-    },
-    {
-      "channel": "ON BiBi (1080p)",
-      "reason": "http_502"
-    },
-    {
-      "channel": "ON Kids (720p)",
-      "reason": "http_502"
-    },
-    {
-      "channel": "Pakapaka (1080p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Pixel TV (1080p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "Polsat JimJam (576i)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Pooya TV",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Pooya TV Plus",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Ryzhiy (576i)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "Teletoon+ HD (1080i)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "Tooncast Argentina (720p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "ToonGoggles (720p)",
-      "reason": "URLError"
-    },
-    {
-      "channel": "TRT Cocuk (1440p)",
-      "reason": "http_403"
-    },
-    {
-      "channel": "V gostyakh u skazki (1080p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "WOW Kidz (720p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "WOW Kidz Tamil (720p)",
-      "reason": "http_404"
-    },
-    {
-      "channel": "WOW Kidz Telugu (720p)",
-      "reason": "http_404"
-    }
-  ]
+  "timeout_seconds_per_request": 6,
+  "probe_attempts_per_source": 3,
+  "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+  "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+  "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+  "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
 }
