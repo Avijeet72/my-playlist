@@ -9,6 +9,8 @@ on:
       - ".github/scripts/all_servers_master.py"
       - ".github/scripts/adult_playlist_guard.py"
   workflow_dispatch:
+  schedule:
+    - cron: "55 * * * *"
   workflow_run:
     workflows: ["PlayON All Servers Master Analysis"]
     types: [completed]
@@ -23,7 +25,8 @@ concurrency:
 
 jobs:
   build:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    # Use the latest available validated candidates even if upstream was skipped or failed.
+    # The builder's own validation and publication guard remain in force.
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -63,4 +66,3 @@ jobs:
             sleep 10
           done
           exit 1
-# Manual recovery trigger: keep scheduled workflow definition active.
