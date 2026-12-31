@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: playon-all-source-speed-tier-analyzer
+  group: playon-main-publisher
   queue: max
   cancel-in-progress: false
 
