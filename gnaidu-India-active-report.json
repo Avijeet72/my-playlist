@@ -1,6 +1,6 @@
 {
   "name": "gnaidu India Active",
-  "checked_at_utc": "2026-12-31T04:34:59.276693+00:00",
+  "checked_at_utc": "2026-12-31T11:39:49.289852+00:00",
   "source": "https://raw.githubusercontent.com/gnaidu05/Iptv/main/playlists/india-active.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/gnaidu05/Iptv/main/playlists/india-active.m3u"
@@ -18,15 +18,15 @@
   "dead_output": "gnaidu-India-active-Dead.m3u",
   "total_checked": 879,
   "duplicate_channel_url_entries_removed": -1,
-  "active": 820,
-  "unverified": 23,
-  "dead_removed": 36,
+  "active": 830,
+  "unverified": 24,
+  "dead_removed": 25,
   "tier_counts": {
-    "STRONG": 782,
-    "MEDIUM": 38,
-    "WEAK": 9,
-    "UNCERTAIN": 14,
-    "DEAD": 36
+    "STRONG": 796,
+    "MEDIUM": 34,
+    "WEAK": 8,
+    "UNCERTAIN": 16,
+    "DEAD": 25
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
