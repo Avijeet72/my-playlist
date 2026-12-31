@@ -1,6 +1,6 @@
 {
   "name": "Dearbulut India",
-  "checked_at_utc": "2026-12-29T19:12:40.866399+00:00",
+  "checked_at_utc": "2026-12-31T14:31:27.960138+00:00",
   "source": "https://dearbulut.github.io/iptv/playlists/country/in.m3u",
   "source_urls": [
     "https://dearbulut.github.io/iptv/playlists/country/in.m3u"
@@ -8,24 +8,25 @@
   "upstream_paths": [],
   "source_playlist_count": 1,
   "source_file_entry_counts": {
-    "https://dearbulut.github.io/iptv/playlists/country/in.m3u": 783
+    "https://dearbulut.github.io/iptv/playlists/country/in.m3u": 787
   },
   "source_file_errors": {},
   "source_files_loaded": 1,
   "source_files_failed_or_empty": 0,
   "output": "Dearbulut-India-active.m3u",
   "unverified_output": "Dearbulut-India-Unverified.m3u",
-  "total_checked": 799,
+  "dead_output": "Dearbulut-India-active-Dead.m3u",
+  "total_checked": 803,
   "duplicate_channel_url_entries_removed": -16,
-  "active": 698,
-  "unverified": 68,
-  "dead_removed": 33,
+  "active": 710,
+  "unverified": 64,
+  "dead_removed": 29,
   "tier_counts": {
-    "STRONG": 649,
-    "MEDIUM": 49,
-    "WEAK": 9,
-    "UNCERTAIN": 59,
-    "DEAD": 33
+    "STRONG": 671,
+    "MEDIUM": 39,
+    "WEAK": 8,
+    "UNCERTAIN": 56,
+    "DEAD": 29
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
