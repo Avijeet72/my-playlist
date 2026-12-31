@@ -1,6 +1,6 @@
 {
   "name": "AynaOTT",
-  "checked_at_utc": "2026-12-29T19:02:37.743022+00:00",
+  "checked_at_utc": "2026-12-31T14:20:57.107733+00:00",
   "source": "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/main/aynaott.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/main/aynaott.m3u"
@@ -15,17 +15,18 @@
   "source_files_failed_or_empty": 0,
   "output": "AynaOTT-active.m3u",
   "unverified_output": "AynaOTT-active-Unverified.m3u",
+  "dead_output": "AynaOTT-active-Dead.m3u",
   "total_checked": 235,
   "duplicate_channel_url_entries_removed": 0,
-  "active": 122,
+  "active": 126,
   "unverified": 85,
-  "dead_removed": 28,
+  "dead_removed": 24,
   "tier_counts": {
-    "STRONG": 93,
-    "MEDIUM": 29,
-    "WEAK": 2,
-    "UNCERTAIN": 83,
-    "DEAD": 28
+    "STRONG": 105,
+    "MEDIUM": 21,
+    "WEAK": 1,
+    "UNCERTAIN": 84,
+    "DEAD": 24
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
