@@ -34,6 +34,8 @@ jobs:
           python-version: "3.12"
       - name: Analyze and group all configured server playlists
         run: python .github/scripts/all_servers_master.py
+      - name: Apply adult-content safety gate to candidate playlists
+        run: python3 .github/scripts/adult_playlist_guard.py master-all-servers-candidates.m3u master-all-servers-playon.m3u
       - name: Commit candidate outputs and reports only
         run: |
           git config user.name "github-actions[bot]"
