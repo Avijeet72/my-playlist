@@ -15,7 +15,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: intelligent-iptv-engine-publish
+  queue: max
+  group: playon-main-publisher
   cancel-in-progress: false
 
 jobs:
