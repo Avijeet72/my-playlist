@@ -7,7 +7,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: temporay-playlist-update
+  group: playon-main-publisher
   queue: max
   cancel-in-progress: false
 
