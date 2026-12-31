@@ -19,7 +19,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: playon-all-sources-master-builder
+  group: playon-main-publisher
   queue: max
   cancel-in-progress: false
 
