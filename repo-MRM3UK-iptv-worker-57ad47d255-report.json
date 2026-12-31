@@ -1,6 +1,6 @@
 {
   "name": "mrm3uk/iptv-worker",
-  "checked_at_utc": "2026-12-30T15:11:52.255761+00:00",
+  "checked_at_utc": "2026-12-31T19:04:00.486066+00:00",
   "source": "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/backup/latest.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/backup/latest.m3u",
@@ -24,30 +24,30 @@
   "source_file_entry_counts": {
     "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/backup/latest.m3u": 84,
     "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/playlists/cricket.m3u": 9,
-    "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/playlists/fifa.m3u": 5,
-    "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/playlists/sonyliv.m3u": 1
+    "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/playlists/fifa.m3u": 5
   },
   "source_file_errors": {
     "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/playlists/bing.m3u": "no_EXTINF_entries",
     "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/playlists/fancode.m3u": "no_EXTINF_entries",
+    "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/playlists/sonyliv.m3u": "no_EXTINF_entries",
     "https://raw.githubusercontent.com/MRM3UK/iptv-worker/main/playlists/tapmad.m3u": "no_EXTINF_entries"
   },
-  "source_files_loaded": 4,
-  "source_files_failed_or_empty": 3,
+  "source_files_loaded": 3,
+  "source_files_failed_or_empty": 4,
   "output": "repo-MRM3UK-iptv-worker-57ad47d255-active.m3u",
   "unverified_output": "repo-MRM3UK-iptv-worker-57ad47d255-Unverified.m3u",
   "dead_output": "repo-MRM3UK-iptv-worker-57ad47d255-active-Dead.m3u",
   "total_checked": 94,
-  "duplicate_channel_url_entries_removed": 5,
+  "duplicate_channel_url_entries_removed": 4,
   "active": 17,
-  "unverified": 60,
-  "dead_removed": 17,
+  "unverified": 59,
+  "dead_removed": 18,
   "tier_counts": {
     "STRONG": 17,
     "MEDIUM": 0,
     "WEAK": 0,
-    "UNCERTAIN": 60,
-    "DEAD": 17
+    "UNCERTAIN": 59,
+    "DEAD": 18
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
