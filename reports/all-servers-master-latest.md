@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-31T15:22:02.864767+00:00
+- Generated UTC: 2026-12-31T19:00:35.164812+00:00
 - Configured sources: 71
-- Source entries: 96316
+- Source entries: 96274
 - Bangladesh/India discovery candidates loaded: 0
-- Unique URLs found: 30165
+- Unique URLs found: 30210
 - URLs tested: 6000
-- URLs over test cap: 24165
-- Passed initial HTTP/HLS probe: 5283
-- Failed: 395
-- Uncertain: 322
+- URLs over test cap: 24210
+- Passed initial HTTP/HLS probe: 5154
+- Failed: 506
+- Uncertain: 340
 - Skipped private/local: 0
-- Grouped channels: 3571
-- Channels with multiple sources: 699
-- Sources retained in grouped output: 5283
+- Grouped channels: 3451
+- Channels with multiple sources: 694
+- Sources retained in grouped output: 5154
 
 ## Per-server scan
 - **TV Chit** (Tvchit-active.m3u): LOADED; entries: 565
@@ -46,13 +46,13 @@
 - **Slava TV** (Slava-TV-active.m3u8): LOAD_FAILED; entries: 0
 - **Rokon IPTV Upstream** (Rokon-IPTV-Upstream-active.m3u): LOADED; entries: 1214
 - **SHIPTV** (SHIPTV-active.m3u): LOADED; entries: 194
-- **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOADED; entries: 304
+- **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOADED; entries: 302
 - **MRM3UK Auto Playlist** (MRM3UK-Auto-active.m3u): LOAD_FAILED; entries: 0
-- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 6475
-- **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries: 137
+- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 6474
+- **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries: 138
 - **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries: 82
-- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries: 1561
-- **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOADED; entries: 3972
+- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries: 1598
+- **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOADED; entries: 3936
 - **Buddy Plex All** (Buddy-Plex-active.m3u): LOADED; entries: 608
 - **Buddy Pluto All** (Buddy-Pluto-active.m3u): LOAD_FAILED; entries: 0
 - **Buddy Roku All** (Buddy-Roku-active.m3u): LOAD_FAILED; entries: 0
@@ -87,7 +87,7 @@
 - **dearbulut/iptv** (repo-dearbulut-iptv-563259f212-active.m3u): LOAD_FAILED; entries: 0
 - **duckkota/iptv** (repo-DuckKota-iptv-f23b9585ee-active.m3u): LOAD_FAILED; entries: 0
 - **streamline-iptv/iptv-playlists** (repo-streamline-iptv-iptv-playlists-f760371dbf-active.m3u): LOAD_FAILED; entries: 0
-- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 37563
+- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 37522
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
