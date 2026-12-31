@@ -20,7 +20,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: playon-smart-channel-speed-checker
+  group: playon-main-publisher
   queue: max
   cancel-in-progress: false
 
