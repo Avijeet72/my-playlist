@@ -1,12 +1,8 @@
 {
-  "checked_at_utc": "2026-12-31T11:28:11.298232+00:00",
+  "checked_at_utc": "2026-12-31T14:52:26.476349+00:00",
   "run_selected": 10,
-  "successful": 7,
-  "failed": 3,
+  "successful": 10,
+  "failed": 0,
   "retry_policy": "Failed feeds are not given a success checkpoint and are retried on the next scheduled run.",
-  "failures": [
-    "MRM3UK Auto Playlist: RuntimeError: Safety stop for MRM3UK-Auto-active.m3u: only 0/1 streams passed Strong/Medium. Existing Doubo outputs were not replaced.",
-    "Buddy Roku All: RuntimeError: Safety stop for Buddy-Roku-active.m3u: only 0/267 streams passed Strong/Medium. Existing Doubo outputs were not replaced.",
-    "Buddy Pluto All: RuntimeError: Safety stop for Buddy-Pluto-active.m3u: only 0/2688 streams passed Strong/Medium. Existing Doubo outputs were not replaced."
-  ]
+  "failures": []
 }
