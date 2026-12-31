@@ -61,9 +61,31 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             if ! git rebase origin/main; then
-              echo "Rebase conflict; aborting without overwriting concurrent playlist updates."
-              git rebase --abort || true
-              exit 1
+              echo "Resolving only analyzer-output conflicts by keeping the already-published upstream result."
+              resolved=0
+              for file in reports/all-source-speed-latest.json reports/all-source-speed-candidate.m3u; do
+                if [ -n "$(git ls-files -u -- "$file")" ]; then
+                  git checkout --ours -- "$file"
+                  git add -- "$file"
+                  resolved=1
+                fi
+              done
+              if [ -n "$(git ls-files -u)" ]; then
+                echo "Unexpected non-analyzer conflict; aborting safely."
+                git rebase --abort || true
+                exit 1
+              fi
+              if [ "$resolved" -ne 1 ]; then
+                echo "No known analyzer output conflict was resolved; aborting."
+                git rebase --abort || true
+                exit 1
+              fi
+              if git diff --cached --quiet; then
+                echo "A newer analyzer result is already published; skipping this stale duplicate commit."
+                git rebase --skip
+                exit 0
+              fi
+              GIT_EDITOR=true git rebase --continue
             fi
             if git push origin HEAD:main; then
               # This runner is ephemeral; discard only incidental stashed
