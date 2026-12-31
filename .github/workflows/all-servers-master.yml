@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: playon-all-servers-master
+  group: playon-main-publisher
   queue: max
   cancel-in-progress: false
 
