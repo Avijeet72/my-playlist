@@ -1,0 +1,468 @@
+{
+  "generated_at": "2026-12-31T07:18:35.500416+00:00",
+  "dead_source_count": 42,
+  "sources": [
+    {
+      "channel": "Angel TV (1080p)",
+      "server": "Bulutindia",
+      "url": "http://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Angel TV (1080p)",
+      "server": "DuckKota India",
+      "url": "https://janya-digimix.akamaized.net/vglive-sk-438760/fareast/ngrp:angelfareast_all/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Gospel TV India (720p)",
+      "server": "TV Chit",
+      "url": "https://server.livelegitpro.in:9899/gospeltv/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Punjabi Shorts (1080p)",
+      "server": "TV Chit",
+      "url": "https://vglivessai.akamaized.net/ptnr-yupptv/title-Punjabi_Shorts/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/27c3fd7a-b01f-4b00-ac03-557ac77acd47/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Tabbar Hits (1080p)",
+      "server": "TV Chit",
+      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Kanshi TV (720p) [Not 24/7]",
+      "server": "TV Chit",
+      "url": "https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8",
+      "passes": 0,
+      "errors": [
+        "URLError:<urlopen error [Errno 104] Connection reset by peer>",
+        "URLError:<urlopen error [Errno 104] Connection reset by peer>",
+        "URLError:<urlopen error [Errno 104] Connection reset by peer>"
+      ]
+    },
+    {
+      "channel": "Utsav Plus (720p)",
+      "server": "TV Chit",
+      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
+      ]
+    },
+    {
+      "channel": "Colors HD",
+      "server": "Bypass 3",
+      "url": "https://master-proxy.wispy-boat-fc77.workers.dev/?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Sony Movies",
+      "server": "Bypass 3",
+      "url": "https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Ajyal TV",
+      "server": "Rokonip",
+      "url": "http://htvajyal.mada.ps:8888/ajyal/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
+      ]
+    },
+    {
+      "channel": "Ajyal TV",
+      "server": "Bypass 3",
+      "url": "http://htvmada.mada.ps:8888/ajyal/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
+      ]
+    },
+    {
+      "channel": "Justice Central.TV",
+      "server": "Bypass 3",
+      "url": "https://a-cdn.klowdtv.com/live2/justicecentral_720p/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "2TV",
+      "server": "Bypass 3",
+      "url": "https://lnk5511.bstrm.net/live/687e3ff1679c8d4d68fab6c5/hd/manifest.mpd",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Shri Shyam TV",
+      "server": "Bulutindia",
+      "url": "https://7xshreeshyam.akamaized.net/shreeshyamtv/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "TV7 Bharat",
+      "server": "Neoxinic",
+      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Vijay Takkar (APAC)",
+      "server": "Neoxinic",
+      "url": "https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Kidoodle.TV (1080p)",
+      "server": "FreeHunter",
+      "url": "https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "M-Net Kids (720p)",
+      "server": "FreeHunter",
+      "url": "http://ares.mnet.mk/hls/mnet-kids.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "ORF Kids (720p)",
+      "server": "FreeHunter",
+      "url": "https://web12.mdn.ors.at/orf/web12/qxa/manifest.mpd",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "NFL Network",
+      "server": "Rokonip",
+      "url": "https://ac-009.live.p7s1video.net/e0e064c8/t_004/ran-nflnetwork-de-hd/cenc-default.mpd",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Colimdo TV",
+      "server": "Rokonip",
+      "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
+      ]
+    },
+    {
+      "channel": "Sport 1 HD",
+      "server": "Rokonip",
+      "url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "NickOnline Bob Esponja",
+      "server": "Rokonip",
+      "url": "https://x1colegal.com/hls/stream.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Mahimai TV",
+      "server": "Bulutindia",
+      "url": "https://ktismaservers.in:3161/live/mahimaitvlive.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Sadhna Prime News",
+      "server": "AynaOTT",
+      "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Sadhna Prime News",
+      "server": "Tunnabri BDIX",
+      "url": "https://tvsen6.aynaott.com/WZUs6gAU/index.m3u8?REDACTED",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "RDS Social TV",
+      "server": "AynaOTT",
+      "url": "https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
+      ]
+    },
+    {
+      "channel": "Gangaur TV (1080p)",
+      "server": "Doubo India",
+      "url": "https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8",
+      "passes": 0,
+      "errors": [
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>"
+      ]
+    },
+    {
+      "channel": "Sony Kal",
+      "server": "Aladin HK TV",
+      "url": "https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 416: Requested Range Not Satisfiable",
+        "HTTPError:HTTP Error 416: Requested Range Not Satisfiable",
+        "HTTPError:HTTP Error 416: Requested Range Not Satisfiable"
+      ]
+    },
+    {
+      "channel": "ATN NEWS",
+      "server": "Aladin HK TV",
+      "url": "https://live-xo.lovable.app/api/public/stream?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Matribhumi TV (720p)",
+      "server": "MRM3UK IPTV Worker",
+      "url": "http://live.playmax.live/matribhumi/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Nepal vs Canada - CricGo 6",
+      "server": "MRM3UK IPTV Worker",
+      "url": "https://playerso.top/embed2.php?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Bangladesh vs Afghanistan - Willow Xtra",
+      "server": "MRM3UK IPTV Worker",
+      "url": "https://playerso.top/embed2.php?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Bangladesh vs Afghanistan - T Sports HD",
+      "server": "MRM3UK IPTV Worker",
+      "url": "https://playerso.top/embed2.php?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Bangladesh vs Afghanistan - CricGo 3",
+      "server": "MRM3UK IPTV Worker",
+      "url": "https://playerso.top/embed2.php?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Australia vs South Africa - Willow Cricket",
+      "server": "MRM3UK IPTV Worker",
+      "url": "https://playerso.top/embed2.php?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Australia vs South Africa - A Sports HD",
+      "server": "MRM3UK IPTV Worker",
+      "url": "https://playerso.top/embed2.php?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Australia vs South Africa - CricGo 5",
+      "server": "MRM3UK IPTV Worker",
+      "url": "https://playerso.top/embed2.php?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Australia vs South Africa - Fox Cricket",
+      "server": "MRM3UK IPTV Worker",
+      "url": "https://playerso.top/embed2.php?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Australia vs South Africa - Sky Cricket",
+      "server": "MRM3UK IPTV Worker",
+      "url": "https://playerso.top/embed2.php?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "BrothaLovers 2018.08.06 Nikki Peyton - Cash",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/UxWVxZCQ",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "BrothaLovers.26.09.15.Anna.Kolba.&.Jigga.Johnson.1080p",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/ZUBKmH9F",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    }
+  ]
+}
