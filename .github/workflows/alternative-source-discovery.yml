@@ -9,7 +9,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: playon-alternative-source-discovery-v2
+  queue: max
+  group: playon-main-publisher
   cancel-in-progress: false
 
 jobs:
