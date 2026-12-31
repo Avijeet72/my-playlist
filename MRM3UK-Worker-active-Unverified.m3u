@@ -294,9 +294,16 @@ https://xite-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1, EN | XITE Hits
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/ts-eu-w1-n2/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8
+#EXTINF:-1, OTHER | Afrobeats
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://stream.ecable.tv/afrobeats/index.m3u8
 #EXTINF:-1, OTHER | Teleritmo
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
+#EXTINF:-1, R Plus
+#PLAYON-STATUS:WEAK|success=1/3|reason=http_404;ok;http_404
+https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
+https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 #EXTINF:-1, ENT | Nazara
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_403;http_403;http_403
 https://cc-p1izg43bk7sj5.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-p1izg43bk7sj5/DIYC/PMSL/IN10/Nazara_IN_B/Nazara_IN_B.m3u8
