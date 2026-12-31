@@ -1,31 +1,31 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2026-12-31T12:09:05.731026+00:00
+- Generated UTC: 2026-12-31T15:17:17.049119+00:00
 - Configured sources: 71
-- Source entries: 96179
+- Source entries: 96316
 - Bangladesh/India discovery candidates loaded: 0
-- Unique URLs found: 30131
+- Unique URLs found: 30165
 - URLs tested: 6000
-- URLs over test cap: 24131
-- Passed initial HTTP/HLS probe: 5243
-- Failed: 428
-- Uncertain: 329
+- URLs over test cap: 24165
+- Passed initial HTTP/HLS probe: 5256
+- Failed: 417
+- Uncertain: 327
 - Skipped private/local: 0
-- Grouped channels: 3546
-- Channels with multiple sources: 686
-- Sources retained in grouped output: 5243
+- Grouped channels: 3542
+- Channels with multiple sources: 703
+- Sources retained in grouped output: 5256
 
 ## Per-server scan
-- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 569
-- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 730
-- **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 487
+- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 565
+- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 728
+- **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 490
 - **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 140
-- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 1200
-- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 705
-- **AynaOTT** (AynaOTT-active.m3u): LOADED; entries: 122
-- **Doubo Bangla** (Doubo-Bangla-active.m3u): LOADED; entries: 23
-- **Doubo India** (Doubo-India-active.m3u): LOADED; entries: 725
-- **Dearbulut India** (Dearbulut-India-active.m3u): LOADED; entries: 698
+- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 1196
+- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 702
+- **AynaOTT** (AynaOTT-active.m3u): LOADED; entries: 126
+- **Doubo Bangla** (Doubo-Bangla-active.m3u): LOADED; entries: 32
+- **Doubo India** (Doubo-India-active.m3u): LOADED; entries: 730
+- **Dearbulut India** (Dearbulut-India-active.m3u): LOADED; entries: 710
 - **Dearbulut Bangladesh** (Dearbulut-Bangladesh-active.m3u): LOADED; entries: 8
 - **DuckKota India** (DuckKota-India-active.m3u): LOADED; entries: 702
 - **DuckKota Bangladesh** (DuckKota-Bangladesh-active.m3u): LOADED; entries: 8
@@ -87,7 +87,7 @@
 - **dearbulut/iptv** (repo-dearbulut-iptv-563259f212-active.m3u): LOAD_FAILED; entries: 0
 - **duckkota/iptv** (repo-DuckKota-iptv-f23b9585ee-active.m3u): LOAD_FAILED; entries: 0
 - **streamline-iptv/iptv-playlists** (repo-streamline-iptv-iptv-playlists-f760371dbf-active.m3u): LOAD_FAILED; entries: 0
-- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 37446
+- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 37563
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
