@@ -1,30 +1,30 @@
 {
-  "generated_at_utc": "2026-12-31T06:33:32.265173+00:00",
-  "channel_count": 3855,
+  "generated_at_utc": "2026-12-31T10:21:22.144018+00:00",
+  "channel_count": 3853,
   "candidate_channel_count": 3883,
   "channels_in_temporay_order": 945,
-  "channels_without_kept_sources": 28,
+  "channels_without_kept_sources": 30,
   "tested_urls": 5721,
-  "kept_urls": 5482,
-  "channels_with_three_sources": 115,
-  "channels_with_fewer_than_three_sources": 3626,
+  "kept_urls": 5487,
+  "channels_with_three_sources": 117,
+  "channels_with_fewer_than_three_sources": 3621,
   "output_tier_counts": {
-    "STRONG": 5225,
-    "MEDIUM": 180,
-    "WEAK": 77
+    "STRONG": 5120,
+    "MEDIUM": 204,
+    "WEAK": 163
   },
   "unverified_tier_counts": {
     "UNCERTAIN": 179
   },
   "unverified_urls": 179,
   "tested_tier_counts": {
-    "STRONG": 5225,
-    "MEDIUM": 180,
-    "WEAK": 77,
+    "STRONG": 5120,
+    "MEDIUM": 204,
+    "WEAK": 163,
     "UNCERTAIN": 179,
-    "DEAD": 60
+    "DEAD": 55
   },
-  "dead_removed": 60,
+  "dead_removed": 55,
   "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
   "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
   "temporary_playlist_sources_included": true,
@@ -62,13 +62,13 @@
     },
     "Maasranga TV": {
       "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8",
-      "tier": "MEDIUM",
-      "selected_as_primary": false
+      "tier": "STRONG",
+      "selected_as_primary": true
     },
     "Channel 9 HD": {
       "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8",
-      "tier": "STRONG",
-      "selected_as_primary": true
+      "tier": "DEAD",
+      "selected_as_primary": false
     }
   }
 }
