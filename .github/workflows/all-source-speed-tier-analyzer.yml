@@ -21,7 +21,8 @@ concurrency:
 
 jobs:
   analyze:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    # Analyze the latest available playlists even when the upstream updater fails.
+    # Failed feeds keep their previous successful outputs, so analysis can still proceed safely.
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
