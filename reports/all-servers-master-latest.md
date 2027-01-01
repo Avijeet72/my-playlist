@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2027-01-01T13:04:07.782066+00:00
+- Generated UTC: 2027-01-01T15:22:29.140583+00:00
 - Configured sources: 71
-- Source entries: 99432
+- Source entries: 100983
 - Bangladesh/India discovery candidates loaded: 0
-- Unique URLs found: 23953
+- Unique URLs found: 23908
 - URLs tested: 6000
-- URLs over test cap: 17953
-- Passed initial HTTP/HLS probe: 4872
-- Failed: 632
-- Uncertain: 496
+- URLs over test cap: 17908
+- Passed initial HTTP/HLS probe: 5075
+- Failed: 434
+- Uncertain: 491
 - Skipped private/local: 0
-- Grouped channels: 3840
-- Channels with multiple sources: 660
-- Sources retained in grouped output: 4872
+- Grouped channels: 4023
+- Channels with multiple sources: 672
+- Sources retained in grouped output: 5075
 
 ## Per-server scan
 - **TV Chit** (Tvchit-active.m3u): LOADED; entries: 565
@@ -31,24 +31,24 @@
 - **DuckKota Bangladesh** (DuckKota-Bangladesh-active.m3u): LOADED; entries: 8
 - **Tunnabri BDIX** (Tunnabri-BDIX-active.m3u): LOADED; entries: 104
 - **Mrgify Clean BDIX** (Mrgify-Clean-BDIX-active.m3u): LOADED; entries: 105
-- **EITV** (EITV-active.m3u): LOADED; entries: 26
+- **EITV** (EITV-active.m3u): LOADED; entries: 17
 - **NAFI-TV** (NAFI-TV-active.m3u): LOADED; entries: 2
 - **IPTVmax** (IPTVmax-active.m3u): LOAD_FAILED; entries: 0
 - **Azam Public IPTV** (Azam-Public-active.m3u8): LOADED; entries: 1
 - **SonyLiv** (SonyLiv-active.m3u): LOAD_FAILED; entries: 0
 - **SRHADY Telegram Playlist** (SRHADY-Telegram-active.m3u): LOAD_FAILED; entries: 0
-- **Aladin Television BD** (Aladin-BD-active.m3u): LOADED; entries: 188
-- **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOADED; entries: 53
-- **Aladin HK TV** (Aladin-HK-active.m3u): LOADED; entries: 97
-- **Aladin SM IPTV** (Aladin-SM-active.m3u): LOADED; entries: 68
+- **Aladin Television BD** (Aladin-BD-active.m3u): LOADED; entries: 191
+- **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOADED; entries: 38
+- **Aladin HK TV** (Aladin-HK-active.m3u): LOADED; entries: 77
+- **Aladin SM IPTV** (Aladin-SM-active.m3u): LOADED; entries: 65
 - **World IPTV Bangladesh** (World-IPTV-BD-active.m3u): LOADED; entries: 15
-- **World IPTV India** (World-IPTV-IN-active.m3u): LOADED; entries: 634
+- **World IPTV India** (World-IPTV-IN-active.m3u): LOADED; entries: 632
 - **Slava TV** (Slava-TV-active.m3u8): LOAD_FAILED; entries: 0
-- **Rokon IPTV Upstream** (Rokon-IPTV-Upstream-active.m3u): LOADED; entries: 1213
-- **SHIPTV** (SHIPTV-active.m3u): LOADED; entries: 194
+- **Rokon IPTV Upstream** (Rokon-IPTV-Upstream-active.m3u): LOADED; entries: 1214
+- **SHIPTV** (SHIPTV-active.m3u): LOADED; entries: 169
 - **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOADED; entries: 305
 - **MRM3UK Auto Playlist** (MRM3UK-Auto-active.m3u): LOAD_FAILED; entries: 0
-- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 914
+- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 913
 - **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries: 139
 - **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries: 82
 - **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries: 1560
@@ -87,7 +87,7 @@
 - **dearbulut/iptv** (repo-dearbulut-iptv-563259f212-active.m3u): LOAD_FAILED; entries: 0
 - **duckkota/iptv** (repo-DuckKota-iptv-f23b9585ee-active.m3u): LOADED; entries: 207
 - **streamline-iptv/iptv-playlists** (repo-streamline-iptv-iptv-playlists-f760371dbf-active.m3u): LOADED; entries: 3784
-- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 30346
+- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 31968
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
