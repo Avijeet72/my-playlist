@@ -13,6 +13,7 @@ on:
 permissions:
   contents: write
 
+# This job writes to main, so retain the shared publisher lock.
 concurrency:
   group: playon-main-publisher
   queue: max
@@ -21,6 +22,7 @@ concurrency:
 jobs:
   sanitize-server-playlists:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
