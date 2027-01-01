@@ -1,15 +1,15 @@
 # PlayON Smart Channel Speed Checker
 
-- Generated UTC: 2027-01-01T12:25:52.803300+00:00
+- Generated UTC: 2027-01-01T13:59:04.657475+00:00
 - Configured playlists: 50
 - Playlist entries: 8922
 - Unique URLs found: 5303
 - URLs tested: 2500
-- Fully passed (3/3): 1323
-- Partially passed: 78
-- Failed: 1099
-- Channels found: 1754
-- Channels with multiple testable sources: 127
+- Fully passed (3/3): 1322
+- Partially passed: 87
+- Failed: 1091
+- Channels found: 1753
+- Channels with multiple testable sources: 131
 
 ## Source loading
 - **PlayON** (Active-PlayON.m3u): LOADED; entries 215
@@ -64,36 +64,36 @@
 - **Temporary current playlist** (temporay.m3u): LOADED; entries 49
 
 ## Fastest measured sources (first 30)
-- **City News 24/7** — Bypass 3: 100.0% success; median 20.8 ms; rank 1 for this channel.
-- **CBS News** — Bypass 3: 100.0% success; median 22.9 ms; rank 1 for this channel.
-- **ONE Friday Fights 169 #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d** — NAFI-TV: 100.0% success; median 23.6 ms; rank 1 for this channel.
-- **Hiii** — Azam Public IPTV: 100.0% success; median 25.3 ms; rank 1 for this channel.
-- **United Arab Emirates vs. Indonesia #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247** — NAFI-TV: 100.0% success; median 26.0 ms; rank 1 for this channel.
-- **MeTV Toons** — FreeHunter: 100.0% success; median 29.2 ms; rank 1 for this channel.
-- **D5 Channel Punjabi** — Neoxinic: 100.0% success; median 30.1 ms; rank 1 for this channel.
-- **PBS Kids Pacific (1080p)** — FreeHunter: 100.0% success; median 30.8 ms; rank 1 for this channel.
-- **PBS Kids Hawaii (720p)** — FreeHunter: 100.0% success; median 33.3 ms; rank 1 for this channel.
-- **PBS Kids Alaska (1080p)** — FreeHunter: 100.0% success; median 35.3 ms; rank 1 for this channel.
-- **Super Simple Songs (1080p)** — FreeHunter: 100.0% success; median 35.6 ms; rank 1 for this channel.
-- **Stingray DJAZZ (1080p)** — TV Chit: 100.0% success; median 35.8 ms; rank 1 for this channel.
-- **Premier Sports 1** — NAFI-TV: 100.0% success; median 35.9 ms; rank 1 for this channel.
-- **PBS Kids Mountain (1080p)** — FreeHunter: 100.0% success; median 36.1 ms; rank 1 for this channel.
-- **Adventure Earth** — PlayON: 100.0% success; median 36.4 ms; rank 1 for this channel.
-- **India Today** — Bypass 3: 100.0% success; median 36.4 ms; rank 1 for this channel.
-- **Stingray Classic Rock (1080p)** — TV Chit: 100.0% success; median 36.5 ms; rank 1 for this channel.
-- **Stingray The Spa (1080p)** — TV Chit: 100.0% success; median 37.3 ms; rank 1 for this channel.
-- **Premier Sports 2** — NAFI-TV: 100.0% success; median 37.4 ms; rank 1 for this channel.
-- **Stingray Today's KPOP (1080p)** — TV Chit: 100.0% success; median 37.5 ms; rank 1 for this channel.
-- **Ninja Kidz TV (1080p)** — FreeHunter: 100.0% success; median 38.1 ms; rank 1 for this channel.
-- **Stingray Naturescape (1080p)** — TV Chit: 100.0% success; median 38.3 ms; rank 1 for this channel.
-- **Boing (Italy) HD (1080p)** — FreeHunter: 100.0% success; median 38.9 ms; rank 1 for this channel.
-- **Dangal 2** — Neoxinic: 100.0% success; median 39.3 ms; rank 1 for this channel.
-- **Aaj Tak** — Neoxinic: 100.0% success; median 40.1 ms; rank 1 for this channel.
-- **Weather SPY** — PlayON: 100.0% success; median 40.1 ms; rank 1 for this channel.
-- **Qello Concerts by Stingray (1080p)** — TV Chit: 100.0% success; median 40.5 ms; rank 1 for this channel.
-- **DW News** — Rokonip: 100.0% success; median 40.7 ms; rank 1 for this channel.
-- **Baby Shark TV (1080p)** — FreeHunter: 100.0% success; median 41.0 ms; rank 1 for this channel.
-- **Cartoon Network (United States) [Not 24/7;Geo-blocked]** — FreeHunter: 100.0% success; median 42.0 ms; rank 1 for this channel.
+- **Premier Sports 2** — NAFI-TV: 100.0% success; median 50.3 ms; rank 1 for this channel.
+- **Premier Sports 1** — NAFI-TV: 100.0% success; median 63.0 ms; rank 1 for this channel.
+- **FOX AQ 5** — NAFI-TV: 100.0% success; median 66.8 ms; rank 1 for this channel.
+- **ONE Friday Fights 169 #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d** — NAFI-TV: 100.0% success; median 72.1 ms; rank 1 for this channel.
+- **United Arab Emirates vs. Indonesia #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247** — NAFI-TV: 100.0% success; median 72.8 ms; rank 1 for this channel.
+- **TNT Sports 1** — NAFI-TV: 100.0% success; median 78.2 ms; rank 1 for this channel.
+- **Aastha HD (720p)** — Doubo India: 100.0% success; median 79.0 ms; rank 1 for this channel.
+- **FOX AQ 3** — NAFI-TV: 100.0% success; median 80.1 ms; rank 1 for this channel.
+- **Asianet HD KB** — PlayON: 100.0% success; median 82.3 ms; rank 1 for this channel.
+- **PPA Tour: Cary-Quarterfinals #KODIPROP:inputstream=inputstream.adaptive #KODIPROP:inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=clearkey #KODIPROP:inputstream.adaptive.license_key=2be100252a42be3a17d29c93e28eaacc:07c5e72df3602e9652dd06d839776e72** — NAFI-TV: 100.0% success; median 84.5 ms; rank 1 for this channel.
+- **FOX AQ 4k 2** — NAFI-TV: 100.0% success; median 89.6 ms; rank 1 for this channel.
+- **Asianet Movies** — Neoxinic: 100.0% success; median 89.9 ms; rank 1 for this channel.
+- **Zoom** — Aladin Television BD: 100.0% success; median 91.1 ms; rank 1 for this channel.
+- **D sports 1** — NAFI-TV: 100.0% success; median 91.3 ms; rank 1 for this channel.
+- **Ayush TV (576p)** — Doubo India: 100.0% success; median 91.8 ms; rank 1 for this channel.
+- **ATN News** — Aladin HK TV: 100.0% success; median 92.7 ms; rank 1 for this channel.
+- **CNA International** — Bypass 3: 100.0% success; median 96.3 ms; rank 1 for this channel.
+- **Zee Bangla** — Aladin HK TV: 100.0% success; median 96.8 ms; rank 1 for this channel.
+- **Zee 24 Ghanta** — Doubo Bangla: 100.0% success; median 97.1 ms; rank 1 for this channel.
+- **Star Jalsha HD** — Bypass 3: 100.0% success; median 99.6 ms; rank 1 for this channel.
+- **beIN SPORTS** — Aladin HK TV: 100.0% success; median 100.8 ms; rank 1 for this channel.
+- **Star Maa Movies** — Bypass 3: 100.0% success; median 103.3 ms; rank 1 for this channel.
+- **Aaj Tak** — Neoxinic: 100.0% success; median 104.1 ms; rank 1 for this channel.
+- **Cartoon Network (United States) [Not 24/7;Geo-blocked]** — FreeHunter: 100.0% success; median 104.1 ms; rank 1 for this channel.
+- **Channel 16** — Bypass 3: 100.0% success; median 107.2 ms; rank 1 for this channel.
+- **Zee Bangla HD** — Aladin Eamin TV: 100.0% success; median 107.5 ms; rank 1 for this channel.
+- **DD Tripura** — Bypass 3: 100.0% success; median 108.0 ms; rank 1 for this channel.
+- **DD Bangla** — PlayON: 100.0% success; median 110.7 ms; rank 1 for this channel.
+- **DD URDU** — Bypass 3: 100.0% success; median 112.0 ms; rank 1 for this channel.
+- **TUDN Mexico** — NAFI-TV: 100.0% success; median 113.9 ms; rank 1 for this channel.
 
 ## Limitations
 - Measures GitHub Actions runner network, not the user's ISP or playback device.
