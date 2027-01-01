@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2027-01-01T15:22:29.140583+00:00
+- Generated UTC: 2027-01-01T15:52:56.423907+00:00
 - Configured sources: 71
-- Source entries: 100983
-- Bangladesh/India discovery candidates loaded: 0
-- Unique URLs found: 23908
+- Source entries: 101004
+- Bangladesh/India discovery candidates loaded: 21
+- Unique URLs found: 23920
 - URLs tested: 6000
-- URLs over test cap: 17908
-- Passed initial HTTP/HLS probe: 5075
-- Failed: 434
-- Uncertain: 491
+- URLs over test cap: 17920
+- Passed initial HTTP/HLS probe: 4952
+- Failed: 535
+- Uncertain: 513
 - Skipped private/local: 0
-- Grouped channels: 4023
-- Channels with multiple sources: 672
-- Sources retained in grouped output: 5075
+- Grouped channels: 3910
+- Channels with multiple sources: 671
+- Sources retained in grouped output: 4952
 
 ## Per-server scan
 - **TV Chit** (Tvchit-active.m3u): LOADED; entries: 565
@@ -88,6 +88,7 @@
 - **duckkota/iptv** (repo-DuckKota-iptv-f23b9585ee-active.m3u): LOADED; entries: 207
 - **streamline-iptv/iptv-playlists** (repo-streamline-iptv-iptv-playlists-f760371dbf-active.m3u): LOADED; entries: 3784
 - **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 31968
+- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 21
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
