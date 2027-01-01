@@ -1,6 +1,6 @@
 {
   "name": "sanjoykb/-kb-tv-playlist",
-  "checked_at_utc": "2026-12-31T19:51:39.569319+00:00",
+  "checked_at_utc": "2027-01-01T17:00:57.278343+00:00",
   "source": "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Anime.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Anime.m3u",
@@ -30,17 +30,17 @@
   "output": "repo-sanjoykb--KB-TV-Playlist-4481d07ffc-active.m3u",
   "unverified_output": "repo-sanjoykb--KB-TV-Playlist-4481d07ffc-Unverified.m3u",
   "dead_output": "repo-sanjoykb--KB-TV-Playlist-4481d07ffc-active-Dead.m3u",
-  "total_checked": 641,
-  "duplicate_channel_url_entries_removed": -264,
-  "active": 369,
-  "unverified": 243,
-  "dead_removed": 29,
+  "total_checked": 359,
+  "duplicate_channel_url_entries_removed": 18,
+  "active": 345,
+  "unverified": 13,
+  "dead_removed": 1,
   "tier_counts": {
-    "STRONG": 362,
-    "MEDIUM": 7,
+    "STRONG": 345,
+    "MEDIUM": 0,
     "WEAK": 0,
-    "UNCERTAIN": 243,
-    "DEAD": 29
+    "UNCERTAIN": 13,
+    "DEAD": 1
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
