@@ -22,6 +22,8 @@ ADULT_PATTERNS = [
     re.compile(r"\b(?:xxx|porn(?:ography)?|erotic|nsfw|18\s*\+|18plus|x[- ]?rated)\b", re.I),
     re.compile(r"\b(?:sex(?:ual)?\s*(?:channel|tv|content)|uncensored\s*(?:adult|xxx))\b", re.I),
     re.compile(r"\b(?:hentai|milf|cam\s*(?:girl|boy|show)|webcam\s*sex|live\s*sex|stripper\s*tv)\b", re.I),
+    # Explicit sexual acts/body-content labels missed by the earlier narrow filter.
+    re.compile(r"\b(?:blow\s*job|hand\s*job|masturbat\w*|nudity|nude\s*(?:body|show|video)?|boobs?|breasts?|pussy|dick|cum(?:shot)?|fingering|fuck\w*|horny|orgasm\w*|anal\s*(?:sex|play)?|bukkake|threesome|incest|strip(?:ping)?\s*(?:show|video|girl)?|escort\s*(?:service|girl)?)\b", re.I),
     re.compile(r"(?:^|[./_?&=\-])(?:xxx|porn|adult|nsfw|erotic|hentai)(?:[./_?&=\-]|$)", re.I),
 ]
 
