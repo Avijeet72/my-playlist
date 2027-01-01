@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-31T06:16:25.957512+00:00",
-  "target_note": "Compared temporay-before-rank-20261227-102129-UTC.m3u against all configured active server playlists.",
+  "generated_at_utc": "2027-01-01T15:31:05.455885+00:00",
+  "target_note": "Compared temporay-current-backup-20261223.m3u against all configured active server playlists.",
   "discovery_scope": [
     "Bangladesh",
     "India"
   ],
   "discovery_method": "GitHub public repository search sorted by most recently updated; results are leads, not verified or endorsed sources.",
-  "missing_channels_detected": 1,
+  "missing_channels_detected": 15,
   "repositories_discovered": 338,
   "target_server_playlists": [
     {
@@ -17,17 +17,17 @@
     {
       "server": "TV Chit",
       "file": "Tvchit-active.m3u",
-      "channels": 569
+      "channels": 565
     },
     {
       "server": "Bypass 3",
       "file": "Bypass-3-active.m3u",
-      "channels": 730
+      "channels": 728
     },
     {
       "server": "Neoxinic",
       "file": "neoxinic-active.m3u",
-      "channels": 487
+      "channels": 490
     },
     {
       "server": "FreeHunter",
@@ -37,32 +37,32 @@
     {
       "server": "Rokonip",
       "file": "Rokonip-active.m3u",
-      "channels": 1200
+      "channels": 1196
     },
     {
       "server": "Bulutindia",
       "file": "Bulutindia-active.m3u",
-      "channels": 705
+      "channels": 702
     },
     {
       "server": "AynaOTT",
       "file": "AynaOTT-active.m3u",
-      "channels": 122
+      "channels": 126
     },
     {
       "server": "Doubo Bangla",
       "file": "Doubo-Bangla-active.m3u",
-      "channels": 23
+      "channels": 32
     },
     {
       "server": "Doubo India",
       "file": "Doubo-India-active.m3u",
-      "channels": 725
+      "channels": 730
     },
     {
       "server": "Dearbulut India",
       "file": "Dearbulut-India-active.m3u",
-      "channels": 698
+      "channels": 710
     },
     {
       "server": "Dearbulut Bangladesh",
@@ -92,7 +92,7 @@
     {
       "server": "EITV",
       "file": "EITV-active.m3u",
-      "channels": 34
+      "channels": 17
     },
     {
       "server": "NAFI-TV",
@@ -107,22 +107,22 @@
     {
       "server": "Aladin Television BD",
       "file": "Aladin-BD-active.m3u",
-      "channels": 188
+      "channels": 191
     },
     {
       "server": "Aladin Eamin TV",
       "file": "Aladin-Eamin-active.m3u",
-      "channels": 55
+      "channels": 38
     },
     {
       "server": "Aladin HK TV",
       "file": "Aladin-HK-active.m3u",
-      "channels": 97
+      "channels": 77
     },
     {
       "server": "Aladin SM IPTV",
       "file": "Aladin-SM-active.m3u",
-      "channels": 68
+      "channels": 65
     },
     {
       "server": "World IPTV Bangladesh",
@@ -132,7 +132,7 @@
     {
       "server": "World IPTV India",
       "file": "World-IPTV-IN-active.m3u",
-      "channels": 634
+      "channels": 632
     },
     {
       "server": "Rokon IPTV Upstream",
@@ -142,42 +142,42 @@
     {
       "server": "SHIPTV",
       "file": "SHIPTV-active.m3u",
-      "channels": 194
+      "channels": 169
     },
     {
       "server": "MRM3UK IPTV Worker",
       "file": "MRM3UK-Worker-active.m3u",
-      "channels": 303
+      "channels": 305
     },
     {
       "server": "MRM3UK Kichuna",
       "file": "MRM3UK-Kichuna-active.m3u",
-      "channels": 6474
+      "channels": 913
     },
     {
       "server": "KB TV Auto Update",
       "file": "KB-TV-Auto-active.m3u",
-      "channels": 137
+      "channels": 139
     },
     {
       "server": "KB TV M3U8 Update",
       "file": "KB-TV-M3U8-active.m3u",
-      "channels": 81
+      "channels": 82
     },
     {
       "server": "Judy IPTV Combined",
       "file": "Judy-IPTV-active.m3u",
-      "channels": 1562
+      "channels": 1560
     },
     {
       "server": "Mahdiridoy IPTV",
       "file": "Mahdiridoy-active.m3u",
-      "channels": 3921
+      "channels": 3943
     },
     {
       "server": "Buddy Plex All",
       "file": "Buddy-Plex-active.m3u",
-      "channels": 522
+      "channels": 832
     },
     {
       "server": "Buddy Samsung All",
@@ -187,27 +187,27 @@
     {
       "server": "Buddy Tubi All",
       "file": "Buddy-Tubi-active.m3u",
-      "channels": 37
+      "channels": 38
     },
     {
       "server": "Mrbotrx VIP",
       "file": "Mrbotrx-VIP-active.m3u8",
-      "channels": 207
+      "channels": 206
     },
     {
       "server": "Mrbotrx All Free TV",
       "file": "Mrbotrx-AllFree-active.m3u",
-      "channels": 172
+      "channels": 171
     },
     {
       "server": "Masumbill BD IPTV",
       "file": "Masumbill-BD-active.m3u",
-      "channels": 532
+      "channels": 533
     },
     {
       "server": "gnaidu India Active",
       "file": "gnaidu-India-active.m3u",
-      "channels": 820
+      "channels": 830
     },
     {
       "server": "Temporary current playlist",
@@ -269,11 +269,43 @@
   "new_repository_discoveries": 150,
   "discovered_repositories": [
     {
+      "repository": "saeidrahmanbd/BDIX-IPTV",
+      "url": "https://github.com/saeidrahmanbd/BDIX-IPTV",
+      "description": "Free Bangladesh IPTV M3U/M3U8 playlists featuring Bangla TV, Indian, Pakistani, Sports, and international channels, with organized groups, local logos, backup streams, and XMLTV EPG.",
+      "last_updated": "2027-01-01T07:18:17Z",
+      "stars": 39,
+      "countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "matched_queries": [
+        "iptv Bangladesh",
+        "BDIX IPTV",
+        "Bangla TV playlist",
+        "Bangladesh M3U playlist",
+        "Bangla IPTV M3U",
+        "Indian IPTV playlist"
+      ]
+    },
+    {
+      "repository": "shamim0183/janala",
+      "url": "https://github.com/shamim0183/janala",
+      "description": "জানালা (Janala) — Netflix-style free app for every BDIX FTP & Live TV server in Bangladesh. Movies, series, anime & live TV from all servers your ISP can reach, auto-discovered. Android, Android TV, Samsung, LG, Windows & any browser. Bangla voice search. Open source.",
+      "last_updated": "2026-12-31T17:59:29Z",
+      "stars": 31,
+      "countries": [
+        "Bangladesh"
+      ],
+      "matched_queries": [
+        "Bangladesh free live TV"
+      ]
+    },
+    {
       "repository": "Kamleshpaul/apna-tv",
       "url": "https://github.com/Kamleshpaul/apna-tv",
       "description": "Live Indian TV app for Android TV, Android phones, Mac and Windows. JioTV, Samsung TV Plus, free IPTV and your own M3U playlists, with a TV guide, kids mode and full remote control support. Built with Flutter.",
-      "last_updated": "2026-12-30T16:17:46Z",
-      "stars": 4,
+      "last_updated": "2026-12-31T13:36:16Z",
+      "stars": 5,
       "countries": [
         "India"
       ],
@@ -368,19 +400,6 @@
       ]
     },
     {
-      "repository": "shamim0183/janala",
-      "url": "https://github.com/shamim0183/janala",
-      "description": "জানালা (Janala) — Netflix-style free app for every BDIX FTP & Live TV server in Bangladesh. Movies, series, anime & live TV from all servers your ISP can reach, auto-discovered. Android, Android TV, Samsung, LG, Windows & any browser. Bangla voice search. Open source.",
-      "last_updated": "2026-12-27T17:01:24Z",
-      "stars": 30,
-      "countries": [
-        "Bangladesh"
-      ],
-      "matched_queries": [
-        "Bangladesh free live TV"
-      ]
-    },
-    {
       "repository": "shahriar-ahmed-seam/IPTV-lite",
       "url": "https://github.com/shahriar-ahmed-seam/IPTV-lite",
       "description": "তরঙ্গ (Tarango) — lightweight Bangla-first IPTV for Android TV boxes and phones, with stream checks and D-pad navigation.",
@@ -404,25 +423,6 @@
       ],
       "matched_queries": [
         "iptv India"
-      ]
-    },
-    {
-      "repository": "saeidrahmanbd/BDIX-IPTV",
-      "url": "https://github.com/saeidrahmanbd/BDIX-IPTV",
-      "description": "Free Bangladesh IPTV M3U/M3U8 playlists featuring Bangla TV, Indian, Pakistani, Sports, and international channels, with organized groups, local logos, backup streams, and XMLTV EPG.",
-      "last_updated": "2026-12-27T07:27:20Z",
-      "stars": 37,
-      "countries": [
-        "Bangladesh",
-        "India"
-      ],
-      "matched_queries": [
-        "iptv Bangladesh",
-        "BDIX IPTV",
-        "Bangla TV playlist",
-        "Bangladesh M3U playlist",
-        "Bangla IPTV M3U",
-        "Indian IPTV playlist"
       ]
     },
     {
@@ -2308,14 +2308,451 @@
     }
   ],
   "playlist_files_scanned": 500,
-  "candidate_count": 3,
-  "probe_passed_count": 0,
+  "candidate_count": 90,
+  "probe_passed_count": 21,
   "candidates": [
     {
-      "channel": "News Nation 81 (1080p)",
-      "candidate_channel": "News Nation 81 (1080p)",
-      "candidate_tvg_id": "NewsNation81.in@SD",
-      "stream_url": "https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8",
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
+      "candidate_tvg_id": "custom.sun-bangla-k1d4w",
+      "stream_url": "http://27.124.71.27/Sun_Bangla/tracks-v1a1/mono.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "beIN SPORTS 1",
+      "candidate_tvg_id": "custom.beinsports1",
+      "stream_url": "http://s.only4.tv/5588/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "beIN SPORTS 1",
+      "candidate_tvg_id": "custom.beinsports1",
+      "stream_url": "https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "beIN SPORTS 1",
+      "candidate_tvg_id": "custom.beinsports1",
+      "stream_url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 2",
+      "candidate_channel": "beIN SPORTS 2",
+      "candidate_tvg_id": "custom.beinsports2",
+      "stream_url": "http://190.83.9.222:8000/play/ca129",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "ValueError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 2",
+      "candidate_channel": "beIN SPORTS 2",
+      "candidate_tvg_id": "custom.beinsports2",
+      "stream_url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 3",
+      "candidate_channel": "beIN SPORTS 3",
+      "candidate_tvg_id": "custom.beinsports3",
+      "stream_url": "http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/89342.ts",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "ValueError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 3",
+      "candidate_channel": "beIN SPORTS 3",
+      "candidate_tvg_id": "custom.beinsports3",
+      "stream_url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "MatriBhumi TV",
+      "candidate_channel": "Matribhumi TV",
+      "candidate_tvg_id": "MatribhumiTV.bd",
+      "stream_url": "https://live.playmax.live/matribhumi/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "MatriBhumi TV",
+      "candidate_channel": "Matribhumi TV",
+      "candidate_tvg_id": "MatribhumiTV.bd",
+      "stream_url": "http://live.playmax.live/matribhumi/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "http_206_nonempty_response",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "MatriBhumi TV",
+      "candidate_channel": "Matribhumi TV",
+      "candidate_tvg_id": "MatribhumiTV.bd",
+      "stream_url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "DD Kashir (504p)",
+      "candidate_channel": "DD Kashir",
+      "candidate_tvg_id": "DDKashir.in@SD",
+      "stream_url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "DD Kashir (504p)",
+      "candidate_channel": "DD Kashir",
+      "candidate_tvg_id": "DDKashir.in@SD",
+      "stream_url": "https://cdn.pishow.tv/ott/live/16/master.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "NAN TV",
+      "candidate_channel": "NAN TV",
+      "candidate_tvg_id": "NANTV.bd@SD",
+      "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "IPTV-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
+      "candidate_tvg_id": "SunBangla.in",
+      "stream_url": "http://103.135.253.32:8080/SUN-BANGLA/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "International-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "beIN SPORTS 1",
+      "candidate_tvg_id": "custom.beinsports1",
+      "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/30.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "International-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 2",
+      "candidate_channel": "beIN SPORTS 2",
+      "candidate_tvg_id": "custom.beinsports2",
+      "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/31.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "International-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "MoviesNow.in@SD",
+      "stream_url": "http://103.135.253.32:8080/MN-PLUS/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "International-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "MoviesNow.in@SD",
+      "stream_url": "http://103.135.253.32:8080/MOVIES-NOW/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "International-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "MoviesNow.in@SD",
+      "stream_url": "http://103.151.60.162:2122/play/a02w/index.m3u8?hls",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "International-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_403",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "MoviesNow.in@HD",
+      "stream_url": "http://116.90.120.149:8000/play/a11f/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "International-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "MoviesNow.in@HD",
+      "stream_url": "http://116.90.120.149:8000/play/a11k/index.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "International-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "DD Kashir (504p)",
+      "candidate_channel": "DD Kashir",
+      "candidate_tvg_id": "DDKashir.in@SD",
+      "stream_url": "https://fta.ektv.in/live/248/master.m3u8",
+      "source_repository": "saeidrahmanbd/BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "International-Playlist.m3u",
+      "source_file_url": "https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/International-Playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "",
+      "stream_url": "https://itpolly.iptv.digijadoo.net/live/movies_now/chunks.m3u8",
+      "source_repository": "Shadmanislam/bdiptv",
+      "source_countries": [],
+      "source_file": "BD IPTV.m3u",
+      "source_file_url": "https://github.com/Shadmanislam/bdiptv/blob/master/BD IPTV.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "",
+      "stream_url": "https://edge01.iptv.digijadoo.net/live/movies_now/chunks.m3u8",
+      "source_repository": "Shadmanislam/bdiptv",
+      "source_countries": [],
+      "source_file": "BD IPTV.m3u",
+      "source_file_url": "https://github.com/Shadmanislam/bdiptv/blob/master/BD IPTV.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "",
+      "stream_url": "http://103.49.168.172:8081/ebox/in_movies_now/chunks.m3u8",
+      "source_repository": "Shadmanislam/bdiptv",
+      "source_countries": [],
+      "source_file": "BD IPTV.m3u",
+      "source_file_url": "https://github.com/Shadmanislam/bdiptv/blob/master/BD IPTV.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "Bein Sports 1",
+      "candidate_tvg_id": "ca3fc4a9-af30-4a81-b915-239d8f975a85",
+      "stream_url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8",
+      "source_repository": "abusaeeidx/Mrgify-BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "playlist.m3u",
+      "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "LAFF TV",
+      "candidate_channel": "LAFF TV",
+      "candidate_tvg_id": "02deb7af-2139-41ec-96af-3f805a168021",
+      "stream_url": "https://tvsen7.aynaott.com/laff/index.m3u8?e=1784102623&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=faf783961c7c677ea0d1dfef140ad3ca",
+      "source_repository": "abusaeeidx/Mrgify-BDIX-IPTV",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "playlist.m3u",
+      "source_file_url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV/blob/main/playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_403",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "ATN Bangla UK (576p)",
+      "candidate_channel": "ATN Bangla UK (576p)",
+      "candidate_tvg_id": "ATNBanglaUK.uk@SD",
+      "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
       "source_repository": "gnaidu05/Iptv",
       "source_countries": [],
       "source_file": "playlists/aura.m3u",
@@ -2325,10 +2762,314 @@
       "approval_status": "DO_NOT_APPROVE"
     },
     {
-      "channel": "News Nation 81 (1080p)",
-      "candidate_channel": "News Nation 81 (1080p)",
+      "channel": "Pradesh24 Gujarati (1080p)",
+      "candidate_channel": "Pradesh24 Gujarati (1080p)",
+      "candidate_tvg_id": "Pradesh24Gujarati.in@SD",
+      "stream_url": "https://stream2.livebox.co.in/pradesh24hls/live.m3u8",
+      "source_repository": "gnaidu05/Iptv",
+      "source_countries": [],
+      "source_file": "playlists/aura.m3u",
+      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/aura.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now HD (576p)",
+      "candidate_channel": "Movies Now HD (576p)",
+      "candidate_tvg_id": "MoviesNow.in@HD",
+      "stream_url": "http://27.124.71.27/Movies_Now/index.m3u8",
+      "source_repository": "gnaidu05/Iptv",
+      "source_countries": [],
+      "source_file": "playlists/india.m3u",
+      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Laxmi TV Gujarati (576p)",
+      "candidate_channel": "Laxmi TV Gujarati (576p)",
+      "candidate_tvg_id": "LaxmiTVGujarati.in@SD",
+      "stream_url": "http://27.124.71.27/Sun_Bangla/index.m3u8",
+      "source_repository": "gnaidu05/Iptv",
+      "source_countries": [],
+      "source_file": "playlists/india.m3u",
+      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Aamar Bangla (720p)",
+      "candidate_channel": "Aamar Bangla (720p)",
+      "candidate_tvg_id": "AamarBangla.in@SD",
+      "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8",
+      "source_repository": "gnaidu05/Iptv",
+      "source_countries": [],
+      "source_file": "playlists/india.m3u",
+      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "9 Plus News (1080p)",
+      "candidate_channel": "9 Plus News (1080p)",
+      "candidate_tvg_id": "9PlusNews.in@SD",
+      "stream_url": "https://stream.ottlive.co.in/9plusnews/index.m3u8",
+      "source_repository": "gnaidu05/Iptv",
+      "source_countries": [],
+      "source_file": "playlists/india.m3u",
+      "source_file_url": "https://github.com/gnaidu05/Iptv/blob/main/playlists/india.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 2",
+      "candidate_channel": "BeIN Sports 2",
+      "candidate_tvg_id": "BeINSPORTS2.fr(m3u4u)",
+      "stream_url": "https://www.livedoomovies.com/02_epl2_720p/chunklist.m3u8",
+      "source_repository": "Zaman-Topu/Ip-tv-Collection",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "FINAL_IPTV_DEAD.m3u",
+      "source_file_url": "https://github.com/Zaman-Topu/Ip-tv-Collection/blob/main/FINAL_IPTV_DEAD.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
       "candidate_tvg_id": "",
-      "stream_url": "https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8#skym3u.dev",
+      "stream_url": "http://103.182.170.32:8888/play/a01v",
+      "source_repository": "masumbill/bdiptv",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "mix.m3u",
+      "source_file_url": "https://github.com/masumbill/bdiptv/blob/main/mix.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "Bein Sports 1",
+      "candidate_tvg_id": "",
+      "stream_url": "http://103.161.153.165:8000/play/a03z/index.m3u8",
+      "source_repository": "masumbill/bdiptv",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "mix.m3u",
+      "source_file_url": "https://github.com/masumbill/bdiptv/blob/main/mix.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "",
+      "stream_url": "http://103.182.170.32:8888/play/a01n",
+      "source_repository": "masumbill/bdiptv",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "mix.m3u",
+      "source_file_url": "https://github.com/masumbill/bdiptv/blob/main/mix.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
+      "candidate_tvg_id": "",
+      "stream_url": "http://103.180.212.191:3500/live/1669.m3u8",
+      "source_repository": "masumbill/bdiptv",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "new.m3u",
+      "source_file_url": "https://github.com/masumbill/bdiptv/blob/main/new.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "beIN Sports 1",
+      "candidate_tvg_id": "custom.bein.sports.1",
+      "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8",
+      "source_repository": "time2shine/Rokon-IPTV",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "playlist.m3u",
+      "source_file_url": "https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "BeiN Sports 2",
+      "candidate_channel": "beIN Sports 2",
+      "candidate_tvg_id": "beINSports2.intl",
+      "stream_url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts",
+      "source_repository": "time2shine/Rokon-IPTV",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "playlist.m3u",
+      "source_file_url": "https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "ValueError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 3",
+      "candidate_channel": "beIN Sports 3",
+      "candidate_tvg_id": "beINSports3.qa",
+      "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6124/index.m3u8",
+      "source_repository": "time2shine/Rokon-IPTV",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "playlist.m3u",
+      "source_file_url": "https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "LAFF TV",
+      "candidate_channel": "LAFF TV",
+      "candidate_tvg_id": "LAFFTV.us",
+      "stream_url": "https://tvsen7.aynaott.com/laff/index.m3u8?e=1779178092&u=617d0e90-2bc6-4dc5-8897-f5638f8fd01a",
+      "source_repository": "time2shine/Rokon-IPTV",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "playlist.m3u",
+      "source_file_url": "https://github.com/time2shine/Rokon-IPTV/blob/main/playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_403",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "LAFF TV",
+      "candidate_channel": "LAFF TV [PAID]",
+      "candidate_tvg_id": "019de785-3bd7-7f2e-bd91-7b0fca28970f",
+      "stream_url": "https://tvsen7.aynaott.com/laff/index.m3u8",
+      "source_repository": "MohammadKobirShah/AynaOTT-M3U",
+      "source_countries": [],
+      "source_file": "output/aynaott_live.m3u",
+      "source_file_url": "https://github.com/MohammadKobirShah/AynaOTT-M3U/blob/main/output/aynaott_live.m3u",
+      "probe_passed": false,
+      "probe_result": "http_403",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 2",
+      "candidate_channel": "BEIN SPORTS 2",
+      "candidate_tvg_id": "",
+      "stream_url": "https://tvsen6.aynaott.com/beinsports/index.m3u8?e=1784102515&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=67d5960a5b93b5cfcf562312b4627330",
+      "source_repository": "sarsx3/aladin430",
+      "source_countries": [],
+      "source_file": "playlists/hk-tv.m3u",
+      "source_file_url": "https://github.com/sarsx3/aladin430/blob/main/playlists/hk-tv.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "LAFF TV",
+      "candidate_channel": "LAFF TV",
+      "candidate_tvg_id": "",
+      "stream_url": "https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8",
+      "source_repository": "sarsx3/aladin430",
+      "source_countries": [],
+      "source_file": "playlists/sm-iptv.m3u",
+      "source_file_url": "https://github.com/sarsx3/aladin430/blob/main/playlists/sm-iptv.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
+      "candidate_tvg_id": "ch_96",
+      "stream_url": "http://27.124.71.27/Sun_Bangla/index.m3u8",
+      "source_repository": "sarsx3/aladin430",
+      "source_countries": [],
+      "source_file": "playlists/television-bd.m3u",
+      "source_file_url": "https://github.com/sarsx3/aladin430/blob/main/playlists/television-bd.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "ch_148",
+      "stream_url": "http://27.124.71.27/Movies_Now/index.m3u8",
+      "source_repository": "sarsx3/aladin430",
+      "source_countries": [],
+      "source_file": "playlists/television-bd.m3u",
+      "source_file_url": "https://github.com/sarsx3/aladin430/blob/main/playlists/television-bd.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "NAN TV",
+      "candidate_channel": "Nan TV",
+      "candidate_tvg_id": "ch_65",
+      "stream_url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nantv.stream/tracks-v1a1/mono.m3u8",
+      "source_repository": "sarsx3/aladin430",
+      "source_countries": [],
+      "source_file": "playlists/television-bd.m3u",
+      "source_file_url": "https://github.com/sarsx3/aladin430/blob/main/playlists/television-bd.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
+      "candidate_tvg_id": "",
+      "stream_url": "https://live.shamim-iptv.workers.dev/SUNBANGLAHD.m3u8",
+      "source_repository": "sarsx3/tv-api",
+      "source_countries": [],
+      "source_file": "Tv 4.m3u",
+      "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/Tv 4.m3u",
+      "probe_passed": true,
+      "probe_result": "http_200_nonempty_response",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "Aamar Bangla (720p)",
+      "candidate_channel": "Aamar Bangla (720p)",
+      "candidate_tvg_id": "",
+      "stream_url": "http://115.187.41.216:8080/hls/amarbangla/index.m3u8",
+      "source_repository": "sarsx3/tv-api",
+      "source_countries": [],
+      "source_file": "Tv 6.m3u",
+      "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/Tv 6.m3u",
+      "probe_passed": false,
+      "probe_result": "ValueError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Aamar Bangla (720p)",
+      "candidate_channel": "Aamar Bangla (720p)",
+      "candidate_tvg_id": "",
+      "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8#skym3u.dev",
       "source_repository": "sarsx3/tv-api",
       "source_countries": [],
       "source_file": "community/20-09-26_File-TV.m3u",
@@ -2338,16 +3079,544 @@
       "approval_status": "DO_NOT_APPROVE"
     },
     {
-      "channel": "News Nation 81 (1080p)",
-      "candidate_channel": "News Nation 81",
-      "candidate_tvg_id": "NewsNation81.in@SD",
-      "stream_url": "https://newsnation18.akamaized.net/newsnation18/master.m3u8",
-      "source_repository": "nexonic-technologies/nexonic-iptv",
+      "channel": "DD Kashir (504p)",
+      "candidate_channel": "DD Kashir (504p)",
+      "candidate_tvg_id": "",
+      "stream_url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8#skym3u.dev",
+      "source_repository": "sarsx3/tv-api",
       "source_countries": [],
-      "source_file": "playlists/all.m3u",
-      "source_file_url": "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/playlists/all.m3u",
+      "source_file": "community/20-09-26_File-TV.m3u",
+      "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "9 Plus News (1080p)",
+      "candidate_channel": "9 Plus News (1080p)",
+      "candidate_tvg_id": "",
+      "stream_url": "https://stream.ottlive.co.in/9plusnews/index.m3u8#skym3u.dev",
+      "source_repository": "sarsx3/tv-api",
+      "source_countries": [],
+      "source_file": "community/20-09-26_File-TV.m3u",
+      "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_File-TV.m3u",
       "probe_passed": false,
-      "probe_result": "http_400",
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "beIN Sports 1",
+      "candidate_tvg_id": "Bein Sport HD 1",
+      "stream_url": "https://ua102.online24.pm:8443/9999/video.m3u8",
+      "source_repository": "sarsx3/tv-api",
+      "source_countries": [],
+      "source_file": "community/20-09-26_Link-3.m3u",
+      "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/20-09-26_Link-3.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "Bein Sports 1",
+      "candidate_tvg_id": "",
+      "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+      "source_repository": "sarsx3/tv-api",
+      "source_countries": [],
+      "source_file": "community/29-09-26_Link-1.m3u",
+      "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u",
+      "probe_passed": true,
+      "probe_result": "http_200_nonempty_response",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "BeiN Sports 2",
+      "candidate_channel": "Bein Sports 2",
+      "candidate_tvg_id": "",
+      "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+      "source_repository": "sarsx3/tv-api",
+      "source_countries": [],
+      "source_file": "community/29-09-26_Link-1.m3u",
+      "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u",
+      "probe_passed": true,
+      "probe_result": "http_206_nonempty_response",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "BeiN Sports 3",
+      "candidate_channel": "Bein Sports 3",
+      "candidate_tvg_id": "",
+      "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+      "source_repository": "sarsx3/tv-api",
+      "source_countries": [],
+      "source_file": "community/29-09-26_Link-1.m3u",
+      "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-1.m3u",
+      "probe_passed": true,
+      "probe_result": "http_206_nonempty_response",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
+      "candidate_tvg_id": "",
+      "stream_url": "http://27.124.71.27/Sun_Bangla/index.m3u8#skym3u.dev",
+      "source_repository": "sarsx3/tv-api",
+      "source_countries": [],
+      "source_file": "community/29-09-26_Link-2.m3u",
+      "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-2.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "Bein Sports 1",
+      "candidate_tvg_id": "",
+      "stream_url": "https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8#skym3u.dev",
+      "source_repository": "sarsx3/tv-api",
+      "source_countries": [],
+      "source_file": "community/29-09-26_Link-2.m3u",
+      "source_file_url": "https://github.com/sarsx3/tv-api/blob/main/community/29-09-26_Link-2.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "BeiN Sports 3",
+      "candidate_channel": "Bein Sports 3",
+      "candidate_tvg_id": "",
+      "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+      "source_repository": "azamstv00-cpu/Public_Iptv_Channels",
+      "source_countries": [],
+      "source_file": "personal.m3u8",
+      "source_file_url": "https://github.com/azamstv00-cpu/Public_Iptv_Channels/blob/main/personal.m3u8",
+      "probe_passed": true,
+      "probe_result": "http_206_nonempty_response",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
+      "candidate_tvg_id": "1669",
+      "stream_url": "http://223.25.71.211:5001/live/mpd/1669",
+      "source_repository": "amazeyourself/m3u",
+      "source_countries": [
+        "Bangladesh",
+        "India"
+      ],
+      "source_file": "jtv.m3u",
+      "source_file_url": "https://github.com/amazeyourself/m3u/blob/2cf4412ea48c668b3e817f5e065bca13847f0bfc/jtv.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
+      "candidate_tvg_id": "",
+      "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3753.ts",
+      "source_repository": "sanjoykb/-KB-TV-Playlist",
+      "source_countries": [],
+      "source_file": "Github Auto Update Channel.m3u",
+      "source_file_url": "https://github.com/sanjoykb/-KB-TV-Playlist/blob/main/Github Auto Update Channel.m3u",
+      "probe_passed": false,
+      "probe_result": "ValueError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "MatriBhumi TV",
+      "candidate_channel": "Matribhumi TV",
+      "candidate_tvg_id": "",
+      "stream_url": "https://live.playmax.live/matribhumi/index.m3u8#skym3u.dev",
+      "source_repository": "shiptv75/SHIPTV",
+      "source_countries": [],
+      "source_file": "playlist.m3u",
+      "source_file_url": "https://github.com/shiptv75/SHIPTV/blob/main/playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "BeiN Sports 2",
+      "candidate_channel": "Bein Sports 2",
+      "candidate_tvg_id": "",
+      "stream_url": "https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_2/tracks-v1a1/mono.m3u8",
+      "source_repository": "SC-MX02/IPTV-BD",
+      "source_countries": [],
+      "source_file": "CustomPlaylist/CustomPlaylist_1.m3u",
+      "source_file_url": "https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/CustomPlaylist_1.m3u",
+      "probe_passed": false,
+      "probe_result": "http_200_or_empty",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "Bein Sports 1",
+      "candidate_tvg_id": "",
+      "stream_url": "https://streams2.sofast.tv/ptnr-yupptv/title-XTREM-SPORTS-ENG_yupptv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/b86c8b06bdb0fa06960f7e331f77c0aa/0.m3u8?ads.network_name=yupptv&ads.partner=yupptv",
+      "source_repository": "SC-MX02/IPTV-BD",
+      "source_countries": [],
+      "source_file": "CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u",
+      "source_file_url": "https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "Bein Sports 1",
+      "candidate_tvg_id": "",
+      "stream_url": "https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_1/tracks-v1a1/mono.m3u8",
+      "source_repository": "SC-MX02/IPTV-BD",
+      "source_countries": [],
+      "source_file": "CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u",
+      "source_file_url": "https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u",
+      "probe_passed": false,
+      "probe_result": "http_200_or_empty",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 3",
+      "candidate_channel": "Bein Sports 3",
+      "candidate_tvg_id": "",
+      "stream_url": "https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_3/tracks-v1a1/mono.m3u8",
+      "source_repository": "SC-MX02/IPTV-BD",
+      "source_countries": [],
+      "source_file": "CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u",
+      "source_file_url": "https://github.com/SC-MX02/IPTV-BD/blob/main/CustomPlaylist/assets/m3u/Playlist_torongoplus.m3u",
+      "probe_passed": false,
+      "probe_result": "http_200_or_empty",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "Bein Sports 1",
+      "candidate_tvg_id": "",
+      "stream_url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-distrotv/playlist.m3u8",
+      "source_repository": "shahriar-ahmed-seam/IPTV-lite",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "tarango-desktop/assets/sports.m3u8",
+      "source_file_url": "https://github.com/shahriar-ahmed-seam/IPTV-lite/blob/main/tarango-desktop/assets/sports.m3u8",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "LAFF TV",
+      "candidate_channel": "LAFF TV",
+      "candidate_tvg_id": "",
+      "stream_url": "https://tvsen7.aynaott.com/laff/index.m3u8?e=1780057801&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=8cfbd144f5a9cb89d087cdfcf767ce8b",
+      "source_repository": "shahriar-ahmed-seam/IPTV-lite",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "tarango-desktop/assets/sports.m3u8",
+      "source_file_url": "https://github.com/shahriar-ahmed-seam/IPTV-lite/blob/main/tarango-desktop/assets/sports.m3u8",
+      "probe_passed": false,
+      "probe_result": "http_403",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "LAFF TV",
+      "candidate_channel": "LAFF TV",
+      "candidate_tvg_id": "",
+      "stream_url": "https://edge2.roarzone.net:8447/roarzone/edge5/laff-tv/index.m3u8?token=53eb0e45f77d53468e3e5bd1c5a4c519650be968-301ba59b6aaf148901aa4253be2983b6-1780071324-1780060524",
+      "source_repository": "shahriar-ahmed-seam/IPTV-lite",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "tarango-desktop/assets/sports.m3u8",
+      "source_file_url": "https://github.com/shahriar-ahmed-seam/IPTV-lite/blob/main/tarango-desktop/assets/sports.m3u8",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "MatriBhumi TV",
+      "candidate_channel": "Matribhumi TV",
+      "candidate_tvg_id": "",
+      "stream_url": "http://27.124.71.27/T-Sports/index.m3u8",
+      "source_repository": "shahriyarsojibhasan/SHAHRIYAR-LIVE-TV",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "WINDOWS APPS/NativeApp/SHAHRIYAR-LIVE-TV.m3u",
+      "source_file_url": "https://github.com/shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/blob/main/WINDOWS APPS/NativeApp/SHAHRIYAR-LIVE-TV.m3u",
+      "probe_passed": false,
+      "probe_result": "http_404",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 1",
+      "candidate_channel": "beIN Sports 1",
+      "candidate_tvg_id": "",
+      "stream_url": "https://andro.226503.xyz/checklist/androstreamlivebs1.m3u8",
+      "source_repository": "codewithrabbi/bdix-iptv",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "channels.m3u8",
+      "source_file_url": "https://github.com/codewithrabbi/bdix-iptv/blob/main/channels.m3u8",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 2",
+      "candidate_channel": "beIN Sports 2",
+      "candidate_tvg_id": "",
+      "stream_url": "https://andro.226503.xyz/checklist/androstreamlivebs2.m3u8",
+      "source_repository": "codewithrabbi/bdix-iptv",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "channels.m3u8",
+      "source_file_url": "https://github.com/codewithrabbi/bdix-iptv/blob/main/channels.m3u8",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 3",
+      "candidate_channel": "beIN Sports 3",
+      "candidate_tvg_id": "",
+      "stream_url": "https://andro.226503.xyz/checklist/androstreamlivebs3.m3u8",
+      "source_repository": "codewithrabbi/bdix-iptv",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "channels.m3u8",
+      "source_file_url": "https://github.com/codewithrabbi/bdix-iptv/blob/main/channels.m3u8",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
+      "candidate_tvg_id": "sun_bangla",
+      "stream_url": "http://tv.cloudcdn.me/live.ts?channelId=90228&uid=7245&deviceMac=00:1A:79:4A:02:91",
+      "source_repository": "shibli-mahmud/my-bdix-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "playlist.m3u",
+      "source_file_url": "https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "ValueError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "",
+      "stream_url": "http://10.252.30.6/api/proxy?url=http://100.64.32.2:8080/live/10092025/10092025/144.m3u8",
+      "source_repository": "shibli-mahmud/my-bdix-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "playlist.m3u",
+      "source_file_url": "https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "NAN TV",
+      "candidate_channel": "NAN TV",
+      "candidate_tvg_id": "(no tvg-id)(m3u4u)",
+      "stream_url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/playlist.m3u8",
+      "source_repository": "shibli-mahmud/my-bdix-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "playlist.m3u",
+      "source_file_url": "https://github.com/shibli-mahmud/my-bdix-playlist/blob/main/playlist.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "DD Kashir (504p)",
+      "candidate_channel": "DD Kashir",
+      "candidate_tvg_id": "DDKashir.in@SD",
+      "stream_url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index_3.m3u8",
+      "source_repository": "TariqueRahman/bangladesh-iptv-live-tv",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "South_Asian_Live_TV_US.m3u",
+      "source_file_url": "https://github.com/TariqueRahman/bangladesh-iptv-live-tv/blob/main/South_Asian_Live_TV_US.m3u",
+      "probe_passed": true,
+      "probe_result": "manifest_and_child_responded",
+      "approval_status": "PENDING_MANUAL_REVIEW"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "SUN BANGLA",
+      "candidate_tvg_id": "",
+      "stream_url": "http://208.86.19.21/903.stream/tracks-v1a1/mono.m3u8",
+      "source_repository": "vraomoturi/smartiptv-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "aurno-iptv.m3u",
+      "source_file_url": "https://github.com/vraomoturi/smartiptv-playlist/blob/master/aurno-iptv.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "",
+      "stream_url": "http://ddn.amrbd.com:8081/live/moviesnow/playlist.m3u8",
+      "source_repository": "vraomoturi/smartiptv-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "iptv-bangla-m3u8.m3u",
+      "source_file_url": "https://github.com/vraomoturi/smartiptv-playlist/blob/master/iptv-bangla-m3u8.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "",
+      "stream_url": "http://103.135.208.14/live/ibox/bd/71.m3u8",
+      "source_repository": "vraomoturi/smartiptv-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "iptv-bangla-m3u8.m3u",
+      "source_file_url": "https://github.com/vraomoturi/smartiptv-playlist/blob/master/iptv-bangla-m3u8.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "",
+      "stream_url": "https://timesnow.airtel.tv/live/MN_pull/master.m3u8",
+      "source_repository": "vraomoturi/smartiptv-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "New Playlists/04-09-2020 AMARNETTV LIVE IPTV (1).m3u",
+      "source_file_url": "https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/04-09-2020 AMARNETTV LIVE IPTV (1).m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Movies Now",
+      "candidate_channel": "Movies Now",
+      "candidate_tvg_id": "",
+      "stream_url": "http://iptvthunder.thunderbd.com:25461/roarzone/roarzone/45",
+      "source_repository": "vraomoturi/smartiptv-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "New Playlists/06-09-2020 AMARNETTV LIVE IPTV.m3u",
+      "source_file_url": "https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/06-09-2020 AMARNETTV LIVE IPTV.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "NAN TV",
+      "candidate_channel": "NAN TV",
+      "candidate_tvg_id": "(no tvg-id)",
+      "stream_url": "http://iptvbd.jagobd.com:1931/c5V6mmMyX7RpbEU9Mi8xNy8yMDEOGIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PT0mdFsaWRtaW51aiPhnPTI/nantv.stream/chunks.m3u8",
+      "source_repository": "vraomoturi/smartiptv-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "New Playlists/11.m3u",
+      "source_file_url": "https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/11.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 3",
+      "candidate_channel": "Bein Sports 3",
+      "candidate_tvg_id": "",
+      "stream_url": "https://bsfg56mcq6q3gm54.ezcdn462.net:8443/hls/pebbq00tb0yx1.m3u8?s=_N2fIettf3UIEhU9v8r1JQ&e=1619129855",
+      "source_repository": "vraomoturi/smartiptv-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "New Playlists/12.m3u8",
+      "source_file_url": "https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/12.m3u8",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 2",
+      "candidate_channel": "Bein Sports 2",
+      "candidate_tvg_id": "New EPG",
+      "stream_url": "https://ki0xu8qbua47qmc.ezcdn462.net:8443/hls/0jq4u85g.m3u8?s=JryHJHASGGqW_5rkrGwwOg&e=1618780750",
+      "source_repository": "vraomoturi/smartiptv-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "New Playlists/15.m3u",
+      "source_file_url": "https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/15.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "BeiN Sports 3",
+      "candidate_channel": "Bein Sports 3",
+      "candidate_tvg_id": "New EPG",
+      "stream_url": "https://ki0xu8qbua47qmc.ezcdn462.net:8443/hls/pebbq00tb0yx1.m3u8?s=DwNH9eqtigdWin58NpYsqw&e=1618778760",
+      "source_repository": "vraomoturi/smartiptv-playlist",
+      "source_countries": [
+        "Bangladesh"
+      ],
+      "source_file": "New Playlists/15.m3u",
+      "source_file_url": "https://github.com/vraomoturi/smartiptv-playlist/blob/master/New Playlists/15.m3u",
+      "probe_passed": false,
+      "probe_result": "URLError",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
+      "candidate_tvg_id": "1669",
+      "stream_url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Bangla_MOB/WDVLive/index.mpd",
+      "source_repository": "Diljan707/new",
+      "source_countries": [
+        "India"
+      ],
+      "source_file": "jio.m3u",
+      "source_file_url": "https://github.com/Diljan707/new/blob/main/jio.m3u",
+      "probe_passed": false,
+      "probe_result": "http_451",
+      "approval_status": "DO_NOT_APPROVE"
+    },
+    {
+      "channel": "Sun Bangla",
+      "candidate_channel": "Sun Bangla",
+      "candidate_tvg_id": "1669",
+      "stream_url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sun_Bangla_MOB/WDVLive/index.mpd",
+      "source_repository": "Diljan707/new",
+      "source_countries": [
+        "India"
+      ],
+      "source_file": "playlist.m3u",
+      "source_file_url": "https://github.com/Diljan707/new/blob/main/playlist.m3u",
+      "probe_passed": false,
+      "probe_result": "http_451",
       "approval_status": "DO_NOT_APPROVE"
     }
   ],
