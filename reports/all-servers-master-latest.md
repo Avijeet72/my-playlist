@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2027-01-01T12:43:28.145673+00:00
+- Generated UTC: 2027-01-01T13:04:07.782066+00:00
 - Configured sources: 71
 - Source entries: 99432
 - Bangladesh/India discovery candidates loaded: 0
 - Unique URLs found: 23953
 - URLs tested: 6000
 - URLs over test cap: 17953
-- Passed initial HTTP/HLS probe: 5038
-- Failed: 488
-- Uncertain: 474
+- Passed initial HTTP/HLS probe: 4872
+- Failed: 632
+- Uncertain: 496
 - Skipped private/local: 0
-- Grouped channels: 3990
-- Channels with multiple sources: 667
-- Sources retained in grouped output: 5038
+- Grouped channels: 3840
+- Channels with multiple sources: 660
+- Sources retained in grouped output: 4872
 
 ## Per-server scan
 - **TV Chit** (Tvchit-active.m3u): LOADED; entries: 565
