@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2027-01-01T01:44:19.568773+00:00
+- Generated UTC: 2027-01-01T12:43:28.145673+00:00
 - Configured sources: 71
-- Source entries: 85237
+- Source entries: 99432
 - Bangladesh/India discovery candidates loaded: 0
-- Unique URLs found: 25538
+- Unique URLs found: 23953
 - URLs tested: 6000
-- URLs over test cap: 19538
-- Passed initial HTTP/HLS probe: 5285
-- Failed: 384
-- Uncertain: 331
+- URLs over test cap: 17953
+- Passed initial HTTP/HLS probe: 5038
+- Failed: 488
+- Uncertain: 474
 - Skipped private/local: 0
-- Grouped channels: 3572
-- Channels with multiple sources: 698
-- Sources retained in grouped output: 5285
+- Grouped channels: 3990
+- Channels with multiple sources: 667
+- Sources retained in grouped output: 5038
 
 ## Per-server scan
 - **TV Chit** (Tvchit-active.m3u): LOADED; entries: 565
@@ -31,14 +31,14 @@
 - **DuckKota Bangladesh** (DuckKota-Bangladesh-active.m3u): LOADED; entries: 8
 - **Tunnabri BDIX** (Tunnabri-BDIX-active.m3u): LOADED; entries: 104
 - **Mrgify Clean BDIX** (Mrgify-Clean-BDIX-active.m3u): LOADED; entries: 105
-- **EITV** (EITV-active.m3u): LOADED; entries: 29
+- **EITV** (EITV-active.m3u): LOADED; entries: 26
 - **NAFI-TV** (NAFI-TV-active.m3u): LOADED; entries: 2
 - **IPTVmax** (IPTVmax-active.m3u): LOAD_FAILED; entries: 0
 - **Azam Public IPTV** (Azam-Public-active.m3u8): LOADED; entries: 1
 - **SonyLiv** (SonyLiv-active.m3u): LOAD_FAILED; entries: 0
 - **SRHADY Telegram Playlist** (SRHADY-Telegram-active.m3u): LOAD_FAILED; entries: 0
 - **Aladin Television BD** (Aladin-BD-active.m3u): LOADED; entries: 188
-- **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOADED; entries: 55
+- **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOADED; entries: 53
 - **Aladin HK TV** (Aladin-HK-active.m3u): LOADED; entries: 97
 - **Aladin SM IPTV** (Aladin-SM-active.m3u): LOADED; entries: 68
 - **World IPTV Bangladesh** (World-IPTV-BD-active.m3u): LOADED; entries: 15
@@ -48,7 +48,7 @@
 - **SHIPTV** (SHIPTV-active.m3u): LOADED; entries: 194
 - **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOADED; entries: 305
 - **MRM3UK Auto Playlist** (MRM3UK-Auto-active.m3u): LOAD_FAILED; entries: 0
-- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 6474
+- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 914
 - **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries: 139
 - **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries: 82
 - **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries: 1560
@@ -66,28 +66,28 @@
 - **iptv-org Global** (iptv-org-Global-active.m3u): LOAD_FAILED; entries: 0
 - **Temporary current playlist** (temporay.m3u): LOADED; entries: 1154
 - **ahan443/freehunter** (repo-ahan443-FreeHunter-667b37835f-active.m3u): LOAD_FAILED; entries: 0
-- **eishakilei-bd08/eitv** (repo-eishakilei-bd08-eitv-2664a74d4d-active.m3u): LOADED; entries: 28
+- **eishakilei-bd08/eitv** (repo-eishakilei-bd08-eitv-2664a74d4d-active.m3u): LOADED; entries: 25
 - **nafitv24-web/nafi-tv** (repo-nafitv24-web-NAFI-TV-5553081a49-active.m3u): LOADED; entries: 87
 - **iptvmaxmupro/iptvmaxm3upro** (repo-iptvmaxmupro-Iptvmaxm3upro-8337bd4371-active.m3u): LOAD_FAILED; entries: 0
 - **azamstv00-cpu/public_iptv_channels** (repo-azamstv00-cpu-Public_Iptv_Channels-7b2be371f2-active.m3u): LOAD_FAILED; entries: 0
 - **srhady/join_telegram_chennal-livesportsplay** (repo-srhady-join_telegram_chennal-livesportsplay-32581a40-active.m3u): LOAD_FAILED; entries: 0
 - **romaxa55/world_ip_tv** (repo-Romaxa55-world_ip_tv-50335e6f72-active.m3u): LOADED; entries: 6844
-- **slava-67/tv** (repo-slava-67-TV-2d64e82d2f-active.m3u): LOADED; entries: 4613
+- **slava-67/tv** (repo-slava-67-TV-2d64e82d2f-active.m3u): LOADED; entries: 4608
 - **mrm3uk/iptv-worker** (repo-MRM3UK-iptv-worker-57ad47d255-active.m3u): LOADED; entries: 17
-- **mrm3uk/kichuna** (repo-MRM3UK-Kichuna-cface481e1-active.m3u): LOADED; entries: 6476
+- **mrm3uk/kichuna** (repo-MRM3UK-Kichuna-cface481e1-active.m3u): LOADED; entries: 915
 - **sanjoykb/-kb-tv-playlist** (repo-sanjoykb--KB-TV-Playlist-4481d07ffc-active.m3u): LOADED; entries: 349
 - **judy-gotv/iptv** (repo-judy-gotv-iptv-1e4fbd05da-active.m3u): LOADED; entries: 8566
-- **mahdiridoy/tv** (repo-mahdiridoy-Tv-ce73635595-active.m3u): LOAD_FAILED; entries: 0
+- **mahdiridoy/tv** (repo-mahdiridoy-Tv-ce73635595-active.m3u): LOADED; entries: 5440
 - **buddychewchew/app-m3u-generator** (repo-BuddyChewChew-app-m3u-generator-7b9e2c7288-active.m3u): LOAD_FAILED; entries: 0
-- **mrbotrx/all-free-tv** (repo-Mrbotrx-All-FREE-TV-a31f75494f-active.m3u): LOAD_FAILED; entries: 0
-- **masumbill/bdiptv** (repo-masumbill-bdiptv-94d36bd181-active.m3u): LOAD_FAILED; entries: 0
-- **gnaidu05/iptv** (repo-gnaidu05-Iptv-e531b0fa75-active.m3u): LOAD_FAILED; entries: 0
+- **mrbotrx/all-free-tv** (repo-Mrbotrx-All-FREE-TV-a31f75494f-active.m3u): LOADED; entries: 229
+- **masumbill/bdiptv** (repo-masumbill-bdiptv-94d36bd181-active.m3u): LOADED; entries: 4834
+- **gnaidu05/iptv** (repo-gnaidu05-Iptv-e531b0fa75-active.m3u): LOADED; entries: 1272
 - **zaman-topu/ip-tv-collection** (repo-Zaman-Topu-Ip-tv-Collection-b0653d5a53-active.m3u): LOAD_FAILED; entries: 0
-- **iptv-org/iptv** (repo-iptv-org-iptv-063000324e-active.m3u): LOAD_FAILED; entries: 0
+- **iptv-org/iptv** (repo-iptv-org-iptv-063000324e-active.m3u): LOADED; entries: 11230
 - **dearbulut/iptv** (repo-dearbulut-iptv-563259f212-active.m3u): LOAD_FAILED; entries: 0
-- **duckkota/iptv** (repo-DuckKota-iptv-f23b9585ee-active.m3u): LOAD_FAILED; entries: 0
-- **streamline-iptv/iptv-playlists** (repo-streamline-iptv-iptv-playlists-f760371dbf-active.m3u): LOAD_FAILED; entries: 0
-- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 32013
+- **duckkota/iptv** (repo-DuckKota-iptv-f23b9585ee-active.m3u): LOADED; entries: 207
+- **streamline-iptv/iptv-playlists** (repo-streamline-iptv-iptv-playlists-f760371dbf-active.m3u): LOADED; entries: 3784
+- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 30346
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
