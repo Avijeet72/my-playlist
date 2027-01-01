@@ -64,6 +64,10 @@ def normalized_label(entry):
     return raw + "\n" + decoded + "\n" + spaced + "\n" + compact
 
 def adult_reason(entry):
+    extinf = next((line for line in entry if line.lstrip().startswith("#EXTINF")), "")
+    # Quarantine the entire known adult VOD source group.
+    if re.search(r'group-title="[^"]*kamadesi[^"]*"', extinf, re.I):
+        return "content_safety:adult_vod_group"
     text = normalized_label(entry)
     for pattern in ADULT_PATTERNS:
         match = pattern.search(text)
