@@ -1,6 +1,6 @@
 {
   "name": "World IPTV Bangladesh",
-  "checked_at_utc": "2026-12-29T19:19:59.181296+00:00",
+  "checked_at_utc": "2027-01-01T13:06:22.109226+00:00",
   "source": "https://raw.githubusercontent.com/Romaxa55/world_ip_tv/master/output/bd.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/Romaxa55/world_ip_tv/master/output/bd.m3u"
@@ -8,24 +8,25 @@
   "upstream_paths": [],
   "source_playlist_count": 1,
   "source_file_entry_counts": {
-    "https://raw.githubusercontent.com/Romaxa55/world_ip_tv/master/output/bd.m3u": 17
+    "https://raw.githubusercontent.com/Romaxa55/world_ip_tv/master/output/bd.m3u": 15
   },
   "source_file_errors": {},
   "source_files_loaded": 1,
   "source_files_failed_or_empty": 0,
   "output": "World-IPTV-BD-active.m3u",
   "unverified_output": "World-IPTV-BD-active-Unverified.m3u",
-  "total_checked": 18,
+  "dead_output": "World-IPTV-BD-active-Dead.m3u",
+  "total_checked": 16,
   "duplicate_channel_url_entries_removed": -1,
   "active": 15,
-  "unverified": 2,
-  "dead_removed": 1,
+  "unverified": 1,
+  "dead_removed": 0,
   "tier_counts": {
-    "STRONG": 14,
-    "MEDIUM": 1,
+    "STRONG": 15,
+    "MEDIUM": 0,
     "WEAK": 0,
-    "UNCERTAIN": 2,
-    "DEAD": 1
+    "UNCERTAIN": 1,
+    "DEAD": 0
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
