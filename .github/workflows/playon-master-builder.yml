@@ -45,7 +45,7 @@ jobs:
         run: python .github/scripts/build_playon_master.py
 
       - name: Apply adult-channel publication gate
-        run: python3 .github/scripts/adult_playlist_guard.py PlayON.m3u Unverified-PlayON.m3u
+        run: python3 .github/scripts/adult_playlist_guard.py master-all-servers-playon.m3u PlayON.m3u Unverified-PlayON.m3u
 
       - name: Commit PlayON master playlist and report
         run: |
