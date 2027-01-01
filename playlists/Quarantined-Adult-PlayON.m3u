@@ -6117,3 +6117,16 @@
 #QUARANTINED:content_safety:obfuscated_label
 # Stream URL withheld by publication safety gate
 #PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_401;http_401;http_401
+# Source file: repo-masumbill-bdiptv-94d36bd181-active.m3u
+#EXTINF:-1 tvg-id="StingrayPopAdult.ca@SD" tvg-logo="https://i.imgur.com/H2ugC9L.png" group-title="Music",Stingray Pop Adult (1080p)
+#QUARANTINED:content_safety:Adult
+# Stream URL withheld by publication safety gate
+# Source file: repo-masumbill-bdiptv-94d36bd181-Unverified.m3u
+#EXTINF:-1 tvg-id="News12Conneticut.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png" group-title="News",News12 Conneticut [Geo-blocked]
+#QUARANTINED:content_safety:milf
+# Stream URL withheld by publication safety gate
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=TimeoutError;TimeoutError;http_408
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Pluto TV Adult Animation
+#QUARANTINED:content_safety:Adult
+# Stream URL withheld by publication safety gate
+#PLAYON-STATUS:UNCERTAIN|success=0/3|reason=http_429;http_429;http_429
