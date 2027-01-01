@@ -1,6 +1,6 @@
 {
   "name": "KB TV Auto Update",
-  "checked_at_utc": "2027-01-01T00:55:33.067185+00:00",
+  "checked_at_utc": "2027-01-01T21:18:52.315145+00:00",
   "source": "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Github%20Auto%20Update%20Channel.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/Github%20Auto%20Update%20Channel.m3u"
@@ -18,14 +18,14 @@
   "dead_output": "KB-TV-Auto-active-Dead.m3u",
   "total_checked": 199,
   "duplicate_channel_url_entries_removed": 1,
-  "active": 139,
-  "unverified": 31,
+  "active": 130,
+  "unverified": 40,
   "dead_removed": 29,
   "tier_counts": {
-    "STRONG": 134,
-    "MEDIUM": 5,
-    "WEAK": 1,
-    "UNCERTAIN": 30,
+    "STRONG": 127,
+    "MEDIUM": 3,
+    "WEAK": 0,
+    "UNCERTAIN": 40,
     "DEAD": 29
   },
   "workers": 8,
