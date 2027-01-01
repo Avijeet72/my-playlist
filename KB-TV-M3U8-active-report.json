@@ -1,6 +1,6 @@
 {
   "name": "KB TV M3U8 Update",
-  "checked_at_utc": "2027-01-01T00:44:14.842876+00:00",
+  "checked_at_utc": "2027-01-01T21:17:56.764305+00:00",
   "source": "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/KB%20M3u8%20Update.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/sanjoykb/-KB-TV-Playlist/main/KB%20M3u8%20Update.m3u"
@@ -18,15 +18,15 @@
   "dead_output": "KB-TV-M3U8-active-Dead.m3u",
   "total_checked": 160,
   "duplicate_channel_url_entries_removed": 0,
-  "active": 82,
-  "unverified": 43,
-  "dead_removed": 35,
+  "active": 76,
+  "unverified": 50,
+  "dead_removed": 34,
   "tier_counts": {
-    "STRONG": 82,
-    "MEDIUM": 0,
+    "STRONG": 75,
+    "MEDIUM": 1,
     "WEAK": 0,
-    "UNCERTAIN": 43,
-    "DEAD": 35
+    "UNCERTAIN": 50,
+    "DEAD": 34
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
