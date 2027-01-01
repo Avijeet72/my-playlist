@@ -1,6 +1,6 @@
 {
   "name": "Aladin Eamin TV",
-  "checked_at_utc": "2026-12-29T19:17:22.430750+00:00",
+  "checked_at_utc": "2027-01-01T13:05:59.612857+00:00",
   "source": "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/eamin-tv.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/eamin-tv.m3u"
@@ -8,24 +8,25 @@
   "upstream_paths": [],
   "source_playlist_count": 1,
   "source_file_entry_counts": {
-    "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/eamin-tv.m3u": 115
+    "https://raw.githubusercontent.com/sarsx3/aladin430/main/playlists/eamin-tv.m3u": 73
   },
   "source_file_errors": {},
   "source_files_loaded": 1,
   "source_files_failed_or_empty": 0,
   "output": "Aladin-Eamin-active.m3u",
   "unverified_output": "Aladin-Eamin-active-Unverified.m3u",
-  "total_checked": 117,
-  "duplicate_channel_url_entries_removed": -2,
-  "active": 55,
+  "dead_output": "Aladin-Eamin-active-Dead.m3u",
+  "total_checked": 83,
+  "duplicate_channel_url_entries_removed": -10,
+  "active": 40,
   "unverified": 40,
-  "dead_removed": 22,
+  "dead_removed": 3,
   "tier_counts": {
-    "STRONG": 53,
+    "STRONG": 38,
     "MEDIUM": 2,
     "WEAK": 0,
     "UNCERTAIN": 40,
-    "DEAD": 22
+    "DEAD": 3
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
