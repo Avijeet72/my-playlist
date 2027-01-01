@@ -1,6 +1,6 @@
 {
   "name": "Judy IPTV Combined",
-  "checked_at_utc": "2027-01-01T01:29:51.078141+00:00",
+  "checked_at_utc": "2027-01-01T22:04:08.764205+00:00",
   "source": "https://raw.githubusercontent.com/judy-gotv/iptv/main/combined-playlist.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/judy-gotv/iptv/main/combined-playlist.m3u"
@@ -8,7 +8,7 @@
   "upstream_paths": [],
   "source_playlist_count": 1,
   "source_file_entry_counts": {
-    "https://raw.githubusercontent.com/judy-gotv/iptv/main/combined-playlist.m3u": 17287
+    "https://raw.githubusercontent.com/judy-gotv/iptv/main/combined-playlist.m3u": 17227
   },
   "source_file_errors": {},
   "source_files_loaded": 1,
@@ -17,15 +17,15 @@
   "unverified_output": "Judy-IPTV-active-Unverified.m3u",
   "dead_output": "Judy-IPTV-active-Dead.m3u",
   "total_checked": 16678,
-  "duplicate_channel_url_entries_removed": 609,
-  "active": 1560,
-  "unverified": 14838,
+  "duplicate_channel_url_entries_removed": 549,
+  "active": 1556,
+  "unverified": 14842,
   "dead_removed": 280,
   "tier_counts": {
-    "STRONG": 1543,
-    "MEDIUM": 17,
-    "WEAK": 220,
-    "UNCERTAIN": 14618,
+    "STRONG": 1545,
+    "MEDIUM": 11,
+    "WEAK": 181,
+    "UNCERTAIN": 14661,
     "DEAD": 280
   },
   "workers": 8,
