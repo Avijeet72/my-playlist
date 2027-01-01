@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T07:18:35.500416+00:00",
-  "dead_source_count": 42,
+  "generated_at": "2027-01-01T10:02:18.242573+00:00",
+  "dead_source_count": 116,
   "sources": [
     {
       "channel": "Angel TV (1080p)",
@@ -25,47 +25,14 @@
       ]
     },
     {
-      "channel": "Gospel TV India (720p)",
+      "channel": "Gangaur TV (1080p)",
       "server": "TV Chit",
-      "url": "https://server.livelegitpro.in:9899/gospeltv/index.m3u8",
+      "url": "https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8",
       "passes": 0,
       "errors": [
-        "HTTPError:HTTP Error 404: Not Found",
-        "HTTPError:HTTP Error 404: Not Found",
-        "HTTPError:HTTP Error 404: Not Found"
-      ]
-    },
-    {
-      "channel": "Punjabi Shorts (1080p)",
-      "server": "TV Chit",
-      "url": "https://vglivessai.akamaized.net/ptnr-yupptv/title-Punjabi_Shorts/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/27c3fd7a-b01f-4b00-ac03-557ac77acd47/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "HTTPError:HTTP Error 404: Not Found",
-        "HTTPError:HTTP Error 404: Not Found",
-        "HTTPError:HTTP Error 404: Not Found"
-      ]
-    },
-    {
-      "channel": "Tabbar Hits (1080p)",
-      "server": "TV Chit",
-      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "HTTPError:HTTP Error 404: Not Found",
-        "HTTPError:HTTP Error 404: Not Found",
-        "HTTPError:HTTP Error 404: Not Found"
-      ]
-    },
-    {
-      "channel": "Kanshi TV (720p) [Not 24/7]",
-      "server": "TV Chit",
-      "url": "https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error [Errno 104] Connection reset by peer>",
-        "URLError:<urlopen error [Errno 104] Connection reset by peer>",
-        "URLError:<urlopen error [Errno 104] Connection reset by peer>"
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>"
       ]
     },
     {
@@ -80,6 +47,248 @@
       ]
     },
     {
+      "channel": "Network 10",
+      "server": "AynaOTT",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "The Jungle Book (1080p)",
+      "server": "Aladin Television BD",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "All Time Movies (576p)",
+      "server": "AynaOTT",
+      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Ananda TV HD",
+      "server": "Bypass 3",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Ananda TV HD",
+      "server": "Aladin HK TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Channel 16",
+      "server": "Aladin Television BD",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Channel 16",
+      "server": "Aladin HK TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Channel 52",
+      "server": "Aladin Television BD",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel25usa.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Channel S",
+      "server": "Bypass 3",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Channel S",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Global TV HD",
+      "server": "Bypass 3",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Global TV HD",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Global TV HD",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Music Bangla",
+      "server": "Bypass 3",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Music Bangla",
+      "server": "Aladin Television BD",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Music Bangla",
+      "server": "Aladin HK TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "RTV",
+      "server": "Bypass 3",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "RTV",
+      "server": "Dearbulut Bangladesh",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "RTV",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Ekhon TV",
+      "server": "Bypass 3",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Channel 1",
+      "server": "Bypass 3",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Channel 1",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
       "channel": "Colors HD",
       "server": "Bypass 3",
       "url": "https://master-proxy.wispy-boat-fc77.workers.dev/?REDACTED",
@@ -91,25 +300,25 @@
       ]
     },
     {
-      "channel": "Sony Movies",
+      "channel": "Punjabi Music",
       "server": "Bypass 3",
-      "url": "https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8",
+      "url": "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8",
       "passes": 0,
       "errors": [
-        "ValueError:not_media_or_hls",
-        "ValueError:not_media_or_hls",
-        "ValueError:not_media_or_hls"
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
       ]
     },
     {
-      "channel": "Ajyal TV",
-      "server": "Rokonip",
-      "url": "http://htvajyal.mada.ps:8888/ajyal/index.m3u8",
+      "channel": "Vii MEDIA",
+      "server": "Bulutindia",
+      "url": "https://viimediacdn.wiseplayout.com/viimedia/master.m3u8",
       "passes": 0,
       "errors": [
-        "ValueError:invalid_media_segment",
-        "ValueError:invalid_media_segment",
-        "ValueError:invalid_media_segment"
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>"
       ]
     },
     {
@@ -124,14 +333,36 @@
       ]
     },
     {
-      "channel": "Justice Central.TV",
+      "channel": "Ajyal TV",
+      "server": "Rokonip",
+      "url": "http://htvajyal.mada.ps:8888/ajyal/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
+      ]
+    },
+    {
+      "channel": "CMC-USA Country Music Channel",
       "server": "Bypass 3",
-      "url": "https://a-cdn.klowdtv.com/live2/justicecentral_720p/playlist.m3u8",
+      "url": "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8",
       "passes": 0,
       "errors": [
         "ValueError:not_media_or_hls",
         "ValueError:not_media_or_hls",
         "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Play TV",
+      "server": "Bypass 3",
+      "url": "http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
       ]
     },
     {
@@ -146,9 +377,20 @@
       ]
     },
     {
-      "channel": "Shri Shyam TV",
-      "server": "Bulutindia",
-      "url": "https://7xshreeshyam.akamaized.net/shreeshyamtv/index.m3u8",
+      "channel": "IBC 24",
+      "server": "Neoxinic",
+      "url": "https://ott-prasar.ibc24.in/livestream.m3u8",
+      "passes": 0,
+      "errors": [
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
+        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>"
+      ]
+    },
+    {
+      "channel": "Power TV",
+      "server": "Neoxinic",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVPOWERTV/index.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
@@ -157,9 +399,9 @@
       ]
     },
     {
-      "channel": "TV7 Bharat",
+      "channel": "Shree Hazur Sahibji",
       "server": "Neoxinic",
-      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8",
+      "url": "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
@@ -223,6 +465,17 @@
       ]
     },
     {
+      "channel": "CCTV-5+",
+      "server": "Rokonip",
+      "url": "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?REDACTED",
+      "passes": 0,
+      "errors": [
+        "TimeoutError:timed out",
+        "TimeoutError:timed out",
+        "TimeoutError:timed out"
+      ]
+    },
+    {
       "channel": "Colimdo TV",
       "server": "Rokonip",
       "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
@@ -245,6 +498,83 @@
       ]
     },
     {
+      "channel": "Islamic TV",
+      "server": "Rokonip",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Islamic TV",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Peace TV Bangla",
+      "server": "Rokonip",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Makkah Live",
+      "server": "Rokonip",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Makkah Live",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Madinah Live",
+      "server": "Rokonip",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Makkah TV",
+      "server": "Aladin Television BD",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
       "channel": "NickOnline Bob Esponja",
       "server": "Rokonip",
       "url": "https://x1colegal.com/hls/stream.m3u8",
@@ -256,9 +586,9 @@
       ]
     },
     {
-      "channel": "Mahimai TV",
+      "channel": "Punjabi TV",
       "server": "Bulutindia",
-      "url": "https://ktismaservers.in:3161/live/mahimaitvlive.m3u8",
+      "url": "https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
@@ -267,9 +597,97 @@
       ]
     },
     {
-      "channel": "Sadhna Prime News",
+      "channel": "Asian TV",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/asian-test-sample-ok-d.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "ATN News",
+      "server": "Aladin HK TV",
+      "url": "https://live-xo.lovable.app/api/public/stream?REDACTED",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Boishakhi TV",
+      "server": "Dearbulut Bangladesh",
+      "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Desh TV",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Desh TV",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "My TV",
+      "server": "Aladin HK TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "My TV",
+      "server": "Rokon IPTV Upstream",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "My TV",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Fox 5",
       "server": "AynaOTT",
-      "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8",
+      "url": "https://tvsen6.aynaott.com/fox5dfjusdAFadefg/index.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
@@ -278,9 +696,9 @@
       ]
     },
     {
-      "channel": "Sadhna Prime News",
-      "server": "Tunnabri BDIX",
-      "url": "https://tvsen6.aynaott.com/WZUs6gAU/index.m3u8?REDACTED",
+      "channel": "TheQ",
+      "server": "AynaOTT",
+      "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
@@ -300,14 +718,168 @@
       ]
     },
     {
-      "channel": "Gangaur TV (1080p)",
-      "server": "Doubo India",
-      "url": "https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8",
+      "channel": "MTA1 World (1080p)",
+      "server": "Doubo Bangla",
+      "url": "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
-        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
-        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>"
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
+      ]
+    },
+    {
+      "channel": "MTA1 World (1080p)",
+      "server": "Doubo Bangla",
+      "url": "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
+      ]
+    },
+    {
+      "channel": "MTA1 World (1080p)",
+      "server": "Doubo Bangla",
+      "url": "https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
+      ]
+    },
+    {
+      "channel": "MTA1 World (1080p)",
+      "server": "Doubo Bangla",
+      "url": "https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
+      ]
+    },
+    {
+      "channel": "Aaj Ki Khabar (1080p)",
+      "server": "Dearbulut India",
+      "url": "https://indianews-yupp.vgcdn.net/aajkikhabar/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Rupashi Bangla TV (720p)",
+      "server": "Dearbulut Bangladesh",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Sadhna Prime News",
+      "server": "Tunnabri BDIX",
+      "url": "https://tvsen6.aynaott.com/WZUs6gAU/index.m3u8?REDACTED",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Khushboo",
+      "server": "Tunnabri BDIX",
+      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8?REDACTED",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Star News",
+      "server": "Aladin HK TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "BiswaBangla 24 TV",
+      "server": "Aladin Television BD",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Banglar kontho",
+      "server": "Aladin Television BD",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "CB24 TV",
+      "server": "Aladin Television BD",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cb24.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Nan TV",
+      "server": "Aladin Television BD",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nantv.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Movie Bangla",
+      "server": "Aladin HK TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Prime TV",
+      "server": "Aladin Television BD",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
       ]
     },
     {
@@ -322,14 +894,157 @@
       ]
     },
     {
-      "channel": "ATN NEWS",
+      "channel": "Gazi TV HD",
       "server": "Aladin HK TV",
-      "url": "https://live-xo.lovable.app/api/public/stream?REDACTED",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/tracks-v1a1/mono.m3u8",
       "passes": 0,
       "errors": [
-        "ValueError:not_media_or_hls",
-        "ValueError:not_media_or_hls",
-        "ValueError:not_media_or_hls"
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "DESH BANGLA TV",
+      "server": "Aladin HK TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "VISION TV",
+      "server": "Aladin HK TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/visionhd.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Green TV",
+      "server": "Aladin HK TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Bangla 1",
+      "server": "Aladin HK TV",
+      "url": "https://video1.getstreamhosting.com:1936/fbgahehyaj/fbgahehyaj/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "AYNA TV",
+      "server": "Aladin HK TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "SANONDA TV",
+      "server": "Aladin HK TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "ATN Bangla UK",
+      "server": "Rokon IPTV Upstream",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Ananda",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Thikana TV",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/thikanatv.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "AKHON TV",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/tracks-v1a1/mono.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Ekushe TV",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekusheytv-8-org.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Ekhon",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Medina Live",
+      "server": "SHIPTV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
       ]
     },
     {
@@ -443,9 +1158,9 @@
       ]
     },
     {
-      "channel": "BrothaLovers 2018.08.06 Nikki Peyton - Cash",
+      "channel": "BrothaLovers 22.08.24 Kate England & Tribal BBC 2160p",
       "server": "MRM3UK Kichuna",
-      "url": "https://pixeldrain.com/api/file/UxWVxZCQ",
+      "url": "https://pixeldrain.com/api/file/p4erKAhs",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 403: Forbidden",
@@ -454,9 +1169,108 @@
       ]
     },
     {
-      "channel": "BrothaLovers.26.09.15.Anna.Kolba.&.Jigga.Johnson.1080p",
+      "channel": "BrothaLovers 12.08.29 Kagney Linn Karter & Derek Skeeter 720p",
       "server": "MRM3UK Kichuna",
-      "url": "https://pixeldrain.com/api/file/ZUBKmH9F",
+      "url": "https://pixeldrain.com/api/file/4Wh6w1CC",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "TimeoutError:The read operation timed out",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "KagneyLinnKarter-PipeLaya-HD1080",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/CfxQgdL1",
+      "passes": 0,
+      "errors": [
+        "TimeoutError:The read operation timed out",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "BrothaLovers.26.02.15.Kate.England.&.Lowtru3.2160p",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/wbaNECLE",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "TimeoutError:The read operation timed out",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "BrothaLovers.26.02.15.Kate.England.&.Lowtru3.1080p",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/jjTKbSjg",
+      "passes": 0,
+      "errors": [
+        "TimeoutError:The read operation timed out",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "BrothaLovers Julianna Kincaid 3 Hands HD720",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/5WKj5h3i",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "TimeoutError:The read operation timed out"
+      ]
+    },
+    {
+      "channel": "CandyCotton-Lethal-HD720",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/CSqX7VHn",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "CandyCotton-Andre-HD",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/wVCocoCL",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "TimeoutError:The read operation timed out",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "brothalovers.26.06.21.anna.kolba.and.richard.lottery.4k",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/9FiJwdr5",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "BrothaLovers 26.06.12 Caitlin Bell & Boswell Black 1080p",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/h7ztGi1B",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "BrothaLovers 16.04.22 Lynna Nilsson Jovan Jordan 2160p",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/83JJPoGw",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 403: Forbidden",
