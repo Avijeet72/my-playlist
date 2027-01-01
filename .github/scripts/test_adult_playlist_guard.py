@@ -34,13 +34,13 @@ class AdultPlaylistGuardTests(unittest.TestCase):
 
     def test_explicit_sexual_content_titles_are_quarantined(self):
         source = (
-            "#EXTM3U\\n"
-            "#EXTINF:-1 group-title=\"Entertainment\",Beautiful Sexy Bengali Gf Blowjob\\n"
-            "https://example.org/a.m3u8\\n"
-            "#EXTINF:-1 group-title=\"Entertainment\",Hot Desi Girl Shows Her Nude Body\\n"
-            "https://example.org/b.m3u8\\n"
-            "#EXTINF:-1 group-title=\"Entertainment\",Horny Wife Fingering\\n"
-            "https://example.org/c.m3u8\\n"
+            "#EXTM3U\n"
+            "#EXTINF:-1 group-title=\"Entertainment\",Beautiful Sexy Bengali Gf Blowjob\n"
+            "https://example.org/a.m3u8\n"
+            "#EXTINF:-1 group-title=\"Entertainment\",Hot Desi Girl Shows Her Nude Body\n"
+            "https://example.org/b.m3u8\n"
+            "#EXTINF:-1 group-title=\"Entertainment\",Horny Wife Fingering\n"
+            "https://example.org/c.m3u8\n"
         )
         safe, quarantine, count = sanitize_playlist_text(source)
         self.assertEqual(count, 3)
@@ -51,11 +51,11 @@ class AdultPlaylistGuardTests(unittest.TestCase):
 
     def test_mainstream_hot_titles_are_not_false_positive(self):
         source = (
-            "#EXTM3U\\n"
-            "#EXTINF:-1 group-title=\"Entertainment\",Hot Ones\\n"
-            "https://example.org/a.m3u8\\n"
-            "#EXTINF:-1 group-title=\"Kids\",Hot Wheels Action\\n"
-            "https://example.org/b.m3u8\\n"
+            "#EXTM3U\n"
+            "#EXTINF:-1 group-title=\"Entertainment\",Hot Ones\n"
+            "https://example.org/a.m3u8\n"
+            "#EXTINF:-1 group-title=\"Kids\",Hot Wheels Action\n"
+            "https://example.org/b.m3u8\n"
         )
         safe, quarantine, count = sanitize_playlist_text(source)
         self.assertEqual(count, 0)
