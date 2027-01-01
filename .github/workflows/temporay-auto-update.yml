@@ -1,6 +1,8 @@
 name: Temporary Playlist Multi-Source Auto Ranking
 
 on:
+  schedule:
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
