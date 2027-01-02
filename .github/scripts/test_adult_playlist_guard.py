@@ -51,11 +51,11 @@ class AdultPlaylistGuardTests(unittest.TestCase):
 
     def test_brothellovers_channel_is_quarantined(self):
         source = (
-            "#EXTM3U\\n"
-            "#EXTINF:-1 group-title=\\"Entertainment\\",BrothelLovers HD\\n"
-            "https://example.org/adult/live.m3u8?token=secret\\n"
-            "#EXTINF:-1 group-title=\\"News\\",BBC News\\n"
-            "https://news.example/live.m3u8\\n"
+            "#EXTM3U\n"
+            "#EXTINF:-1 group-title=\"Entertainment\",BrothelLovers HD\n"
+            "https://example.org/adult/live.m3u8?token=secret\n"
+            "#EXTINF:-1 group-title=\"News\",BBC News\n"
+            "https://news.example/live.m3u8\n"
         )
         safe, quarantine, count = sanitize_playlist_text(source)
         self.assertEqual(count, 1)
