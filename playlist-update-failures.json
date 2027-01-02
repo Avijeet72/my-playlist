@@ -1,8 +1,11 @@
 {
-  "checked_at_utc": "2027-01-02T09:01:07.208476+00:00",
+  "checked_at_utc": "2027-01-02T11:37:52.811982+00:00",
   "run_selected": 10,
-  "successful": 10,
-  "failed": 0,
+  "successful": 8,
+  "failed": 2,
   "retry_policy": "Failed feeds are not given a success checkpoint and are retried on the next scheduled run.",
-  "failures": []
+  "failures": [
+    "SRHADY Telegram Playlist: RuntimeError: SRHADY Telegram Playlist: no valid EXTINF entries across 1 source playlists; file_errors=1",
+    "Slava TV: RuntimeError: Safety stop for Slava-TV-active.m3u8: only 0/1338 streams passed Strong/Medium. Existing Doubo outputs were not replaced."
+  ]
 }
