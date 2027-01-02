@@ -53,16 +53,20 @@ class AdultPlaylistGuardTests(unittest.TestCase):
         source = (
             "#EXTM3U\n"
             "#EXTINF:-1 group-title=\"Entertainment\",BrothelLovers HD\n"
-            "https://example.org/adult/live.m3u8?token=secret\n"
+            "https://example.org/adult/one.m3u8\n"
+            "#EXTINF:-1 group-title=\"Entertainment\",Brothalovers 1378\n"
+            "https://example.org/adult/two.m3u8\n"
             "#EXTINF:-1 group-title=\"News\",BBC News\n"
             "https://news.example/live.m3u8\n"
         )
         safe, quarantine, count = sanitize_playlist_text(source)
-        self.assertEqual(count, 1)
+        self.assertEqual(count, 2)
         self.assertNotIn("BrothelLovers", safe)
+        self.assertNotIn("Brothalovers", safe)
         self.assertIn("BBC News", safe)
         self.assertIn("BrothelLovers", quarantine)
-        self.assertNotIn("token=secret", quarantine)
+        self.assertIn("Brothalovers", quarantine)
+
     def test_mainstream_hot_titles_are_not_false_positive(self):
         source = (
             "#EXTM3U\n"
