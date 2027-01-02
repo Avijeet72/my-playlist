@@ -1,27 +1,27 @@
 {
-  "generated_at_utc": "2027-01-02T10:38:30.294971+00:00",
-  "channel_count": 4331,
+  "generated_at_utc": "2027-01-02T10:51:51.281298+00:00",
+  "channel_count": 4335,
   "candidate_channel_count": 4340,
   "channels_in_temporay_order": 887,
-  "channels_without_kept_sources": 9,
+  "channels_without_kept_sources": 5,
   "tested_urls": 5360,
-  "kept_urls": 5194,
-  "channels_with_three_sources": 120,
-  "channels_with_fewer_than_three_sources": 4129,
+  "kept_urls": 5199,
+  "channels_with_three_sources": 119,
+  "channels_with_fewer_than_three_sources": 4137,
   "output_tier_counts": {
-    "STRONG": 5046,
-    "MEDIUM": 132,
-    "WEAK": 16
+    "STRONG": 5051,
+    "MEDIUM": 120,
+    "WEAK": 28
   },
   "unverified_tier_counts": {
-    "UNCERTAIN": 151
+    "UNCERTAIN": 146
   },
-  "unverified_urls": 151,
+  "unverified_urls": 146,
   "tested_tier_counts": {
-    "STRONG": 5046,
-    "MEDIUM": 132,
-    "WEAK": 16,
-    "UNCERTAIN": 151,
+    "STRONG": 5051,
+    "MEDIUM": 120,
+    "WEAK": 28,
+    "UNCERTAIN": 146,
     "DEAD": 15
   },
   "dead_removed": 15,
