@@ -1,30 +1,30 @@
 {
-  "generated_at_utc": "2027-01-02T00:55:08.733872+00:00",
-  "channel_count": 4192,
+  "generated_at_utc": "2027-01-02T01:09:18.201819+00:00",
+  "channel_count": 4187,
   "candidate_channel_count": 4235,
   "channels_in_temporay_order": 945,
-  "channels_without_kept_sources": 43,
+  "channels_without_kept_sources": 48,
   "tested_urls": 5421,
-  "kept_urls": 5172,
-  "channels_with_three_sources": 128,
-  "channels_with_fewer_than_three_sources": 3959,
+  "kept_urls": 5152,
+  "channels_with_three_sources": 129,
+  "channels_with_fewer_than_three_sources": 3941,
   "output_tier_counts": {
-    "STRONG": 4927,
-    "MEDIUM": 146,
-    "WEAK": 99
+    "STRONG": 4948,
+    "MEDIUM": 153,
+    "WEAK": 51
   },
   "unverified_tier_counts": {
-    "UNCERTAIN": 175
+    "UNCERTAIN": 186
   },
-  "unverified_urls": 175,
+  "unverified_urls": 186,
   "tested_tier_counts": {
-    "STRONG": 4927,
-    "MEDIUM": 146,
-    "WEAK": 99,
-    "UNCERTAIN": 175,
-    "DEAD": 74
+    "STRONG": 4948,
+    "MEDIUM": 153,
+    "WEAK": 51,
+    "UNCERTAIN": 186,
+    "DEAD": 83
   },
-  "dead_removed": 74,
+  "dead_removed": 83,
   "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
   "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
   "temporary_playlist_sources_included": true,
@@ -62,8 +62,8 @@
     },
     "Maasranga TV": {
       "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8",
-      "tier": "STRONG",
-      "selected_as_primary": true
+      "tier": "MEDIUM",
+      "selected_as_primary": false
     },
     "Channel 9 HD": {
       "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8",
