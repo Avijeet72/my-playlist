@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "description": "AynaOTT primary overrides for only four selected Bangla channels.",
+  "channels": [
+    {
+      "name": "Ekattor TV",
+      "aliases": [
+        "Ekattor HD"
+      ],
+      "primary_server": "AynaOTT",
+      "primary_url": "https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8",
+      "blocked_server_terms": [
+        "Akash Go",
+        "AkashGo"
+      ],
+      "blocked_url_domains": [
+        "gpcdn.net"
+      ],
+      "blocked_url_contains": [
+        "nkafmbewiff.gpcdn.net/tile_1/master.m3u8"
+      ],
+      "additional_sources": [
+        {
+          "server": "OTTPlus",
+          "url": "https://stream.ottplus.live/live/ekattor_tv_abr/index.m3u8"
+        }
+      ]
+    },
+    {
+      "name": "Maasranga",
+      "aliases": [
+        "Maasranga TV"
+      ],
+      "primary_server": "AynaOTT",
+      "primary_url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8"
+    },
+    {
+      "name": "Channel I",
+      "aliases": [
+        "Channel i"
+      ],
+      "primary_server": "AynaOTT",
+      "primary_url": "https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8"
+    },
+    {
+      "name": "Channel 9",
+      "aliases": [
+        "Channel 9 HD"
+      ],
+      "primary_server": "AynaOTT",
+      "primary_url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8"
+    }
+  ]
+}

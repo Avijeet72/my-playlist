@@ -1,0 +1,50 @@
+{
+  "name": "nafitv24-web/nafi-tv",
+  "checked_at_utc": "2027-01-01T16:08:35.231735+00:00",
+  "source": "https://raw.githubusercontent.com/nafitv24-web/NAFI-TV/main/NAFI%20SPORTS.m3u",
+  "source_urls": [
+    "https://raw.githubusercontent.com/nafitv24-web/NAFI-TV/main/NAFI%20SPORTS.m3u",
+    "https://raw.githubusercontent.com/nafitv24-web/NAFI-TV/main/NAFITV.m3u",
+    "https://raw.githubusercontent.com/nafitv24-web/NAFI-TV/main/NFmovie.m3u",
+    "https://raw.githubusercontent.com/nafitv24-web/NAFI-TV/main/Update%20Channel.m3u"
+  ],
+  "upstream_paths": [
+    "NAFI SPORTS.m3u",
+    "NAFITV.m3u",
+    "NFmovie.m3u",
+    "Update Channel.m3u"
+  ],
+  "source_playlist_count": 4,
+  "source_file_entry_counts": {
+    "https://raw.githubusercontent.com/nafitv24-web/NAFI-TV/main/NAFITV.m3u": 4,
+    "https://raw.githubusercontent.com/nafitv24-web/NAFI-TV/main/NFmovie.m3u": 88
+  },
+  "source_file_errors": {
+    "https://raw.githubusercontent.com/nafitv24-web/NAFI-TV/main/NAFI%20SPORTS.m3u": "no_EXTINF_entries",
+    "https://raw.githubusercontent.com/nafitv24-web/NAFI-TV/main/Update%20Channel.m3u": "no_EXTINF_entries"
+  },
+  "source_files_loaded": 2,
+  "source_files_failed_or_empty": 2,
+  "output": "repo-nafitv24-web-NAFI-TV-5553081a49-active.m3u",
+  "unverified_output": "repo-nafitv24-web-NAFI-TV-5553081a49-Unverified.m3u",
+  "dead_output": "repo-nafitv24-web-NAFI-TV-5553081a49-active-Dead.m3u",
+  "total_checked": 92,
+  "duplicate_channel_url_entries_removed": 0,
+  "active": 87,
+  "unverified": 4,
+  "dead_removed": 1,
+  "tier_counts": {
+    "STRONG": 87,
+    "MEDIUM": 0,
+    "WEAK": 0,
+    "UNCERTAIN": 4,
+    "DEAD": 1
+  },
+  "workers": 8,
+  "timeout_seconds_per_request": 6,
+  "probe_attempts_per_source": 3,
+  "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+  "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+  "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+  "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+}

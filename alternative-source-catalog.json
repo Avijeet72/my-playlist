@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "purpose": "Alternative-source discovery catalog for PlayON. Discovery candidates are report-only until user approval.",
+  "scan_policy": {
+    "repository_profiles": "Enumerate public repositories and inspect likely playlist files and documented playlist indexes.",
+    "playlist_formats": [
+      ".m3u",
+      ".m3u8",
+      ".txt",
+      ".json",
+      ".md"
+    ],
+    "duplicate_policy": "Deduplicate normalized source URLs and candidate stream URLs.",
+    "validation_policy": "Do not mark a URL playable from HTTP status alone; inspect HLS manifests and at least one referenced media segment where technically possible.",
+    "approval_policy": "Never modify temporay.m3u or push a candidate stream without explicit user approval.",
+    "rights_policy": "Only consider streams whose publication and reuse are authorized; public repository visibility alone is not proof of redistribution permission."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/saeidrahmanbd/BDIX-IPTV",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/Shadmanislam/bdiptv",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/iptv-org/iptv",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/Free-TV/IPTV",
+      "type": "repository"
+    },
+    {
+      "url": "https://doubo.tv/en/playlists/",
+      "type": "website"
+    },
+    {
+      "url": "https://github.com/dearbulut/iptv",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/iptv-org/iptv/tree/master/streams",
+      "type": "repository_directory"
+    },
+    {
+      "url": "https://github.com/DuckKota/iptv/blob/main/PLAYLISTS.md",
+      "type": "repository_file"
+    },
+    {
+      "url": "https://github.com/abusaeeidx/Mrgify-BDIX-IPTV",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/gnaidu05/Iptv",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/Zaman-Topu/Ip-tv-Collection",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/masumbill/bdiptv",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/Mrbotrx/BDXI_KB",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/time2shine/Rokon-IPTV",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/tunnabri-ops/BDIX-IPTV",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/dhrubonai/Free-BD-IPTV",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/MohammadKobirShah/AynaOTT-M3U",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist",
+      "type": "repository"
+    },
+    {
+      "url": "https://mitthu786.github.io/tvepg/",
+      "type": "website"
+    },
+    {
+      "url": "https://github.com/Mrbotrx/All-FREE-TV",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/Mrbotrx/VIP-m3u-playlist",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/sarsx3/aladin430",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/BuddyChewChew/app-m3u-generator",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/mahdiridoy",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/ahan443",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/CybermanXD/zio-tv-via-livetgtv",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/judy-gotv/iptv",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/sanjoykb",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/MRM3UK",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/shiptv75",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/sarsx3/tv-api",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/iptvorg-bd",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/SIDDXELCE",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/slava-67/TV",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/Tapas-Creation",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/Romaxa55/world_ip_tv",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/nexonic-technologies/nexonic-iptv",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/azamstv00-cpu/Public_Iptv_Channels",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/amazeyourself/m3u/tree/2cf4412ea48c668b3e817f5e065bca13847f0bfc",
+      "type": "repository_directory"
+    },
+    {
+      "url": "https://github.com/gnaidu05/Iptv/tree/main/playlists",
+      "type": "repository_directory"
+    },
+    {
+      "url": "https://github.com/topics/tv-channels",
+      "type": "topic"
+    },
+    {
+      "url": "https://github.com/eishakilei-bd08",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/iptvmaxmupro",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/zmhd-cpu",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/IMAN-Py/open-tv-atlas",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/nafitv24-web",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/srhady",
+      "type": "profile"
+    },
+    {
+      "url": "https://github.com/riponmiah11",
+      "type": "profile",
+      "note": "Chitra-related source"
+    },
+    {
+      "url": "https://github.com/sanjoykb/-KB-TV-Playlist",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/shiptv75/SHIPTV",
+      "type": "repository"
+    },
+    {
+      "url": "https://github.com/ashik4u/mrgify-clean",
+      "type": "repository",
+      "note": "Bangladesh BDIX playlist mirror/cleaner. README documents GitHub Actions hourly refresh from abusaeeidx/Mrgify-BDIX-IPTV. Derivative of an existing catalog source, so deduplicate stream URLs and do not count it as an independent upstream.",
+      "review_status": "candidate_report_only",
+      "update_claim": "hourly automation documented",
+      "rights_review": "required"
+    },
+    {
+      "url": "https://github.com/SC-MX02/IPTV-BD",
+      "type": "repository",
+      "note": "Bangladesh-focused playlist collection with direct M3U link. Recent public activity observed; automatic update schedule not established from available evidence.",
+      "review_status": "candidate_report_only",
+      "update_claim": "recent activity observed; schedule unverified",
+      "rights_review": "required"
+    },
+    {
+      "url": "https://github.com/taukir007/TV-Playlists",
+      "type": "repository",
+      "note": "Bangla/Hindi/Sports playlist; README says streams use private BDIX/local ISP addresses (172.16.x.x), so likely unusable outside the relevant Bangladesh ISP network. Keep for metadata discovery only; do not treat HTTP failure from outside BDIX as dead.",
+      "review_status": "candidate_report_only",
+      "update_claim": "update schedule unverified",
+      "network_scope": "Bangladesh BDIX/specific ISP",
+      "rights_review": "required"
+    },
+    {
+      "url": "https://github.com/wizakorhd/iptv",
+      "type": "repository",
+      "note": "India-focused playlist lead; review stream origin, license, and update status before use."
+    },
+    {
+      "url": "https://github.com/Indiblog/india-iptv",
+      "type": "repository",
+      "note": "India-focused playlist lead; review stream origin, license, and update status before use."
+    }
+  ]
+}

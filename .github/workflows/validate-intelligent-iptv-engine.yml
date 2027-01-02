@@ -1,0 +1,46 @@
+name: Validate Intelligent IPTV Engine
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/scripts/intelligent_iptv_engine.py"
+      - ".github/workflows/validate-intelligent-iptv-engine.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  strict-engine-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile engine
+        run: python -m py_compile .github/scripts/intelligent_iptv_engine.py
+      - name: Test parsing, URL safety and HLS resolution
+        run: |
+          python - <<'PY'
+          import importlib.util
+          from pathlib import Path
+          p = Path(".github/scripts/intelligent_iptv_engine.py")
+          spec = importlib.util.spec_from_file_location("engine", p)
+          m = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(m)
+          rows = m.parse("""#EXTM3U
+          #EXTINF:-1 tvg-id="demo" tvg-name="Demo",Demo TV
+          #PLAYON-SOURCE:primary|https://one.example/live.m3u8
+          #PLAYON-SOURCE:backup|https://two.example/live.m3u8
+          """)
+          assert len(rows) == 1 and rows[0]["name"] == "Demo TV"
+          assert len(rows[0]["sources"]) == 2
+          assert m.origin("https://one.example/a") != m.origin("https://two.example/a")
+          assert m.first_media_url("https://one.example/master.m3u8", b"#EXTM3U\nseg/one.ts\n") == "https://one.example/seg/one.ts"
+          assert not m.safe_url("file:///etc/passwd")
+          assert not m.safe_url("http://127.0.0.1/live.m3u8")
+          print("Intelligent IPTV Engine tests passed")
+          PY

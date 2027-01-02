@@ -1,0 +1,61 @@
+{
+  "status": "success",
+  "generated_at_utc": "2026-12-26T16:50:47.054467+00:00",
+  "repositories_found": 249,
+  "repositories_scanned": 220,
+  "playlist_files_scanned": 500,
+  "github_and_external_playlist_files_scanned": 500,
+  "external_catalog_playlist_files_scanned": 172,
+  "external_catalog_sources": [
+    {
+      "source": "Doubo public channel directory",
+      "page": "https://doubo.tv/en/playlists/",
+      "adapter": "html_country_category_language_playlist_scraper",
+      "playlist_urls_discovered": 426,
+      "status": "DISCOVERED",
+      "note": "M3U candidates are parsed and media-probed independently; directory counts are not treated as verified streams."
+    },
+    {
+      "source": "TVEPG OTT EPG guide",
+      "page": "https://mitthu786.github.io/tvepg/",
+      "adapter": "epg_reference_discovery",
+      "epg_urls": [
+        "https://avkb.short.gy/epg.xml",
+        "https://avkb.short.gy/jioepg.xml",
+        "https://avkb.short.gy/tsepg.xml"
+      ],
+      "status": "METADATA_ONLY",
+      "note": "EPG endpoints provide schedule/channel metadata, not playable stream URLs. No DRM/session examples are harvested."
+    }
+  ],
+  "candidates": 800,
+  "quality_counts": {
+    "STRONG": 514,
+    "MEDIUM": 1,
+    "WEAK": 29,
+    "UNCERTAIN": 150,
+    "DEAD": 106
+  },
+  "probe_verified": 544,
+  "global_access_verified": 0,
+  "global_access_unverified": 800,
+  "country_categories": 8,
+  "country_playlist_channels": 540,
+  "country_confidence_counts": {
+    "HIGH": 77,
+    "MEDIUM": 24,
+    "LOW": 699
+  },
+  "country_candidate_counts": {
+    "Bangladesh": 94,
+    "USA": 1,
+    "UK": 3,
+    "Germany": 0,
+    "UAE": 0,
+    "Japan": 0,
+    "India": 3,
+    "Italy": 0,
+    "Unclassified": 699
+  },
+  "regional_checks": "NOT_PERFORMED: GitHub-hosted runner is a single network region"
+}

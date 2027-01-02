@@ -1,0 +1,37 @@
+{
+  "name": "DuckKota Bangladesh",
+  "checked_at_utc": "2026-12-29T19:04:09.159595+00:00",
+  "source": "https://DuckKota.github.io/iptv/playlists/country/bd.m3u",
+  "source_urls": [
+    "https://DuckKota.github.io/iptv/playlists/country/bd.m3u"
+  ],
+  "upstream_paths": [],
+  "source_playlist_count": 1,
+  "source_file_entry_counts": {
+    "https://DuckKota.github.io/iptv/playlists/country/bd.m3u": 27
+  },
+  "source_file_errors": {},
+  "source_files_loaded": 1,
+  "source_files_failed_or_empty": 0,
+  "output": "DuckKota-Bangladesh-active.m3u",
+  "unverified_output": "DuckKota-Bangladesh-Unverified.m3u",
+  "total_checked": 27,
+  "duplicate_channel_url_entries_removed": 0,
+  "active": 8,
+  "unverified": 6,
+  "dead_removed": 13,
+  "tier_counts": {
+    "STRONG": 8,
+    "MEDIUM": 0,
+    "WEAK": 0,
+    "UNCERTAIN": 6,
+    "DEAD": 13
+  },
+  "workers": 8,
+  "timeout_seconds_per_request": 6,
+  "probe_attempts_per_source": 3,
+  "active_policy": "STRONG 3/3 and MEDIUM 2/3 only",
+  "quarantine_policy": "WEAK 1/3 and UNCERTAIN 0/3; rechecked on every scheduled run",
+  "dead_policy": "Removed only after HTTP 404 or 410 on all three attempts",
+  "limitations": "GitHub runner HTTP/HLS checks do not prove real playback, device startup speed, or regional availability."
+}

@@ -1,0 +1,69 @@
+name: PlayON Smart Channel Speed Checker
+
+on:
+  push:
+    paths:
+      - ".github/workflows/smart-channel-speed-checker.yml"
+      - ".github/scripts/smart_channel_speed_checker.py"
+      - "playon-sources.json"
+      - "temporay.m3u"
+      - "*active.m3u"
+  workflow_dispatch:
+  schedule:
+    # Run hourly and after every updater completion, including cancelled/failed runs.
+    - cron: "40 * * * *"
+  workflow_run:
+    workflows: ["PlayON Auto Playlist Updater"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playon-main-publisher
+  queue: max
+  cancel-in-progress: false
+
+jobs:
+  speed-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Check out playlist repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Measure source response speed and rank channel backups
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_run" ]; then
+            echo "Updater concluded: ${{ github.event.workflow_run.conclusion }}"
+            echo "Checking the latest committed main snapshot only; this does not mean the updater completed all feeds."
+          fi
+          python .github/scripts/smart_channel_speed_checker.py
+
+      - name: Commit candidate playlist and reports only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add smart-speed-ranked-candidates.m3u backupserver4.m3u reports/smart-channel-speed-latest.json reports/smart-channel-speed-latest.md reports/backupserver4-report.json reports/backupserver4-report.md
+          if git diff --cached --quiet; then
+            echo "No speed report changes."
+            exit 0
+          fi
+          git commit -m "Update PlayON smart channel speed ranking"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push race detected; retrying in 10 seconds."
+            sleep 10
+          done
+          exit 1

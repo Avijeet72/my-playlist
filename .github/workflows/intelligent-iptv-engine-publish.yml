@@ -1,0 +1,55 @@
+name: Intelligent IPTV Engine - Strict Auto Publish
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/scripts/intelligent_iptv_engine.py"
+      - ".github/scripts/adult_playlist_guard.py"
+      - ".github/scripts/test_adult_playlist_guard.py"
+      - ".github/workflows/intelligent-iptv-engine-publish.yml"
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  queue: max
+  group: playon-main-publisher
+  cancel-in-progress: false
+
+jobs:
+  validate-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || 'main' }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile engine and safety gate
+        run: |
+          python -m py_compile .github/scripts/intelligent_iptv_engine.py .github/scripts/adult_playlist_guard.py
+          python -m unittest discover -s .github/scripts -p 'test_adult_playlist_guard.py' -v
+      - name: Run validation and generate quarantine outputs
+        if: github.event_name != 'pull_request'
+        env:
+          PLAYON_PUBLISH_ALLOWED_HOSTS: ${{ vars.PLAYON_PUBLISH_ALLOWED_HOSTS }}
+        run: python .github/scripts/intelligent_iptv_engine.py
+      - name: Apply adult-channel publication gate
+        if: success() && github.event_name != 'pull_request'
+        run: python3 .github/scripts/adult_playlist_guard.py playlists/Intelligent-Engine-Approved.m3u playlists/Intelligent-Engine-Unverified.m3u playlists/Intelligent-Engine-Status.m3u playlists/Intelligent-Engine-Dead.m3u
+      - name: Publish engine artifacts and all diagnostic results
+        if: success() && github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlists/Intelligent-Engine-Approved.m3u playlists/Intelligent-Engine-Unverified.m3u playlists/Intelligent-Engine-Status.m3u playlists/Intelligent-Engine-Dead.m3u reports/intelligent-engine-latest.json reports/intelligent-engine-dead-sources.json
+          if git diff --cached --quiet; then
+            echo "No generated artifact changes."
+            exit 0
+          fi
+          git commit -m "Publish Intelligent Engine results and quarantine sources"
+          git push origin HEAD:main

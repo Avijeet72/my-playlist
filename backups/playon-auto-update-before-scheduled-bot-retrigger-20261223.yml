@@ -1,0 +1,99 @@
+name: PlayON Auto Playlist Updater
+
+on:
+  push:
+    paths:
+      - ".github/workflows/playon-auto-update.yml"
+      - ".github/scripts/update_playlist.py"
+      - "playon-sources.json"
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playon-playlist-updater
+  queue: max
+  cancel-in-progress: false
+
+jobs:
+  update-playlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check streams and build active playlists
+        run: python3 .github/scripts/update_playlist.py
+
+      - name: Commit updated playlists and reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ ! -f .playon-generated-files.txt ]; then
+            echo "Generated-file manifest is missing."
+            exit 1
+          fi
+
+          while IFS= read -r file; do
+            [ -n "$file" ] && git add -f -- "$file"
+          done < .playon-generated-files.txt
+
+          if git diff --cached --quiet; then
+            echo "No playlist changes."
+            exit 0
+          fi
+          git commit -m "Update PlayON server playlists and reports"
+
+          # Generated playlists/reports may be updated by another commit
+          # while stream checks are running. Resolve conflicts only for files
+          # listed in this run's generated-file manifest, preferring this
+          # freshly generated output. Preserve all unrelated upstream changes.
+          for attempt in 1 2 3; do
+            echo "Push attempt $attempt/3"
+            git fetch origin main
+            if ! git rebase origin/main; then
+              echo "Checking whether all rebase conflicts are generated outputs..."
+              resolved=0
+              while IFS= read -r file; do
+                [ -n "$file" ] || continue
+                if [ -n "$(git ls-files -u -- "$file")" ]; then
+                  echo "Resolving generated output conflict: $file"
+                  git checkout --theirs -- "$file"
+                  git add -f -- "$file"
+                  resolved=1
+                fi
+              done < .playon-generated-files.txt
+
+              if [ -n "$(git ls-files -u)" ]; then
+                echo "A non-generated-file conflict remains; aborting safely."
+                git rebase --abort || true
+                exit 1
+              fi
+
+              if [ "$resolved" -eq 1 ]; then
+                GIT_EDITOR=true git rebase --continue
+              else
+                echo "No generated-file conflict could be resolved; aborting."
+                git rebase --abort || true
+                exit 1
+              fi
+            fi
+
+            if git push origin HEAD:main; then
+              echo "Playlist updates pushed successfully."
+              exit 0
+            fi
+
+            echo "Push was rejected because main changed again; retrying..."
+            sleep 2
+          done
+
+          echo "Could not push after 3 safe attempts."
+          exit 1
