@@ -1,6 +1,6 @@
 {
   "name": "Rokonip",
-  "checked_at_utc": "2026-12-31T14:52:24.514987+00:00",
+  "checked_at_utc": "2027-01-02T09:01:03.341604+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Rokonip.m3u"
@@ -18,15 +18,15 @@
   "dead_output": "Rokonip-active-Dead.m3u",
   "total_checked": 1399,
   "duplicate_channel_url_entries_removed": 0,
-  "active": 1197,
-  "unverified": 150,
-  "dead_removed": 52,
+  "active": 1179,
+  "unverified": 167,
+  "dead_removed": 53,
   "tier_counts": {
-    "STRONG": 1167,
-    "MEDIUM": 30,
-    "WEAK": 3,
-    "UNCERTAIN": 147,
-    "DEAD": 52
+    "STRONG": 1145,
+    "MEDIUM": 34,
+    "WEAK": 9,
+    "UNCERTAIN": 158,
+    "DEAD": 53
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
