@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2027-01-02T03:27:27.287109+00:00
+- Generated UTC: 2027-01-02T08:04:02.660355+00:00
 - Configured sources: 71
-- Source entries: 101558
-- Bangladesh/India discovery candidates loaded: 21
-- Unique URLs found: 24114
+- Source entries: 101305
+- Bangladesh/India discovery candidates loaded: 39
+- Unique URLs found: 24072
 - URLs tested: 6000
-- URLs over test cap: 18114
-- Passed initial HTTP/HLS probe: 5027
-- Failed: 470
-- Uncertain: 503
+- URLs over test cap: 18072
+- Passed initial HTTP/HLS probe: 5113
+- Failed: 396
+- Uncertain: 491
 - Skipped private/local: 0
-- Grouped channels: 3996
-- Channels with multiple sources: 658
-- Sources retained in grouped output: 5027
+- Grouped channels: 4084
+- Channels with multiple sources: 650
+- Sources retained in grouped output: 5113
 
 ## Per-server scan
 - **TV Chit** (Tvchit-active.m3u): LOADED; entries: 565
@@ -37,15 +37,15 @@
 - **Azam Public IPTV** (Azam-Public-active.m3u8): LOADED; entries: 1
 - **SonyLiv** (SonyLiv-active.m3u): LOAD_FAILED; entries: 0
 - **SRHADY Telegram Playlist** (SRHADY-Telegram-active.m3u): LOAD_FAILED; entries: 0
-- **Aladin Television BD** (Aladin-BD-active.m3u): LOADED; entries: 191
-- **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOADED; entries: 38
-- **Aladin HK TV** (Aladin-HK-active.m3u): LOADED; entries: 77
-- **Aladin SM IPTV** (Aladin-SM-active.m3u): LOADED; entries: 65
-- **World IPTV Bangladesh** (World-IPTV-BD-active.m3u): LOADED; entries: 15
-- **World IPTV India** (World-IPTV-IN-active.m3u): LOADED; entries: 632
+- **Aladin Television BD** (Aladin-BD-active.m3u): LOADED; entries: 175
+- **Aladin Eamin TV** (Aladin-Eamin-active.m3u): LOADED; entries: 36
+- **Aladin HK TV** (Aladin-HK-active.m3u): LOADED; entries: 75
+- **Aladin SM IPTV** (Aladin-SM-active.m3u): LOADED; entries: 52
+- **World IPTV Bangladesh** (World-IPTV-BD-active.m3u): LOADED; entries: 12
+- **World IPTV India** (World-IPTV-IN-active.m3u): LOADED; entries: 626
 - **Slava TV** (Slava-TV-active.m3u8): LOAD_FAILED; entries: 0
-- **Rokon IPTV Upstream** (Rokon-IPTV-Upstream-active.m3u): LOADED; entries: 1214
-- **SHIPTV** (SHIPTV-active.m3u): LOADED; entries: 169
+- **Rokon IPTV Upstream** (Rokon-IPTV-Upstream-active.m3u): LOADED; entries: 1212
+- **SHIPTV** (SHIPTV-active.m3u): LOADED; entries: 165
 - **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOADED; entries: 302
 - **MRM3UK Auto Playlist** (MRM3UK-Auto-active.m3u): LOAD_FAILED; entries: 0
 - **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 915
@@ -64,7 +64,7 @@
 - **gnaidu India Active** (gnaidu-India-active.m3u): LOADED; entries: 830
 - **Zaman IPTV Active** (Zaman-Active.m3u): LOAD_FAILED; entries: 0
 - **iptv-org Global** (iptv-org-Global-active.m3u): LOAD_FAILED; entries: 0
-- **Temporary current playlist** (temporay.m3u): LOADED; entries: 1154
+- **Temporary current playlist** (temporay.m3u): LOADED; entries: 1086
 - **ahan443/freehunter** (repo-ahan443-FreeHunter-667b37835f-active.m3u): LOAD_FAILED; entries: 0
 - **eishakilei-bd08/eitv** (repo-eishakilei-bd08-eitv-2664a74d4d-active.m3u): LOADED; entries: 25
 - **nafitv24-web/nafi-tv** (repo-nafitv24-web-NAFI-TV-5553081a49-active.m3u): LOADED; entries: 87
@@ -87,8 +87,8 @@
 - **dearbulut/iptv** (repo-dearbulut-iptv-563259f212-active.m3u): LOAD_FAILED; entries: 0
 - **duckkota/iptv** (repo-DuckKota-iptv-f23b9585ee-active.m3u): LOADED; entries: 207
 - **streamline-iptv/iptv-playlists** (repo-streamline-iptv-iptv-playlists-f760371dbf-active.m3u): LOADED; entries: 3784
-- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 32181
-- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 21
+- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 32026
+- **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 39
 
 ## Output files
 - master-all-servers-playon.m3u: one EXTINF per channel plus multiple PLAYON-SOURCE directives; requires PlayON parser support.
