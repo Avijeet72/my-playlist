@@ -27,6 +27,8 @@ ADULT_PATTERNS = [
     re.compile(r"\bsexy\s+(?:girl|babe|gf|wife|woman|ass|body|figure|indian|bengali|assamese)\b", re.I),
     # Known adult-feed domains and labels are blocked even when an individual title looks innocuous.
     re.compile(r"\b(?:kaamdesi|kamadesi|adultiptv)\b", re.I),
+    # Block the explicit BrothelLovers adult channel brand, including spaced variants.
+    re.compile(r"\\bbrothel\\s*lovers\\b", re.I),
     re.compile(r"\b(?:blow\s*job|hand\s*job|masturbat\w*|nudity|nude\s*(?:body|show|video)?|boobs?|breasts?|pussy|dick|cum(?:shot)?|fingering|fuck\w*|horny|orgasm\w*|anal\s*(?:sex|play)?|bukkake|threesome|incest|strip(?:ping)?\s*(?:show|video|girl)?|escort\s*(?:service|girl)?)\b", re.I),
     re.compile(r"(?:^|[./_?&=\-])(?:xxx|porn|adult|nsfw|erotic|hentai)(?:[./_?&=\-]|$)", re.I),
 ]
