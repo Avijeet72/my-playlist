@@ -1,51 +1,7 @@
 {
-  "generated_at": "2027-01-02T05:41:03.174077+00:00",
-  "dead_source_count": 110,
+  "generated_at": "2027-01-02T14:28:40.393272+00:00",
+  "dead_source_count": 74,
   "sources": [
-    {
-      "channel": "Aastha Telugu (576p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/AasthaTelugu/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "ABP Majha (576p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/ABPMajha/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "ABP News (1080p)",
-      "server": "Dearbulut India",
-      "url": "https://mumbai-edge.smartplaytv.in/ABPNews/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Adhyatm TV (720p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
     {
       "channel": "Angel TV (1080p)",
       "server": "Bulutindia",
@@ -69,157 +25,14 @@
       ]
     },
     {
-      "channel": "Channel Divya (1080p)",
-      "server": "Bulutindia",
-      "url": "https://mumbai-edge.smartplaytv.in/channeldivya/index.m3u8",
+      "channel": "NDTV 24x7 (720p)",
+      "server": "Bypass 3",
+      "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678-b/ndtv24x7/masterb_720p@3.m3u8",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "DD India (1080p)",
-      "server": "Neoxinic",
-      "url": "https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "DD National HD (1080p)",
-      "server": "Neoxinic",
-      "url": "https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "DD News HD (1080p)",
-      "server": "Neoxinic",
-      "url": "https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "DD Sports HD (1080p)",
-      "server": "Dearbulut India",
-      "url": "https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Divyavani TV (576p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/Divyavani/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Gangaur TV (1080p)",
-      "server": "TV Chit",
-      "url": "https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
-        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
-        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>"
-      ]
-    },
-    {
-      "channel": "Joy TV (1080p)",
-      "server": "Neoxinic",
-      "url": "https://mumbai-edge.smartplaytv.in/JoyTV/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Mercy TV (1080p)",
-      "server": "Bulutindia",
-      "url": "https://mumbai-edge.smartplaytv.in/MercyTV/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "NTV Telugu (1080p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "PMC Telugu (1080p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/PMC/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Sana Plus (1080p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Swatantra TV (1080p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Zoom (720p)",
-      "server": "DuckKota India",
-      "url": "https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
       ]
     },
     {
@@ -234,42 +47,9 @@
       ]
     },
     {
-      "channel": "Network 10",
-      "server": "Bypass 3",
-      "url": "https://mumbai-edge.smartplaytv.in/Network10/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "6 TV Telugu (576p)",
-      "server": "Doubo India",
-      "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "BRK News (720p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/BRKNEWS/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Hosanna TV Hindi",
-      "server": "TV Chit",
-      "url": "https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8",
+      "channel": "Channel 9 HD",
+      "server": "KB TV Auto Update",
+      "url": "https://contact.gostreaming.tv/Con-11/index.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
@@ -278,190 +58,14 @@
       ]
     },
     {
-      "channel": "Sankara TV (576p)",
-      "server": "Doubo India",
-      "url": "https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8",
+      "channel": "Real Americas Voice",
+      "server": "Judy IPTV Combined",
+      "url": "https://a-cdn.klowdtv.com/live2/rav_720p/playlist.m3u8",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Bhakthi TV (720p)",
-      "server": "Bulutindia",
-      "url": "https://mumbai-edge.smartplaytv.in/BhakthiTv/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "BIG TV (720p)",
-      "server": "Dearbulut India",
-      "url": "https://mumbai-edge.smartplaytv.in/BIGTV/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "CVR English (720p)",
-      "server": "Dearbulut India",
-      "url": "https://mumbai-edge.smartplaytv.in/CVREnglishNews/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "CVR Health (576p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "CVR News (576p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "DD Bharati (720p)",
-      "server": "Bypass 3",
-      "url": "https://mumbai-edge.smartplaytv.in/DDBharathi/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "DD Kisan (1080p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "DD Madhya Pradesh (720p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Mahaa Max (1080p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Mahaa News (1080p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Mastiii (576p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Oscar Movies Bhojpuri (720p)",
-      "server": "TV Chit",
-      "url": "https://cdn.pishow.tv/ott/live/233/master.m3u8",
-      "passes": 0,
-      "errors": [
-        "HTTPError:HTTP Error 404: Not Found",
-        "HTTPError:HTTP Error 404: Not Found",
-        "HTTPError:HTTP Error 404: Not Found"
-      ]
-    },
-    {
-      "channel": "Republic Kannada (720p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Shakthi TV (576p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Sai TV (576p)",
-      "server": "TV Chit",
-      "url": "https://mumbai-edge.smartplaytv.in/SaiTV/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "BBC News",
-      "server": "Bypass 3",
-      "url": "https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
       ]
     },
     {
@@ -476,36 +80,36 @@
       ]
     },
     {
-      "channel": "7S Music",
-      "server": "Neoxinic",
-      "url": "https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8",
+      "channel": "NDTV Hindi",
+      "server": "SHIPTV",
+      "url": "https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679-b/ndtvindia/master.m3u8",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
       ]
     },
     {
-      "channel": "Vii MEDIA",
-      "server": "Bulutindia",
-      "url": "https://viimediacdn.wiseplayout.com/viimedia/master.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
-        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>",
-        "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>"
-      ]
-    },
-    {
-      "channel": "Ajyal TV",
+      "channel": "Warner Channel",
       "server": "Bypass 3",
-      "url": "http://htvmada.mada.ps:8888/ajyal/index.m3u8",
+      "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
       "passes": 0,
       "errors": [
-        "ValueError:invalid_media_segment",
-        "ValueError:invalid_media_segment",
-        "ValueError:invalid_media_segment"
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Star Channel Latin America",
+      "server": "Bypass 3",
+      "url": "http://15.204.246.24:8080/STARCHANNELHD/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
       ]
     },
     {
@@ -520,31 +124,53 @@
       ]
     },
     {
-      "channel": "BBC Earth",
+      "channel": "Ajyal TV",
       "server": "Bypass 3",
-      "url": "https://mumbai-edge.smartplaytv.in/BBCEarth/index.m3u8",
+      "url": "http://htvmada.mada.ps:8888/ajyal/index.m3u8",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
       ]
     },
     {
-      "channel": "Wild Earth",
-      "server": "Bypass 3",
-      "url": "https://mumbai-edge.smartplaytv.in/wildearth/index.m3u8",
+      "channel": "Love Nature HD",
+      "server": "Mahdiridoy IPTV",
+      "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
       ]
     },
     {
-      "channel": "RADIO CLUB DJ TV",
+      "channel": "Discovery World Brazil",
       "server": "Bypass 3",
-      "url": "https://radioclubdj.pro/stream/tv.m3u8",
+      "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Amazing Discoveries TV",
+      "server": "Bypass 3",
+      "url": "https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "88 Estéreo",
+      "server": "Bypass 3",
+      "url": "http://k3.usastreams.com/CableLatino/88stereo/chunklist_w190584519.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
@@ -564,72 +190,6 @@
       ]
     },
     {
-      "channel": "Aastha",
-      "server": "Neoxinic",
-      "url": "https://mumbai-edge.smartplaytv.in/Aastha/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "CVR OM Spiritual",
-      "server": "Bulutindia",
-      "url": "https://mumbai-edge.smartplaytv.in/CVROM/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "DD Odia",
-      "server": "Neoxinic",
-      "url": "https://mumbai-edge.smartplaytv.in/ddodiya/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Globe TV",
-      "server": "Neoxinic",
-      "url": "https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Mahaa Bhakti",
-      "server": "Neoxinic",
-      "url": "https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Powervision TV",
-      "server": "Neoxinic",
-      "url": "https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
       "channel": "Vijay Takkar (APAC)",
       "server": "Neoxinic",
       "url": "https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd",
@@ -641,14 +201,47 @@
       ]
     },
     {
-      "channel": "Balapan International (1080p)",
+      "channel": "Cartoon Network (United States) [Not 24/7;Geo-blocked]",
       "server": "FreeHunter",
-      "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8",
       "passes": 0,
       "errors": [
-        "HTTPError:HTTP Error 503: Service Unavailable",
-        "HTTPError:HTTP Error 503: Service Unavailable",
-        "HTTPError:HTTP Error 503: Service Unavailable"
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "Cartoon Network Latin America Brazil (720p) [Geo-blocked]",
+      "server": "FreeHunter",
+      "url": "http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
+      "server": "FreeHunter",
+      "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "Disney Channel Latin America (1080p)",
+      "server": "FreeHunter",
+      "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
       ]
     },
     {
@@ -685,20 +278,9 @@
       ]
     },
     {
-      "channel": "Bloomberg TV",
-      "server": "Rokonip",
-      "url": "https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Goldmines Movies",
-      "server": "Aladin SM IPTV",
-      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
+      "channel": "B4U Kadak",
+      "server": "AynaOTT",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
@@ -707,9 +289,9 @@
       ]
     },
     {
-      "channel": "INFO SPORTS 1",
+      "channel": "Hallmark Mystery",
       "server": "Rokonip",
-      "url": "http://99.27.51.147:8080/Infosport/index.m3u8",
+      "url": "http://41.205.93.154/HALLMARK/index.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
@@ -729,14 +311,14 @@
       ]
     },
     {
-      "channel": "Tennis Channel 2",
+      "channel": "Golf Channel Latin America",
       "server": "Rokonip",
-      "url": "https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "url": "http://15.204.246.24:8080/GolfChannelHD/index.m3u8",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
       ]
     },
     {
@@ -762,17 +344,6 @@
       ]
     },
     {
-      "channel": "Sports Grid",
-      "server": "Rokonip",
-      "url": "https://mumbai-edge.smartplaytv.in/SportsGrid/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
       "channel": "NickOnline Bob Esponja",
       "server": "Rokonip",
       "url": "https://x1colegal.com/hls/stream.m3u8",
@@ -784,58 +355,14 @@
       ]
     },
     {
-      "channel": "POWER RANGERS",
-      "server": "Rokonip",
-      "url": "https://mumbai-edge.smartplaytv.in/powerrangers/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "The LEGO",
-      "server": "Rokonip",
-      "url": "https://mumbai-edge.smartplaytv.in/TheLego/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "Munsif TV",
+      "channel": "Suriyan TV",
       "server": "Bulutindia",
-      "url": "https://mumbai-edge.smartplaytv.in/munsiftv/index.m3u8",
+      "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "TV5 News",
-      "server": "Bulutindia",
-      "url": "https://mumbai-edge.smartplaytv.in/TV5Telugu/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
-      ]
-    },
-    {
-      "channel": "V6 News",
-      "server": "Bulutindia",
-      "url": "https://mumbai-edge.smartplaytv.in/V6News/index.m3u8",
-      "passes": 0,
-      "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
+        "HTTPError:HTTP Error 503: Service Unavailable",
+        "HTTPError:HTTP Error 503: Service Unavailable",
+        "HTTPError:HTTP Error 503: Service Unavailable"
       ]
     },
     {
@@ -853,6 +380,17 @@
       "channel": "NTV",
       "server": "Mahdiridoy IPTV",
       "url": "https://stream.logichost.in/NTV/live/chunklist_w1420234415.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls",
+        "ValueError:not_media_or_hls"
+      ]
+    },
+    {
+      "channel": "OAN",
+      "server": "AynaOTT",
+      "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8",
       "passes": 0,
       "errors": [
         "ValueError:not_media_or_hls",
@@ -917,46 +455,46 @@
     },
     {
       "channel": "Prime9 News (1080p)",
-      "server": "Doubo India",
-      "url": "https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8",
+      "server": "DuckKota India",
+      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/25259c4f-6592-4611-b1cd-8955943617c6/index.m3u8",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
+        "HTTPError:HTTP Error 504: Gateway Time-out",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
       ]
     },
     {
-      "channel": "Velicham TV (576p)",
-      "server": "Doubo India",
-      "url": "https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8",
+      "channel": "Sadhna Prime News",
+      "server": "Tunnabri BDIX",
+      "url": "https://tvsen6.aynaott.com/WZUs6gAU/index.m3u8?REDACTED",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
       ]
     },
     {
-      "channel": "DD Rajasthan (480p)",
-      "server": "Dearbulut India",
-      "url": "https://mumbai-edge.smartplaytv.in/ddrajasthan/index.m3u8",
+      "channel": "Sadhna Prime News",
+      "server": "Aladin SM IPTV",
+      "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
       ]
     },
     {
-      "channel": "SVBC (1080p)",
-      "server": "Dearbulut India",
-      "url": "https://mumbai-edge.smartplaytv.in/SVBC/index.m3u8",
+      "channel": "Dhinchaak",
+      "server": "Tunnabri BDIX",
+      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8?REDACTED",
       "passes": 0,
       "errors": [
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>",
-        "URLError:<urlopen error timed out>"
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
       ]
     },
     {
@@ -1070,9 +608,75 @@
       ]
     },
     {
-      "channel": "BrothaLovers 21.01.21 Hazel Moore & Sean Swipe 1080p",
+      "channel": "TaylorLynn-ToniG-HD1080",
       "server": "MRM3UK Kichuna",
-      "url": "https://pixeldrain.com/api/file/Afk39aEy",
+      "url": "https://pixeldrain.com/api/file/QqiQpnVf",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "TimeoutError:The read operation timed out",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "TaylorLynn-MackRigid-HD1080",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/GcecBBjU",
+      "passes": 0,
+      "errors": [
+        "TimeoutError:The read operation timed out",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "TyleeTexas-JackRippher-HD4K",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/PFTDUHRe",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "TimeoutError:The read operation timed out"
+      ]
+    },
+    {
+      "channel": "Portia.Banks.&.Karter.KrazyUHD4K",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/1ESgEVo1",
+      "passes": 0,
+      "errors": [
+        "TimeoutError:The read operation timed out",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "MayaHills-FlashBrown-HD",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/ZJVReRoQ",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "TimeoutError:The read operation timed out",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "MayaHills-PipeLaya-HD720",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/HgVbNzJy",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden",
+        "HTTPError:HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "channel": "ExploitedCollegeGirls - Dylan - 1st 3some Ever – Bloom 1080p",
+      "server": "MRM3UK Kichuna",
+      "url": "https://pixeldrain.com/api/file/UnL4ozgo",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 403: Forbidden",
@@ -1103,9 +707,9 @@
       ]
     },
     {
-      "channel": "Jewish Life Television (720p)",
+      "channel": "France 24 (720p)",
       "server": "Judy IPTV Combined",
-      "url": "https://a-cdn.klowdtv.com/live3/jltv_720p/playlist.m3u8",
+      "url": "https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8",
       "passes": 0,
       "errors": [
         "ValueError:not_media_or_hls",
@@ -1125,31 +729,9 @@
       ]
     },
     {
-      "channel": "Love Nature",
-      "server": "Mahdiridoy IPTV",
-      "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
-      "passes": 0,
-      "errors": [
-        "ValueError:not_media_or_hls",
-        "ValueError:not_media_or_hls",
-        "ValueError:not_media_or_hls"
-      ]
-    },
-    {
-      "channel": "Hungry",
+      "channel": "Atlanta's 57 WATC 57.1 (720p)",
       "server": "Judy IPTV Combined",
-      "url": "https://wurljansonmedia.global.transmit.live/hls/67dd78702f042c9565eb1cfe/v1/food/lg_us/latest/main/hls/playlist.m3u8",
-      "passes": 0,
-      "errors": [
-        "HTTPError:HTTP Error 416: Requested Range Not Satisfiable",
-        "HTTPError:HTTP Error 416: Requested Range Not Satisfiable",
-        "HTTPError:HTTP Error 416: Requested Range Not Satisfiable"
-      ]
-    },
-    {
-      "channel": "Geb Tv (KBPX LD5) (1080p)",
-      "server": "Judy IPTV Combined",
-      "url": "https://edge1.lifestreamcdn.com/live/geb/playlist.m3u8",
+      "url": "https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
@@ -1158,14 +740,14 @@
       ]
     },
     {
-      "channel": "123GO!",
+      "channel": "Atlanta's 57 WATC TOO 57.2 (720p)",
       "server": "Judy IPTV Combined",
-      "url": "https://jmp2.uk/plex-697140a85d851f5e69414688-63eecb32ac23d1ee072087cb.m3u8",
+      "url": "https://uni01rtmp.tulix.tv/watc57-2/watc57-2/playlist.m3u8",
       "passes": 0,
       "errors": [
-        "HTTPError:HTTP Error 429: Too Many Requests",
-        "HTTPError:HTTP Error 429: Too Many Requests",
-        "HTTPError:HTTP Error 429: Too Many Requests"
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
       ]
     },
     {
@@ -1180,20 +762,9 @@
       ]
     },
     {
-      "channel": "KTV Sport Plus (1080p)",
+      "channel": "NTV (Brazil) (720p)",
       "server": "Mahdiridoy IPTV",
-      "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8",
-      "passes": 0,
-      "errors": [
-        "ValueError:not_media_or_hls",
-        "ValueError:not_media_or_hls",
-        "ValueError:not_media_or_hls"
-      ]
-    },
-    {
-      "channel": "3.16 Channel (1080p)",
-      "server": "Mahdiridoy IPTV",
-      "url": "https://316hls.wns.live/hls/stream.m3u8",
+      "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
@@ -1202,9 +773,42 @@
       ]
     },
     {
-      "channel": "ABTelevision (720p)",
+      "channel": "Boonniyom TV (720p)",
       "server": "Mahdiridoy IPTV",
-      "url": "https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8",
+      "url": "https://live.x2.co.th/live/bntv.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Canal 70 (1080p)",
+      "server": "Mahdiridoy IPTV",
+      "url": "https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8",
+      "passes": 0,
+      "errors": [
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found",
+        "HTTPError:HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "channel": "Guada TV (720p) [Not 24/7]",
+      "server": "Mahdiridoy IPTV",
+      "url": "https://cloud.streamingconnect.tv/hls/guadatv/guadatv.m3u8",
+      "passes": 0,
+      "errors": [
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment",
+        "ValueError:invalid_media_segment"
+      ]
+    },
+    {
+      "channel": "Hunedoara 1 (480p) [Not 24/7]",
+      "server": "Mahdiridoy IPTV",
+      "url": "https://netstreaming.eu/hd1.m3u8",
       "passes": 0,
       "errors": [
         "HTTPError:HTTP Error 404: Not Found",
