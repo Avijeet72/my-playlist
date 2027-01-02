@@ -1,6 +1,6 @@
 {
   "name": "TV Chit",
-  "checked_at_utc": "2027-01-02T08:25:27.030839+00:00",
+  "checked_at_utc": "2027-01-02T15:17:49.478717+00:00",
   "source": "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u",
   "source_urls": [
     "https://raw.githubusercontent.com/Avijeet72/my-playlist/refs/heads/main/Tvchit.m3u"
@@ -18,15 +18,15 @@
   "dead_output": "Tvchit-active-Dead.m3u",
   "total_checked": 594,
   "duplicate_channel_url_entries_removed": 0,
-  "active": 561,
-  "unverified": 10,
-  "dead_removed": 23,
+  "active": 559,
+  "unverified": 13,
+  "dead_removed": 22,
   "tier_counts": {
-    "STRONG": 524,
-    "MEDIUM": 37,
-    "WEAK": 6,
+    "STRONG": 534,
+    "MEDIUM": 25,
+    "WEAK": 9,
     "UNCERTAIN": 4,
-    "DEAD": 23
+    "DEAD": 22
   },
   "workers": 8,
   "timeout_seconds_per_request": 6,
