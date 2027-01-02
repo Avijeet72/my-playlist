@@ -49,6 +49,25 @@ class AdultPlaylistGuardTests(unittest.TestCase):
         self.assertNotIn("Fingering", safe)
         self.assertIn("content_safety", quarantine)
 
+    def test_brothalovers_brand_variants_are_quarantined(self):
+        source = (
+            "#EXTM3U\n"
+            "#EXTINF:-1 group-title=\"Blovers\",BrothaLovers HD\n"
+            "https://example.org/adult/live.m3u8?token=secret\n"
+            "#EXTINF:-1 group-title=\"Blovers\",Brothalovers HD\n"
+            "https://example.org/adult/other.m3u8\n"
+            "#EXTINF:-1 group-title=\"News\",BBC News\n"
+            "https://news.example/live.m3u8\n"
+        )
+        safe, quarantine, count = sanitize_playlist_text(source)
+        self.assertEqual(count, 2)
+        self.assertNotIn("BrothaLovers", safe)
+        self.assertNotIn("Brothalovers", safe)
+        self.assertIn("BBC News", safe)
+        self.assertIn("BrothaLovers", quarantine)
+        self.assertIn("Brothalovers", quarantine)
+        self.assertNotIn("token=secret", quarantine)
+
     def test_mainstream_hot_titles_are_not_false_positive(self):
         source = (
             "#EXTM3U\n"
