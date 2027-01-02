@@ -1,15 +1,15 @@
 # PlayON temporary playlist ranking
 
-- Generated UTC: 2026-12-27T10:21:29.184621+00:00
-- Channels grouped: 1118
-- Unique URLs found: 1009
-- URLs tested: 1009
-- Kept URLs: 1154
-- Strong (3/3): 842
-- Medium (2/3): 50
-- Weak (1/3): 7
-- Uncertain retained: 106
-- Confirmed dead and removed: 4
+- Generated UTC: 2027-01-02T04:33:11.644697+00:00
+- Channels grouped: 1115
+- Unique URLs found: 1005
+- URLs tested: 1005
+- Kept URLs: 1090
+- Strong (3/3): 797
+- Medium (2/3): 37
+- Weak (1/3): 9
+- Uncertain retained: 104
+- Confirmed dead and removed: 64
 
 ## Ranking policy
 - STRONG: passed all 3 checks; ordered by median response time.
