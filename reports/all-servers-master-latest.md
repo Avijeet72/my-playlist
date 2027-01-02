@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2027-01-02T00:40:58.559309+00:00
+- Generated UTC: 2027-01-02T02:51:08.971422+00:00
 - Configured sources: 71
-- Source entries: 99949
+- Source entries: 101558
 - Bangladesh/India discovery candidates loaded: 21
-- Unique URLs found: 24126
+- Unique URLs found: 24114
 - URLs tested: 6000
-- URLs over test cap: 18126
-- Passed initial HTTP/HLS probe: 5036
-- Failed: 469
-- Uncertain: 495
+- URLs over test cap: 18114
+- Passed initial HTTP/HLS probe: 5065
+- Failed: 437
+- Uncertain: 498
 - Skipped private/local: 0
-- Grouped channels: 4013
-- Channels with multiple sources: 657
-- Sources retained in grouped output: 5036
+- Grouped channels: 4028
+- Channels with multiple sources: 663
+- Sources retained in grouped output: 5065
 
 ## Per-server scan
 - **TV Chit** (Tvchit-active.m3u): LOADED; entries: 565
@@ -87,7 +87,7 @@
 - **dearbulut/iptv** (repo-dearbulut-iptv-563259f212-active.m3u): LOAD_FAILED; entries: 0
 - **duckkota/iptv** (repo-DuckKota-iptv-f23b9585ee-active.m3u): LOADED; entries: 207
 - **streamline-iptv/iptv-playlists** (repo-streamline-iptv-iptv-playlists-f760371dbf-active.m3u): LOADED; entries: 3784
-- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 30572
+- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 32181
 - **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 21
 
 ## Output files
