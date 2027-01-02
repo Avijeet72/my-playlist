@@ -1,19 +1,19 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2027-01-01T15:52:56.423907+00:00
+- Generated UTC: 2027-01-02T00:35:01.584871+00:00
 - Configured sources: 71
-- Source entries: 101004
+- Source entries: 99949
 - Bangladesh/India discovery candidates loaded: 21
-- Unique URLs found: 23920
+- Unique URLs found: 24126
 - URLs tested: 6000
-- URLs over test cap: 17920
-- Passed initial HTTP/HLS probe: 4952
-- Failed: 535
+- URLs over test cap: 18126
+- Passed initial HTTP/HLS probe: 5160
+- Failed: 327
 - Uncertain: 513
 - Skipped private/local: 0
-- Grouped channels: 3910
-- Channels with multiple sources: 671
-- Sources retained in grouped output: 4952
+- Grouped channels: 4133
+- Channels with multiple sources: 658
+- Sources retained in grouped output: 5160
 
 ## Per-server scan
 - **TV Chit** (Tvchit-active.m3u): LOADED; entries: 565
@@ -46,14 +46,14 @@
 - **Slava TV** (Slava-TV-active.m3u8): LOAD_FAILED; entries: 0
 - **Rokon IPTV Upstream** (Rokon-IPTV-Upstream-active.m3u): LOADED; entries: 1214
 - **SHIPTV** (SHIPTV-active.m3u): LOADED; entries: 169
-- **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOADED; entries: 305
+- **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOADED; entries: 302
 - **MRM3UK Auto Playlist** (MRM3UK-Auto-active.m3u): LOAD_FAILED; entries: 0
-- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 913
-- **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries: 139
-- **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries: 82
-- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries: 1560
-- **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOADED; entries: 3943
-- **Buddy Plex All** (Buddy-Plex-active.m3u): LOADED; entries: 832
+- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 915
+- **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries: 130
+- **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries: 76
+- **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries: 1556
+- **Mahdiridoy IPTV** (Mahdiridoy-active.m3u): LOADED; entries: 3980
+- **Buddy Plex All** (Buddy-Plex-active.m3u): LOADED; entries: 810
 - **Buddy Pluto All** (Buddy-Pluto-active.m3u): LOAD_FAILED; entries: 0
 - **Buddy Roku All** (Buddy-Roku-active.m3u): LOAD_FAILED; entries: 0
 - **Buddy Samsung All** (Buddy-Samsung-active.m3u): LOADED; entries: 1135
@@ -71,12 +71,12 @@
 - **iptvmaxmupro/iptvmaxm3upro** (repo-iptvmaxmupro-Iptvmaxm3upro-8337bd4371-active.m3u): LOAD_FAILED; entries: 0
 - **azamstv00-cpu/public_iptv_channels** (repo-azamstv00-cpu-Public_Iptv_Channels-7b2be371f2-active.m3u): LOAD_FAILED; entries: 0
 - **srhady/join_telegram_chennal-livesportsplay** (repo-srhady-join_telegram_chennal-livesportsplay-32581a40-active.m3u): LOAD_FAILED; entries: 0
-- **romaxa55/world_ip_tv** (repo-Romaxa55-world_ip_tv-50335e6f72-active.m3u): LOADED; entries: 6844
-- **slava-67/tv** (repo-slava-67-TV-2d64e82d2f-active.m3u): LOADED; entries: 4608
-- **mrm3uk/iptv-worker** (repo-MRM3UK-iptv-worker-57ad47d255-active.m3u): LOADED; entries: 17
-- **mrm3uk/kichuna** (repo-MRM3UK-Kichuna-cface481e1-active.m3u): LOADED; entries: 915
-- **sanjoykb/-kb-tv-playlist** (repo-sanjoykb--KB-TV-Playlist-4481d07ffc-active.m3u): LOADED; entries: 349
-- **judy-gotv/iptv** (repo-judy-gotv-iptv-1e4fbd05da-active.m3u): LOADED; entries: 8566
+- **romaxa55/world_ip_tv** (repo-Romaxa55-world_ip_tv-50335e6f72-active.m3u): LOADED; entries: 6956
+- **slava-67/tv** (repo-slava-67-TV-2d64e82d2f-active.m3u): LOADED; entries: 4868
+- **mrm3uk/iptv-worker** (repo-MRM3UK-iptv-worker-57ad47d255-active.m3u): LOADED; entries: 18
+- **mrm3uk/kichuna** (repo-MRM3UK-Kichuna-cface481e1-active.m3u): LOADED; entries: 913
+- **sanjoykb/-kb-tv-playlist** (repo-sanjoykb--KB-TV-Playlist-4481d07ffc-active.m3u): LOADED; entries: 345
+- **judy-gotv/iptv** (repo-judy-gotv-iptv-1e4fbd05da-active.m3u): LOADED; entries: 8545
 - **mahdiridoy/tv** (repo-mahdiridoy-Tv-ce73635595-active.m3u): LOADED; entries: 5440
 - **buddychewchew/app-m3u-generator** (repo-BuddyChewChew-app-m3u-generator-7b9e2c7288-active.m3u): LOAD_FAILED; entries: 0
 - **mrbotrx/all-free-tv** (repo-Mrbotrx-All-FREE-TV-a31f75494f-active.m3u): LOADED; entries: 229
@@ -87,7 +87,7 @@
 - **dearbulut/iptv** (repo-dearbulut-iptv-563259f212-active.m3u): LOAD_FAILED; entries: 0
 - **duckkota/iptv** (repo-DuckKota-iptv-f23b9585ee-active.m3u): LOADED; entries: 207
 - **streamline-iptv/iptv-playlists** (repo-streamline-iptv-iptv-playlists-f760371dbf-active.m3u): LOADED; entries: 3784
-- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 31968
+- **All-source speed analyzer candidates** (reports/all-source-speed-candidate.m3u): LOADED; entries: 30572
 - **Bangladesh/India discovery candidates** (reports/alternative-sources-latest.json): LOADED; entries: 21
 
 ## Output files
