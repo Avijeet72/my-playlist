@@ -1,37 +1,37 @@
 # PlayON All-Servers Multi-Source Analysis
 
-- Generated UTC: 2027-01-02T08:04:02.660355+00:00
+- Generated UTC: 2027-01-02T09:49:34.660304+00:00
 - Configured sources: 71
-- Source entries: 101305
+- Source entries: 99883
 - Bangladesh/India discovery candidates loaded: 39
-- Unique URLs found: 24072
+- Unique URLs found: 24042
 - URLs tested: 6000
-- URLs over test cap: 18072
-- Passed initial HTTP/HLS probe: 5113
-- Failed: 396
-- Uncertain: 491
+- URLs over test cap: 18042
+- Passed initial HTTP/HLS probe: 5095
+- Failed: 178
+- Uncertain: 727
 - Skipped private/local: 0
-- Grouped channels: 4084
-- Channels with multiple sources: 650
-- Sources retained in grouped output: 5113
+- Grouped channels: 4179
+- Channels with multiple sources: 620
+- Sources retained in grouped output: 5095
 
 ## Per-server scan
-- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 565
-- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 728
-- **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 490
-- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 140
-- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 1196
-- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 702
-- **AynaOTT** (AynaOTT-active.m3u): LOADED; entries: 126
-- **Doubo Bangla** (Doubo-Bangla-active.m3u): LOADED; entries: 32
-- **Doubo India** (Doubo-India-active.m3u): LOADED; entries: 730
-- **Dearbulut India** (Dearbulut-India-active.m3u): LOADED; entries: 710
+- **TV Chit** (Tvchit-active.m3u): LOADED; entries: 561
+- **Bypass 3** (Bypass-3-active.m3u): LOADED; entries: 719
+- **Neoxinic** (neoxinic-active.m3u): LOADED; entries: 492
+- **FreeHunter** (FreeHunter-active.m3u): LOADED; entries: 142
+- **Rokonip** (Rokonip-active.m3u): LOADED; entries: 1178
+- **Bulutindia** (Bulutindia-active.m3u): LOADED; entries: 700
+- **AynaOTT** (AynaOTT-active.m3u): LOADED; entries: 94
+- **Doubo Bangla** (Doubo-Bangla-active.m3u): LOADED; entries: 31
+- **Doubo India** (Doubo-India-active.m3u): LOADED; entries: 728
+- **Dearbulut India** (Dearbulut-India-active.m3u): LOADED; entries: 714
 - **Dearbulut Bangladesh** (Dearbulut-Bangladesh-active.m3u): LOADED; entries: 8
 - **DuckKota India** (DuckKota-India-active.m3u): LOADED; entries: 702
 - **DuckKota Bangladesh** (DuckKota-Bangladesh-active.m3u): LOADED; entries: 8
 - **Tunnabri BDIX** (Tunnabri-BDIX-active.m3u): LOADED; entries: 104
 - **Mrgify Clean BDIX** (Mrgify-Clean-BDIX-active.m3u): LOADED; entries: 105
-- **EITV** (EITV-active.m3u): LOADED; entries: 17
+- **EITV** (EITV-active.m3u): LOADED; entries: 4
 - **NAFI-TV** (NAFI-TV-active.m3u): LOADED; entries: 2
 - **IPTVmax** (IPTVmax-active.m3u): LOAD_FAILED; entries: 0
 - **Azam Public IPTV** (Azam-Public-active.m3u8): LOADED; entries: 1
@@ -48,7 +48,7 @@
 - **SHIPTV** (SHIPTV-active.m3u): LOADED; entries: 165
 - **MRM3UK IPTV Worker** (MRM3UK-Worker-active.m3u): LOADED; entries: 302
 - **MRM3UK Auto Playlist** (MRM3UK-Auto-active.m3u): LOAD_FAILED; entries: 0
-- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 915
+- **MRM3UK Kichuna** (MRM3UK-Kichuna-active.m3u): LOADED; entries: 71
 - **KB TV Auto Update** (KB-TV-Auto-active.m3u): LOADED; entries: 130
 - **KB TV M3U8 Update** (KB-TV-M3U8-active.m3u): LOADED; entries: 76
 - **Judy IPTV Combined** (Judy-IPTV-active.m3u): LOADED; entries: 1556
@@ -66,15 +66,15 @@
 - **iptv-org Global** (iptv-org-Global-active.m3u): LOAD_FAILED; entries: 0
 - **Temporary current playlist** (temporay.m3u): LOADED; entries: 1086
 - **ahan443/freehunter** (repo-ahan443-FreeHunter-667b37835f-active.m3u): LOAD_FAILED; entries: 0
-- **eishakilei-bd08/eitv** (repo-eishakilei-bd08-eitv-2664a74d4d-active.m3u): LOADED; entries: 25
+- **eishakilei-bd08/eitv** (repo-eishakilei-bd08-eitv-2664a74d4d-active.m3u): LOADED; entries: 12
 - **nafitv24-web/nafi-tv** (repo-nafitv24-web-NAFI-TV-5553081a49-active.m3u): LOADED; entries: 87
 - **iptvmaxmupro/iptvmaxm3upro** (repo-iptvmaxmupro-Iptvmaxm3upro-8337bd4371-active.m3u): LOAD_FAILED; entries: 0
 - **azamstv00-cpu/public_iptv_channels** (repo-azamstv00-cpu-Public_Iptv_Channels-7b2be371f2-active.m3u): LOAD_FAILED; entries: 0
 - **srhady/join_telegram_chennal-livesportsplay** (repo-srhady-join_telegram_chennal-livesportsplay-32581a40-active.m3u): LOAD_FAILED; entries: 0
 - **romaxa55/world_ip_tv** (repo-Romaxa55-world_ip_tv-50335e6f72-active.m3u): LOADED; entries: 6956
-- **slava-67/tv** (repo-slava-67-TV-2d64e82d2f-active.m3u): LOADED; entries: 4868
+- **slava-67/tv** (repo-slava-67-TV-2d64e82d2f-active.m3u): LOADED; entries: 4851
 - **mrm3uk/iptv-worker** (repo-MRM3UK-iptv-worker-57ad47d255-active.m3u): LOADED; entries: 18
-- **mrm3uk/kichuna** (repo-MRM3UK-Kichuna-cface481e1-active.m3u): LOADED; entries: 913
+- **mrm3uk/kichuna** (repo-MRM3UK-Kichuna-cface481e1-active.m3u): LOADED; entries: 438
 - **sanjoykb/-kb-tv-playlist** (repo-sanjoykb--KB-TV-Playlist-4481d07ffc-active.m3u): LOADED; entries: 345
 - **judy-gotv/iptv** (repo-judy-gotv-iptv-1e4fbd05da-active.m3u): LOADED; entries: 8545
 - **mahdiridoy/tv** (repo-mahdiridoy-Tv-ce73635595-active.m3u): LOADED; entries: 5440
