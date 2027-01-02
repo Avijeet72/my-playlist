@@ -14,6 +14,8 @@ on:
 permissions:
   contents: write
 
+# Keep the shared publisher lock: this workflow writes to main.
+# A hard job timeout prevents a stalled scan from holding the lock forever.
 concurrency:
   queue: max
   group: playon-main-publisher
@@ -22,6 +24,7 @@ concurrency:
 jobs:
   validate-and-publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
