@@ -1,30 +1,30 @@
 {
-  "generated_at_utc": "2027-01-02T08:17:09.740326+00:00",
-  "channel_count": 4264,
-  "candidate_channel_count": 4266,
+  "generated_at_utc": "2027-01-02T10:04:15.184624+00:00",
+  "channel_count": 4345,
+  "candidate_channel_count": 4352,
   "channels_in_temporay_order": 887,
-  "channels_without_kept_sources": 2,
-  "tested_urls": 5435,
-  "kept_urls": 5245,
-  "channels_with_three_sources": 130,
-  "channels_with_fewer_than_three_sources": 4019,
+  "channels_without_kept_sources": 7,
+  "tested_urls": 5401,
+  "kept_urls": 5235,
+  "channels_with_three_sources": 126,
+  "channels_with_fewer_than_three_sources": 4139,
   "output_tier_counts": {
-    "STRONG": 4937,
-    "MEDIUM": 171,
-    "WEAK": 137
+    "STRONG": 5080,
+    "MEDIUM": 123,
+    "WEAK": 32
   },
   "unverified_tier_counts": {
-    "UNCERTAIN": 180
+    "UNCERTAIN": 150
   },
-  "unverified_urls": 180,
+  "unverified_urls": 150,
   "tested_tier_counts": {
-    "STRONG": 4937,
-    "MEDIUM": 171,
-    "WEAK": 137,
-    "UNCERTAIN": 180,
-    "DEAD": 10
+    "STRONG": 5080,
+    "MEDIUM": 123,
+    "WEAK": 32,
+    "UNCERTAIN": 150,
+    "DEAD": 16
   },
-  "dead_removed": 10,
+  "dead_removed": 16,
   "policy": "Three repeated probes. Strong=3/3, Medium=2/3, Weak=1/3, Uncertain=0/3 unless confirmed HTTP 404/410 all 3 times. Uncertain retained. Output has one EXTINF per channel and up to three PLAYON-SOURCE backup directives, preferring Strong, Medium, then Weak/Uncertain. A channel gets fewer than three only when fewer than three non-dead source URLs are available.",
   "limitations": "GitHub runner network probes do not guarantee playback or viewer-side startup time. Check regional rights and real playback separately.",
   "temporary_playlist_sources_included": true,
@@ -62,8 +62,8 @@
     },
     "Maasranga TV": {
       "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8",
-      "tier": "MEDIUM",
-      "selected_as_primary": false
+      "tier": "STRONG",
+      "selected_as_primary": true
     },
     "Channel 9 HD": {
       "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8",
